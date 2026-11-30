@@ -20,6 +20,49 @@
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
   <meta name="description" content="A new Flutter project.">
 
+  <!-- M8.1 FU1 (Session 67): `interactive-widget=resizes-content`
+    makes Android Chrome/Brave resize the LAYOUT viewport when the
+    soft keyboard opens/closes, so the Flutter view grows back to
+    full height on close. Without it the browser defaults to
+    `resizes-visual` (only the visual viewport shrinks), the
+    layout viewport never changes, no window resize fires on
+    close, and the Flutter view keeps the shrunken keyboard-open
+    height — the white HTML body shows below it (Faro's video,
+    frame 33: the app ends at a sharp edge at ~65% height after
+    the keyboard closes). The Flutter engine rewrites the viewport
+    meta at startup and keeps ONLY viewport-fit from it (verified
+    in the built main.dart.js), so this property is re-applied
+    after the engine's rewrite by the script below — the meta
+    alone would be stripped. Desktop browsers ignore the
+    property; iOS Safari ignores unknown viewport keys. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, interactive-widget=resizes-content">
+
+  <script>
+    // M8.1 FU1 (Session 67): re-apply `interactive-widget` AFTER
+    // the Flutter engine's viewport-meta rewrite (see the meta
+    // tag above). The engine removes every viewport meta at
+    // startup and appends its own (carrying the `flt-viewport`
+    // attribute) with only width / initial-scale / maximum-scale
+    // (+ viewport-fit) — the property in the meta above would
+    // otherwise be stripped before the app ever runs. A
+    // MutationObserver on <head> re-adds it whenever the engine
+    // (re)writes the meta; setting `content` is an attribute
+    // change, not a childList change, so this cannot loop.
+    (function () {
+      var KEY = 'interactive-widget=resizes-content';
+      function apply() {
+        var m = document.querySelector('meta[name="viewport"]');
+        if (m && m.getAttribute('content').indexOf('interactive-widget') === -1) {
+          m.setAttribute('content', m.getAttribute('content') + ', ' + KEY);
+        }
+      }
+      apply();
+      if (document.head) {
+        new MutationObserver(apply).observe(document.head, { childList: true });
+      }
+    })();
+  </script>
+
   <!--
     Uncomment the tag below to lay the app out underneath the parts of the
     screen that the device obstructs, such as a display cutout, the rounded

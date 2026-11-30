@@ -39,7 +39,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "biru / azure",
+    "id": "biru",
     "en": "blue / azure"
    }
   },
@@ -67,7 +67,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "merah / merah / merah",
+    "id": "merah",
     "en": "red / crimson / scarlet"
    }
   },
@@ -109,7 +109,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "musim gugur / gugur",
+    "id": "musim gugur",
     "en": "autumn / fall"
    }
   },
@@ -123,7 +123,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk membuka (mis. pintu)",
+    "id": "membuka",
     "en": "to open (e.g. doors)"
    }
   },
@@ -137,7 +137,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk membuka (sebuah pintu, dsb.) / untuk membuka (mis. Paket, paket) / untuk membuka kunci",
+    "id": "membuka",
     "en": "to open (a door, etc.) / to unwrap (e.g. parcel, package) / to unlock"
    }
   },
@@ -151,7 +151,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk menaikkan / menaikkan",
+    "id": "menaikkan",
     "en": "to raise / to elevate"
    }
   },
@@ -207,7 +207,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "kaki / cakar / lengan (dari gurita, cumi-cumi, dll)",
+    "id": "kaki",
     "en": "foot / paw / arm (of an octopus, squid, etc.)"
    }
   },
@@ -251,7 +251,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk bermain (game, sport) / untuk menikmati diri sendiri / untuk bersenang-senang",
+    "id": "bermain",
     "en": "to play (games, sports) / to enjoy oneself / to have a good time"
    }
   },
@@ -381,7 +381,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "belakang / belakang",
+    "id": "belakang",
     "en": "behind / rear"
    }
   },
@@ -411,7 +411,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "kakak / kakak",
+    "id": "kakak",
     "en": "older brother / elder brother"
    }
   },
@@ -425,7 +425,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "kakak / kakak",
+    "id": "kakak",
     "en": "older sister / elder sister"
    }
   },
@@ -441,7 +441,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "apartemen bangunan / apartemen blok / rumah apartemen",
+    "id": "apartemen",
     "en": "apartment building / apartment block / apartment house"
    }
   },
@@ -471,7 +471,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk lari atas diri (misalnya air) / untuk mengambil (misalnya mandi) / untuk berjemur di (misalnya matahari) / untuk mandi di / harus dibanjiri dengan (misalnya cahaya) / untuk ditutupi",
+    "id": "mandi",
     "en": "to dash over oneself (e.g. water) / to take (e.g. shower) / to bask in (e.g. the sun) / to bathe in / to be flooded with (e.g. light) / to be covered in"
    }
   },
@@ -557,7 +557,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk mencuci / membersihkan / membilas",
+    "id": "mencuci",
     "en": "to wash / to cleanse / to rinse"
    }
   },
@@ -589,7 +589,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "untuk menjadi ada / hidup",
+    "id": "ada",
     "en": "to be / to exist / to live"
    }
   },
@@ -603,7 +603,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk berjalan",
+    "id": "berjalan",
     "en": "to walk"
    }
   },
@@ -659,7 +659,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk menyatakan",
+    "id": "mengatakan",
     "en": "to say / to utter / to declare"
    }
   },
@@ -673,7 +673,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "rumah / tempat tinggal / rumah",
+    "id": "rumah",
     "en": "house / residence / dwelling / home"
    }
   },
@@ -703,7 +703,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk pergi / pindah (ke arah) / ke kepala (ke arah) / untuk pergi (untuk)",
+    "id": "pergi",
     "en": "to go / to move (towards) / to head (towards) / to leave (for)"
    }
   },
@@ -763,7 +763,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "dokter / dokter",
+    "id": "dokter",
     "en": "doctor / physician"
    }
   },
@@ -777,7 +777,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "kursi / kursi / bangku / bangku",
+    "id": "kursi",
     "en": "chair / seat / stool / bench"
    }
   },
@@ -933,7 +933,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "anjing (Canis (lupus) familiaris) / anjing",
+    "id": "anjing",
     "en": "dog (Canis (lupus) familiaris) / canine"
    }
   },
@@ -947,7 +947,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "sekarang / waktu sekarang / hanya sekarang / segera / segera",
+    "id": "sekarang",
     "en": "now / the present time / just now / soon / immediately"
    }
   },
@@ -961,7 +961,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "arti / signifikansi / rasa",
+    "id": "arti",
     "en": "meaning / significance / sense"
    }
   },
@@ -1003,7 +1003,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "masukan / masukan / gerbang / pendekatan / mulut",
+    "id": "pintu masuk",
     "en": "entrance / entry / gate / approach / mouth"
    }
   },
@@ -1019,7 +1019,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "untuk menjadi (benda animasi) / untuk ada",
+    "id": "ada",
     "en": "to be (of animate objects) / to exist"
    }
   },
@@ -1049,7 +1049,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk memasang (mis. software) / to set (a jewel, etc.) / to ink in (mis. tato)",
+    "id": "memasang",
     "en": "to put in / to let in / to take in / to bring in / to insert / to install (e.g. software) / to set (a jewel, etc.) / to ink in (e.g. tattoo)"
    }
   },
@@ -1063,7 +1063,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "warna / warna / hue / warna / warna-warni",
+    "id": "warna",
     "en": "colour / color / hue / tint / tinge / shade"
    }
   },
@@ -1093,7 +1093,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "di atas / di atas / atas",
+    "id": "atas",
     "en": "above / over / up"
    }
   },
@@ -1107,7 +1107,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "belakang / belakang / belakang",
+    "id": "belakang",
     "en": "back / behind / rear"
    }
   },
@@ -1135,7 +1135,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "lagu / bernyanyi",
+    "id": "lagu",
     "en": "song / singing"
    }
   },
@@ -1149,7 +1149,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk bernyanyi",
+    "id": "bernyanyi",
     "en": "to sing"
    }
   },
@@ -1179,7 +1179,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "dilahirkan",
+    "id": "lahir",
     "en": "to be born"
    }
   },
@@ -1193,7 +1193,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "laut / laut / perairan",
+    "id": "laut",
     "en": "sea / ocean / waters"
    }
   },
@@ -1207,7 +1207,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk menjual",
+    "id": "menjual",
     "en": "to sell"
    }
   },
@@ -1237,7 +1237,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "mantel / jaket / pakaian luar",
+    "id": "mantel",
     "en": "coat / jacket / outerwear"
    }
   },
@@ -1251,7 +1251,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "gambar / gambar / lukisan / sketsa",
+    "id": "gambar",
     "en": "picture / drawing / painting / sketch"
    }
   },
@@ -1265,7 +1265,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "gambar film / film / motion",
+    "id": "film",
     "en": "movie / film / motion picture"
    }
   },
@@ -1279,7 +1279,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "bioskop / bioskop film",
+    "id": "bioskop",
     "en": "movie theatre / movie theater / cinema"
    }
   },
@@ -1293,7 +1293,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "Inggris (bahasa)",
+    "id": "Inggris",
     "en": "English (language)"
    }
   },
@@ -1321,7 +1321,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "stasiun kereta api / stasiun kereta api",
+    "id": "stasiun",
     "en": "railway station / train station"
    }
   },
@@ -1335,7 +1335,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "Lift / angkat",
+    "id": "lift",
     "en": "elevator / lift"
    }
   },
@@ -1349,7 +1349,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "Pensil",
+    "id": "pensil",
     "en": "(wooden) pencil"
    }
   },
@@ -1421,7 +1421,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "kerumunan orang / jumlah besar orang",
+    "id": "kerumunan",
     "en": "crowd of people / great number of people"
    }
   },
@@ -1437,7 +1437,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "ibu / ibu / ibu / ma",
+    "id": "ibu",
     "en": "mother / mom / mum / ma"
    }
   },
@@ -1451,7 +1451,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "konversinya / manis / permen / kue",
+    "id": "camilan",
     "en": "confections / sweets / candy / cake"
    }
   },
@@ -1481,7 +1481,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk bangun / naik / untuk api (api)",
+    "id": "bangun",
     "en": "to get up / to rise / to blaze up (fire)"
    }
   },
@@ -1495,7 +1495,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk menempatkan / ke tempat",
+    "id": "menempatkan",
     "en": "to put / to place"
    }
   },
@@ -1511,7 +1511,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "istri / istri Anda / istrinya / wanita menikah / Madam",
+    "id": "istri",
     "en": "wife / your wife / his wife / married lady / madam"
    }
   },
@@ -1527,7 +1527,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "alkohol / sake",
+    "id": "sake",
     "en": "alcohol / sake"
    }
   },
@@ -1541,7 +1541,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "piring / piring",
+    "id": "piring",
     "en": "plate / dish"
    }
   },
@@ -1559,7 +1559,7 @@
    ],
    "register": "casual",
    "meaning": {
-    "id": "Paman",
+    "id": "paman",
     "en": "uncle"
    }
   },
@@ -1575,7 +1575,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "Kakek",
+    "id": "kakek",
     "en": "grandfather"
    }
   },
@@ -1589,7 +1589,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk mengajar / menginstruksikan",
+    "id": "mengajar",
     "en": "to teach / to instruct"
    }
   },
@@ -1603,7 +1603,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk mendorong / mendorong / mendorong / mendorong",
+    "id": "mendorong",
     "en": "to push / to thrust / to shove"
    }
   },
@@ -1633,7 +1633,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "teh (ess. hijau atau barley)",
+    "id": "teh",
     "en": "tea (esp. green or barley)"
    }
   },
@@ -1647,7 +1647,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "toilet / toilet / toilet / kamar mandi",
+    "id": "toilet",
     "en": "toilet / restroom / lavatory / bathroom"
    }
   },
@@ -1663,7 +1663,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "ayah / ayah / papa / pa / pop / ayah / dada",
+    "id": "ayah",
     "en": "father / dad / papa / pa / pop / daddy / dada"
    }
   },
@@ -1677,7 +1677,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "adik / adik / anak saudara",
+    "id": "adik",
     "en": "younger brother / little brother / kid brother"
    }
   },
@@ -1691,7 +1691,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "pria / laki-laki",
+    "id": "pria",
     "en": "man / male"
    }
   },
@@ -1705,7 +1705,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "Nak / Nak / bayi laki-laki",
+    "id": "anak laki-laki",
     "en": "boy / son / baby boy"
    }
   },
@@ -1719,7 +1719,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "hari sebelum kemarin",
+    "id": "kemarin dulu",
     "en": "day before yesterday"
    }
   },
@@ -1733,7 +1733,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "tahun sebelumnya",
+    "id": "dua tahun lalu",
     "en": "year before last"
    }
   },
@@ -1747,7 +1747,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "dewasalah / dewasa-",
+    "id": "dewasa",
     "en": "adult / grown-up"
    }
   },
@@ -1763,7 +1763,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "perut / perut / perut",
+    "id": "perut",
     "en": "belly / abdomen / stomach"
    }
   },
@@ -1793,7 +1793,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "kakak / kakak",
+    "id": "kakak",
     "en": "older brother / elder brother"
    }
   },
@@ -1809,7 +1809,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "kakak / kakak",
+    "id": "kakak",
     "en": "older sister / elder sister"
    }
   },
@@ -1827,7 +1827,7 @@
    ],
    "register": "casual",
    "meaning": {
-    "id": "Bibi",
+    "id": "bibi",
     "en": "aunt"
    }
   },
@@ -1857,7 +1857,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "mandi",
+    "id": "bak mandi",
     "en": "bath"
    }
   },
@@ -1871,7 +1871,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "bento / Jepang kotak makan siang",
+    "id": "bento",
     "en": "bento / Japanese box lunch"
    }
   },
@@ -1885,7 +1885,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk menghafal / untuk mengingat / untuk berkomitmen ke memori / untuk belajar dengan hati / untuk mengingatnya / untuk mengingat",
+    "id": "menghafal",
     "en": "to memorize / to memorise / to commit to memory / to learn by heart / to bear in mind / to remember"
    }
   },
@@ -1902,7 +1902,7 @@
    ],
    "register": "casual",
    "meaning": {
-    "id": "Polisi",
+    "id": "polisi",
     "en": "police officer"
    }
   },
@@ -1958,7 +1958,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk turun (misalnya gunung) / untuk turun / untuk turun",
+    "id": "turun",
     "en": "to descend (e.g. a mountain) / to go down / to come down"
    }
   },
@@ -1972,7 +1972,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk akhir / untuk datang ke akhir / ke akhir / ke tutup / ke lebih",
+    "id": "berakhir",
     "en": "to end / to come to an end / to finish / to close / to be over"
    }
   },
@@ -2000,7 +2000,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "wanita / wanita",
+    "id": "wanita",
     "en": "woman / female"
    }
   },
@@ -2014,7 +2014,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "gadis / anak perempuan / bayi perempuan",
+    "id": "gadis",
     "en": "girl / daughter / baby girl"
    }
   },
@@ -2042,7 +2042,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "asing / asing warga negara / asing nasional / asing / non-Jepang",
+    "id": "orang asing",
     "en": "foreigner / foreign citizen / foreign national / alien / non-Japanese"
    }
   },
@@ -2056,7 +2056,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "Perusahaan / perusahaan / perusahaan / perusahaan",
+    "id": "perusahaan",
     "en": "company / corporation / firm"
    }
   },
@@ -2070,7 +2070,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "tangga / tangga / tangga",
+    "id": "tangga",
     "en": "stairs / stairway / staircase"
    }
   },
@@ -2084,7 +2084,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "belanja / barang yang dibeli",
+    "id": "belanja",
     "en": "shopping / purchased goods"
    }
   },
@@ -2098,7 +2098,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk membeli / membeli",
+    "id": "membeli",
     "en": "to buy / to purchase"
    }
   },
@@ -2112,7 +2112,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk mengembalikan (sesuatu) / untuk mengembalikan / untuk meletakkan kembali",
+    "id": "mengembalikan",
     "en": "to return (something) / to restore / to put back"
    }
   },
@@ -2126,7 +2126,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk kembali / untuk pulang / untuk pulang / untuk kembali",
+    "id": "kembali",
     "en": "to return / to come home / to go home / to go back"
    }
   },
@@ -2140,7 +2140,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "fitur wajah / wajah / penampilan / (wajah)",
+    "id": "wajah",
     "en": "face / visage / looks / (facial) features"
    }
   },
@@ -2184,7 +2184,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk menulis / menulis / menulis / ke pena",
+    "id": "menulis",
     "en": "to write / to compose / to pen"
    }
   },
@@ -2198,7 +2198,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "siswa (esp. seorang mahasiswa)",
+    "id": "siswa",
     "en": "student (esp. a university student)"
    }
   },
@@ -2244,7 +2244,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "payung / payung",
+    "id": "payung",
     "en": "umbrella / parasol"
    }
   },
@@ -2258,7 +2258,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk meminjamkan / untuk pinjaman",
+    "id": "meminjamkan",
     "en": "to lend / to loan"
    }
   },
@@ -2272,7 +2272,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "angin / angin / draft / draft",
+    "id": "angin",
     "en": "wind / breeze / draught / draft"
    }
   },
@@ -2300,7 +2300,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "arah / arah",
+    "id": "arah",
     "en": "direction / way"
    }
   },
@@ -2330,7 +2330,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "katakana / angule silabarary Jepang digunakan terutama untuk loanwords",
+    "id": "katakana",
     "en": "katakana / angular Japanese syllabary used primarily for loanwords"
    }
   },
@@ -2358,7 +2358,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "dan gelas-gelas yang terletak (di dekatnya),",
+    "id": "cangkir",
     "en": "cup (drinking vessel, measure, brassiere, prize, etc.)"
    }
   },
@@ -2372,7 +2372,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "rumah tangga / keluarga / perapian",
+    "id": "rumah tangga",
     "en": "home / household / family / hearth"
    }
   },
@@ -2386,7 +2386,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "sudut / pinggir",
+    "id": "sudut",
     "en": "corner / edge"
    }
   },
@@ -2402,7 +2402,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "Tas / tas / tas / keranjang",
+    "id": "tas",
     "en": "bag / satchel / briefcase / basket"
    }
   },
@@ -2432,7 +2432,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "to put on (one 's head) / to wear / to have on / to pull over (one' s head) / to crown (yourself)",
+    "id": "memakai",
     "en": "to put on (one's head) / to wear / to have on / to pull over (one's head) / to crown (oneself)"
    }
   },
@@ -2516,7 +2516,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk meminjam",
+    "id": "meminjam",
     "en": "to borrow"
    }
   },
@@ -2544,7 +2544,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "Kari (esp.",
+    "id": "kari",
     "en": "curry (esp. Japanese curry)"
    }
   },
@@ -2572,7 +2572,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "sungai / stream",
+    "id": "sungai",
     "en": "river / stream"
    }
   },
@@ -2602,7 +2602,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "kanji / karakter Cina",
+    "id": "kanji",
     "en": "kanji / Chinese character"
    }
   },
@@ -2616,7 +2616,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "pohon / semak semak",
+    "id": "pohon",
     "en": "tree / shrub / bush"
    }
   },
@@ -2630,7 +2630,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "kuning / amber",
+    "id": "kuning",
     "en": "yellow / amber"
    }
   },
@@ -2658,7 +2658,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "menghilang / menghilang / menghilang / hilang dari pandangan / pergi pergi / menjadi hilang",
+    "id": "menghilang",
     "en": "to disappear / to vanish / to go out of sight / to go away / to become lost"
    }
   },
@@ -2728,7 +2728,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "kedai kopi / warung teh / kedai kopi / kedai kopi / kafe",
+    "id": "kedai kopi",
     "en": "coffee shop / tearoom / coffee lounge / coffeehouse / cafe"
    }
   },
@@ -2744,7 +2744,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "prangko (perangko)",
+    "id": "prangko",
     "en": "stamp (postage)"
    }
   },
@@ -2814,7 +2814,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "Susu sapi",
+    "id": "susu sapi",
     "en": "(cow's) milk"
    }
   },
@@ -2828,7 +2828,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "hari ini / hari ini",
+    "id": "hari ini",
     "en": "today / this day"
    }
   },
@@ -2842,7 +2842,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "ruang kelas / kuliah",
+    "id": "ruang kelas",
     "en": "classroom / lecture room"
    }
   },
@@ -2856,7 +2856,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "Saudara-saudara!",
+    "id": "saudara",
     "en": "brothers and sisters / siblings"
    }
   },
@@ -2898,7 +2898,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk memotong / memotong melalui / untuk melakukan (operasi)",
+    "id": "memotong",
     "en": "to cut / to cut through / to perform (surgery)"
    }
   },
@@ -2940,7 +2940,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "kg / 1000",
+    "id": "kilo",
     "en": "kilo- / 1000"
    }
   },
@@ -2954,7 +2954,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "institusi bank / perbankan",
+    "id": "bank",
     "en": "bank / banking institution"
    }
   },
@@ -2996,7 +2996,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "obat-obatan / (legal) obat-obatan / pil / salep / saleve",
+    "id": "obat",
     "en": "medicine / pharmaceuticals / (legal) drugs / pill / ointment / salve"
    }
   },
@@ -3055,7 +3055,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "sepatu / sepatu / sepatu / alas kaki / alas kaki",
+    "id": "sepatu",
     "en": "shoe / shoes / boots / footwear / footgear"
    }
   },
@@ -3069,7 +3069,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "kaus kaki / kaus kaki / stocking",
+    "id": "kaus kaki",
     "en": "socks / sock / stockings / stocking"
    }
   },
@@ -3083,7 +3083,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "negara / negara",
+    "id": "negara",
     "en": "country / state"
    }
   },
@@ -3097,7 +3097,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "awan / cuaca mendung",
+    "id": "mendung",
     "en": "cloudiness / cloudy weather"
    }
   },
@@ -3111,7 +3111,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk mendapatkan awan / awan atas / menjadi mendung",
+    "id": "menjadi mendung",
     "en": "to get cloudy / to cloud over / to become overcast"
    }
   },
@@ -3169,7 +3169,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "gram / gram",
+    "id": "gram",
     "en": "gram / gramme"
    }
   },
@@ -3183,7 +3183,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk datang (spasial atau sementara) / untuk pendekatan / untuk tiba",
+    "id": "datang",
     "en": "to come (spatially or temporally) / to approach / to arrive"
    }
   },
@@ -3197,7 +3197,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "mobil / mobil / kendaraan",
+    "id": "mobil",
     "en": "car / automobile / vehicle"
    }
   },
@@ -3239,7 +3239,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "polisi / polisi / polisi",
+    "id": "polisi",
     "en": "police officer / policeman / constable"
    }
   },
@@ -3267,7 +3267,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk menghapus / untuk menggosok keluar / untuk menggosok off / untuk menyeberang / untuk menghapus",
+    "id": "menghapus",
     "en": "to erase / to rub out / to rub off / to cross out / to delete"
    }
   },
@@ -3295,7 +3295,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "menikah",
+    "id": "pernikahan",
     "en": "marriage"
    }
   },
@@ -3323,7 +3323,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "pintu masuk / pintu depan / pintu masuk / pintu masuk / lorong pintu masuk / vastibule / teras / ruang lumpur",
+    "id": "serambi",
     "en": "entrance / front door / entryway / entranceway / entry hall / vestibule / porch / foyer / mud room"
    }
   },
@@ -3337,7 +3337,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "hidup / penuh semangat / energik / semangat / vital / semangat",
+    "id": "sehat",
     "en": "lively / full of spirit / energetic / vigorous / vital / spirited"
    }
   },
@@ -3365,7 +3365,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "Taman",
+    "id": "taman",
     "en": "(public) park"
    }
   },
@@ -3379,7 +3379,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "lintas / persimpangan",
+    "id": "persimpangan",
     "en": "crossing / intersection"
    }
   },
@@ -3407,7 +3407,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "kotak polisi / koban / kantor polisi lingkungan kecil",
+    "id": "kotak polisi",
     "en": "police box / koban / small neighborhood police station"
    }
   },
@@ -3479,7 +3479,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "sore / p.m",
+    "id": "sore",
     "en": "afternoon / p.m."
    }
   },
@@ -3521,7 +3521,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "pagi / pagi",
+    "id": "pagi",
     "en": "morning / a.m."
    }
   },
@@ -3535,7 +3535,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk menjawab / menjawab",
+    "id": "menjawab",
     "en": "to answer / to reply"
    }
   },
@@ -3583,7 +3583,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "kaca (kapal minum) / tumbler",
+    "id": "gelas",
     "en": "glass (drinking vessel) / tumbler"
    }
   },
@@ -3611,7 +3611,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "bahasa / dialek",
+    "id": "bahasa",
     "en": "language / dialect"
    }
   },
@@ -3625,7 +3625,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "anak / anak",
+    "id": "anak",
     "en": "child / children"
    }
   },
@@ -3667,7 +3667,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "salinan / reproduksi / fotokopi / sampul (dari sebuah lagu)",
+    "id": "salinan",
     "en": "copy / reproduction / photocopy / cover (of a song)"
    }
   },
@@ -3681,7 +3681,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "bermasalah / bermasalah / kesulitan / dalam memperbaiki / kehilangan / bingung / menjadi malu / malu",
+    "id": "kesulitan",
     "en": "to be troubled / to have difficulty / to be in a fix / to be at a loss / to be stumped / to be embarrassed"
    }
   },
@@ -3753,7 +3753,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "malam ini / malam ini",
+    "id": "malam ini",
     "en": "tonight / this evening"
    }
   },
@@ -3781,7 +3781,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "dompet / dompet / koin dompet / billfold / pocketbook",
+    "id": "dompet",
     "en": "wallet / purse / coin purse / billfold / pocketbook"
    }
   },
@@ -3809,7 +3809,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "titik / tip / end / nozzle",
+    "id": "ujung",
     "en": "point / tip / end / nozzle"
    }
   },
@@ -3823,7 +3823,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk mekar / ke bunga / untuk bunga / untuk dibuka",
+    "id": "mekar",
     "en": "to bloom / to flower / to blossom / to open"
    }
   },
@@ -3837,7 +3837,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "menulis (sebuah esai, prosa, dsb.) / komposisi",
+    "id": "karangan",
     "en": "writing (an essay, prose, etc.) / composition"
    }
   },
@@ -3851,7 +3851,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk bersinar",
+    "id": "bersinar",
     "en": "to shine"
    }
   },
@@ -3865,7 +3865,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "majalah / jurnal / berkala",
+    "id": "majalah",
     "en": "magazine / journal / periodical"
    }
   },
@@ -3907,7 +3907,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "tahun setelah berikutnya",
+    "id": "dua tahun lagi",
     "en": "year after next"
    }
   },
@@ -3963,7 +3963,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "garam / garam / meja garam / natrium klorida",
+    "id": "garam",
     "en": "salt / common salt / table salt / sodium chloride"
    }
   },
@@ -4007,7 +4007,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "pekerjaan / pekerjaan / tenaga kerja / tenaga kerja / bisnis / tugas / tugas / pekerjaan / pekerjaan",
+    "id": "pekerjaan",
     "en": "work / job / labor / labour / business / task / assignment / occupation / employment"
    }
   },
@@ -4021,7 +4021,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "kamus / lexicon",
+    "id": "kamus",
     "en": "dictionary / lexicon"
    }
   },
@@ -4049,7 +4049,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "di bawah / di bawah / di bawah / lebih muda (misalnya putri)",
+    "id": "bawah",
     "en": "below / down / under / younger (e.g. daughter)"
    }
   },
@@ -4077,7 +4077,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "pertanyaan / penyelidikan / pertanyaan",
+    "id": "pertanyaan",
     "en": "question / inquiry / enquiry"
    }
   },
@@ -4091,7 +4091,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "sepeda / sepeda",
+    "id": "sepeda",
     "en": "bicycle / bike"
    }
   },
@@ -4105,7 +4105,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "mobil / mobil / mobil / kendaraan motor / mobil",
+    "id": "mobil",
     "en": "car / automobile / motorcar / motor vehicle / auto"
    }
   },
@@ -4119,7 +4119,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk mati / untuk mati",
+    "id": "mati",
     "en": "to die / to pass away"
    }
   },
@@ -4161,7 +4161,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "tutup / tutup / tutup / tutup",
+    "id": "tertutup",
     "en": "to be shut / to close / to be closed"
    }
   },
@@ -4175,7 +4175,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk menutup / untuk menutup",
+    "id": "menutup",
     "en": "to close / to shut"
    }
   },
@@ -4217,7 +4217,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "foto / foto / gambar / fotografi",
+    "id": "foto",
     "en": "photograph / photo / picture / photography"
    }
   },
@@ -4231,7 +4231,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "Kemeja (pakaian dalam) / undershirt / singlet",
+    "id": "kemeja",
     "en": "shirt (undergarment) / undershirt / singlet"
    }
   },
@@ -4245,7 +4245,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "mandi",
+    "id": "shower",
     "en": "shower"
    }
   },
@@ -4273,7 +4273,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "pelajaran / kelas / mengajar / instruksi / tugas kelas / tugas sekolah",
+    "id": "pelajaran",
     "en": "lesson / class / teaching / instruction / classwork / schoolwork"
    }
   },
@@ -4287,7 +4287,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "pekerjaan rumah / tugas",
+    "id": "pekerjaan rumah",
     "en": "homework / assignment"
    }
   },
@@ -4329,7 +4329,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "kecap / soya sauce / shoyu",
+    "id": "kecap",
     "en": "soy sauce / soya sauce / shoyu"
    }
   },
@@ -4343,7 +4343,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "ruang makan / ruang makan / kantin / kantin / messroom",
+    "id": "ruang makan",
     "en": "dining room / dining hall / cafeteria / canteen / messroom"
    }
   },
@@ -4357,7 +4357,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk mengetahui (dari) / untuk menjadi sadar (dari) / untuk belajar (dari) untuk mencari tahu / untuk menemukan",
+    "id": "mengetahui",
     "en": "to know / to be aware (of) / to be conscious (of) / to learn (of) / to find out / to discover"
    }
   },
@@ -4427,7 +4427,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "menghirup menghirup asap (rokok, dll)",
+    "id": "menghirup",
     "en": "to breathe in / to inhale / to smoke (a cigarette, etc.)"
    }
   },
@@ -4527,7 +4527,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "(room) pemanas / kompor",
+    "id": "pemanas",
     "en": "(room) heater / stove"
    }
   },
@@ -4555,7 +4555,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "olahraga / olahraga",
+    "id": "olahraga",
     "en": "sport / sports"
    }
   },
@@ -4571,7 +4571,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "celana / celana",
+    "id": "celana",
     "en": "trousers / pants"
    }
   },
@@ -4585,7 +4585,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk hidup (manusia) / untuk berada / untuk menghuni / untuk diam / untuk tetap",
+    "id": "tinggal",
     "en": "to live (of humans) / to reside / to inhabit / to dwell / to abide"
    }
   },
@@ -4599,8 +4599,8 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk dicetak",
-    "en": "to print"
+    "id": "melakukan",
+    "en": "to do"
    }
   },
   {
@@ -4627,7 +4627,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "tinggi / tinggi",
+    "id": "tinggi badan",
     "en": "height / stature"
    }
   },
@@ -4641,7 +4641,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "murid / siswa / anak sekolah",
+    "id": "murid",
     "en": "pupil / student / schoolchild"
    }
   },
@@ -4655,7 +4655,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "sweater / jumper",
+    "id": "sweter",
     "en": "sweater / jumper"
    }
   },
@@ -4683,7 +4683,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "setelan bisnis",
+    "id": "setelan",
     "en": "business suit"
    }
   },
@@ -4753,7 +4753,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "minggu lalu / minggu sebelumnya",
+    "id": "minggu lalu",
     "en": "last week / the week before"
    }
   },
@@ -4767,7 +4767,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "guru / instruktur / guru",
+    "id": "guru",
     "en": "teacher / instructor / master"
    }
   },
@@ -4781,7 +4781,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "mencuci / mencuci",
+    "id": "cucian",
     "en": "washing / laundry"
    }
   },
@@ -4823,7 +4823,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "membersihkan / menyapu / debu / menggosok",
+    "id": "pembersihan",
     "en": "cleaning / sweeping / dusting / scrubbing"
    }
   },
@@ -4899,7 +4899,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "diluar / eksterior",
+    "id": "luar",
     "en": "outside / exterior"
    }
   },
@@ -4929,7 +4929,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "(Tempat) dekat dengan / (place) dekat / (place) tepat di sebelah / sisi (sesuatu) / di samping / sekitar / lingkungan / lingkungan (lingkungan)",
+    "id": "samping",
     "en": "(place) near by / (place) close by / (place) right next to / the side (of something) / beside / vicinity / proximity / neighbourhood (neighborhood)"
    }
   },
@@ -4943,7 +4943,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "langit / udara / langit",
+    "id": "langit",
     "en": "sky / the air / the heavens"
    }
   },
@@ -5001,7 +5001,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "universitas / perguruan tinggi",
+    "id": "universitas",
     "en": "university / college"
    }
   },
@@ -5143,7 +5143,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk mengambil / untuk keluar",
+    "id": "mengeluarkan",
     "en": "to take out / to get out"
    }
   },
@@ -5157,7 +5157,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk berdiri (up) / untuk naik / untuk sampai ke kaki seseorang / untuk berdiri di ujung (misalnya rambut) / untuk tetap up",
+    "id": "berdiri",
     "en": "to stand (up) / to rise / to get to one's feet / to stand on end (e.g. of hairs) / to stick up"
    }
   },
@@ -5171,7 +5171,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "vertikal / tinggi",
+    "id": "vertikal",
     "en": "the vertical / height"
    }
   },
@@ -5213,7 +5213,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk memohon / memohon / bertanya",
+    "id": "memohon",
     "en": "to request / to beg / to ask"
    }
   },
@@ -5229,7 +5229,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "tembakau / rokok / cerutu",
+    "id": "tembakau",
     "en": "tobacco / cigarette / cigar"
    }
   },
@@ -5271,7 +5271,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk makan",
+    "id": "makan",
     "en": "to eat"
    }
   },
@@ -5285,7 +5285,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "telur / telur / telur / roe",
+    "id": "telur",
     "en": "eggs / egg / spawn / roe"
    }
   },
@@ -5399,7 +5399,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "berbeda (dari) / menjadi berbeda / menjadi berbeda / menjadi tidak seperti / untuk bervariasi / tidak setuju (dengan)",
+    "id": "berbeda",
     "en": "to differ (from) / to be different / to be distinct / to be unlike / to vary / to disagree (with)"
    }
   },
@@ -5413,7 +5413,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "dekat / lingkungan / lingkungan / sekitarnya",
+    "id": "dekat",
     "en": "near / neighbourhood / neighborhood / vicinity"
    }
   },
@@ -5429,7 +5429,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "subway / metro / underground (kereta api)",
+    "id": "kereta bawah tanah",
     "en": "subway / metro / underground (railway)"
    }
   },
@@ -5443,7 +5443,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "peta / atlas / bagan / rencana",
+    "id": "peta",
     "en": "map / atlas / chart / plan"
    }
   },
@@ -5473,7 +5473,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "coklat / terang brown / tawny",
+    "id": "coklat",
     "en": "brown / light brown / tawny"
    }
   },
@@ -5487,7 +5487,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "mangkuk beras / cangkir teh / cangkir teh",
+    "id": "mangkuk nasi",
     "en": "rice bowl / tea cup / teacup"
    }
   },
@@ -5547,7 +5547,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk menggunakan (sebuah alat, metode, dsb.) / untuk membuat penggunaan dari / untuk digunakan",
+    "id": "menggunakan",
     "en": "to use (a tool, method, etc.) / to make use of / to put to use"
    }
   },
@@ -5561,7 +5561,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "lelah / lelah / lelah / lelah / kelelahan / kelelahan / untuk menjadi lelah / untuk menjadi lelah",
+    "id": "lelah",
     "en": "to get tired / to tire / to get fatigued / to become exhausted / to grow weary"
    }
   },
@@ -5575,7 +5575,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "selanjutnya / berikut / selanjutnya",
+    "id": "berikutnya",
     "en": "next / following / subsequent"
    }
   },
@@ -5589,7 +5589,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk tiba di / untuk mencapai",
+    "id": "tiba",
     "en": "to arrive at / to reach"
    }
   },
@@ -5603,7 +5603,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "tabel",
+    "id": "meja",
     "en": "desk"
    }
   },
@@ -5617,7 +5617,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk membuat / menghasilkan / memproduksi / membangun / membangun",
+    "id": "membuat",
     "en": "to make / to produce / to manufacture / to build / to construct"
    }
   },
@@ -5633,7 +5633,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "untuk mengaktifkan / untuk mengaktifkan / untuk menyala",
+    "id": "menyalakan",
     "en": "to turn on / to switch on / to light up"
    }
   },
@@ -5647,7 +5647,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "bekerja (di) untuk melayani (melayani).",
+    "id": "bekerja",
     "en": "to work (for, at, in) / to be employed (at) / to serve (as)"
    }
   },
@@ -5705,7 +5705,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "tangan / lengan",
+    "id": "tangan",
     "en": "hand / arm"
    }
   },
@@ -5719,7 +5719,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "rekaman",
+    "id": "pita",
     "en": "tape"
    }
   },
@@ -5733,7 +5733,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "tape recorder",
+    "id": "perekam kaset",
     "en": "tape recorder"
    }
   },
@@ -5747,7 +5747,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "tabel",
+    "id": "meja",
     "en": "table"
    }
   },
@@ -5761,7 +5761,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk pergi keluar (mis. pada sebuah ekskursi atau outing) / untuk meninggalkan / untuk berangkat / untuk memulai / untuk berangkat",
+    "id": "pergi keluar",
     "en": "to go out (e.g. on an excursion or outing) / to leave / to depart / to start / to set out"
    }
   },
@@ -5775,7 +5775,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "surat / catatan",
+    "id": "surat",
     "en": "letter / note"
    }
   },
@@ -5791,7 +5791,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "untuk dapat melakukan / menjadi mungkin / diizinkan (untuk melakukan)",
+    "id": "bisa",
     "en": "to be able to do / to be possible / to be permitted (to do)"
    }
   },
@@ -5805,7 +5805,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "keluar / keluar",
+    "id": "pintu keluar",
     "en": "exit / way out"
    }
   },
@@ -5819,7 +5819,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "tes (kemampuan, pengetahuan, dll) / uji / kuis",
+    "id": "tes",
     "en": "test (of ability, knowledge, etc.) / exam / examination / quiz"
    }
   },
@@ -5849,7 +5849,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "department store",
+    "id": "toserba",
     "en": "department store"
    }
   },
@@ -5877,7 +5877,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk meninggalkan / untuk keluar / untuk keluar / untuk keluar / untuk keluar / untuk keluar",
+    "id": "keluar",
     "en": "to leave / to exit / to go out / to come out / to get out"
    }
   },
@@ -5893,7 +5893,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "TV / TV",
+    "id": "TV",
     "en": "television / TV"
    }
   },
@@ -5935,7 +5935,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "kereta / kereta listrik",
+    "id": "kereta",
     "en": "train / electric train"
    }
   },
@@ -5949,7 +5949,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "Telepon / telepon",
+    "id": "telepon",
     "en": "telephone call / phone call"
    }
   },
@@ -5963,7 +5963,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "Pintu (esp.",
+    "id": "pintu",
     "en": "door (esp. Japanese-style)"
    }
   },
@@ -5993,7 +5993,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "toilet / kamar mandi / kamar mandi",
+    "id": "toilet",
     "en": "toilet / restroom / bathroom / lavatory"
    }
   },
@@ -6137,7 +6137,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "jam / jam / jam",
+    "id": "jam",
     "en": "clock / watch / timepiece"
    }
   },
@@ -6167,7 +6167,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "tempat / titik / adegan / situs",
+    "id": "tempat",
     "en": "place / spot / scene / site"
    }
   },
@@ -6195,7 +6195,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "pustaka",
+    "id": "perpustakaan",
     "en": "library"
    }
   },
@@ -6274,7 +6274,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "selanjutnya (ke) / berdampingan / berdekatan",
+    "id": "tetangga",
     "en": "next (to) / adjoining / adjacent"
    }
   },
@@ -6304,7 +6304,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk terbang / untuk melambung",
+    "id": "terbang",
     "en": "to fly / to soar"
    }
   },
@@ -6318,7 +6318,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk berhenti (bergerak) / untuk berhenti",
+    "id": "berhenti",
     "en": "to stop (moving) / to come to a stop"
    }
   },
@@ -6332,7 +6332,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "teman / pendamping",
+    "id": "teman",
     "en": "friend / companion"
    }
   },
@@ -6388,7 +6388,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk mengambil / untuk mengambil / merebut / menangkap / memegang",
+    "id": "mengambil",
     "en": "to take / to pick up / to grab / to catch / to hold"
    }
   },
@@ -6476,7 +6476,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "didalam / interior",
+    "id": "dalam",
     "en": "inside / interior"
    }
   },
@@ -6504,7 +6504,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk membuat suara (dari hewan) / untuk memanggil / menangis / untuk merengek / untuk bernyanyi / untuk berkicau",
+    "id": "bersuara",
     "en": "to make sound (of an animal) / to call / to cry / to whine / to sing / to chirp"
    }
   },
@@ -6520,7 +6520,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "kehilangan (sesuatu)",
+    "id": "kehilangan",
     "en": "to lose (something)"
    }
   },
@@ -6564,7 +6564,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "liburan musim panas / liburan musim panas",
+    "id": "liburan musim panas",
     "en": "summer vacation / summer holiday"
    }
   },
@@ -6634,7 +6634,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk mengambil pelajaran di / untuk diajarkan / untuk belajar (dari guru) / untuk belajar (di bawah guru) / untuk mendapatkan pelatihan di",
+    "id": "belajar",
     "en": "to take lessons in / to be taught / to learn (from a teacher) / to study (under a teacher) / to get training in"
    }
   },
@@ -6648,7 +6648,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk berbaris / untuk berdiri dalam baris",
+    "id": "berbaris",
     "en": "to line up / to stand in a line"
    }
   },
@@ -6662,7 +6662,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk berbaris / untuk mengatur up / untuk mengatur dalam sebuah baris",
+    "id": "menyusun",
     "en": "to line up / to set up / to arrange in a line"
    }
   },
@@ -6762,7 +6762,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "bagasi / bagasi / paket",
+    "id": "bagasi",
     "en": "luggage / baggage / package"
    }
   },
@@ -6790,7 +6790,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "taman / halaman / halaman",
+    "id": "taman",
     "en": "garden / yard / courtyard"
    }
   },
@@ -6804,7 +6804,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk melepas pakaian, sepatu, dll / untuk menanggalkan pakaian",
+    "id": "menanggalkan",
     "en": "to take off (clothes, shoes, etc.) / to undress"
    }
   },
@@ -6834,7 +6834,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "dasi / dasi",
+    "id": "dasi",
     "en": "tie / necktie"
    }
   },
@@ -6848,7 +6848,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "kucing (ess. kucing domestik, Felis catus) / kucing",
+    "id": "kucing",
     "en": "cat (esp. the domestic cat, Felis catus) / feline"
    }
   },
@@ -6862,7 +6862,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "tidur (berbaring)",
+    "id": "tidur",
     "en": "to sleep (lying down)"
    }
   },
@@ -6878,7 +6878,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "buku catatan / salinan-buku / buku latihan",
+    "id": "buku catatan",
     "en": "notebook / copy-book / exercise book"
    }
   },
@@ -6892,7 +6892,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk naik / untuk naik / untuk mendaki",
+    "id": "naik",
     "en": "to ascend / to go up / to climb"
    }
   },
@@ -6906,7 +6906,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "minum / minum",
+    "id": "minuman",
     "en": "drink / beverage"
    }
   },
@@ -6920,7 +6920,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk minum / menelan / untuk minum (obat)",
+    "id": "minum",
     "en": "to drink / to swallow / to take (medicine)"
    }
   },
@@ -6934,7 +6934,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk mendapatkan di (kereta api, pesawat, bus, kapal, dll.) / untuk masuk / ke papan / untuk mengambil / untuk memulai",
+    "id": "naik",
     "en": "to get on (train, plane, bus, ship, etc.) / to get in / to board / to take / to embark"
    }
   },
@@ -6948,7 +6948,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "gigi / gigi",
+    "id": "gigi",
     "en": "tooth / teeth"
    }
   },
@@ -6962,7 +6962,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "pihak (kumpulan sosial)",
+    "id": "pesta",
     "en": "party (social gathering)"
    }
   },
@@ -7004,7 +7004,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk masuk / untuk masuk / untuk masuk / untuk masuk / untuk masuk / untuk tiba",
+    "id": "masuk",
     "en": "to enter / to come in / to go in / to get in / to arrive"
    }
   },
@@ -7035,7 +7035,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk memakai (pakaian badan kecil, misalnya celana, rok, alas kaki) / untuk memakai",
+    "id": "memakai",
     "en": "to put on (lower-body clothing, e.g. pants, skirt, footwear) / to wear"
    }
   },
@@ -7049,7 +7049,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "kotak / kotak / peti / paket / paket / peti",
+    "id": "kotak",
     "en": "box / case / chest / package / pack / crate"
    }
   },
@@ -7091,7 +7091,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk memulai / memulai / memulai",
+    "id": "mulai",
     "en": "to begin / to start / to commence"
    }
   },
@@ -7105,7 +7105,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "awal / awal / keluaran / pembukaan",
+    "id": "awal",
     "en": "beginning / start / outset / opening"
    }
   },
@@ -7133,7 +7133,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk menjalankan",
+    "id": "berlari",
     "en": "to run"
    }
   },
@@ -7189,7 +7189,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk bekerja / untuk tenaga kerja / untuk tenaga kerja",
+    "id": "bekerja",
     "en": "to work / to labor / to labour"
    }
   },
@@ -7231,7 +7231,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "bunga / bunga / mekar / kelopak",
+    "id": "bunga",
     "en": "flower / blossom / bloom / petal"
    }
   },
@@ -7259,7 +7259,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "bicara / bicara / obrolan / percakapan",
+    "id": "pembicaraan",
     "en": "talk / speech / chat / conversation"
    }
   },
@@ -7273,7 +7273,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk berbicara / berbicara / berbicara / berbicara / untuk mengobrol",
+    "id": "berbicara",
     "en": "to talk / to speak / to converse / to chat"
    }
   },
@@ -7331,7 +7331,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "Musim semi / musim semi",
+    "id": "musim semi",
     "en": "spring / springtime"
    }
   },
@@ -7359,7 +7359,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "cuaca cerah / cuaca cerah",
+    "id": "cuaca cerah",
     "en": "clear weather / fine weather"
    }
   },
@@ -7373,7 +7373,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk membersihkan / untuk membersihkan diri / untuk menjadi cerah / untuk menghentikan hujan",
+    "id": "menjadi cerah",
     "en": "to clear up / to clear away / to be sunny / to stop raining"
    }
   },
@@ -7401,7 +7401,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "malam / malam",
+    "id": "malam",
     "en": "evening / night"
    }
   },
@@ -7415,7 +7415,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "roti / (manis) kue",
+    "id": "roti",
     "en": "bread / (sweet) pastry"
    }
   },
@@ -7445,7 +7445,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "nomor / seri dari digit",
+    "id": "nomor",
     "en": "number / series of digits"
    }
   },
@@ -7459,7 +7459,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "makan malam / makan malam",
+    "id": "makan malam",
     "en": "dinner / evening meal"
    }
   },
@@ -7501,7 +7501,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "pull / to tug / to lead (mis. a horse)",
+    "id": "menarik",
     "en": "to pull / to tug / to lead (e.g. a horse)"
    }
   },
@@ -7543,7 +7543,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "pesawat / pesawat / pesawat / pesawat",
+    "id": "pesawat",
     "en": "airplane / aeroplane / plane / aircraft"
    }
   },
@@ -7557,7 +7557,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "sisi kiri / kiri-tangan",
+    "id": "kiri",
     "en": "left / left-hand side"
    }
   },
@@ -7571,7 +7571,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "orang / seseorang / seseorang",
+    "id": "orang",
     "en": "person / someone / somebody"
    }
   },
@@ -7627,7 +7627,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "cadangan waktu / waktu luang",
+    "id": "waktu luang",
     "en": "spare time / free time / leisure"
    }
   },
@@ -7655,7 +7655,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "rumah sakit / klinik / kantor dokter / dokter operasi / klinik",
+    "id": "rumah sakit",
     "en": "hospital / clinic / doctor's office / doctor's surgery / infirmary"
    }
   },
@@ -7669,7 +7669,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "penyakit (us. excluding penyakit kecil, mis. flu umum) / penyakit / penyakit",
+    "id": "penyakit",
     "en": "illness (usu. excluding minor ailments, e.g. common cold) / disease / sickness"
    }
   },
@@ -7685,7 +7685,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "hiragana / kursif silabarari Jepang digunakan terutama untuk kata-kata Jepang asli (terlebih dahulu. kata fungsi, infleksi, dll)",
+    "id": "hiragana",
     "en": "hiragana / cursive Japanese syllabary used primarily for native Japanese words (esp. function words, inflections, etc.)"
    }
   },
@@ -7699,7 +7699,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "siang / tengah hari",
+    "id": "siang",
     "en": "noon / midday"
    }
   },
@@ -7713,7 +7713,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "makan siang / makan siang",
+    "id": "makan siang",
     "en": "lunch / midday meal"
    }
   },
@@ -7741,7 +7741,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "film",
+    "id": "rol film",
     "en": "film"
    }
   },
@@ -7769,7 +7769,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "(Berenang) kolam renang",
+    "id": "kolam renang",
     "en": "(swimming) pool"
    }
   },
@@ -7797,7 +7797,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk meniup (angin)",
+    "id": "meniup",
     "en": "to blow (of the wind)"
    }
   },
@@ -7839,7 +7839,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "babi",
+    "id": "daging babi",
     "en": "pork"
    }
   },
@@ -7895,7 +7895,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "Musim dingin",
+    "id": "musim dingin",
     "en": "winter"
    }
   },
@@ -7937,7 +7937,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "menulis / komposisi / esai / artikel / bagian / prosa / (menulis) gaya",
+    "id": "tulisan",
     "en": "writing / composition / essay / article / passage / prose / (writing) style"
    }
   },
@@ -8009,7 +8009,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "kamar / kamar",
+    "id": "kamar",
     "en": "room / chamber"
    }
   },
@@ -8023,7 +8023,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "area / sekitarnya / wilayah",
+    "id": "daerah",
     "en": "area / vicinity / region"
    }
   },
@@ -8051,7 +8051,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "studi",
+    "id": "belajar",
     "en": "study"
    }
   },
@@ -8079,7 +8079,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "topi / cap",
+    "id": "topi",
     "en": "hat / cap"
    }
   },
@@ -8093,7 +8093,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "bol- point pen",
+    "id": "pulpen",
     "en": "ball-point pen"
    }
   },
@@ -8149,7 +8149,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "kotak pos / kotak surat / kotak surat / kotak pilar",
+    "id": "kotak pos",
     "en": "postbox / mailbox / mail box / pillar box"
    }
   },
@@ -8179,7 +8179,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "tombol (pakaian)",
+    "id": "tombol",
     "en": "button (clothing)"
    }
   },
@@ -8207,7 +8207,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "buku / volume / skrip",
+    "id": "buku",
     "en": "book / volume / script"
    }
   },
@@ -8221,7 +8221,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "rak buku / rak buku / rak buku",
+    "id": "rak buku",
     "en": "bookshelves / bookshelf / bookcase"
    }
   },
@@ -8235,7 +8235,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "kebenaran / kenyataan / aktualitas / fakta",
+    "id": "kebenaran",
     "en": "truth / reality / actuality / fact"
    }
   },
@@ -8263,7 +8263,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "setiap bulan / setiap bulan / bulanan",
+    "id": "setiap bulan",
     "en": "every month / each month / monthly"
    }
   },
@@ -8291,7 +8291,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "setiap hari / harian",
+    "id": "setiap hari",
     "en": "every day / daily"
    }
   },
@@ -8305,7 +8305,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "setiap tahun / tahunan / setiap tahun",
+    "id": "setiap tahun",
     "en": "every year / yearly / annually"
    }
   },
@@ -8333,7 +8333,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "di depan (dari) / sebelum (mis. sebuah bangunan)",
+    "id": "depan",
     "en": "in front (of) / before (e.g. a building)"
    }
   },
@@ -8347,7 +8347,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "membengkok / melengkung / melengkung / angin / memutar",
+    "id": "membengkok",
     "en": "to bend / to curve / to warp / to wind / to twist"
    }
   },
@@ -8407,7 +8407,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "kota / blok / lingkungan / lingkungan",
+    "id": "kota",
     "en": "town / block / neighbourhood / neighborhood"
    }
   },
@@ -8421,7 +8421,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk menunggu",
+    "id": "menunggu",
     "en": "to wait"
    }
   },
@@ -8453,7 +8453,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "cocok (untuk menyalakan api)",
+    "id": "korek api",
     "en": "match (for lighting a fire)"
    }
   },
@@ -8509,7 +8509,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "pulpen air mancur",
+    "id": "pena",
     "en": "fountain pen"
    }
   },
@@ -8523,7 +8523,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk memoles / untuk bersinar / untuk melepuh / untuk scour / untuk menggosok / untuk menyikat (gigi) / untuk menggiling (misalnya lensa)",
+    "id": "memoles",
     "en": "to polish / to shine / to burnish / to scour / to scrub / to brush (teeth) / to grind (e.g. a lens)"
    }
   },
@@ -8537,7 +8537,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "sisi kanan / kanan-tangan",
+    "id": "kanan",
     "en": "right / right-hand side"
    }
   },
@@ -8565,7 +8565,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "air (esp. dingin atau dingin)",
+    "id": "air",
     "en": "water (esp. cool or cold)"
    }
   },
@@ -8579,7 +8579,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "toko / toko / tempat tinggal / restoran",
+    "id": "toko",
     "en": "store / shop / establishment / restaurant"
    }
   },
@@ -8593,7 +8593,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk menampilkan / menampilkan",
+    "id": "menampilkan",
     "en": "to show / to display"
    }
   },
@@ -8607,7 +8607,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "jalan / jalan / jalan / jalan / jalan",
+    "id": "jalan",
     "en": "road / path / street / lane / passage"
    }
   },
@@ -8707,7 +8707,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk melihat / melihat / melihat / melihat / melihat / mengamati",
+    "id": "melihat",
     "en": "to see / to look / to watch / to view / to observe"
    }
   },
@@ -8751,7 +8751,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "sisi berlawanan / sisi lain",
+    "id": "seberang",
     "en": "opposite side / other side"
    }
   },
@@ -8807,7 +8807,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "mata / bola mata",
+    "id": "mata",
     "en": "eye / eyeball"
    }
   },
@@ -8823,7 +8823,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "meter (satuan panjang) / meter",
+    "id": "meter",
     "en": "metre (unit of length) / meter"
    }
   },
@@ -8839,7 +8839,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "kacamata / kacamata / kacamata",
+    "id": "kacamata",
     "en": "glasses / eyeglasses / spectacles"
    }
   },
@@ -8895,7 +8895,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk memegang (di tangan seseorang) / untuk mengambil / membawa",
+    "id": "memegang",
     "en": "to hold (in one's hand) / to take / to carry"
    }
   },
@@ -8923,7 +8923,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "hal / objek / artikel / barang / substansi",
+    "id": "benda",
     "en": "thing / object / article / stuff / substance"
    }
   },
@@ -8951,7 +8951,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "pertanyaan (mis. pada tes) / masalah",
+    "id": "pertanyaan",
     "en": "question (e.g. on a test) / problem"
    }
   },
@@ -8965,7 +8965,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "greengrocer / buah dan toko sayuran",
+    "id": "tukang sayur",
     "en": "greengrocer / fruit and vegetable shop"
    }
   },
@@ -9023,7 +9023,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "istirahat / istirahat / istirahat",
+    "id": "istirahat",
     "en": "rest / recess / respite"
    }
   },
@@ -9037,7 +9037,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk absen / libur sehari",
+    "id": "beristirahat",
     "en": "to be absent / to take a day off"
    }
   },
@@ -9065,7 +9065,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "gunung / bukit",
+    "id": "gunung",
     "en": "mountain / hill"
    }
   },
@@ -9082,7 +9082,7 @@
    ],
    "register": "casual",
    "meaning": {
-    "id": "untuk melakukan / untuk menjalankan / untuk melakukan / untuk bermain (permainan) / untuk mempelajari",
+    "id": "melakukan",
     "en": "to do / to undertake / to perform / to play (a game) / to study"
    }
   },
@@ -9096,7 +9096,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "awal malam (usa. dari jam 3 sore sampai 6 sore) / senja",
+    "id": "awal malam",
     "en": "early evening (usu. from 3pm to 6pm) / dusk"
    }
   },
@@ -9110,7 +9110,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "makan malam / makan malam / makan malam",
+    "id": "makan malam",
     "en": "evening meal / dinner / supper"
    }
   },
@@ -9138,7 +9138,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "semalam / kemarin malam",
+    "id": "semalam",
     "en": "last night / yesterday evening"
    }
   },
@@ -9166,7 +9166,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "salju / salju jatuh",
+    "id": "salju",
     "en": "snow / snowfall"
    }
   },
@@ -9194,7 +9194,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "Pakaian gaya Barat (cf. Pakaian tradisional Jepang)",
+    "id": "pakaian gaya Barat",
     "en": "Western-style clothes (cf. traditional Japanese clothes)"
    }
   },
@@ -9224,7 +9224,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "horisontal (sebagai lawan untuk vertikal)",
+    "id": "sisi",
     "en": "horizontal (as opposed to vertical)"
    }
   },
@@ -9266,7 +9266,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk memanggil (ke) / untuk memanggil / untuk memanggil",
+    "id": "memanggil",
     "en": "to call out (to) / to call / to invoke"
    }
   },
@@ -9280,7 +9280,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk dibaca",
+    "id": "membaca",
     "en": "to read"
    }
   },
@@ -9294,7 +9294,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "malam / malam",
+    "id": "malam",
     "en": "night / evening"
    }
   },
@@ -9392,7 +9392,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "mahasiswa / pertukaran pelajar di luar negeri",
+    "id": "pelajar asing",
     "en": "overseas student / exchange student"
    }
   },
@@ -9406,7 +9406,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "orang tua / kedua orang tua",
+    "id": "orang tua",
     "en": "parents / both parents"
    }
   },
@@ -9420,7 +9420,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "memasak / memasak / masakan / masakan / makanan / hidangan",
+    "id": "masakan",
     "en": "cooking / cookery / cuisine / food / dish"
    }
   },
@@ -9434,7 +9434,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "perjalanan / perjalanan / perjalanan / ekskursi / tur",
+    "id": "perjalanan",
     "en": "travel / trip / journey / excursion / tour"
    }
   },
@@ -9462,7 +9462,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "kulkas / kulkas",
+    "id": "kulkas",
     "en": "refrigerator / fridge"
    }
   },
@@ -9476,7 +9476,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "(fonograph) record",
+    "id": "piringan hitam",
     "en": "(phonograph) record"
    }
   },
@@ -9490,7 +9490,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "restaurant (esp. gaya barat)",
+    "id": "restoran",
     "en": "restaurant (esp. Western-style)"
    }
   },
@@ -9504,7 +9504,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "praktek / pelatihan / latihan / (an) latihan / latihan",
+    "id": "latihan",
     "en": "practice / training / drill / (an) exercise / workout"
    }
   },
@@ -9518,7 +9518,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "koridor / lorong / lorong",
+    "id": "koridor",
     "en": "corridor / hallway / passageway"
    }
   },
@@ -9548,7 +9548,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "(formal) shirt / dress shirt / butt-up shirt",
+    "id": "shirt",
     "en": "(formal) shirt / dress shirt / business shirt / button-up shirt"
    }
   },
@@ -9578,7 +9578,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "untuk mengerti / untuk memahami / untuk memahami / untuk melihat / melihat / untuk mengikuti",
+    "id": "mengerti",
     "en": "to understand / to comprehend / to grasp / to see / to get / to follow"
    }
   },
@@ -9592,7 +9592,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "lupa / meninggalkan sembarangan / menjadi pelupa / lupa tentang / untuk melupakan (sebuah artikel)",
+    "id": "lupa",
     "en": "to forget / to leave carelessly / to be forgetful of / to forget about / to forget (an article)"
    }
   },
@@ -9634,7 +9634,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk feri melintasi (mis. sungai) / untuk membawa seluruh / ke traverse",
+    "id": "menyerahkan",
     "en": "to ferry across (e.g. a river) / to carry across / to traverse"
    }
   },
@@ -9648,7 +9648,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "untuk menyeberang / menyeberang",
+    "id": "menyeberang",
     "en": "to cross over / to go across"
    }
   },
@@ -10025,7 +10025,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "tukang cukur / tukang cukur / tukang cukur",
+    "id": "tukang cukur",
     "en": "barbershop / barber shop / barber"
    }
   },
@@ -11120,7 +11120,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "bayi / bayi",
+    "id": "bayi",
     "en": "baby / infant"
    }
   },
@@ -11334,7 +11334,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "kebun binatang / kebun binatang",
+    "id": "kebun binatang",
     "en": "zoo / zoological gardens"
    }
   },
@@ -11574,7 +11574,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "Sandwich",
+    "id": "sandwich",
     "en": "sandwich"
    }
   },
@@ -13686,7 +13686,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "cermin / looking-glass",
+    "id": "cermin",
     "en": "mirror / looking-glass"
    }
   },
@@ -14063,7 +14063,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "sarung tangan / sarung tangan / mitt",
+    "id": "sarung tangan",
     "en": "glove / mitten / mitt"
    }
   },
@@ -14279,7 +14279,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "pelabuhan / pelabuhan / port",
+    "id": "pelabuhan",
     "en": "harbour / harbor / port"
    }
   },
@@ -14524,7 +14524,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "kimono / Jepang pakaian tradisional (esps. full-length)",
+    "id": "kimono",
     "en": "kimono / Japanese traditional clothing (esp. full-length)"
    }
   },
@@ -15161,7 +15161,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "pakaian dalam / pakaian dalam / pakaian dalam / pakaian dalam",
+    "id": "pakaian dalam",
     "en": "underwear / undergarment / underclothes / lingerie"
    }
   },
@@ -15783,7 +15783,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "jas (pakaian)",
+    "id": "jas",
     "en": "suit (clothing)"
    }
   },
@@ -16067,7 +16067,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "(jari) cincin",
+    "id": "cincin",
     "en": "(finger) ring"
    }
   },
@@ -16321,7 +16321,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "candi (Buddha)",
+    "id": "candi",
     "en": "temple (Buddhist)"
    }
   },
@@ -16410,7 +16410,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "Nak",
+    "id": "anak laki-laki",
     "en": "son"
    }
   },
@@ -16738,7 +16738,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "tirai / tirai",
+    "id": "tirai",
     "en": "curtain / curtains"
    }
   },
@@ -17572,7 +17572,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "pabrik / pabrik / pabrik / workshop",
+    "id": "pabrik",
     "en": "factory / plant / mill / workshop"
    }
   },
@@ -17616,7 +17616,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "Kapal / kapal / watercraft / kapal / kapal / kapal laut",
+    "id": "kapal",
     "en": "ship / boat / watercraft / vessel / seaplane"
    }
   },
@@ -18409,7 +18409,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "judul / benang / string",
+    "id": "benang",
     "en": "thread / yarn / string"
    }
   },
@@ -18591,7 +18591,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "Kuil Shinto",
+    "id": "kuil",
     "en": "Shinto shrine"
    }
   },
@@ -18837,7 +18837,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "plate / dish / plash / disc",
+    "id": "piring",
     "en": "plate / dish / platter / disc"
    }
   },
@@ -18883,7 +18883,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "monyet (esp. the macaque Jepang, Macaca fuscata) / kera / bukan primata manusia",
+    "id": "monyet",
     "en": "monkey (esp. the Japanese macaque, Macaca fuscata) / ape / non-human primate"
    }
   },
@@ -21800,7 +21800,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "(Barat) sup",
+    "id": "sup",
     "en": "(Western) soup"
    }
   },
@@ -24477,7 +24477,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "sepupu (pria)",
+    "id": "sepupu",
     "en": "cousin (male)"
    }
   },
@@ -24970,7 +24970,7 @@
    ],
    "register": "standard",
    "meaning": {
-    "id": "kelinci / hare / coney / conely / lagomorph (esp leporids)",
+    "id": "kelinci",
     "en": "rabbit / hare / coney / cony / lagomorph (esp. leporids)"
    }
   },
@@ -30571,7 +30571,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "teater / teater / playhouse",
+    "id": "teater",
     "en": "theatre / theater / playhouse"
    }
   },
@@ -37303,7 +37303,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "gajah (Gajah spp.)",
+    "id": "gajah",
     "en": "elephant (Elephantidae spp.)"
    }
   },
@@ -38319,7 +38319,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "Handuk",
+    "id": "handuk",
     "en": "towel"
    }
   },
@@ -41765,7 +41765,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "harimau (Panthera tigris)",
+    "id": "harimau",
     "en": "tiger (Panthera tigris)"
    }
   },
@@ -42423,7 +42423,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "tali / cord",
+    "id": "tali",
     "en": "rope / cord"
    }
   },
@@ -44941,7 +44941,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "botol / jar / decanter / flagon / phial / vial",
+    "id": "botol",
     "en": "bottle / jar / decanter / flagon / phial / vial"
    }
   },
@@ -63930,7 +63930,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "baterai / sel",
+    "id": "baterai",
     "en": "battery / cell"
    }
   },
@@ -69502,7 +69502,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "(tebal) syal / knalpot",
+    "id": "syal",
     "en": "(thick) scarf / muffler"
    }
   },
@@ -69760,7 +69760,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "pakaian renang / pakaian renang / perenang",
+    "id": "pakaian renang",
     "en": "bathing suit / swimsuit / swimmers"
    }
   },
@@ -79401,7 +79401,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "pertanian (pertanian)",
+    "id": "ladang",
     "en": "farm (agriculture)"
    }
   },
@@ -98997,7 +98997,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "piyama / piyama",
+    "id": "piyama",
     "en": "pajamas / pyjamas"
    }
   },
@@ -107933,7 +107933,7 @@
    "misc": [],
    "register": "standard",
    "meaning": {
-    "id": "lampu / lampu",
+    "id": "lampu",
     "en": "lamp / light"
    }
   },
@@ -110035,6 +110035,1530 @@
    "meaning": {
     "id": "rasio / proporsi / persentase",
     "en": "ratio / proportion / percentage"
+   }
+  },
+  {
+   "id": "x_s73_001",
+   "level": "common",
+   "kana": "りんご",
+   "kanji": "林檎",
+   "hepburn": "ringo",
+   "kunrei": "ringo",
+   "misc": [
+    "uk"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "apel",
+    "en": "apple (fruit)"
+   }
+  },
+  {
+   "id": "x_s73_002",
+   "level": "common",
+   "kana": "バナナ",
+   "kanji": null,
+   "hepburn": "banana",
+   "kunrei": "banana",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "pisang",
+    "en": "banana"
+   }
+  },
+  {
+   "id": "x_s73_003",
+   "level": "common",
+   "kana": "パイナップル",
+   "kanji": null,
+   "hepburn": "painappuru",
+   "kunrei": "painappuru",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "nanas",
+    "en": "pineapple (Ananas comosus)"
+   }
+  },
+  {
+   "id": "x_s73_004",
+   "level": "common",
+   "kana": "べんごし",
+   "kanji": "弁護士",
+   "hepburn": "bengoshi",
+   "kunrei": "bengosi",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "pengacara",
+    "en": "lawyer / attorney"
+   }
+  },
+  {
+   "id": "x_s73_005",
+   "level": "common",
+   "kana": "ラーメン",
+   "kanji": "拉麺",
+   "hepburn": "raamen",
+   "kunrei": "raamen",
+   "misc": [
+    "uk"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "ramen",
+    "en": "ramen / Chinese-style noodles"
+   }
+  },
+  {
+   "id": "x_s73_006",
+   "level": "common",
+   "kana": "ピザ",
+   "kanji": null,
+   "hepburn": "piza",
+   "kunrei": "piza",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "piza",
+    "en": "pizza"
+   }
+  },
+  {
+   "id": "x_s73_007",
+   "level": "common",
+   "kana": "みかん",
+   "kanji": "蜜柑",
+   "hepburn": "mikan",
+   "kunrei": "mikan",
+   "misc": [
+    "uk"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "jeruk",
+    "en": "mandarin (esp. the satsuma mandarin (Citrus unshiu)) / mandarin orange / tangerine / clementine / satsuma"
+   }
+  },
+  {
+   "id": "x_s73_008",
+   "level": "common",
+   "kana": "かき",
+   "kanji": "柿",
+   "hepburn": "kaki",
+   "kunrei": "kaki",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "kesemek",
+    "en": "kaki / Japanese persimmon (Diospyros kaki)"
+   }
+  },
+  {
+   "id": "x_s73_009",
+   "level": "common",
+   "kana": "キウイ",
+   "kanji": null,
+   "hepburn": "kiui",
+   "kunrei": "kiui",
+   "misc": [
+    "abbr"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "kiwi",
+    "en": "kiwifruit / kiwi fruit / kiwi"
+   }
+  },
+  {
+   "id": "x_s73_010",
+   "level": "common",
+   "kana": "ココナッツ",
+   "kanji": null,
+   "hepburn": "kokonattsu",
+   "kunrei": "kokonattu",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "kelapa",
+    "en": "coconut"
+   }
+  },
+  {
+   "id": "x_s73_011",
+   "level": "common",
+   "kana": "いちじく",
+   "kanji": "無花果",
+   "hepburn": "ichijiku",
+   "kunrei": "itiziku",
+   "misc": [
+    "uk"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "ara",
+    "en": "common fig (Ficus carica) / fig / fig tree"
+   }
+  },
+  {
+   "id": "x_s73_012",
+   "level": "common",
+   "kana": "さくらんぼ",
+   "kanji": "桜ん坊",
+   "hepburn": "sakuranbo",
+   "kunrei": "sakuranbo",
+   "misc": [
+    "uk"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "ceri",
+    "en": "cherry (fruit; esp. of the sweet cherry, Prunus avium)"
+   }
+  },
+  {
+   "id": "x_s73_013",
+   "level": "common",
+   "kana": "いちご",
+   "kanji": "苺",
+   "hepburn": "ichigo",
+   "kunrei": "itigo",
+   "misc": [
+    "uk"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "stroberi",
+    "en": "strawberry (esp. the garden strawberry, Fragaria x ananassa)"
+   }
+  },
+  {
+   "id": "x_s73_014",
+   "level": "common",
+   "kana": "もも",
+   "kanji": "桃",
+   "hepburn": "momo",
+   "kunrei": "momo",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "persik",
+    "en": "peach (Prunus persica)"
+   }
+  },
+  {
+   "id": "x_s73_015",
+   "level": "common",
+   "kana": "メロン",
+   "kanji": null,
+   "hepburn": "meron",
+   "kunrei": "meron",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "melon",
+    "en": "melon (esp. a muskmelon, Cucumis melo)"
+   }
+  },
+  {
+   "id": "x_s73_016",
+   "level": "common",
+   "kana": "レモン",
+   "kanji": "檸檬",
+   "hepburn": "remon",
+   "kunrei": "remon",
+   "misc": [
+    "uk"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "lemon",
+    "en": "lemon"
+   }
+  },
+  {
+   "id": "x_s73_017",
+   "level": "common",
+   "kana": "マンゴー",
+   "kanji": "芒果",
+   "hepburn": "mangoo",
+   "kunrei": "mangoo",
+   "misc": [
+    "uk"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "mangga",
+    "en": "mango (Mangifera indica)"
+   }
+  },
+  {
+   "id": "x_s73_018",
+   "level": "common",
+   "kana": "すいか",
+   "kanji": "西瓜",
+   "hepburn": "suika",
+   "kunrei": "suika",
+   "misc": [
+    "uk"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "semangka",
+    "en": "watermelon (Citrullus lanatus)"
+   }
+  },
+  {
+   "id": "x_s73_019",
+   "level": "common",
+   "kana": "パパイヤ",
+   "kanji": null,
+   "hepburn": "papaiya",
+   "kunrei": "papaiya",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "pepaya",
+    "en": "papaya (Carica papaya) / pawpaw"
+   }
+  },
+  {
+   "id": "x_s73_020",
+   "level": "common",
+   "kana": "あんず",
+   "kanji": "杏",
+   "hepburn": "anzu",
+   "kunrei": "anzu",
+   "misc": [
+    "uk"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "aprikot",
+    "en": "apricot (Prunus armeniaca)"
+   }
+  },
+  {
+   "id": "x_s73_021",
+   "level": "common",
+   "kana": "かんごし",
+   "kanji": "看護師",
+   "hepburn": "kangoshi",
+   "kunrei": "kangosi",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "perawat",
+    "en": "(hospital) nurse / registered nurse / RN"
+   }
+  },
+  {
+   "id": "x_s73_022",
+   "level": "common",
+   "kana": "ぎじゅつしゃ",
+   "kanji": "技術者",
+   "hepburn": "gijutsusha",
+   "kunrei": "gizyutusya",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "insinyur",
+    "en": "engineer / technical expert / technician / craftsperson"
+   }
+  },
+  {
+   "id": "x_s73_023",
+   "level": "common",
+   "kana": "りょうりにん",
+   "kanji": "料理人",
+   "hepburn": "ryourinin",
+   "kunrei": "ryourinin",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "koki",
+    "en": "cook / chef"
+   }
+  },
+  {
+   "id": "x_s73_024",
+   "level": "common",
+   "kana": "シンガー",
+   "kanji": null,
+   "hepburn": "shingaa",
+   "kunrei": "singaa",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "penyanyi",
+    "en": "singer"
+   }
+  },
+  {
+   "id": "x_s73_025",
+   "level": "common",
+   "kana": "げいじゅつか",
+   "kanji": "芸術家",
+   "hepburn": "geijutsuka",
+   "kunrei": "geizyutuka",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "seniman",
+    "en": "artist"
+   }
+  },
+  {
+   "id": "x_s73_026",
+   "level": "common",
+   "kana": "マネージャー",
+   "kanji": null,
+   "hepburn": "maneejaa",
+   "kunrei": "maneezyaa",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "manajer",
+    "en": "manager"
+   }
+  },
+  {
+   "id": "x_s73_027",
+   "level": "common",
+   "kana": "ひこうし",
+   "kanji": "飛行士",
+   "hepburn": "hikoushi",
+   "kunrei": "hikousi",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "pilot",
+    "en": "pilot"
+   }
+  },
+  {
+   "id": "x_s73_028",
+   "level": "common",
+   "kana": "かがくしゃ",
+   "kanji": "科学者",
+   "hepburn": "kagakusha",
+   "kunrei": "kagakusya",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "ilmuwan",
+    "en": "scientist"
+   }
+  },
+  {
+   "id": "x_s73_029",
+   "level": "common",
+   "kana": "しかいし",
+   "kanji": "歯科医師",
+   "hepburn": "shikaishi",
+   "kunrei": "sikaisi",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "dokter gigi",
+    "en": "dentist"
+   }
+  },
+  {
+   "id": "x_s73_030",
+   "level": "common",
+   "kana": "メカニック",
+   "kanji": null,
+   "hepburn": "mekanikku",
+   "kunrei": "mekanikku",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "montir",
+    "en": "mechanic"
+   }
+  },
+  {
+   "id": "x_s73_031",
+   "level": "common",
+   "kana": "おんがくか",
+   "kanji": "音楽家",
+   "hepburn": "ongakuka",
+   "kunrei": "ongakuka",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "musisi",
+    "en": "musician"
+   }
+  },
+  {
+   "id": "x_s73_032",
+   "level": "common",
+   "kana": "しゃしんか",
+   "kanji": "写真家",
+   "hepburn": "shashinka",
+   "kunrei": "syasinka",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "fotografer",
+    "en": "photographer"
+   }
+  },
+  {
+   "id": "x_s73_033",
+   "level": "common",
+   "kana": "せんし",
+   "kanji": "戦士",
+   "hepburn": "senshi",
+   "kunrei": "sensi",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "prajurit",
+    "en": "soldier / combatant / warrior"
+   }
+  },
+  {
+   "id": "x_s73_034",
+   "level": "common",
+   "kana": "チョコレート",
+   "kanji": null,
+   "hepburn": "chokoreeto",
+   "kunrei": "tyokoreeto",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "cokelat",
+    "en": "chocolate"
+   }
+  },
+  {
+   "id": "x_s73_035",
+   "level": "common",
+   "kana": "すし",
+   "kanji": "寿司",
+   "hepburn": "sushi",
+   "kunrei": "susi",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "sushi",
+    "en": "sushi / range of dishes made with vinegared rice combined with fish, vegetables, egg, etc."
+   }
+  },
+  {
+   "id": "x_s73_036",
+   "level": "common",
+   "kana": "てんぷら",
+   "kanji": "天ぷら",
+   "hepburn": "tenpura",
+   "kunrei": "tenpura",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "tempura",
+    "en": "tempura / deep-fried fish and vegetables in a light batter"
+   }
+  },
+  {
+   "id": "x_s73_037",
+   "level": "common",
+   "kana": "パスタ",
+   "kanji": null,
+   "hepburn": "pasuta",
+   "kunrei": "pasuta",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "pasta",
+    "en": "pasta"
+   }
+  },
+  {
+   "id": "x_s73_038",
+   "level": "common",
+   "kana": "ハンバーガー",
+   "kanji": null,
+   "hepburn": "hanbaagaa",
+   "kunrei": "hanbaagaa",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "hamburger",
+    "en": "hamburger (in a bun) / burger"
+   }
+  },
+  {
+   "id": "x_s73_039",
+   "level": "common",
+   "kana": "プリン",
+   "kanji": null,
+   "hepburn": "purin",
+   "kunrei": "purin",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "puding",
+    "en": "pudding (esp. custard)"
+   }
+  },
+  {
+   "id": "x_s73_040",
+   "level": "common",
+   "kana": "キャンディ",
+   "kanji": null,
+   "hepburn": "kyandi",
+   "kunrei": "kyandi",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "permen",
+    "en": "candy / sweets"
+   }
+  },
+  {
+   "id": "x_s73_041",
+   "level": "common",
+   "kana": "クッキー",
+   "kanji": null,
+   "hepburn": "kukkii",
+   "kunrei": "kukkii",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "kue kering",
+    "en": "cookie / biscuit"
+   }
+  },
+  {
+   "id": "x_s73_042",
+   "level": "common",
+   "kana": "とうふ",
+   "kanji": "豆腐",
+   "hepburn": "toufu",
+   "kunrei": "touhu",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "tahu",
+    "en": "tofu / bean curd / beancurd"
+   }
+  },
+  {
+   "id": "x_s73_043",
+   "level": "common",
+   "kana": "きのこ",
+   "kanji": "茸",
+   "hepburn": "kinoko",
+   "kunrei": "kinoko",
+   "misc": [
+    "uk"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "jamur",
+    "en": "mushroom"
+   }
+  },
+  {
+   "id": "x_s73_044",
+   "level": "common",
+   "kana": "じゃがいも",
+   "kanji": "じゃが芋",
+   "hepburn": "jagaimo",
+   "kunrei": "zyagaimo",
+   "misc": [
+    "uk"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "kentang",
+    "en": "potato (Solanum tuberosum)"
+   }
+  },
+  {
+   "id": "x_s73_045",
+   "level": "common",
+   "kana": "トマト",
+   "kanji": null,
+   "hepburn": "tomato",
+   "kunrei": "tomato",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "tomat",
+    "en": "tomato (Solanum lycopersicum)"
+   }
+  },
+  {
+   "id": "x_s73_046",
+   "level": "common",
+   "kana": "にんじん",
+   "kanji": "人参",
+   "hepburn": "ninjin",
+   "kunrei": "ninzin",
+   "misc": [
+    "uk"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "wortel",
+    "en": "carrot (Daucus carota)"
+   }
+  },
+  {
+   "id": "x_s73_047",
+   "level": "common",
+   "kana": "たまねぎ",
+   "kanji": "玉ねぎ",
+   "hepburn": "tamanegi",
+   "kunrei": "tamanegi",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "bawang bombai",
+    "en": "onion (Allium cepa)"
+   }
+  },
+  {
+   "id": "x_s73_048",
+   "level": "common",
+   "kana": "キャベツ",
+   "kanji": null,
+   "hepburn": "kyabetsu",
+   "kunrei": "kyabetu",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "kol",
+    "en": "cabbage (Brassica oleracea)"
+   }
+  },
+  {
+   "id": "x_s73_049",
+   "level": "common",
+   "kana": "レタス",
+   "kanji": null,
+   "hepburn": "retasu",
+   "kunrei": "retasu",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "selada",
+    "en": "lettuce (Lactuca sativa)"
+   }
+  },
+  {
+   "id": "x_s73_050",
+   "level": "common",
+   "kana": "とうもろこし",
+   "kanji": "玉蜀黍",
+   "hepburn": "toumorokoshi",
+   "kunrei": "toumorokosi",
+   "misc": [
+    "uk"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "jagung",
+    "en": "corn (Zea mays) / maize"
+   }
+  },
+  {
+   "id": "x_s73_051",
+   "level": "common",
+   "kana": "きゅうり",
+   "kanji": "胡瓜",
+   "hepburn": "kyuuri",
+   "kunrei": "kyuuri",
+   "misc": [
+    "uk"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "mentimun",
+    "en": "cucumber (Cucumis sativus)"
+   }
+  },
+  {
+   "id": "x_s73_052",
+   "level": "common",
+   "kana": "かぼちゃ",
+   "kanji": "南瓜",
+   "hepburn": "kabocha",
+   "kunrei": "kabotya",
+   "misc": [
+    "uk"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "labu",
+    "en": "pumpkin (Cucurbita sp.) / squash"
+   }
+  },
+  {
+   "id": "x_s73_053",
+   "level": "common",
+   "kana": "ほうれんそう",
+   "kanji": "ほうれん草",
+   "hepburn": "hourensou",
+   "kunrei": "hourensou",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "bayam",
+    "en": "spinach (Spinacia oleracea)"
+   }
+  },
+  {
+   "id": "x_s73_054",
+   "level": "common",
+   "kana": "ビーチ",
+   "kanji": null,
+   "hepburn": "biichi",
+   "kunrei": "biiti",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "pantai",
+    "en": "beach"
+   }
+  },
+  {
+   "id": "x_s73_055",
+   "level": "common",
+   "kana": "じょうかく",
+   "kanji": "城郭",
+   "hepburn": "joukaku",
+   "kunrei": "zyoukaku",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "kastil",
+    "en": "castle / citadel / fortress"
+   }
+  },
+  {
+   "id": "x_s73_056",
+   "level": "common",
+   "kana": "バスルーム",
+   "kanji": null,
+   "hepburn": "basuruumu",
+   "kunrei": "basuruumu",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "kamar mandi",
+    "en": "bathroom"
+   }
+  },
+  {
+   "id": "x_s73_057",
+   "level": "common",
+   "kana": "すいぞくかん",
+   "kanji": "水族館",
+   "hepburn": "suizokukan",
+   "kunrei": "suizokukan",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "akuarium",
+    "en": "aquarium (building) / oceanarium"
+   }
+  },
+  {
+   "id": "x_s73_058",
+   "level": "common",
+   "kana": "じむしつ",
+   "kanji": "事務室",
+   "hepburn": "jimushitsu",
+   "kunrei": "zimusitu",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "kantor",
+    "en": "office (room)"
+   }
+  },
+  {
+   "id": "x_s73_059",
+   "level": "common",
+   "kana": "たにま",
+   "kanji": "谷間",
+   "hepburn": "tanima",
+   "kunrei": "tanima",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "lembah",
+    "en": "valley / ravine / gorge / chasm"
+   }
+  },
+  {
+   "id": "x_s73_060",
+   "level": "common",
+   "kana": "どうくつ",
+   "kanji": "洞窟",
+   "hepburn": "doukutsu",
+   "kunrei": "doukutu",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "gua",
+    "en": "cave / cavern / grotto"
+   }
+  },
+  {
+   "id": "x_s73_061",
+   "level": "common",
+   "kana": "ツイン",
+   "kanji": null,
+   "hepburn": "tsuin",
+   "kunrei": "tuin",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "kembar",
+    "en": "twin"
+   }
+  },
+  {
+   "id": "x_s73_062",
+   "level": "common",
+   "kana": "おい",
+   "kanji": "甥",
+   "hepburn": "oi",
+   "kunrei": "oi",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "keponakan",
+    "en": "nephew"
+   }
+  },
+  {
+   "id": "x_s73_063",
+   "level": "common",
+   "kana": "にわとり",
+   "kanji": "鶏",
+   "hepburn": "niwatori",
+   "kunrei": "niwatori",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "ayam",
+    "en": "chicken (Gallus gallus domesticus) / domestic chicken"
+   }
+  },
+  {
+   "id": "x_s73_064",
+   "level": "common",
+   "kana": "ネズミ",
+   "kanji": "鼠",
+   "hepburn": "nezumi",
+   "kunrei": "nezumi",
+   "misc": [
+    "uk"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "tikus",
+    "en": "mouse / rat"
+   }
+  },
+  {
+   "id": "x_s73_065",
+   "level": "common",
+   "kana": "へび",
+   "kanji": "蛇",
+   "hepburn": "hebi",
+   "kunrei": "hebi",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "ular",
+    "en": "snake"
+   }
+  },
+  {
+   "id": "x_s73_066",
+   "level": "common",
+   "kana": "くま",
+   "kanji": "熊",
+   "hepburn": "kuma",
+   "kunrei": "kuma",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "beruang",
+    "en": "bear (any mammal of family Ursidae)"
+   }
+  },
+  {
+   "id": "x_s73_067",
+   "level": "common",
+   "kana": "ライオン",
+   "kanji": null,
+   "hepburn": "raion",
+   "kunrei": "raion",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "singa",
+    "en": "lion (Panthera leo)"
+   }
+  },
+  {
+   "id": "x_s73_068",
+   "level": "common",
+   "kana": "パンダ",
+   "kanji": null,
+   "hepburn": "panda",
+   "kunrei": "panda",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "panda",
+    "en": "panda"
+   }
+  },
+  {
+   "id": "x_s73_069",
+   "level": "common",
+   "kana": "ペンギン",
+   "kanji": null,
+   "hepburn": "pengin",
+   "kunrei": "pengin",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "pinguin",
+    "en": "penguin"
+   }
+  },
+  {
+   "id": "x_s73_070",
+   "level": "common",
+   "kana": "クジラ",
+   "kanji": "鯨",
+   "hepburn": "kujira",
+   "kunrei": "kuzira",
+   "misc": [
+    "uk"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "paus",
+    "en": "whale (Cetacea spp.)"
+   }
+  },
+  {
+   "id": "x_s73_071",
+   "level": "common",
+   "kana": "サメ",
+   "kanji": "鮫",
+   "hepburn": "same",
+   "kunrei": "same",
+   "misc": [
+    "uk"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "hiu",
+    "en": "shark"
+   }
+  },
+  {
+   "id": "x_s73_072",
+   "level": "common",
+   "kana": "きつね",
+   "kanji": "狐",
+   "hepburn": "kitsune",
+   "kunrei": "kitune",
+   "misc": [
+    "uk"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "rubah",
+    "en": "fox (esp. the red fox, Vulpes vulpes)"
+   }
+  },
+  {
+   "id": "x_s73_073",
+   "level": "common",
+   "kana": "おおかみ",
+   "kanji": "狼",
+   "hepburn": "ookami",
+   "kunrei": "ookami",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "serigala",
+    "en": "wolf (Canis lupus)"
+   }
+  },
+  {
+   "id": "x_s73_074",
+   "level": "common",
+   "kana": "ひつじ",
+   "kanji": "羊",
+   "hepburn": "hitsuji",
+   "kunrei": "hituzi",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "domba",
+    "en": "sheep (Ovis aries)"
+   }
+  },
+  {
+   "id": "x_s73_075",
+   "level": "common",
+   "kana": "かも",
+   "kanji": "鴨",
+   "hepburn": "kamo",
+   "kunrei": "kamo",
+   "misc": [
+    "uk"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "bebek",
+    "en": "duck"
+   }
+  },
+  {
+   "id": "x_s73_076",
+   "level": "common",
+   "kana": "ふくろう",
+   "kanji": "梟",
+   "hepburn": "fukurou",
+   "kunrei": "hukurou",
+   "misc": [
+    "uk"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "burung hantu",
+    "en": "owl (esp. the Ural owl, Strix uralensis)"
+   }
+  },
+  {
+   "id": "x_s73_077",
+   "level": "common",
+   "kana": "わし",
+   "kanji": "鷲",
+   "hepburn": "washi",
+   "kunrei": "wasi",
+   "misc": [
+    "uk"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "elang",
+    "en": "eagle (Accipitridae family)"
+   }
+  },
+  {
+   "id": "x_s73_078",
+   "level": "common",
+   "kana": "カラス",
+   "kanji": "烏",
+   "hepburn": "karasu",
+   "kunrei": "karasu",
+   "misc": [
+    "uk"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "gagak",
+    "en": "crow (Corvus spp.) / raven"
+   }
+  },
+  {
+   "id": "x_s73_079",
+   "level": "common",
+   "kana": "ちょうちょう",
+   "kanji": "蝶々",
+   "hepburn": "chouchou",
+   "kunrei": "tyoutyou",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "kupu-kupu",
+    "en": "butterfly"
+   }
+  },
+  {
+   "id": "x_s73_080",
+   "level": "common",
+   "kana": "あり",
+   "kanji": "蟻",
+   "hepburn": "ari",
+   "kunrei": "ari",
+   "misc": [
+    "uk"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "semut",
+    "en": "ant"
+   }
+  },
+  {
+   "id": "x_s73_081",
+   "level": "common",
+   "kana": "かに",
+   "kanji": "蟹",
+   "hepburn": "kani",
+   "kunrei": "kani",
+   "misc": [
+    "uk"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "kepiting",
+    "en": "crab"
+   }
+  },
+  {
+   "id": "x_s73_082",
+   "level": "common",
+   "kana": "タコ",
+   "kanji": "蛸",
+   "hepburn": "tako",
+   "kunrei": "tako",
+   "misc": [
+    "uk"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "gurita",
+    "en": "octopus"
+   }
+  },
+  {
+   "id": "x_s73_083",
+   "level": "common",
+   "kana": "ハムスター",
+   "kanji": null,
+   "hepburn": "hamusutaa",
+   "kunrei": "hamusutaa",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "hamster",
+    "en": "hamster"
+   }
+  },
+  {
+   "id": "x_s73_084",
+   "level": "common",
+   "kana": "しか",
+   "kanji": "鹿",
+   "hepburn": "shika",
+   "kunrei": "sika",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "rusa",
+    "en": "deer (esp. the sika deer, Cervus nippon) / cervid"
+   }
+  },
+  {
+   "id": "x_s73_085",
+   "level": "common",
+   "kana": "はち",
+   "kanji": "蜂",
+   "hepburn": "hachi",
+   "kunrei": "hati",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "lebah",
+    "en": "bee / wasp / hornet"
+   }
+  },
+  {
+   "id": "x_s73_086",
+   "level": "common",
+   "kana": "すずめ",
+   "kanji": "雀",
+   "hepburn": "suzume",
+   "kunrei": "suzume",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "burung pipit",
+    "en": "tree sparrow (Passer montanus)"
+   }
+  },
+  {
+   "id": "x_s73_087",
+   "level": "common",
+   "kana": "かめ",
+   "kanji": "亀",
+   "hepburn": "kame",
+   "kunrei": "kame",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "kura-kura",
+    "en": "tortoise / turtle"
+   }
+  },
+  {
+   "id": "x_s73_088",
+   "level": "common",
+   "kana": "トカゲ",
+   "kanji": "蜥蜴",
+   "hepburn": "tokage",
+   "kunrei": "tokage",
+   "misc": [
+    "uk"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "kadal",
+    "en": "lizard"
+   }
+  },
+  {
+   "id": "x_s73_089",
+   "level": "common",
+   "kana": "やぎ",
+   "kanji": "山羊",
+   "hepburn": "yagi",
+   "kunrei": "yagi",
+   "misc": [
+    "uk"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "kambing",
+    "en": "goat"
+   }
+  },
+  {
+   "id": "x_s73_090",
+   "level": "common",
+   "kana": "ガチョウ",
+   "kanji": "鵞鳥",
+   "hepburn": "gachou",
+   "kunrei": "gatyou",
+   "misc": [
+    "uk"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "angsa",
+    "en": "domestic goose"
+   }
+  },
+  {
+   "id": "x_s73_091",
+   "level": "common",
+   "kana": "ジャケット",
+   "kanji": null,
+   "hepburn": "jaketto",
+   "kunrei": "zyaketto",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "jaket",
+    "en": "jacket"
+   }
+  },
+  {
+   "id": "x_s73_092",
+   "level": "common",
+   "kana": "テーラー",
+   "kanji": null,
+   "hepburn": "teeraa",
+   "kunrei": "teeraa",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "penjahit",
+    "en": "tailor"
+   }
+  },
+  {
+   "id": "x_s73_093",
+   "level": "common",
+   "kana": "スニーカー",
+   "kanji": null,
+   "hepburn": "suniikaa",
+   "kunrei": "suniikaa",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "sepatu kets",
+    "en": "sneaker / sneakers / trainers"
+   }
+  },
+  {
+   "id": "x_s73_094",
+   "level": "common",
+   "kana": "コーラ",
+   "kanji": null,
+   "hepburn": "koora",
+   "kunrei": "koora",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "kola",
+    "en": "cola (carbonated soft drink)"
+   }
+  },
+  {
+   "id": "x_s73_095",
+   "level": "common",
+   "kana": "ココア",
+   "kanji": null,
+   "hepburn": "kokoa",
+   "kunrei": "kokoa",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "kakao",
+    "en": "cocoa (beverage, cocoa solids) / hot chocolate"
+   }
+  },
+  {
+   "id": "x_s73_096",
+   "level": "common",
+   "kana": "ソーダ",
+   "kanji": "曹達",
+   "hepburn": "sooda",
+   "kunrei": "sooda",
+   "misc": [
+    "uk"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "soda",
+    "en": "soda"
+   }
+  },
+  {
+   "id": "x_s73_097",
+   "level": "common",
+   "kana": "レモネード",
+   "kanji": null,
+   "hepburn": "remoneedo",
+   "kunrei": "remoneedo",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "limun",
+    "en": "lemonade"
+   }
+  },
+  {
+   "id": "x_s73_098",
+   "level": "common",
+   "kana": "ボウル",
+   "kanji": null,
+   "hepburn": "bouru",
+   "kunrei": "bouru",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "mangkuk",
+    "en": "bowl"
+   }
+  },
+  {
+   "id": "x_s73_099",
+   "level": "common",
+   "kana": "はブラシ",
+   "kanji": "歯ブラシ",
+   "hepburn": "haburashi",
+   "kunrei": "haburasi",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "sikat gigi",
+    "en": "toothbrush"
+   }
+  },
+  {
+   "id": "x_s73_100",
+   "level": "common",
+   "kana": "ハンマー",
+   "kanji": null,
+   "hepburn": "hanmaa",
+   "kunrei": "hanmaa",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "palu",
+    "en": "hammer"
+   }
+  },
+  {
+   "id": "x_s73_101",
+   "level": "common",
+   "kana": "ネジ",
+   "kanji": "螺子",
+   "hepburn": "neji",
+   "kunrei": "nezi",
+   "misc": [
+    "uk"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "sekrup",
+    "en": "screw"
+   }
+  },
+  {
+   "id": "x_s73_102",
+   "level": "common",
+   "kana": "ケーブル",
+   "kanji": null,
+   "hepburn": "keeburu",
+   "kunrei": "keeburu",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "kabel",
+    "en": "cable"
+   }
+  },
+  {
+   "id": "x_s73_103",
+   "level": "common",
+   "kana": "プラグ",
+   "kanji": null,
+   "hepburn": "puragu",
+   "kunrei": "puragu",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "steker",
+    "en": "plug / connector"
+   }
+  },
+  {
+   "id": "x_s73_104",
+   "level": "common",
+   "kana": "リモコン",
+   "kanji": null,
+   "hepburn": "rimokon",
+   "kunrei": "rimokon",
+   "misc": [
+    "abbr"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "remote",
+    "en": "remote control"
    }
   }
  ]

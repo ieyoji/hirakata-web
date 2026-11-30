@@ -37,6 +37,23 @@
     property; iOS Safari ignores unknown viewport keys. -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0, interactive-widget=resizes-content">
 
+  <!-- M8.1 (Session 69, Option A2): the page background matches
+    the app theme, so the ~0.3s resize-to-repaint flash on
+    keyboard close shows the theme colour instead of white (the
+    unstyled HTML body below the transiently small canvas). The
+    initial value follows the OS preference — also the app's
+    default themeMode (system) — so the first paint already
+    matches; the Dart hook in lib/main.dart takes over once the
+    app loads and on every theme change (including an explicit
+    light/dark choice that differs from the OS), writing an inline
+    style that overrides this sheet. -->
+  <style>
+    html, body { background-color: #F8F7F4; }
+    @media (prefers-color-scheme: dark) {
+      html, body { background-color: #141416; }
+    }
+  </style>
+
   <script>
     // M8.1 FU1 (Session 67): re-apply `interactive-widget` AFTER
     // the Flutter engine's viewport-meta rewrite (see the meta

@@ -17,31 +17,29 @@ same icons.
 
 ## Icons
 
-| Slot | Icon | Flaticon page | Source file | Generated assets |
-|---|---|---|---|---|
-| Belajar | Book | https://www.flaticon.com/free-icon/book_10433048 | tools/flaticon_sources/flaticon_book_10433048.png | icon_book_blue.png, icon_book_pink.png |
-| Latihan | 3d target | https://www.flaticon.com/free-icon/3d-target_10473571 | tools/flaticon_sources/flaticon_target_10473571.png | icon_target_blue.png, icon_target_pink.png |
-| Mini Game | 3d joystick | https://www.flaticon.com/free-icon/3d-joystick_10473421 | tools/flaticon_sources/flaticon_gamepad_10473421.png | icon_gamepad_blue.png, icon_gamepad_pink.png |
-| Streak | 3d fire | https://www.flaticon.com/free-icon/3d-fire_10473357 | tools/flaticon_sources/flaticon_flame_10473357.png | icon_flame_blue.png, icon_flame_pink.png, icon_flame_grey.png |
+| Slot | Icon | Flaticon page | Author | Pack | Style | Source file | Generated assets |
+|---|---|---|---|---|---|---|---|
+| Belajar | Book | https://www.flaticon.com/free-icon/book_10433048 | Karyative | School And Learning | Karyative Color Fill | tools/flaticon_sources/flaticon_book_10433048.png | icon_book_blue.png, icon_book_pink.png |
+| Latihan | 3d target | https://www.flaticon.com/free-icon/3d-target_10473571 | Magnific | Miscellany 3D | 3D Color | tools/flaticon_sources/flaticon_target_10473571.png | icon_target_blue.png, icon_target_pink.png |
+| Mini Game | 3d joystick | https://www.flaticon.com/free-icon/3d-joystick_10473421 | Magnific | Miscellany 3D | 3D Color | tools/flaticon_sources/flaticon_gamepad_10473421.png | icon_gamepad_blue.png, icon_gamepad_pink.png |
+| Streak | 3d fire | https://www.flaticon.com/free-icon/3d-fire_10473357 | Magnific | Miscellany 3D | 3D Color | tools/flaticon_sources/flaticon_flame_10473357.png | icon_flame_blue.png, icon_flame_pink.png, icon_flame_grey.png |
 
-## Authors — TO BE CONFIRMED (see below)
+## Authors — CONFIRMED 2026-12-02 15:23 WIB
+
+The author names were confirmed by the parent opening all four
+Flaticon pages above in the live browser (no download, login or
+payment). Do not change them without re-checking the pages.
 
 | Icon | Author | Credit line |
 |---|---|---|
-| Book (10433048) | TO CONFIRM | designed by {Author} from Flaticon |
-| 3d target (10473571) | TO CONFIRM | designed by {Author} from Flaticon |
-| 3d joystick (10473421) | TO CONFIRM | designed by {Author} from Flaticon |
-| 3d fire (10473357) | TO CONFIRM | designed by {Author} from Flaticon |
+| Book (10433048) | Karyative | designed by Karyative from Flaticon |
+| 3d target (10473571) | Magnific | designed by Magnific from Flaticon |
+| 3d joystick (10473421) | Magnific | designed by Magnific from Flaticon |
+| 3d fire (10473357) | Magnific | designed by Magnific from Flaticon |
 
-The author names could not be read from the Flaticon pages with the
-tools available in this session: the extracted page text never includes
-the author, the downloaded PNGs carry no author metadata, and the
-reader-proxy route is blocked. The exact icon page URLs above are the
-source of truth — open each one in a browser and fill in the author
-name from the page (do NOT guess; e.g. do not assume "Freepik").
-Update this file and the `settingsFlaticonCreditDetail` strings in
-`lib/l10n/app_id.arb` / `app_en.arb` with the confirmed names before
-the build is handed to Faro.
+The same confirmed names are in the `settingsFlaticonCreditDetail`
+strings in `lib/l10n/app_id.arb` / `app_en.arb` (shown in Setelan >
+Info aplikasi).
 
 ## Style notes (Session 80, for Faro's verdict)
 

@@ -10829,44 +10829,6 @@
    }
   },
   {
-   "id": "v_n5_339",
-   "level": "N5",
-   "kana": "そこ",
-   "kanji": null,
-   "hepburn": "soko",
-   "kunrei": "soko",
-   "misc": [],
-   "register": "standard",
-   "meaning": {
-    "id": "Dasar",
-    "en": "bottom / sole / bed (of a river)",
-    "senses": [
-     {
-      "condition": "Bagian paling bawah dari suatu benda atau wadah",
-      "meaning": "Dasar",
-      "explanation": "Merujuk pada bagian terendah atau alas dari sebuah objek, seperti dasar kotak, dasar laut, atau dasar botol.",
-      "example": {
-       "jp": "箱のそこを見てください。",
-       "romaji": "Hako no soko o mite kudasai.",
-       "id": "Silakan lihat dasar kotaknya.",
-       "jp_kana": "はこのそこをみてください。"
-      }
-     },
-     {
-      "condition": "Permukaan tanah di dasar sungai",
-      "meaning": "Dasar sungai",
-      "explanation": "Secara spesifik merujuk pada landasan atau tanah yang berada di bawah aliran air sungai.",
-      "example": {
-       "jp": "川のそこが見えます。",
-       "romaji": "Kawa no soko ga miemasu.",
-       "id": "Dasar sungainya terlihat.",
-       "jp_kana": "かわのそこがみえます。"
-      }
-     }
-    ]
-   }
-  },
-  {
    "id": "v_n5_340",
    "level": "N5",
    "kana": "そちら",

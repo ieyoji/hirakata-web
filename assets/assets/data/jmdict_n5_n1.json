@@ -24315,6 +24315,17 @@
        "id": "Malam ini bulan sangat indah.",
        "jp_kana": "こんやはつきがとてもきれいです。"
       }
+     },
+     {
+      "condition": "Periode satu bulan dalam kalender",
+      "meaning": "Bulan",
+      "explanation": "Digunakan untuk menyebut durasi waktu selama satu bulan atau merujuk pada bulan tertentu dalam tahun.",
+      "example": {
+       "jp": "月が変わりました。",
+       "romaji": "Tsuki ga kawarimashita.",
+       "id": "Bulannya sudah berganti.",
+       "jp_kana": "つきがかわりました。"
+      }
      }
     ]
    }
@@ -285490,7 +285501,7 @@
    ],
    "register": "casual",
    "meaning": {
-    "id": "Jeruk",
+    "id": "Jingga",
     "en": "orange (fruit / colour)",
     "senses": [
      {

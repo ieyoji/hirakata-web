@@ -286786,6 +286786,98 @@
    }
   },
   {
+   "id": "x_s82_2242",
+   "level": "common",
+   "kana": "なな",
+   "kanji": "七",
+   "hepburn": "nana",
+   "kunrei": "nana",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "Tujuh",
+    "en": "seven",
+    "senses": [
+     {
+      "condition": "Angka 7",
+      "meaning": "Tujuh",
+      "explanation": "Bacaan なな untuk angka tujuh, dipakai dalam percakapan sehari-hari saat menghitung atau menyebut jumlah.",
+      "example": {
+       "jp": "クラスに七人の学生がいます。",
+       "romaji": "Kurasu ni nana nin no gakusei ga imasu.",
+       "id": "Ada tujuh siswa di kelas.",
+       "jp_kana": "クラスにななにんのがくせいがいます。"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "x_s82_2243",
+   "level": "common",
+   "kana": "じゅうまん",
+   "kanji": "十万",
+   "hepburn": "juuman",
+   "kunrei": "zyuuman",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "Seratus ribu",
+    "en": "100,000",
+    "senses": [
+     {
+      "condition": "Satuan angka 100.000",
+      "meaning": "Seratus ribu",
+      "explanation": "Digunakan sebagai satuan hitung untuk menyatakan jumlah seratus ribu.",
+      "example": {
+       "jp": "十万円持っています。",
+       "romaji": "Juuman en motte imasu.",
+       "id": "Saya memiliki seratus ribu yen.",
+       "jp_kana": "じゅうまんえんもっています。"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "x_s82_2244",
+   "level": "common",
+   "kana": "ひゃくまん",
+   "kanji": "百万",
+   "hepburn": "hyakuman",
+   "kunrei": "hyakuman",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "Satu juta",
+    "en": "1,000,000",
+    "senses": [
+     {
+      "condition": "Satuan angka 1.000.000",
+      "meaning": "Satu juta",
+      "explanation": "Digunakan untuk menyatakan jumlah satu juta secara spesifik.",
+      "example": {
+       "jp": "人口は百万人です。",
+       "romaji": "Jinkou wa hyakumannin desu.",
+       "id": "Populasinya satu juta orang.",
+       "jp_kana": "じんこうはひゃくまんにんです。"
+      }
+     },
+     {
+      "condition": "Jumlah sangat banyak",
+      "meaning": "Banyak",
+      "explanation": "Digunakan secara kiasan untuk menekankan bahwa jumlahnya sangat besar atau melimpah.",
+      "example": {
+       "jp": "百万の感謝を捧げます。",
+       "romaji": "Hyakuman no kansha wo sasagemasu.",
+       "id": "Saya mempersembahkan jutaan rasa terima kasih.",
+       "jp_kana": "ひゃくまんのかんしゃをささげます。"
+      }
+     }
+    ]
+   }
+  },
+  {
    "id": "x_s82_223",
    "level": "common",
    "kana": "けつえきけんさ",

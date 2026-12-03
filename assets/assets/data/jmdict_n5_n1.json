@@ -286932,6 +286932,163 @@
    }
   },
   {
+   "id": "x_s82_2247",
+   "level": "common",
+   "kana": "とき",
+   "kanji": "時",
+   "hepburn": "toki",
+   "kunrei": "toki",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "Waktu",
+    "en": "time",
+    "senses": [
+     {
+      "condition": "Menunjuk waktu, jam, atau saat tertentu",
+      "meaning": "Waktu",
+      "explanation": "Digunakan untuk menyebut momen spesifik dalam sehari-hari, seperti 'waktu makan' atau 'jam berapa'.",
+      "example": {
+       "jp": "暇な時に本を読みます。",
+       "romaji": "Hima na toki ni hon o yomimasu.",
+       "id": "Saya membaca buku di waktu luang.",
+       "jp_kana": "ひまなときにほんをよみます。"
+      }
+     },
+     {
+      "condition": "Menunjuk kejadian atau kesempatan yang terjadi",
+      "meaning": "Kesempatan",
+      "explanation": "Dipakai ketika merujuk pada suatu peristiwa atau peluang yang muncul, misalnya 'saat itu adalah kesempatan emas'.",
+      "example": {
+       "jp": "いい時に来ましたね。",
+       "romaji": "Ii toki ni kimashita ne.",
+       "id": "Anda datang di waktu yang tepat (kesempatan baik).",
+       "jp_kana": "いいときにきましたね。"
+      }
+     },
+     {
+      "condition": "Menunjuk zaman, era, atau masa tertentu",
+      "meaning": "Zaman",
+      "explanation": "Mengacu pada periode sejarah atau era tertentu, seperti 'zaman Edo' atau 'masa lalu'.",
+      "example": {
+       "jp": "昔の時は面白かった。",
+       "romaji": "Mukashi no toki wa omoshirokatta.",
+       "id": "Zaman dulu itu menyenangkan.",
+       "jp_kana": "むかしのときはおもしろかった。"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "x_s82_2248",
+   "level": "common",
+   "kana": "ほくとう",
+   "kanji": "北東",
+   "hepburn": "hokutou",
+   "kunrei": "hokutou",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "Timur laut",
+    "en": "northeast",
+    "senses": [
+     {
+      "condition": "Arah mata angin timur laut",
+      "meaning": "Timur laut",
+      "explanation": "Digunakan untuk menunjuk arah diagonal antara utara dan timur dalam navigasi atau peta.",
+      "example": {
+       "jp": "北東から風が吹いている。",
+       "romaji": "Hokutou kara kaze ga fuite iru.",
+       "id": "Angin bertiup dari arah timur laut.",
+       "jp_kana": "ほくとうからかぜがふいている。"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "x_s82_2249",
+   "level": "common",
+   "kana": "とうなん",
+   "kanji": "東南",
+   "hepburn": "tounan",
+   "kunrei": "tounan",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "Tenggara",
+    "en": "south-east",
+    "senses": [
+     {
+      "condition": "Arah mata angin tenggara",
+      "meaning": "Tenggara",
+      "explanation": "Menunjukkan arah diagonal antara selatan dan timur, sering dipakai dalam konteks cuaca atau lokasi geografis.",
+      "example": {
+       "jp": "東南へ向かって歩いた。",
+       "romaji": "Tounan e mukatte aruita.",
+       "id": "Saya berjalan ke arah tenggara.",
+       "jp_kana": "とうなんへむかってあるいた。"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "x_s82_2250",
+   "level": "common",
+   "kana": "なんせい",
+   "kanji": "南西",
+   "hepburn": "nansei",
+   "kunrei": "nansei",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "Barat daya",
+    "en": "southwest",
+    "senses": [
+     {
+      "condition": "Arah mata angin barat daya",
+      "meaning": "Barat daya",
+      "explanation": "Merujuk pada arah diagonal antara barat dan selatan, umum digunakan dalam penentuan posisi atau arah angin.",
+      "example": {
+       "jp": "南西に山が見える。",
+       "romaji": "Nansei ni yama ga mieru.",
+       "id": "Terlihat gunung di arah barat daya.",
+       "jp_kana": "なんせいにやまがみえる。"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "x_s82_2251",
+   "level": "common",
+   "kana": "ほくせい",
+   "kanji": "北西",
+   "hepburn": "hokusei",
+   "kunrei": "hokusei",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "Barat laut",
+    "en": "northwest",
+    "senses": [
+     {
+      "condition": "Arah mata angin barat laut",
+      "meaning": "Barat laut",
+      "explanation": "Digunakan untuk menyatakan arah diagonal antara barat dan utara dalam percakapan tentang lokasi atau orientasi.",
+      "example": {
+       "jp": "北西の方角を指さした。",
+       "romaji": "Hokusei no houkaku o yubisashita.",
+       "id": "Dia menunjuk ke arah barat laut.",
+       "jp_kana": "ほくせいのほうがくをゆびさした。"
+      }
+     }
+    ]
+   }
+  },
+  {
    "id": "x_s82_223",
    "level": "common",
    "kana": "けつえきけんさ",

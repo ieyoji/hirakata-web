@@ -286878,6 +286878,60 @@
    }
   },
   {
+   "id": "x_s82_2245",
+   "level": "common",
+   "kana": "きんいろ",
+   "kanji": "金色",
+   "hepburn": "kin'iro",
+   "kunrei": "kin'iro",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "Warna emas",
+    "en": "gold (colour, color)",
+    "senses": [
+     {
+      "condition": "Warna atau kilau seperti logam emas",
+      "meaning": "Warna emas",
+      "explanation": "Digunakan untuk mendeskripsikan benda yang memiliki warna kuning mengkilap mirip dengan logam emas.",
+      "example": {
+       "jp": "秋の葉は金色に輝いています。",
+       "romaji": "Aki no ha wa kin'iro ni kagayaite imasu.",
+       "id": "Daun-daun musim gugur berkilau keemasan.",
+       "jp_kana": "あきのばはきんいろにかがやいています。"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "x_s82_2246",
+   "level": "common",
+   "kana": "ぎんいろ",
+   "kanji": "銀色",
+   "hepburn": "gin'iro",
+   "kunrei": "gin'iro",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "Warna perak",
+    "en": "silver (color, colour)",
+    "senses": [
+     {
+      "condition": "Warna atau kilau seperti logam perak",
+      "meaning": "Warna perak",
+      "explanation": "Digunakan untuk mendeskripsikan benda yang memiliki warna putih keabuan mengkilap mirip dengan logam perak.",
+      "example": {
+       "jp": "月が銀色に光っています。",
+       "romaji": "Tsuki ga gin'iro ni hikatte imasu.",
+       "id": "Bulan bersinar keperakan.",
+       "jp_kana": "つきがぎんいろにひかっています。"
+      }
+     }
+    ]
+   }
+  },
+  {
    "id": "x_s82_223",
    "level": "common",
    "kana": "けつえきけんさ",

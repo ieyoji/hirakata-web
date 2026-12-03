@@ -287260,6 +287260,766 @@
    }
   },
   {
+   "id": "x_s82_2222",
+   "level": "common",
+   "kana": "じゅういちにち",
+   "kanji": "十一日",
+   "hepburn": "juuichinichi",
+   "kunrei": "zyuuitiniti",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "Tanggal sebelas",
+    "en": "11th day of the month",
+    "senses": [
+     {
+      "condition": "Menyebutkan tanggal dalam bulan",
+      "meaning": "Tanggal sebelas",
+      "explanation": "Digunakan untuk menyatakan hari ke-11 dalam sebulan, misalnya saat membuat janji atau mencatat jadwal.",
+      "example": {
+       "jp": "会議は十一日です。",
+       "romaji": "Kaigi wa juuichinichi desu.",
+       "id": "Rapatnya tanggal sebelas.",
+       "jp_kana": "かいぎはじゅういちにちです。"
+      }
+     },
+     {
+      "condition": "Menyebutkan jumlah hari",
+      "meaning": "Sebelas hari",
+      "explanation": "Digunakan untuk menghitung durasi waktu selama 11 hari, seperti lama liburan atau proyek.",
+      "example": {
+       "jp": "旅行は十一日間です。",
+       "romaji": "Ryokou wa juuichinichikan desu.",
+       "id": "Perjalanannya selama sebelas hari.",
+       "jp_kana": "りょこうはじゅういちにちかんです。"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "x_s82_2223",
+   "level": "common",
+   "kana": "じゅうににち",
+   "kanji": "十二日",
+   "hepburn": "juuninichi",
+   "kunrei": "zyuuniniti",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "Tanggal dua belas",
+    "en": "12th day of the month",
+    "senses": [
+     {
+      "condition": "Menyebutkan tanggal dalam bulan",
+      "meaning": "Tanggal dua belas",
+      "explanation": "Digunakan untuk menyebut hari ke-12 dalam kalender bulanan.",
+      "example": {
+       "jp": "誕生日は十二日です。",
+       "romaji": "Tanjoubi wa juuninichi desu.",
+       "id": "Ulang tahunnya tanggal dua belas.",
+       "jp_kana": "たんじょうびはじゅうににちです。"
+      }
+     },
+     {
+      "condition": "Menyebutkan jumlah hari",
+      "meaning": "Dua belas hari",
+      "explanation": "Digunakan untuk menyatakan jangka waktu yang lamanya 12 hari.",
+      "example": {
+       "jp": "休みは十二日間です。",
+       "romaji": "Yasumi wa juuninichikan desu.",
+       "id": "Liburannya selama dua belas hari.",
+       "jp_kana": "やすみはじゅうににちかんです。"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "x_s82_2224",
+   "level": "common",
+   "kana": "じゅうさんにち",
+   "kanji": "十三日",
+   "hepburn": "juusannichi",
+   "kunrei": "zyuusanniti",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "Tanggal tiga belas",
+    "en": "13th day of the month",
+    "senses": [
+     {
+      "condition": "Menyebutkan tanggal dalam bulan",
+      "meaning": "Tanggal tiga belas",
+      "explanation": "Digunakan untuk merujuk pada hari ke-13 dalam satu bulan.",
+      "example": {
+       "jp": "試験は十三日です。",
+       "romaji": "Shiken wa juusannichi desu.",
+       "id": "Ujiannya tanggal tiga belas.",
+       "jp_kana": "しけんはじゅうさんにちです。"
+      }
+     },
+     {
+      "condition": "Menyebutkan jumlah hari",
+      "meaning": "Tiga belas hari",
+      "explanation": "Digunakan untuk menghitung total durasi selama 13 hari.",
+      "example": {
+       "jp": "滞在は十三日間です。",
+       "romaji": "Taizai wa juusannichikan desu.",
+       "id": "Masa tinggalnya selama tiga belas hari.",
+       "jp_kana": "たいざいはじゅうさんにちかんです。"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "x_s82_2225",
+   "level": "common",
+   "kana": "じゅうよっか",
+   "kanji": "十四日",
+   "hepburn": "juuyokka",
+   "kunrei": "zyuuyokka",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "Tanggal empat belas",
+    "en": "14th day of the month",
+    "senses": [
+     {
+      "condition": "Menyebutkan tanggal dalam bulan",
+      "meaning": "Tanggal empat belas",
+      "explanation": "Perhatikan bahwa bacaannya adalah 'juuyokka', bukan pola biasa. Digunakan untuk hari ke-14 dalam bulan.",
+      "example": {
+       "jp": "出発は十四日です。",
+       "romaji": "Shuppatsu wa juuyokka desu.",
+       "id": "Keberangkatannya tanggal empat belas.",
+       "jp_kana": "しゅっぱつはじゅうよっかです。"
+      }
+     },
+     {
+      "condition": "Menyebutkan jumlah hari",
+      "meaning": "Empat belas hari",
+      "explanation": "Digunakan untuk menyatakan durasi waktu selama 14 hari.",
+      "example": {
+       "jp": "工事は十四日間です。",
+       "romaji": "Kouji wa juuyokkakan desu.",
+       "id": "Pekerjaan konstruksinya selama empat belas hari.",
+       "jp_kana": "こうじはじゅうよっかかんです。"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "x_s82_2226",
+   "level": "common",
+   "kana": "じゅうごにち",
+   "kanji": "十五日",
+   "hepburn": "juugonichi",
+   "kunrei": "zyuugoniti",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "Tanggal lima belas",
+    "en": "15th day of the month",
+    "senses": [
+     {
+      "condition": "Menyebutkan tanggal dalam bulan",
+      "meaning": "Tanggal lima belas",
+      "explanation": "Digunakan untuk menyebut hari ke-15 dalam kalender bulanan.",
+      "example": {
+       "jp": "祭りは十五日です。",
+       "romaji": "Matsuri wa juugonichi desu.",
+       "id": "Festivalnya tanggal lima belas.",
+       "jp_kana": "まつりはじゅうごにちです。"
+      }
+     },
+     {
+      "condition": "Menyebutkan jumlah hari",
+      "meaning": "Lima belas hari",
+      "explanation": "Digunakan untuk menghitung jangka waktu selama 15 hari.",
+      "example": {
+       "jp": "研修は十五日間です。",
+       "romaji": "Kenshuu wa juugonichikan desu.",
+       "id": "Pelatihannya selama lima belas hari.",
+       "jp_kana": "けんしゅうはじゅうごにちかんです。"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "x_s82_2227",
+   "level": "common",
+   "kana": "じゅうろくにち",
+   "kanji": "十六日",
+   "hepburn": "juurokunichi",
+   "kunrei": "zyuurokuniti",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "Tanggal enam belas",
+    "en": "16th day of the month",
+    "senses": [
+     {
+      "condition": "Menyebutkan tanggal dalam bulan",
+      "meaning": "Tanggal enam belas",
+      "explanation": "Digunakan untuk merujuk pada hari ke-16 dalam satu bulan.",
+      "example": {
+       "jp": "帰国は十六日です。",
+       "romaji": "Kikoku wa juurokunichi desu.",
+       "id": "Kepulangannya ke negara asal tanggal enam belas.",
+       "jp_kana": "きこくはじゅうろくにちです。"
+      }
+     },
+     {
+      "condition": "Menyebutkan jumlah hari",
+      "meaning": "Enam belas hari",
+      "explanation": "Digunakan untuk menyatakan durasi waktu selama 16 hari.",
+      "example": {
+       "jp": "入院は十六日間です。",
+       "romaji": "Nyuuin wa juurokunichikan desu.",
+       "id": "Rawat inapnya selama enam belas hari.",
+       "jp_kana": "にゅういんはじゅうろくにちかんです。"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "x_s82_2228",
+   "level": "common",
+   "kana": "じゅうしちにち",
+   "kanji": "十七日",
+   "hepburn": "juushichinichi",
+   "kunrei": "zyuusitiniti",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "Tanggal tujuh belas",
+    "en": "17th day of the month",
+    "senses": [
+     {
+      "condition": "Menyebutkan tanggal dalam bulan",
+      "meaning": "Tanggal tujuh belas",
+      "explanation": "Digunakan untuk menyebut hari ke-17 dalam kalender bulanan.",
+      "example": {
+       "jp": "納期は十七日です。",
+       "romaji": "Nouki wa juushichinichi desu.",
+       "id": "Tenggat penyerahannya tanggal tujuh belas.",
+       "jp_kana": "のうきはじゅうしちにちです。"
+      }
+     },
+     {
+      "condition": "Menyebutkan jumlah hari",
+      "meaning": "Tujuh belas hari",
+      "explanation": "Digunakan untuk menghitung total durasi selama 17 hari.",
+      "example": {
+       "jp": "出張は十七日間です。",
+       "romaji": "Shucchou wa juushichinichikan desu.",
+       "id": "Perjalanan dinasnya selama tujuh belas hari.",
+       "jp_kana": "しゅっちょうはじゅうしちにちかんです。"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "x_s82_2229",
+   "level": "common",
+   "kana": "じゅうはちにち",
+   "kanji": "十八日",
+   "hepburn": "juuhachinichi",
+   "kunrei": "zyuuhatiniti",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "Tanggal delapan belas",
+    "en": "18th day of the month",
+    "senses": [
+     {
+      "condition": "Menyebutkan tanggal dalam bulan",
+      "meaning": "Tanggal delapan belas",
+      "explanation": "Digunakan untuk merujuk pada hari ke-18 dalam satu bulan.",
+      "example": {
+       "jp": "開店日は十八日です。",
+       "romaji": "Kaitenbi wa juuhachinichi desu.",
+       "id": "Hari pembukaan tokonya tanggal delapan belas.",
+       "jp_kana": "かいてんびはじゅうはちにちです。"
+      }
+     },
+     {
+      "condition": "Menyebutkan jumlah hari",
+      "meaning": "Delapan belas hari",
+      "explanation": "Digunakan untuk menyatakan jangka waktu selama 18 hari.",
+      "example": {
+       "jp": "合宿は十八日間です。",
+       "romaji": "Gasshuku wa juuhachinichikan desu.",
+       "id": "Latihan bersama (gasshuku) nya selama delapan belas hari.",
+       "jp_kana": "がっしゅくはじゅうはちにちかんです。"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "x_s82_2230",
+   "level": "common",
+   "kana": "じゅうくにち",
+   "kanji": "十九日",
+   "hepburn": "juukunichi",
+   "kunrei": "zyuukuniti",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "Tanggal sembilan belas",
+    "en": "19th day of the month",
+    "senses": [
+     {
+      "condition": "Menyebutkan tanggal dalam bulan",
+      "meaning": "Tanggal sembilan belas",
+      "explanation": "Digunakan untuk menyebut hari ke-19 dalam kalender bulanan.",
+      "example": {
+       "jp": "引越は十九日です。",
+       "romaji": "Hikkoshi wa juukunichi desu.",
+       "id": "Pindah rumahnya tanggal sembilan belas.",
+       "jp_kana": "ひっこしはじゅうくにちです。"
+      }
+     },
+     {
+      "condition": "Menyebutkan jumlah hari",
+      "meaning": "Sembilan belas hari",
+      "explanation": "Digunakan untuk menghitung durasi waktu selama 19 hari.",
+      "example": {
+       "jp": "休暇は十九日間です。",
+       "romaji": "Kyuuka wa juukunichikan desu.",
+       "id": "Cuti panjangnya selama sembilan belas hari.",
+       "jp_kana": "きゅうかはじゅうくにちかんです。"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "x_s82_2231",
+   "level": "common",
+   "kana": "にじゅういちにち",
+   "kanji": "二十一日",
+   "hepburn": "nijuuichinichi",
+   "kunrei": "nizyuuitiniti",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "Tanggal dua puluh satu",
+    "en": "21st day of the month",
+    "senses": [
+     {
+      "condition": "Menyebutkan tanggal dalam bulan",
+      "meaning": "Tanggal dua puluh satu",
+      "explanation": "Digunakan untuk merujuk pada hari ke-21 dalam satu bulan.",
+      "example": {
+       "jp": "支払いは二十一日です。",
+       "romaji": "Shiharai wa nijuuichinichi desu.",
+       "id": "Pembayarannya tanggal dua puluh satu.",
+       "jp_kana": "しはらいはにじゅういちにちです。"
+      }
+     },
+     {
+      "condition": "Menyebutkan jumlah hari",
+      "meaning": "Dua puluh satu hari",
+      "explanation": "Digunakan untuk menyatakan jangka waktu selama 21 hari.",
+      "example": {
+       "jp": "プロジェクトは二十一日間です。",
+       "romaji": "Purojekuto wa nijuuichinichikan desu.",
+       "id": "Proyeknya berlangsung selama dua puluh satu hari.",
+       "jp_kana": "ぷろじぇくとはにじゅういちにちかんです。"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "x_s82_2232",
+   "level": "common",
+   "kana": "にじゅうににち",
+   "kanji": "二十二日",
+   "hepburn": "nijuuninichi",
+   "kunrei": "nizyuuniniti",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "Tanggal dua puluh dua",
+    "en": "22nd day of the month",
+    "senses": [
+     {
+      "condition": "Menyebutkan tanggal dalam bulan",
+      "meaning": "Tanggal dua puluh dua",
+      "explanation": "Digunakan untuk menyebut hari ke-22 dalam kalender bulanan.",
+      "example": {
+       "jp": "発表会は二十二日です。",
+       "romaji": "Happyoukai wa nijuuninichi desu.",
+       "id": "Acara presentasinya tanggal dua puluh dua.",
+       "jp_kana": "はっぴょうかいはにじゅうににちです。"
+      }
+     },
+     {
+      "condition": "Menyebutkan jumlah hari",
+      "meaning": "Dua puluh dua hari",
+      "explanation": "Digunakan untuk menghitung total durasi selama 22 hari.",
+      "example": {
+       "jp": "キャンペーンは二十二日間です。",
+       "romaji": "Kyanpeen wa nijuuninichikan desu.",
+       "id": "Kampanyenya berlangsung selama dua puluh dua hari.",
+       "jp_kana": "きゃんぺーんはにじゅうににちかんです。"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "x_s82_2233",
+   "level": "common",
+   "kana": "にじゅうさんにち",
+   "kanji": "二十三日",
+   "hepburn": "nijuusannichi",
+   "kunrei": "nizyuusanniti",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "Tanggal dua puluh tiga",
+    "en": "23rd day of the month",
+    "senses": [
+     {
+      "condition": "Menyebutkan tanggal dalam bulan",
+      "meaning": "Tanggal dua puluh tiga",
+      "explanation": "Digunakan untuk merujuk pada hari ke-23 dalam satu bulan.",
+      "example": {
+       "jp": "締め切りは二十三日です。",
+       "romaji": "Shimekiri wa nijuusannichi desu.",
+       "id": "Batas akhir pengumpulannya tanggal dua puluh tiga.",
+       "jp_kana": "しめきりはにじゅうさんにちです。"
+      }
+     },
+     {
+      "condition": "Menyebutkan jumlah hari",
+      "meaning": "Dua puluh tiga hari",
+      "explanation": "Digunakan untuk menyatakan jangka waktu selama 23 hari.",
+      "example": {
+       "jp": "保存期間は二十三日間です。",
+       "romaji": "Hozon kikan wa nijuusannichikan desu.",
+       "id": "Masa penyimpanannya selama dua puluh tiga hari.",
+       "jp_kana": "ほぞんきかんはにじゅうさんにちかんです。"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "x_s82_2234",
+   "level": "common",
+   "kana": "にじゅうよっか",
+   "kanji": "二十四日",
+   "hepburn": "nijuuyokka",
+   "kunrei": "nizyuuyokka",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "Tanggal dua puluh empat",
+    "en": "24th day of the month",
+    "senses": [
+     {
+      "condition": "Menyebutkan tanggal dalam bulan",
+      "meaning": "Tanggal dua puluh empat",
+      "explanation": "Perhatikan bahwa bacaannya adalah 'nijuuyokka'. Digunakan untuk hari ke-24 dalam bulan.",
+      "example": {
+       "jp": "配送は二十四日です。",
+       "romaji": "Haisou wa nijuuyokka desu.",
+       "id": "Pengirimannya tanggal dua puluh empat.",
+       "jp_kana": "はいそうはにじゅうよっかです。"
+      }
+     },
+     {
+      "condition": "Menyebutkan jumlah hari",
+      "meaning": "Dua puluh empat hari",
+      "explanation": "Digunakan untuk menghitung durasi waktu selama 24 hari.",
+      "example": {
+       "jp": "修理は二十四日間です。",
+       "romaji": "Shuuri wa nijuuyokkakan desu.",
+       "id": "Perbaikannya memakan waktu dua puluh empat hari.",
+       "jp_kana": "しゅうりはにじゅうよっかかんです。"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "x_s82_2235",
+   "level": "common",
+   "kana": "にじゅうごにち",
+   "kanji": "二十五日",
+   "hepburn": "nijuugonichi",
+   "kunrei": "nizyuugoniti",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "Tanggal dua puluh lima",
+    "en": "25th day of the month",
+    "senses": [
+     {
+      "condition": "Menyebutkan tanggal dalam bulan",
+      "meaning": "Tanggal dua puluh lima",
+      "explanation": "Digunakan untuk menyebut hari ke-25 dalam kalender bulanan.",
+      "example": {
+       "jp": "給料日は二十五日です。",
+       "romaji": "Kyuuryoubi wa nijuugonichi desu.",
+       "id": "Hari gajinya tanggal dua puluh lima.",
+       "jp_kana": "きゅうりょうびはにじゅうごにちです。"
+      }
+     },
+     {
+      "condition": "Menyebutkan jumlah hari",
+      "meaning": "Dua puluh lima hari",
+      "explanation": "Digunakan untuk menyatakan jangka waktu selama 25 hari.",
+      "example": {
+       "jp": "観察は二十五日間です。",
+       "romaji": "Kansatsu wa nijuugonichikan desu.",
+       "id": "Masa observasinya selama dua puluh lima hari.",
+       "jp_kana": "かんさつはにじゅうごにちかんです。"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "x_s82_2236",
+   "level": "common",
+   "kana": "にじゅうろくにち",
+   "kanji": "二十六日",
+   "hepburn": "nijuurokunichi",
+   "kunrei": "nizyuurokuniti",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "Tanggal dua puluh enam",
+    "en": "26th day of the month",
+    "senses": [
+     {
+      "condition": "Menyebutkan tanggal dalam bulan",
+      "meaning": "Tanggal dua puluh enam",
+      "explanation": "Digunakan untuk merujuk pada hari ke-26 dalam satu bulan.",
+      "example": {
+       "jp": "イベントは二十六日です。",
+       "romaji": "Ibento wa nijuurokunichi desu.",
+       "id": "Acara eventnya tanggal dua puluh enam.",
+       "jp_kana": "いべんとはにじゅうろくにちです。"
+      }
+     },
+     {
+      "condition": "Menyebutkan jumlah hari",
+      "meaning": "Dua puluh enam hari",
+      "explanation": "Digunakan untuk menghitung total durasi selama 26 hari.",
+      "example": {
+       "jp": "準備は二十六日間です。",
+       "romaji": "Junbi wa nijuurokunichikan desu.",
+       "id": "Persiapannya selama dua puluh enam hari.",
+       "jp_kana": "じゅんびはにじゅうろくにちかんです。"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "x_s82_2237",
+   "level": "common",
+   "kana": "にじゅうしちにち",
+   "kanji": "二十七日",
+   "hepburn": "nijuushichinichi",
+   "kunrei": "nizyuusitiniti",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "Tanggal dua puluh tujuh",
+    "en": "27th day of the month",
+    "senses": [
+     {
+      "condition": "Menyebutkan tanggal dalam bulan",
+      "meaning": "Tanggal dua puluh tujuh",
+      "explanation": "Digunakan untuk menyebut hari ke-27 dalam kalender bulanan.",
+      "example": {
+       "jp": "面接は二十七日です。",
+       "romaji": "Mensetsu wa nijuushichinichi desu.",
+       "id": "Wawancaranya tanggal dua puluh tujuh.",
+       "jp_kana": "めんせつはにじゅうしちにちです。"
+      }
+     },
+     {
+      "condition": "Menyebutkan jumlah hari",
+      "meaning": "Dua puluh tujuh hari",
+      "explanation": "Digunakan untuk menyatakan jangka waktu selama 27 hari.",
+      "example": {
+       "jp": "治療は二十七日間です。",
+       "romaji": "Chiryou wa nijuushichinichikan desu.",
+       "id": "Pengobatannya selama dua puluh tujuh hari.",
+       "jp_kana": "ちりょうはにじゅうしちにちかんです。"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "x_s82_2238",
+   "level": "common",
+   "kana": "にじゅうはちにち",
+   "kanji": "二十八日",
+   "hepburn": "nijuuhachinichi",
+   "kunrei": "nizyuuhatiniti",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "Tanggal dua puluh delapan",
+    "en": "28th day of the month",
+    "senses": [
+     {
+      "condition": "Menyebutkan tanggal dalam bulan",
+      "meaning": "Tanggal dua puluh delapan",
+      "explanation": "Digunakan untuk merujuk pada hari ke-28 dalam satu bulan.",
+      "example": {
+       "jp": "引越し予定は二十八日です。",
+       "romaji": "Hikkoshi yotei wa nijuuhachinichi desu.",
+       "id": "Jadwal pindah rumahnya tanggal dua puluh delapan.",
+       "jp_kana": "ひっこしよていはにじゅうはちにちです。"
+      }
+     },
+     {
+      "condition": "Menyebutkan jumlah hari",
+      "meaning": "Dua puluh delapan hari",
+      "explanation": "Digunakan untuk menghitung durasi waktu selama 28 hari.",
+      "example": {
+       "jp": "契約期間は二十八日間です。",
+       "romaji": "Keiyaku kikan wa nijuuhachinichikan desu.",
+       "id": "Masa kontraknya selama dua puluh delapan hari.",
+       "jp_kana": "けいやくきかんはにじゅうはちにちかんです。"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "x_s82_2239",
+   "level": "common",
+   "kana": "にじゅうくにち",
+   "kanji": "二十九日",
+   "hepburn": "nijuukunichi",
+   "kunrei": "nizyuukuniti",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "Tanggal dua puluh sembilan",
+    "en": "29th day of the month",
+    "senses": [
+     {
+      "condition": "Menyebutkan tanggal dalam bulan",
+      "meaning": "Tanggal dua puluh sembilan",
+      "explanation": "Digunakan untuk menyebut hari ke-29 dalam kalender bulanan.",
+      "example": {
+       "jp": "退院は二十九日です。",
+       "romaji": "Taiin wa nijuukunichi desu.",
+       "id": "Keluarnya dari rumah sakit tanggal dua puluh sembilan.",
+       "jp_kana": "たいいんはにじゅうくにちです。"
+      }
+     },
+     {
+      "condition": "Menyebutkan jumlah hari",
+      "meaning": "Dua puluh sembilan hari",
+      "explanation": "Digunakan untuk menyatakan jangka waktu selama 29 hari.",
+      "example": {
+       "jp": "実験は二十九日間です。",
+       "romaji": "Jikken wa nijuukunichikan desu.",
+       "id": "Eksperimennya berlangsung selama dua puluh sembilan hari.",
+       "jp_kana": "じっけんはにじゅうくにちかんです。"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "x_s82_2240",
+   "level": "common",
+   "kana": "さんじゅうにち",
+   "kanji": "三十日",
+   "hepburn": "sanjuunichi",
+   "kunrei": "sanzyuuniti",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "Tanggal tiga puluh",
+    "en": "30th day of the month",
+    "senses": [
+     {
+      "condition": "Menyebutkan tanggal dalam bulan",
+      "meaning": "Tanggal tiga puluh",
+      "explanation": "Digunakan untuk merujuk pada hari ke-30 dalam satu bulan.",
+      "example": {
+       "jp": "月末は三十日です。",
+       "romaji": "Getsumatsu wa sanjuunichi desu.",
+       "id": "Akhir bulannya tanggal tiga puluh.",
+       "jp_kana": "げつまつはさんじゅうにちです。"
+      }
+     },
+     {
+      "condition": "Menyebutkan jumlah hari",
+      "meaning": "Tiga puluh hari",
+      "explanation": "Digunakan untuk menghitung total durasi selama 30 hari.",
+      "example": {
+       "jp": "一ヶ月は約三十日間です。",
+       "romaji": "Ikkagetsu wa yaku sanjuunichikan desu.",
+       "id": "Satu bulan kira-kira tiga puluh hari.",
+       "jp_kana": "いっかげつはやくさんじゅうにちかんです。"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "x_s82_2241",
+   "level": "common",
+   "kana": "さんじゅういちにち",
+   "kanji": "三十一日",
+   "hepburn": "sanjuuichinichi",
+   "kunrei": "sanzyuuitiniti",
+   "misc": [],
+   "register": "standard",
+   "meaning": {
+    "id": "Tanggal tiga puluh satu",
+    "en": "31st day of the month",
+    "senses": [
+     {
+      "condition": "Menyebutkan tanggal dalam bulan",
+      "meaning": "Tanggal tiga puluh satu",
+      "explanation": "Digunakan untuk menyebut hari ke-31 dalam kalender bulanan (hanya ada di bulan tertentu).",
+      "example": {
+       "jp": "大晦日は三十一日です。",
+       "romaji": "Oomisoka wa sanjuuichinichi desu.",
+       "id": "Malam tahun baru (Oomisoka) tanggal tiga puluh satu.",
+       "jp_kana": "おおみそかはさんじゅういちにちです。"
+      }
+     },
+     {
+      "condition": "Menyebutkan jumlah hari",
+      "meaning": "Tiga puluh satu hari",
+      "explanation": "Digunakan untuk menyatakan jangka waktu selama 31 hari.",
+      "example": {
+       "jp": "長期休暇は三十一日間です。",
+       "romaji": "Chouki kyuuka wa sanjuuichinichikan desu.",
+       "id": "Liburan panjangnya selama tiga puluh satu hari.",
+       "jp_kana": "ちょうききゅうかはさんじゅういちにちかんです。"
+      }
+     }
+    ]
+   }
+  },
+  {
    "id": "x_s82_223",
    "level": "common",
    "kana": "けつえきけんさ",

@@ -4945,46 +4945,6 @@
    }
   },
   {
-   "id": "v_n5_154",
-   "level": "N5",
-   "kana": "かける",
-   "kanji": null,
-   "hepburn": "kakeru",
-   "kunrei": "kakeru",
-   "misc": [
-    "uk"
-   ],
-   "register": "standard",
-   "meaning": {
-    "id": "Menggantung",
-    "en": "to hang up (e.g. a coat, a picture on the wall) / to let hang / to suspend (from) / to hoist (e.g. sail) / to raise (e.g. flag)",
-    "senses": [
-     {
-      "condition": "Menempelkan benda pada dinding atau pengait",
-      "meaning": "Menggantung",
-      "explanation": "Dipakai saat meletakkan benda seperti baju atau gambar di gantungan atau dinding.",
-      "example": {
-       "jp": "壁に時計をかけました。",
-       "romaji": "Kabe ni tokei o kakemashita.",
-       "id": "Saya menggantung jam di dinding.",
-       "jp_kana": "かべにとけいをかけました。"
-      }
-     },
-     {
-      "condition": "Mengibarkan bendera atau menaikkan layar",
-      "meaning": "Mengibarkan",
-      "explanation": "Dipakai untuk tindakan menaikkan bendera atau layar agar berkibar.",
-      "example": {
-       "jp": "学校の前に旗をかけます。",
-       "romaji": "Gakkou no mae ni hata o kakemasu.",
-       "id": "Saya mengibarkan bendera di depan sekolah.",
-       "jp_kana": "がっこうのまえにはたをかけます。"
-      }
-     }
-    ]
-   }
-  },
-  {
    "id": "v_n5_155",
    "level": "N5",
    "kana": "かさ",
@@ -5444,35 +5404,6 @@
        "romaji": "Kabin ni hana o kazarimashita.",
        "id": "Saya menata bunga di vas.",
        "jp_kana": "かびんにはなをかざりました。"
-      }
-     }
-    ]
-   }
-  },
-  {
-   "id": "v_n5_168",
-   "level": "N5",
-   "kana": "かぶる",
-   "kanji": null,
-   "hepburn": "kaburu",
-   "kunrei": "kaburu",
-   "misc": [
-    "uk"
-   ],
-   "register": "standard",
-   "meaning": {
-    "id": "Memakai",
-    "en": "to put on (one's head) / to wear / to have on / to pull over (one's head) / to crown (oneself)",
-    "senses": [
-     {
-      "condition": "Menutupi kepala dengan topi atau penutup kepala",
-      "meaning": "Memakai",
-      "explanation": "Dipakai khusus untuk tindakan mengenakan sesuatu di atas kepala seperti topi atau helm.",
-      "example": {
-       "jp": "寒いから、帽子をかぶります。",
-       "romaji": "Samui kara, boushi o kaburimasu.",
-       "id": "Karena dingin, saya memakai topi.",
-       "jp_kana": "さむいから、ぼうしをかぶります。"
       }
      }
     ]
@@ -15727,33 +15658,6 @@
    }
   },
   {
-   "id": "v_n5_486",
-   "level": "N5",
-   "kana": "はい",
-   "kanji": null,
-   "hepburn": "hai",
-   "kunrei": "hai",
-   "misc": [],
-   "register": "standard",
-   "meaning": {
-    "id": "Abu",
-    "en": "ash / ashes",
-    "senses": [
-     {
-      "condition": "Sisa pembakaran",
-      "meaning": "Abu",
-      "explanation": "Dipakai untuk menyebut abu hasil pembakaran sesuatu.",
-      "example": {
-       "jp": "たばこの灰が落ちました。",
-       "romaji": "Tabako no hai ga ochimashita.",
-       "id": "Abu rokok jatuh.",
-       "jp_kana": "たばこのはいがおちました。"
-      }
-     }
-    ]
-   }
-  },
-  {
    "id": "v_n5_487",
    "level": "N5",
    "kana": "はいざら",
@@ -18713,33 +18617,6 @@
        "romaji": "Kono mama dewa mazui koto ni naru.",
        "id": "Kalau terus begini, akan menjadi buruk.",
        "jp_kana": "このままではまずいことになる。"
-      }
-     }
-    ]
-   }
-  },
-  {
-   "id": "v_n5_585",
-   "level": "N5",
-   "kana": "また",
-   "kanji": null,
-   "hepburn": "mata",
-   "kunrei": "mata",
-   "misc": [],
-   "register": "standard",
-   "meaning": {
-    "id": "Selangkangan",
-    "en": "groin / thigh / crotch / crutch",
-    "senses": [
-     {
-      "condition": "Bagian tubuh antara paha",
-      "meaning": "Selangkangan",
-      "explanation": "Dipakai untuk menyebut bagian tubuh di antara kedua paha, misalnya saat menjelaskan ukuran celana atau rasa sakit.",
-      "example": {
-       "jp": "またが痛いです。",
-       "romaji": "Mata ga itai desu.",
-       "id": "Selangkangan saya sakit.",
-       "jp_kana": "またがいたいです。"
       }
      }
     ]
@@ -23344,33 +23221,6 @@
    }
   },
   {
-   "id": "v_n4_049",
-   "level": "N4",
-   "kana": "うん",
-   "kanji": null,
-   "hepburn": "un",
-   "kunrei": "un",
-   "misc": [],
-   "register": "standard",
-   "meaning": {
-    "id": "Keberuntungan",
-    "en": "fortune / luck / chance",
-    "senses": [
-     {
-      "condition": "Nasib baik atau peluang yang menguntungkan",
-      "meaning": "Keberuntungan",
-      "explanation": "Dipakai untuk menyebut nasib baik atau keberuntungan yang dialami seseorang.",
-      "example": {
-       "jp": "今日は運がいいです。",
-       "romaji": "Kyou wa un ga ii desu.",
-       "id": "Hari ini saya beruntung.",
-       "jp_kana": "きょうはうんがいいです。"
-      }
-     }
-    ]
-   }
-  },
-  {
    "id": "v_n4_050",
    "level": "N4",
    "kana": "はつおん",
@@ -23495,35 +23345,6 @@
        "romaji": "Kare no kotoba wa shitsurei desu.",
        "id": "Perkataannya tidak sopan.",
        "jp_kana": "かれのことばはしつれいです。"
-      }
-     }
-    ]
-   }
-  },
-  {
-   "id": "v_n4_054",
-   "level": "N4",
-   "kana": "ごみ",
-   "kanji": null,
-   "hepburn": "gomi",
-   "kunrei": "gomi",
-   "misc": [
-    "uk"
-   ],
-   "register": "standard",
-   "meaning": {
-    "id": "Sampah",
-    "en": "rubbish / trash / garbage / refuse / litter",
-    "senses": [
-     {
-      "condition": "Barang buangan atau kotoran",
-      "meaning": "Sampah",
-      "explanation": "Kata umum untuk menyebut sampah atau barang yang sudah tidak terpakai dan hendak dibuang. Ditulis dalam hiragana atau kadang katakana (ゴミ). Contoh: ごみを捨てる (gomi wo suteru) berarti 'membuang sampah'. Juga digunakan dalam ごみ箱 (gomibako, 'tempat sampah').",
-      "example": {
-       "jp": "朝、ごみを外に出しました。",
-       "romaji": "Asa, gomi o soto ni dashimashita.",
-       "id": "Pagi tadi, saya membuang sampah ke luar.",
-       "jp_kana": "あさ、ごみをそとにだしました。"
       }
      }
     ]
@@ -31251,33 +31072,6 @@
        "romaji": "Eki wa gakkou no hantaigawa ni arimasu.",
        "id": "Stasiun berada di sisi yang berlawanan dari sekolah.",
        "jp_kana": "えきはがっこうのはんたいがわにあります。"
-      }
-     }
-    ]
-   }
-  },
-  {
-   "id": "v_n4_288",
-   "level": "N4",
-   "kana": "おる",
-   "kanji": null,
-   "hepburn": "oru",
-   "kunrei": "oru",
-   "misc": [],
-   "register": "standard",
-   "meaning": {
-    "id": "Menenun",
-    "en": "to weave",
-    "senses": [
-     {
-      "condition": "Membuat kain dari benang",
-      "meaning": "Menenun",
-      "explanation": "Digunakan untuk menyatakan kegiatan membuat kain dengan menyilangkan benang menggunakan alat tenun. Contoh: 布を織る (nuno wo oru) = menenun kain.",
-      "example": {
-       "jp": "祖母は毎日布を織ります。",
-       "romaji": "Sobo wa mainichi nuno o orimasu.",
-       "id": "Nenek menenun kain setiap hari.",
-       "jp_kana": "そぼはまいにちぬのをおります。"
       }
      }
     ]
@@ -49149,33 +48943,6 @@
    }
   },
   {
-   "id": "v_n3_223",
-   "level": "N3",
-   "kana": "すくなくとも",
-   "kanji": null,
-   "hepburn": "sukunakutomo",
-   "kunrei": "sukunakutomo",
-   "misc": [],
-   "register": "standard",
-   "meaning": {
-    "id": "Setidaknya",
-    "en": "at least",
-    "senses": [
-     {
-      "condition": "Jumlah atau tingkat minimum",
-      "meaning": "Setidaknya",
-      "explanation": "Dipakai untuk menyatakan jumlah atau tingkat paling rendah yang diperlukan atau terjadi.",
-      "example": {
-       "jp": "少なくとも一度は日本に行きたいです。",
-       "romaji": "Sukunakutomo ichido wa Nihon ni ikitai desu.",
-       "id": "Setidaknya sekali saya ingin pergi ke Jepang.",
-       "jp_kana": "すくなくともいちどはにほんにいきたいです。"
-      }
-     }
-    ]
-   }
-  },
-  {
    "id": "v_n3_224",
    "level": "N3",
    "kana": "すぐれる",
@@ -54456,33 +54223,6 @@
        "romaji": "Sakana ichiba de shinsen na sakana o katta.",
        "id": "Saya membeli ikan segar di pasar ikan.",
        "jp_kana": "さかないちばでしんせんなさかなをかった。"
-      }
-     }
-    ]
-   }
-  },
-  {
-   "id": "v_n3_392",
-   "level": "N3",
-   "kana": "いつか",
-   "kanji": null,
-   "hepburn": "itsuka",
-   "kunrei": "ituka",
-   "misc": [],
-   "register": "standard",
-   "meaning": {
-    "id": "Tanggal lima",
-    "en": "5th day of the month",
-    "senses": [
-     {
-      "condition": "Hari kelima dalam sebulan",
-      "meaning": "Tanggal lima",
-      "explanation": "Dipakai untuk menyebut hari kelima dalam suatu bulan menurut penanggalan kalender.",
-      "example": {
-       "jp": "次の会議は来月のいつかです。",
-       "romaji": "Tsugi no kaigi wa raigetsu no itsuka desu.",
-       "id": "Rapat berikutnya pada tanggal lima bulan depan.",
-       "jp_kana": "つぎのかいぎはらいげつのいつかです。"
       }
      }
     ]
@@ -63125,33 +62865,6 @@
        "romaji": "Niwa no kusa o karu.",
        "id": "Saya memotong rumput di taman.",
        "jp_kana": "にわのくさをかる。"
-      }
-     }
-    ]
-   }
-  },
-  {
-   "id": "v_n3_652",
-   "level": "N3",
-   "kana": "かわ",
-   "kanji": "河",
-   "hepburn": "kawa",
-   "kunrei": "kawa",
-   "misc": [],
-   "register": "standard",
-   "meaning": {
-    "id": "Sungai",
-    "en": "river / stream",
-    "senses": [
-     {
-      "condition": "Aliran air besar di alam",
-      "meaning": "Sungai",
-      "explanation": "Digunakan untuk menyebut sungai, terutama sungai besar. Kanji 河 sering muncul dalam nama sungai besar seperti 黄河 (Sungai Kuning). Dalam percakapan sehari-hari, kanji 川 lebih umum dipakai.",
-      "example": {
-       "jp": "この河は夏に水が増えます。",
-       "romaji": "Kono kawa wa natsu ni mizu ga fuemasu.",
-       "id": "Air sungai ini bertambah pada musim panas.",
-       "jp_kana": "このかわはなつにみずがふえます。"
       }
      }
     ]
@@ -73840,33 +73553,6 @@
        "romaji": "Kare wa marumouke shita.",
        "id": "Dia mendapatkan banyak uang (untung besar).",
        "jp_kana": "かれはまるもうけした。"
-      }
-     }
-    ]
-   }
-  },
-  {
-   "id": "v_n3_1003",
-   "level": "N3",
-   "kana": "まる",
-   "kanji": "円",
-   "hepburn": "maru",
-   "kunrei": "maru",
-   "misc": [],
-   "register": "standard",
-   "meaning": {
-    "id": "Lingkaran",
-    "en": "circle",
-    "senses": [
-     {
-      "condition": "Bentuk bulat",
-      "meaning": "Lingkaran",
-      "explanation": "Dipakai untuk menyebut bentuk bulat atau lingkaran.",
-      "example": {
-       "jp": "子供たちが円になって座りました。",
-       "romaji": "Kodomotachi ga maru ni natte suwarimashita.",
-       "id": "Anak-anak duduk membentuk lingkaran.",
-       "jp_kana": "こどもたちがまるになってすわりました。"
       }
      }
     ]
@@ -86434,57 +86120,6 @@
        "romaji": "Tomodachi no shukudai o tasukeru.",
        "id": "Saya menolong teman mengerjakan PR.",
        "jp_kana": "ともだちのしゅくだいをたすける。"
-      }
-     }
-    ]
-   }
-  },
-  {
-   "id": "v_n3_1398",
-   "level": "N3",
-   "kana": "ただ",
-   "kanji": null,
-   "hepburn": "tada",
-   "kunrei": "tada",
-   "misc": [
-    "uk"
-   ],
-   "register": "standard",
-   "meaning": {
-    "id": "Biasa",
-    "en": "ordinary / common / usual",
-    "senses": [
-     {
-      "condition": "Tidak istimewa atau umum",
-      "meaning": "Biasa",
-      "explanation": "Dipakai untuk menyebut sesuatu yang standar saja, tidak ada keistimewaannya.",
-      "example": {
-       "jp": "ただの風邪です。",
-       "romaji": "Tada no kaze desu.",
-       "id": "Ini hanya flu biasa.",
-       "jp_kana": "ただのかぜです。"
-      }
-     },
-     {
-      "condition": "Tanpa biaya alias gratis",
-      "meaning": "Gratis",
-      "explanation": "Dipakai saat kamu mendapat barang atau jasa tanpa harus membayar.",
-      "example": {
-       "jp": "このサービスはただです。",
-       "romaji": "Kono saabisu wa tada desu.",
-       "id": "Layanan ini gratis.",
-       "jp_kana": "このサービスはただです。"
-      }
-     },
-     {
-      "condition": "Hanya itu saja, tidak lebih",
-      "meaning": "Hanya",
-      "explanation": "Dipakai untuk menekankan bahwa jumlah atau halnya terbatas pada itu saja.",
-      "example": {
-       "jp": "ただ見ているだけです。",
-       "romaji": "Tada mite iru dake desu.",
-       "id": "Saya hanya melihat saja.",
-       "jp_kana": "ただみているだけです。"
       }
      }
     ]
@@ -110417,33 +110052,6 @@
    }
   },
   {
-   "id": "v_n2_001",
-   "level": "N2",
-   "kana": "さす",
-   "kanji": null,
-   "hepburn": "sasu",
-   "kunrei": "sasu",
-   "misc": [],
-   "register": "standard",
-   "meaning": {
-    "id": "Menyinari",
-    "en": "to shine",
-    "senses": [
-     {
-      "condition": "Cahaya mengenai suatu objek atau tempat",
-      "meaning": "Menyinari",
-      "explanation": "Dipakai ketika cahaya (matahari, lampu, bulan) jatuh atau mengenai suatu objek atau tempat, biasanya ditulis 差す atau 射す. Contoh: 日がさす (sinar matahari masuk/menyinari) atau 光がさす (cahaya menyinari). Menggambarkan arah datangnya cahaya yang menerangi sesuatu.",
-      "example": {
-       "jp": "朝日が部屋にさしています。",
-       "romaji": "Asahi ga heya ni sashite imasu.",
-       "id": "Sinar matahari pagi menyinari kamar.",
-       "jp_kana": "あさひがへやにさしています。"
-      }
-     }
-    ]
-   }
-  },
-  {
    "id": "v_n2_002",
    "level": "N2",
    "kana": "アイデア",
@@ -111328,44 +110936,6 @@
    }
   },
   {
-   "id": "v_n2_029",
-   "level": "N2",
-   "kana": "あみもの",
-   "kanji": null,
-   "hepburn": "amimono",
-   "kunrei": "amimono",
-   "misc": [],
-   "register": "standard",
-   "meaning": {
-    "id": "Rajutan",
-    "en": "knitting / knitted material / crochet",
-    "senses": [
-     {
-      "condition": "Kegiatan merajut benang",
-      "meaning": "Rajutan",
-      "explanation": "Dipakai untuk menyebut kegiatan merajut sebagai hobi atau keterampilan, misalnya saat ditanya apa kegemarannya. Fokusnya pada aktivitasnya, bukan bendanya.",
-      "example": {
-       "jp": "母はテレビを見ながら、あみものをしている。",
-       "romaji": "Haha wa terebi o minagara, amimono o shite iru.",
-       "id": "Ibu sedang merajut sambil menonton televisi.",
-       "jp_kana": "はははテレビをみながら、あみものをしている。"
-      }
-     },
-     {
-      "condition": "Benda atau kain hasil rajutan",
-      "meaning": "Hasil rajutan",
-      "explanation": "Dipakai untuk menyebut barang yang dibuat dengan cara merajut, seperti syal, sweater, atau topi wol. Sering muncul saat membicarakan hadiah buatan tangan atau pakaian musim dingin.",
-      "example": {
-       "jp": "祖母が作ったあみものを大切に使っている。",
-       "romaji": "Sobo ga tsukutta amimono o taisetsu ni tsukatte iru.",
-       "id": "Saya menggunakan hasil rajutan buatan nenek dengan penuh perhatian.",
-       "jp_kana": "そぼがつくったあみものをたいせつにつかっている。"
-      }
-     }
-    ]
-   }
-  },
-  {
    "id": "v_n2_030",
    "level": "N2",
    "kana": "あむ",
@@ -111710,44 +111280,6 @@
        "romaji": "Kare wa chikoku suru kuse o aratameta.",
        "id": "Dia memperbaiki kebiasaan terlambatnya.",
        "jp_kana": "かれはちこくするくせをあらためた。"
-      }
-     }
-    ]
-   }
-  },
-  {
-   "id": "v_n2_038",
-   "level": "N2",
-   "kana": "あらわす",
-   "kanji": null,
-   "hepburn": "arawasu",
-   "kunrei": "arawasu",
-   "misc": [],
-   "register": "standard",
-   "meaning": {
-    "id": "Menulis",
-    "en": "to write / to publish",
-    "senses": [
-     {
-      "condition": "Menuangkan ide atau cerita dalam bentuk tulisan",
-      "meaning": "Menulis",
-      "explanation": "Dipakai untuk kegiatan menuangkan pikiran atau cerita ke dalam bentuk buku atau karangan.",
-      "example": {
-       "jp": "感じたことを日記に表す。",
-       "romaji": "Kanjita koto o nikki ni arawasu.",
-       "id": "Saya menuliskan hal yang saya rasakan di buku harian.",
-       "jp_kana": "かんじたことをにっきにあらわす。"
-      }
-     },
-     {
-      "condition": "Menerbitkan atau mempublikasikan karya tulis",
-      "meaning": "Menerbitkan",
-      "explanation": "Dipakai saat karya tulis sudah selesai dan dipublikasikan untuk dibaca orang banyak.",
-      "example": {
-       "jp": "彼は自分の小説を本に表した。",
-       "romaji": "Kare wa jibun no shousetsu o hon ni arawashita.",
-       "id": "Dia menerbitkan novelnya sendiri menjadi buku.",
-       "jp_kana": "かれはじぶんのしょうせつをほんにあらわした。"
       }
      }
     ]
@@ -118103,33 +117635,6 @@
    }
   },
   {
-   "id": "v_n2_237",
-   "level": "N2",
-   "kana": "かけざん",
-   "kanji": null,
-   "hepburn": "kakezan",
-   "kunrei": "kakezan",
-   "misc": [],
-   "register": "standard",
-   "meaning": {
-    "id": "Perkalian",
-    "en": "multiplication",
-    "senses": [
-     {
-      "condition": "Operasi hitung matematika",
-      "meaning": "Perkalian",
-      "explanation": "Dipakai dalam pelajaran matematika dasar untuk menyebut operasi mengalikan bilangan.",
-      "example": {
-       "jp": "算数の授業でかけざんを習いました。",
-       "romaji": "Sansuu no jugyou de kakezan o naraimashita.",
-       "id": "Saya belajar perkalian di pelajaran matematika.",
-       "jp_kana": "さんすうのじゅぎょうでかけざんをならいました。"
-      }
-     }
-    ]
-   }
-  },
-  {
    "id": "v_n2_238",
    "level": "N2",
    "kana": "かけつ",
@@ -118463,44 +117968,6 @@
    }
   },
   {
-   "id": "v_n2_249",
-   "level": "N2",
-   "kana": "かしょ",
-   "kanji": null,
-   "hepburn": "kasho",
-   "kunrei": "kasyo",
-   "misc": [],
-   "register": "standard",
-   "meaning": {
-    "id": "Bagian",
-    "en": "place / point / part / spot / area / passage / portion",
-    "senses": [
-     {
-      "condition": "Titik atau lokasi tertentu",
-      "meaning": "Bagian",
-      "explanation": "Dipakai untuk menunjuk tempat atau titik spesifik pada suatu objek atau area.",
-      "example": {
-       "jp": "痛いかしょを指で示してください。",
-       "romaji": "Itai kasho o yubi de shimeshite kudasai.",
-       "id": "Tolong tunjukkan bagian yang sakit dengan jari.",
-       "jp_kana": "いたいかしょをゆびでしめしてください。"
-      }
-     },
-     {
-      "condition": "Jumlah satuan penghitung",
-      "meaning": "Bagian",
-      "explanation": "Dipakai sebagai kata bantu bilangan untuk menghitung jumlah tempat atau lokasi.",
-      "example": {
-       "jp": "壁に三かしょ穴が開いています。",
-       "romaji": "Kabe ni sankasho ana ga aite imasu.",
-       "id": "Ada lubang di tiga bagian dinding.",
-       "jp_kana": "かべにさんかしょあながあいています。"
-      }
-     }
-    ]
-   }
-  },
-  {
    "id": "v_n2_250",
    "level": "N2",
    "kana": "かじょう",
@@ -118686,35 +118153,6 @@
        "romaji": "Kono kuruma wa kasokudo ga takakute, sugu ni supiido ga deru.",
        "id": "Mobil ini akselerasinya tinggi, cepat mencapai kecepatan.",
        "jp_kana": "このくるまはかそくどがたかくて、すぐにスピードがでる。"
-      }
-     }
-    ]
-   }
-  },
-  {
-   "id": "v_n2_257",
-   "level": "N2",
-   "kana": "かたかな",
-   "kanji": null,
-   "hepburn": "katakana",
-   "kunrei": "katakana",
-   "misc": [
-    "uk"
-   ],
-   "register": "standard",
-   "meaning": {
-    "id": "Katakana",
-    "en": "katakana / angular Japanese syllabary used primarily for loanwords",
-    "senses": [
-     {
-      "condition": "Sistem tulisan Jepang untuk kata serapan dan nama asing",
-      "meaning": "Katakana",
-      "explanation": "Dipakai saat menyebut atau menulis kata serapan asing, nama orang/tempat asing, onomatope, atau penekanan kata dalam teks Jepang.",
-      "example": {
-       "jp": "名前をカタカナで書いてください。",
-       "romaji": "Namae o katakana de kaite kudasai.",
-       "id": "Tolong tulis nama Anda dengan katakana.",
-       "jp_kana": "なまえをカタカナでかいてください。"
       }
      }
     ]
@@ -121010,35 +120448,6 @@
        "romaji": "Sono shima ni wa gun no kichi ga aru.",
        "id": "Di pulau itu ada pangkalan militer.",
        "jp_kana": "そのしまにはぐんのきちがある。"
-      }
-     }
-    ]
-   }
-  },
-  {
-   "id": "v_n2_331",
-   "level": "N2",
-   "kana": "きっかけ",
-   "kanji": null,
-   "hepburn": "kikkake",
-   "kunrei": "kikkake",
-   "misc": [
-    "uk"
-   ],
-   "register": "standard",
-   "meaning": {
-    "id": "Pemicu",
-    "en": "chance / start / opportunity / cue / occasion / impetus",
-    "senses": [
-     {
-      "condition": "Awal mula atau kesempatan terjadinya sesuatu",
-      "meaning": "Pemicu",
-      "explanation": "Kata ini digunakan untuk menyebut pemicu, titik awal, atau momentum yang menyebabkan sesuatu terjadi atau seseorang mulai melakukan sesuatu. Sangat umum dalam percakapan sehari-hari, misalnya saat menceritakan alasan mulai belajar bahasa Jepang atau awal mula sebuah hubungan.",
-      "example": {
-       "jp": "友達の一言が日本語を学ぶきっかけでした。",
-       "romaji": "Tomodachi no hitokoto ga nihongo o manabu kikkake deshita.",
-       "id": "Sepatah kata dari teman menjadi pemicu saya belajar bahasa Jepang.",
-       "jp_kana": "ともだちのひとことがにほんごをまなぶきっかけでした。"
       }
      }
     ]
@@ -125698,33 +125107,6 @@
    }
   },
   {
-   "id": "v_n2_479",
-   "level": "N2",
-   "kana": "こくせき",
-   "kanji": null,
-   "hepburn": "kokuseki",
-   "kunrei": "kokuseki",
-   "misc": [],
-   "register": "standard",
-   "meaning": {
-    "id": "Kewarganegaraan",
-    "en": "nationality / citizenship",
-    "senses": [
-     {
-      "condition": "Status keanggotaan seseorang dalam suatu negara",
-      "meaning": "Kewarganegaraan",
-      "explanation": "Dipakai untuk menyebut status hukum seseorang sebagai warga negara tertentu, misalnya saat mengisi formulir resmi.",
-      "example": {
-       "jp": "彼は日本の国籍を取得した。",
-       "romaji": "Kare wa Nihon no kokuseki o shutoku shita.",
-       "id": "Dia memperoleh kewarganegaraan Jepang.",
-       "jp_kana": "かれはにほんのこくせきをしゅとくした。"
-      }
-     }
-    ]
-   }
-  },
-  {
    "id": "v_n2_480",
    "level": "N2",
    "kana": "こくりつ",
@@ -129661,35 +129043,6 @@
    }
   },
   {
-   "id": "v_n2_615",
-   "level": "N2",
-   "kana": "しぼむ",
-   "kanji": null,
-   "hepburn": "shibomu",
-   "kunrei": "sibomu",
-   "misc": [
-    "uk"
-   ],
-   "register": "standard",
-   "meaning": {
-    "id": "Layu",
-    "en": "to wither (of flowers, dreams, etc.) / to wilt / to droop / to shrivel / to fade (away) / to sag / to deflate",
-    "senses": [
-     {
-      "condition": "Bunga layu, balon kempes, atau harapan memudar",
-      "meaning": "Layu",
-      "explanation": "Menyatakan proses sesuatu yang semula segar, penuh, atau mengembang menjadi menyusut dan kehilangan vitalitasnya, seperti bunga yang layu, balon yang kempes, atau harapan yang perlahan sirna.",
-      "example": {
-       "jp": "水をやり忘れて、花がしぼんでしまった。",
-       "romaji": "Mizu o yariwasurete, hana ga shibonde shimatta.",
-       "id": "Karena lupa menyiram, bunganya menjadi layu.",
-       "jp_kana": "みずをやりわすれて、はながしぼんでしまった。"
-      }
-     }
-    ]
-   }
-  },
-  {
    "id": "v_n2_616",
    "level": "N2",
    "kana": "しぼむ",
@@ -129846,33 +129199,6 @@
        "romaji": "Kono shorui ni shimei o kaite kudasai.",
        "id": "Tolong tulis nama lengkap di dokumen ini.",
        "jp_kana": "このしょるいにしめいをかいてください。"
-      }
-     }
-    ]
-   }
-  },
-  {
-   "id": "v_n2_621",
-   "level": "N2",
-   "kana": "しめきり",
-   "kanji": "締切",
-   "hepburn": "shimekiri",
-   "kunrei": "simekiri",
-   "misc": [],
-   "register": "standard",
-   "meaning": {
-    "id": "Batas waktu",
-    "en": "deadline / closing / cut-off",
-    "senses": [
-     {
-      "condition": "Tenggat waktu pengumpulan tugas, pendaftaran, atau penutupan",
-      "meaning": "Batas waktu",
-      "explanation": "Merujuk pada batas waktu terakhir yang telah ditetapkan untuk mengumpulkan tugas, mendaftar, atau menyelesaikan sesuatu; setelah waktu ini lewat, penerimaan atau kesempatan dianggap sudah ditutup.",
-      "example": {
-       "jp": "レポートの締切は来週の月曜日です。",
-       "romaji": "Repooto no shimekiri wa raishuu no getsuyoubi desu.",
-       "id": "Batas waktu pengumpulan laporan adalah hari Senin minggu depan.",
-       "jp_kana": "レポートのしめきりはらいしゅうのげつようびです。"
       }
      }
     ]
@@ -140566,33 +139892,6 @@
    }
   },
   {
-   "id": "v_n2_980",
-   "level": "N2",
-   "kana": "つうか",
-   "kanji": null,
-   "hepburn": "tsuuka",
-   "kunrei": "tuuka",
-   "misc": [],
-   "register": "standard",
-   "meaning": {
-    "id": "Mata uang",
-    "en": "currency",
-    "senses": [
-     {
-      "condition": "Alat tukar resmi suatu negara",
-      "meaning": "Mata uang",
-      "explanation": "Dipakai untuk menyebut uang resmi yang berlaku di suatu negara, seperti rupiah atau yen.",
-      "example": {
-       "jp": "日本では円という通貨を使います。",
-       "romaji": "Nihon dewa en to iu tsuuka o tsukaimasu.",
-       "id": "Di Jepang, kami menggunakan mata uang yang disebut yen.",
-       "jp_kana": "にほんではえんというつうかをつかいます。"
-      }
-     }
-    ]
-   }
-  },
-  {
    "id": "v_n2_981",
    "level": "N2",
    "kana": "つうずる",
@@ -141186,46 +140485,6 @@
        "romaji": "Sono kaisha wa shakkin de tsuburemashita.",
        "id": "Perusahaan itu bangkrut karena utang.",
        "jp_kana": "そのかいしゃはしゃっきんでつぶれました。"
-      }
-     }
-    ]
-   }
-  },
-  {
-   "id": "v_n2_997",
-   "level": "N2",
-   "kana": "つまずく",
-   "kanji": null,
-   "hepburn": "tsumazuku",
-   "kunrei": "tumazuku",
-   "misc": [
-    "uk"
-   ],
-   "register": "standard",
-   "meaning": {
-    "id": "Tersandung",
-    "en": "to trip (over) / to stumble",
-    "senses": [
-     {
-      "condition": "Kaki tersandung benda fisik",
-      "meaning": "Tersandung",
-      "explanation": "Dipakai saat kaki terbentur benda sehingga hampir jatuh. Contoh: tersandung batu di jalan lalu kehilangan keseimbangan.",
-      "example": {
-       "jp": "石につまずいて転びそうになった。",
-       "romaji": "Ishi ni tsumazuite korobisou ni natta.",
-       "id": "Saya tersandung batu dan hampir jatuh.",
-       "jp_kana": "いしにつまずいてころびそうになった。"
-      }
-     },
-     {
-      "condition": "Mengalami kegagalan atau hambatan",
-      "meaning": "Gagal",
-      "explanation": "Dipakai secara kiasan saat rencana menemui kendala atau kegagalan kecil. Contoh: gagal pada soal pertama ujian karena kurang teliti.",
-      "example": {
-       "jp": "彼は事業の資金集めでつまずいた。",
-       "romaji": "Kare wa jigyou no shikin atsume de tsumazuita.",
-       "id": "Dia gagal dalam mengumpulkan dana untuk usahanya.",
-       "jp_kana": "かれはじぎょうのしきんあつめでつまずいた。"
       }
      }
     ]
@@ -145135,33 +144394,6 @@
    }
   },
   {
-   "id": "v_n2_1118",
-   "level": "N2",
-   "kana": "なにしろ",
-   "kanji": null,
-   "hepburn": "nanishiro",
-   "kunrei": "nanisiro",
-   "misc": [],
-   "register": "standard",
-   "meaning": {
-    "id": "Bagaimanapun juga",
-    "en": "in any case / at any rate / anyhow / anyway / as you know / for you see / particularly",
-    "senses": [
-     {
-      "condition": "Digunakan untuk menegaskan alasan atau keadaan",
-      "meaning": "Bagaimanapun juga",
-      "explanation": "Dipakai di awal kalimat untuk menekankan alasan utama atau keadaan yang tidak bisa dihindari.",
-      "example": {
-       "jp": "なにしろ初めてなので、緊張しています。",
-       "romaji": "Nanishiro hajimete nanode, kinchou shiteimasu.",
-       "id": "Bagaimanapun juga ini pertama kalinya, jadi saya gugup.",
-       "jp_kana": "なにしろはじめてなので、きんちょうしています。"
-      }
-     }
-    ]
-   }
-  },
-  {
    "id": "v_n2_1119",
    "level": "N2",
    "kana": "なにしろ",
@@ -145387,44 +144619,6 @@
        "romaji": "Nantonaku kyou wa soto ni detakunai.",
        "id": "Entah mengapa hari ini saya tidak ingin keluar rumah.",
        "jp_kana": "なんとなくきょうはそとにでたくない。"
-      }
-     }
-    ]
-   }
-  },
-  {
-   "id": "v_n2_1127",
-   "level": "N2",
-   "kana": "なんとも",
-   "kanji": null,
-   "hepburn": "nantomo",
-   "kunrei": "nantomo",
-   "misc": [],
-   "register": "standard",
-   "meaning": {
-    "id": "Sangat",
-    "en": "really / very / extremely / terribly / awfully",
-    "senses": [
-     {
-      "condition": "Menekankan tingkat yang luar biasa",
-      "meaning": "Sangat",
-      "explanation": "Digunakan untuk menekankan bahwa sesuatu memiliki tingkat atau kualitas yang luar biasa, sering kali diikuti kata sifat positif. Memberikan kesan kagum atau terkesan, misalnya 'なんとも美しい' (sungguh indah).",
-      "example": {
-       "jp": "今日の料理はなんともおいしいですね。",
-       "romaji": "Kyou no ryouri wa nantomo oishii desu ne.",
-       "id": "Masakan hari ini sangat enak, ya.",
-       "jp_kana": "きょうのりょうりはなんともおいしいですね。"
-      }
-     },
-     {
-      "condition": "Digunakan dalam kalimat negatif untuk menyatakan ketidakmampuan",
-      "meaning": "Tidak bisa apa-apa",
-      "explanation": "Digunakan bersama bentuk negatif untuk menyatakan bahwa sama sekali tidak ada masalah, tidak terasa apa-apa, atau tidak bisa berbuat apa-apa. Misalnya 'なんともない' berarti 'tidak apa-apa' atau 'tidak masalah sama sekali'.",
-      "example": {
-       "jp": "パソコンが壊れて、私にはなんともできません。",
-       "romaji": "Pasokon ga kowarete, watashi ni wa nantomo dekimasen.",
-       "id": "Komputer rusak dan saya tidak bisa apa-apa.",
-       "jp_kana": "ぱそこんがこわれて、わたしにはなんともできません。"
       }
      }
     ]
@@ -147754,33 +146948,6 @@
    }
   },
   {
-   "id": "v_n2_1201",
-   "level": "N2",
-   "kana": "ばつ",
-   "kanji": null,
-   "hepburn": "batsu",
-   "kunrei": "batu",
-   "misc": [],
-   "register": "standard",
-   "meaning": {
-    "id": "Hukuman",
-    "en": "punishment / penalty",
-    "senses": [
-     {
-      "condition": "Sanksi atas kesalahan atau pelanggaran",
-      "meaning": "Hukuman",
-      "explanation": "Dipakai untuk menyebut sanksi yang diberikan kepada orang yang melakukan kesalahan atau melanggar aturan.",
-      "example": {
-       "jp": "遅刻したので、ばつとして掃除をした。",
-       "romaji": "Chikoku shita node, batsu to shite souji o shita.",
-       "id": "Karena terlambat, saya membersihkan sebagai hukuman.",
-       "jp_kana": "ちこくしたので、ばつとしてそうじをした。"
-      }
-     }
-    ]
-   }
-  },
-  {
    "id": "v_n2_1202",
    "level": "N2",
    "kana": "はっき",
@@ -149878,33 +149045,6 @@
    }
   },
   {
-   "id": "v_n2_1271",
-   "level": "N2",
-   "kana": "ひにち",
-   "kanji": "日日",
-   "hepburn": "hinichi",
-   "kunrei": "hiniti",
-   "misc": [],
-   "register": "standard",
-   "meaning": {
-    "id": "Tanggal",
-    "en": "date (of a planned event, act, etc.) / day",
-    "senses": [
-     {
-      "condition": "Hari tertentu dalam sebulan",
-      "meaning": "Tanggal",
-      "explanation": "Dipakai untuk menyebut tanggal atau hari tertentu dalam sebulan, misalnya saat menentukan jadwal atau tenggat waktu. Contoh: 締め切りの日日を確認してください (Tolong konfirmasi tanggal tenggat waktunya).",
-      "example": {
-       "jp": "会議の日日を確認してください。",
-       "romaji": "Kaigi no hinichi o kakunin shite kudasai.",
-       "id": "Tolong konfirmasi tanggal rapat.",
-       "jp_kana": "かいぎのひにちをかくにんしてください。"
-      }
-     }
-    ]
-   }
-  },
-  {
    "id": "v_n2_1272",
    "level": "N2",
    "kana": "ひにち",
@@ -150156,33 +149296,6 @@
        "romaji": "Fuyu wa hifu ga kansou shiyasui desu.",
        "id": "Di musim dingin, kulit mudah kering.",
        "jp_kana": "ふゆはひふがかんそうしやすいです。"
-      }
-     }
-    ]
-   }
-  },
-  {
-   "id": "v_n2_1279",
-   "level": "N2",
-   "kana": "ひゃっかじてん",
-   "kanji": null,
-   "hepburn": "hyakkajiten",
-   "kunrei": "hyakkaziten",
-   "misc": [],
-   "register": "standard",
-   "meaning": {
-    "id": "Ensiklopedia",
-    "en": "encyclopedia / encyclopaedia",
-    "senses": [
-     {
-      "condition": "Buku rujukan berisi berbagai ilmu pengetahuan",
-      "meaning": "Ensiklopedia",
-      "explanation": "Dipakai untuk menyebut buku ensiklopedia yang berisi informasi tentang berbagai bidang ilmu pengetahuan. Contoh: わからない言葉は百科辞典で調べる (Kata yang tidak dimengerti dicari di ensiklopedia).",
-      "example": {
-       "jp": "百科事典で星について調べた。",
-       "romaji": "Hyakkajiten de hoshi ni tsuite shirabeta.",
-       "id": "Saya mencari informasi tentang bintang di ensiklopedia.",
-       "jp_kana": "ひゃっかじてんでほしについてしらべた。"
       }
      }
     ]
@@ -151007,33 +150120,6 @@
        "romaji": "Fukusuu no kouho kara hitori o eranda.",
        "id": "Satu orang dipilih dari beberapa kandidat.",
        "jp_kana": "ふくすうのこうほからひとりをえらんだ。"
-      }
-     }
-    ]
-   }
-  },
-  {
-   "id": "v_n2_1304",
-   "level": "N2",
-   "kana": "ふくめる",
-   "kanji": null,
-   "hepburn": "fukumeru",
-   "kunrei": "hukumeru",
-   "misc": [],
-   "register": "standard",
-   "meaning": {
-    "id": "Memasukkan",
-    "en": "to include (in a group or scope)",
-    "senses": [
-     {
-      "condition": "Menjadikan bagian dari kelompok atau cakupan",
-      "meaning": "Memasukkan",
-      "explanation": "Dipakai saat menjadikan seseorang atau sesuatu sebagai bagian dari suatu kelompok, daftar, atau cakupan tertentu.",
-      "example": {
-       "jp": "私をメンバーにふくめてください。",
-       "romaji": "Watashi o menbaa ni fukumete kudasai.",
-       "id": "Tolong masukkan saya sebagai anggota.",
-       "jp_kana": "わたしをメンバーにふくめてください。"
       }
      }
     ]
@@ -154371,44 +153457,6 @@
    }
   },
   {
-   "id": "v_n2_1412",
-   "level": "N2",
-   "kana": "まく",
-   "kanji": null,
-   "hepburn": "maku",
-   "kunrei": "maku",
-   "misc": [],
-   "register": "standard",
-   "meaning": {
-    "id": "Menggulung",
-    "en": "to wind / to coil / to roll / to wear (e.g. turban, scarf)",
-    "senses": [
-     {
-      "condition": "Benda panjang seperti tali atau kain",
-      "meaning": "Menggulung",
-      "explanation": "Dipakai saat melipat atau menggulung benda panjang menjadi bentuk gulungan.",
-      "example": {
-       "jp": "ホースを丸くまいて片付けた。",
-       "romaji": "Hoosu o maruku maite katazuketa.",
-       "id": "Saya menggulung selang menjadi bulat lalu merapikannya.",
-       "jp_kana": "ホースをまるくまいてかたづけた。"
-      }
-     },
-     {
-      "condition": "Kain di tubuh seperti selendang atau sorban",
-      "meaning": "Melilitkan",
-      "explanation": "Dipakai saat membalutkan kain ke bagian tubuh seperti leher atau kepala.",
-      "example": {
-       "jp": "寒いので首にマフラーをまいた。",
-       "romaji": "Samui node kubi ni mafuraa o maita.",
-       "id": "Karena dingin, saya melilitkan syal di leher.",
-       "jp_kana": "さむいのでくびにマフラーをまいた。"
-      }
-     }
-    ]
-   }
-  },
-  {
    "id": "v_n2_1413",
    "level": "N2",
    "kana": "まくら",
@@ -154605,62 +153653,6 @@
        "romaji": "Kaze o hiita node, masuku o shite imasu.",
        "id": "Karena saya masuk angin, saya memakai masker.",
        "jp_kana": "かぜをひいたので、マスクをしています。"
-      }
-     }
-    ]
-   }
-  },
-  {
-   "id": "v_n2_1420",
-   "level": "N2",
-   "kana": "まぜる",
-   "kanji": null,
-   "hepburn": "mazeru",
-   "kunrei": "mazeru",
-   "misc": [],
-   "register": "standard",
-   "meaning": {
-    "id": "Mencampur",
-    "en": "to mix / to stir / to blend",
-    "senses": [
-     {
-      "condition": "Mengaduk bahan atau zat",
-      "meaning": "Mencampur",
-      "explanation": "Dipakai saat sengaja mengaduk atau menggabungkan beberapa bahan menjadi satu.",
-      "example": {
-       "jp": "サラダの材料をまぜてください。",
-       "romaji": "Sarada no zairyou o mazete kudasai.",
-       "id": "Tolong campur bahan-bahan salad.",
-       "jp_kana": "さらだのざいりょうをまぜてください。"
-      }
-     }
-    ]
-   }
-  },
-  {
-   "id": "v_n2_1421",
-   "level": "N2",
-   "kana": "またぐ",
-   "kanji": null,
-   "hepburn": "matagu",
-   "kunrei": "matagu",
-   "misc": [
-    "uk"
-   ],
-   "register": "standard",
-   "meaning": {
-    "id": "Melangkahi",
-    "en": "to step over / to step across / to stride over / to stride across / to cross",
-    "senses": [
-     {
-      "condition": "Melewati sesuatu dengan langkah kaki",
-      "meaning": "Melangkahi",
-      "explanation": "Digunakan ketika seseorang mengangkat kaki lebar-lebar untuk melewati rintangan atau benda yang ada di bawahnya. Contoh: 水たまりをまたいで歩く (Berjalan melangkahi genangan air).",
-      "example": {
-       "jp": "水たまりを跨いで歩いた。",
-       "romaji": "Mizutamari o mataide aruita.",
-       "id": "Saya berjalan melangkahi genangan air.",
-       "jp_kana": "みずたまりをまたいであるいた。"
       }
      }
     ]
@@ -157152,35 +156144,6 @@
    }
   },
   {
-   "id": "v_n2_1508",
-   "level": "N2",
-   "kana": "もたれる",
-   "kanji": null,
-   "hepburn": "motareru",
-   "kunrei": "motareru",
-   "misc": [
-    "uk"
-   ],
-   "register": "standard",
-   "meaning": {
-    "id": "Bersandar",
-    "en": "to lean against / to lean on / to recline on",
-    "senses": [
-     {
-      "condition": "Menyandarkan tubuh pada sesuatu",
-      "meaning": "Bersandar",
-      "explanation": "Dipakai saat seseorang meletakkan berat badannya ke benda atau orang lain untuk beristirahat.",
-      "example": {
-       "jp": "彼は壁にもたれて立っていた。",
-       "romaji": "Kare wa kabe ni motarete tatte ita.",
-       "id": "Dia berdiri bersandar di dinding.",
-       "jp_kana": "かれはかべにもたれてたっていた。"
-      }
-     }
-    ]
-   }
-  },
-  {
    "id": "v_n2_1509",
    "level": "N2",
    "kana": "もたれる",
@@ -157590,33 +156553,6 @@
    }
   },
   {
-   "id": "v_n2_1521",
-   "level": "N2",
-   "kana": "もやす",
-   "kanji": null,
-   "hepburn": "moyasu",
-   "kunrei": "moyasu",
-   "misc": [],
-   "register": "standard",
-   "meaning": {
-    "id": "Membakar",
-    "en": "to burn",
-    "senses": [
-     {
-      "condition": "Membakar sesuatu dengan api",
-      "meaning": "Membakar",
-      "explanation": "Digunakan ketika seseorang sengaja membakar benda seperti sampah, kayu, atau kertas dengan api. Kata kerja transitif, jadi objek yang dibakar ditandai dengan partikel を.",
-      "example": {
-       "jp": "庭で落ち葉を燃やしました。",
-       "romaji": "Niwa de ochiba o moyashimashita.",
-       "id": "Saya membakar daun-daun kering di halaman.",
-       "jp_kana": "にわでおちばをもやしました。"
-      }
-     }
-    ]
-   }
-  },
-  {
    "id": "v_n2_1522",
    "level": "N2",
    "kana": "もよおし",
@@ -157742,46 +156678,6 @@
    }
   },
   {
-   "id": "v_n2_1525",
-   "level": "N2",
-   "kana": "やかましい",
-   "kanji": null,
-   "hepburn": "yakamashii",
-   "kunrei": "yakamasii",
-   "misc": [
-    "uk"
-   ],
-   "register": "standard",
-   "meaning": {
-    "id": "Berisik",
-    "en": "noisy / loud / clamorous / boisterous",
-    "senses": [
-     {
-      "condition": "Suara yang keras atau gaduh",
-      "meaning": "Berisik",
-      "explanation": "Digunakan untuk menggambarkan suara atau lingkungan yang sangat bising dan mengganggu. Misalnya mesin yang berisik atau jalanan yang ramai.",
-      "example": {
-       "jp": "隣の部屋がやかましくて眠れません。",
-       "romaji": "Tonari no heya ga yakamashikute nemuremasen.",
-       "id": "Kamar sebelah berisik sehingga saya tidak bisa tidur.",
-       "jp_kana": "となりのへやがやかましくてねむれません。"
-      }
-     },
-     {
-      "condition": "Sikap yang cerewet atau banyak menuntut",
-      "meaning": "Cerewet",
-      "explanation": "Digunakan untuk orang yang banyak bicara, suka mengkritik, atau rewel soal detail. Misalnya atasan yang やかましい tentang aturan atau orang tua yang cerewet soal kebersihan.",
-      "example": {
-       "jp": "うちの父は食事のマナーにやかましいです。",
-       "romaji": "Uchi no chichi wa shokuji no manaa ni yakamashii desu.",
-       "id": "Ayah saya cerewet soal tata krama makan.",
-       "jp_kana": "うちのちちはしょくじのマナーにやかましいです。"
-      }
-     }
-    ]
-   }
-  },
-  {
    "id": "v_n2_1526",
    "level": "N2",
    "kana": "やかましい",
@@ -157843,33 +156739,6 @@
        "romaji": "Kono byouin wa yakan mo uketsukete imasu.",
        "id": "Rumah sakit ini juga menerima pasien pada malam hari.",
        "jp_kana": "このびょういんはやかんもうけつけています。"
-      }
-     }
-    ]
-   }
-  },
-  {
-   "id": "v_n2_1528",
-   "level": "N2",
-   "kana": "やかん",
-   "kanji": null,
-   "hepburn": "yakan",
-   "kunrei": "yakan",
-   "misc": [],
-   "register": "standard",
-   "meaning": {
-    "id": "Malam hari",
-    "en": "night / nighttime",
-    "senses": [
-     {
-      "condition": "Waktu pada malam hari",
-      "meaning": "Malam hari",
-      "explanation": "Dipakai untuk menyebut periode gelap setelah matahari terbenam, biasanya dalam konteks waktu kegiatan.",
-      "example": {
-       "jp": "やかんは静かで勉強がはかどります。",
-       "romaji": "Yakan wa shizuka de benkyou ga hakadorimasu.",
-       "id": "Malam hari sepi sehingga belajar jadi lancar.",
-       "jp_kana": "やかんはしずかでべんきょうがはかどります。"
       }
      }
     ]
@@ -159351,44 +158220,6 @@
       "condition": "Mengutus seseorang untuk melakukan tugas",
       "meaning": "Mengutus",
       "explanation": "Dipakai ketika seseorang menyuruh atau mengutus orang lain untuk menjalankan suatu tugas."
-     }
-    ]
-   }
-  },
-  {
-   "id": "v_n2_1576",
-   "level": "N2",
-   "kana": "よごす",
-   "kanji": null,
-   "hepburn": "yogosu",
-   "kunrei": "yogosu",
-   "misc": [],
-   "register": "standard",
-   "meaning": {
-    "id": "Mengotori",
-    "en": "to pollute / to contaminate / to soil / to make dirty / to stain",
-    "senses": [
-     {
-      "condition": "Membuat sesuatu menjadi kotor atau bernoda",
-      "meaning": "Mengotori",
-      "explanation": "Dipakai saat seseorang membuat benda bersih menjadi kotor atau bernoda.",
-      "example": {
-       "jp": "子供が服を泥でよごしました。",
-       "romaji": "Kodomo ga fuku o doro de yogoshimashita.",
-       "id": "Anak itu mengotori bajunya dengan lumpur.",
-       "jp_kana": "こどもがふくをどろでよごしました。"
-      }
-     },
-     {
-      "condition": "Mencemari lingkungan atau zat tertentu",
-      "meaning": "Mencemari",
-      "explanation": "Dipakai untuk menyebut tindakan mengotori lingkungan seperti air atau udara.",
-      "example": {
-       "jp": "工場の排水が川をよごしています。",
-       "romaji": "Koujou no haisui ga kawa o yogoshite imasu.",
-       "id": "Limbah pabrik mencemari sungai.",
-       "jp_kana": "こうじょうのはいすいがかわをよごしています。"
-      }
      }
     ]
    }
@@ -181778,33 +180609,6 @@
        "romaji": "Sono zasshi no teiki koudoku ni oubo shimashita.",
        "id": "Saya mendaftar untuk langganan majalah itu.",
        "jp_kana": "そのざっしのていきこうどくにおうぼしました。"
-      }
-     }
-    ]
-   }
-  },
-  {
-   "id": "v_n1_660",
-   "level": "N1",
-   "kana": "おおい",
-   "kanji": null,
-   "hepburn": "ooi",
-   "kunrei": "ooi",
-   "misc": [],
-   "register": "standard",
-   "meaning": {
-    "id": "Banyak",
-    "en": "many / numerous / a lot",
-    "senses": [
-     {
-      "condition": "Jumlah yang besar atau melimpah",
-      "meaning": "Banyak",
-      "explanation": "Dipakai untuk menyatakan bahwa jumlah sesuatu lebih dari biasanya atau melebihi harapan, misalnya orang yang banyak atau kesalahan yang banyak.",
-      "example": {
-       "jp": "この店は休日になると客が多い。",
-       "romaji": "Kono mise wa kyuujitsu ni naru to kyaku ga ooi.",
-       "id": "Toko ini memiliki banyak pelanggan saat hari libur.",
-       "jp_kana": "このみせはきゅうじつになるときゃくがおおい。"
       }
      }
     ]

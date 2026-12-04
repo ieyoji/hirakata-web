@@ -319952,6 +319952,57 @@
      }
     ]
    }
+  },
+  {
+   "id": "x_s83_001",
+   "level": "common",
+   "kana": "クソ",
+   "kanji": null,
+   "hepburn": "kuso",
+   "kunrei": "kuso",
+   "misc": [
+    "vulg"
+   ],
+   "register": "standard",
+   "meaning": {
+    "id": "Sialan",
+    "en": "damn / damn it / shit / crap",
+    "senses": [
+     {
+      "condition": "Kata umpatan umum",
+      "meaning": "Sialan",
+      "explanation": "Digunakan untuk mengekspresikan rasa kesal, marah, atau frustrasi secara kasar.",
+      "example": {
+       "jp": "クソ、また遅刻しそうだ。",
+       "jp_kana": "クソ、またちこくしそうだ。",
+       "romaji": "Kuso, mata chikoku shisou da.",
+       "id": "Sialan, saya akan terlambat lagi."
+      }
+     },
+     {
+      "condition": "Umpatan kasar untuk kotoran atau hal menjijikkan",
+      "meaning": "Tahi",
+      "explanation": "Merujuk langsung pada kotoran manusia atau sesuatu yang sangat menjijikkan dan tidak berharga.",
+      "example": {
+       "jp": "犬がクソを踏んだ。",
+       "jp_kana": "いぬがクソをふんだ。",
+       "romaji": "Inu ga kuso o funda.",
+       "id": "Anjing itu menginjak tahi."
+      }
+     },
+     {
+      "condition": "Dipakai sebagai awalan untuk menguatkan arti kata setelahnya",
+      "meaning": "Banget",
+      "explanation": "Ditempelkan di depan kata lain untuk memberikan penekanan intensitas yang sangat kuat, mirip dengan 'super' atau 'parah'.",
+      "example": {
+       "jp": "今日はクソ暑い。",
+       "jp_kana": "きょうはクソあつい。",
+       "romaji": "Kyō wa kuso atsui.",
+       "id": "Hari ini panas banget."
+      }
+     }
+    ]
+   }
   }
  ]
 }

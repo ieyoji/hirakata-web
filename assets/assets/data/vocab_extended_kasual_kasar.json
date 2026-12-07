@@ -560,10 +560,9 @@
    "hepburn": "oshaburi",
    "kunrei": "osyaburi",
    "misc": [
-    "sl",
-    "vulg"
+    "sl"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "dot bayi, empeng, (vulgar) seks oral",
     "en": "teething ring / pacifier / dummy / blowjob",
@@ -614,15 +613,14 @@
     }
    ],
    "tags": [
-    "sl",
-    "vulg"
+    "sl"
    ],
    "pos": [
     "n"
    ],
    "jmdict_id": "1001280",
    "package": "kasual_kasar",
-   "gate_source": "native:vulg",
+   "gate_source": null,
    "nuance_note": "Makna utama 'dot bayi'; makna vulgar hanya dalam slang."
   },
   {
@@ -17541,10 +17539,9 @@
    "kunrei": "satu",
    "misc": [
     "sl",
-    "uk",
-    "vulg"
+    "uk"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "polisi, aparat",
     "en": "cops / police",
@@ -17584,7 +17581,7 @@
    ],
    "jmdict_id": "1056780",
    "package": "kasual_kasar",
-   "gate_source": "curated:vulg",
+   "gate_source": null,
    "nuance_note": "Bahasa slang, sering dipakai kalangan kriminal."
   },
   {
@@ -18651,10 +18648,9 @@
    "hepburn": "shugaa",
    "kunrei": "syugaa",
    "misc": [
-    "derog",
     "net-sl"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "gula, skizofrenia",
     "en": "sugar / schizophrenia",
@@ -18705,15 +18701,14 @@
     }
    ],
    "tags": [
-    "net-sl",
-    "derog"
+    "net-sl"
    ],
    "pos": [
     "n"
    ],
    "jmdict_id": "1062040",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Sebagai slang netizen, merendahkan penderita skizofrenia."
   },
   {
@@ -20071,10 +20066,9 @@
    "kunrei": "sukeban",
    "misc": [
     "sl",
-    "uk",
-    "vulg"
+    "uk"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "ketua geng cewek nakal",
     "en": "leader of a female gang / leader of a group of delinquent girls",
@@ -20114,7 +20108,7 @@
    ],
    "jmdict_id": "1068960",
    "package": "kasual_kasar",
-   "gate_source": "curated:vulg",
+   "gate_source": null,
    "nuance_note": "Istilah slang era Showa untuk pemimpin geng gadis nakal."
   },
   {
@@ -43311,10 +43305,8 @@
    "kanji": "芋",
    "hepburn": "imo",
    "kunrei": "imo",
-   "misc": [
-    "derog"
-   ],
-   "register": "kasar",
+   "misc": [],
+   "register": "standar",
    "meaning": {
     "id": "ubi, talas, kentang; orang udik",
     "en": "tuber / taro / potato / yam / yokel / bumpkin / dud / worthless thing",
@@ -43364,15 +43356,13 @@
      "example_id": "Orang itu benar-benar orang udik."
     }
    ],
-   "tags": [
-    "derog"
-   ],
+   "tags": [],
    "pos": [
     "n"
    ],
    "jmdict_id": "1167960",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Sebagai hinaan berarti 'orang udik'."
   },
   {
@@ -44062,10 +44052,8 @@
    "kanji": "駅弁",
    "hepburn": "ekiben",
    "kunrei": "ekiben",
-   "misc": [
-    "vulg"
-   ],
-   "register": "kasar",
+   "misc": [],
+   "register": "standar",
    "meaning": {
     "id": "bento stasiun, posisi seks berdiri",
     "en": "boxed lunch bought at a station (often a local specialty) / sexual position in which one person stands supporting the other",
@@ -44115,15 +44103,13 @@
      "example_id": "Kata itu juga memiliki makna cabul."
     }
    ],
-   "tags": [
-    "vulg"
-   ],
+   "tags": [],
    "pos": [
     "n"
    ],
    "jmdict_id": "1175240",
    "package": "kasual_kasar",
-   "gate_source": "native:vulg",
+   "gate_source": null,
    "nuance_note": "Selain bento, juga istilah vulgar untuk posisi seks."
   },
   {
@@ -52765,12 +52751,11 @@
    "kunrei": "okama",
    "misc": [
     "col",
-    "derog",
     "pol",
     "sens",
     "uk"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "panci, kawah gunung berapi, pria homoseksual",
     "en": "pot / (volcanic) crater / buttocks / gay man / queer / male who acts, dresses, and speaks in an exaggeratedly feminine manner / okama / faggot / poofter",
@@ -52843,15 +52828,14 @@
     "pol",
     "uk",
     "sens",
-    "col",
-    "derog"
+    "col"
    ],
    "pos": [
     "n"
    ],
    "jmdict_id": "1270270",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Sebutan kasar dan sensitif untuk pria gay"
   },
   {
@@ -53279,11 +53263,9 @@
    "hepburn": "koushuubenjo",
    "kunrei": "kousyuubenzyo",
    "misc": [
-    "derog",
-    "sl",
-    "vulg"
+    "sl"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "toilet umum, pelacur (kasar)",
     "en": "public lavatory / public toilet / public restroom / slut / whore / floozy / tramp / trollop",
@@ -53334,16 +53316,14 @@
     }
    ],
    "tags": [
-    "sl",
-    "vulg",
-    "derog"
+    "sl"
    ],
    "pos": [
     "n"
    ],
    "jmdict_id": "1273960",
    "package": "kasual_kasar",
-   "gate_source": "native:derog,vulg",
+   "gate_source": null,
    "nuance_note": "Arti kedua sangat kasar dan merendahkan"
   },
   {
@@ -55551,10 +55531,9 @@
    "hepburn": "zako",
    "kunrei": "zako",
    "misc": [
-    "derog",
     "net-sl"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "ikan kecil, orang tak penting, pemain lemah",
     "en": "small fish / small fry / (a) nobody / unimportant person / noob / weak player / small penis / short dick",
@@ -55624,15 +55603,14 @@
     }
    ],
    "tags": [
-    "net-sl",
-    "derog"
+    "net-sl"
    ],
    "pos": [
     "n"
    ],
    "jmdict_id": "1299360",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Di dunia game berarti 'noob'; juga hinaan vulgar"
   },
   {
@@ -56675,10 +56653,8 @@
    "kanji": "山猿",
    "hepburn": "yamazaru",
    "kunrei": "yamazaru",
-   "misc": [
-    "derog"
-   ],
-   "register": "kasar",
+   "misc": [],
+   "register": "standar",
    "meaning": {
     "id": "monyet gunung, orang udik, orang kampungan",
     "en": "mountain monkey / wild monkey / mountain dweller / bumpkin / boor",
@@ -56728,15 +56704,13 @@
      "example_id": "Dasar orang udik seperti monyet gunung."
     }
    ],
-   "tags": [
-    "derog"
-   ],
+   "tags": [],
    "pos": [
     "n"
    ],
    "jmdict_id": "1302740",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Secara kiasan merendahkan orang desa yang dianggap kasar."
   },
   {
@@ -58842,10 +58816,9 @@
    "hepburn": "shakuhachi",
    "kunrei": "syakuhati",
    "misc": [
-    "sl",
-    "vulg"
+    "sl"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "shakuhachi (seruling bambu), seks oral (vulgar)",
     "en": "shakuhachi / end-blown fippleless bamboo flute / blow job / fellatio",
@@ -58896,15 +58869,14 @@
     }
    ],
    "tags": [
-    "sl",
-    "vulg"
+    "sl"
    ],
    "pos": [
     "n"
    ],
    "jmdict_id": "1324140",
    "package": "kasual_kasar",
-   "gate_source": "native:vulg",
+   "gate_source": null,
    "nuance_note": "Makna vulgar hanya dalam konteks slang"
   },
   {
@@ -61508,10 +61480,9 @@
    "hepburn": "yakibuta",
    "kunrei": "yakibuta",
    "misc": [
-    "derog",
     "sl"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "babi panggang, (ejekan) penggemar bisbol fanatik",
     "en": "roast pork / baseball fan",
@@ -61562,15 +61533,14 @@
     }
    ],
    "tags": [
-    "sl",
-    "derog"
+    "sl"
    ],
    "pos": [
     "n"
    ],
    "jmdict_id": "1350550",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Arti ejekan untuk penggemar bisbol bersifat merendahkan."
   },
   {
@@ -63340,11 +63310,10 @@
    "kunrei": "tare",
    "misc": [
     "MA",
-    "derog",
     "sl",
     "uk"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "saus (terutama kecap atau mirin), sesuatu yang menggantung, wanita (kasar)",
     "en": "sauce (esp. soy or mirin-based dipping sauce) / hanging / something hanging (flap, lappet, etc.) / (kendo) loin guard / kanji radical enclosing the top-left corner of a character / woman / -ass / -head",
@@ -63397,8 +63366,7 @@
    "tags": [
     "uk",
     "MA",
-    "sl",
-    "derog"
+    "sl"
    ],
    "pos": [
     "n",
@@ -63406,7 +63374,7 @@
    ],
    "jmdict_id": "1370860",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Sebagai sufiks kasar berarti '-kepala' atau '-brengsek'."
   },
   {
@@ -69764,10 +69732,9 @@
    "hepburn": "shiofuki",
    "kunrei": "siohuki",
    "misc": [
-    "col",
-    "vulg"
+    "col"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "semburan (paus), ejakulasi wanita, kerang",
     "en": "spouting (of a whale) / blowing (water and air) / Mactra veneriformis (species of trough shell) / female ejaculation / squirting",
@@ -69818,8 +69785,7 @@
     }
    ],
    "tags": [
-    "col",
-    "vulg"
+    "col"
    ],
    "pos": [
     "n",
@@ -69828,7 +69794,7 @@
    ],
    "jmdict_id": "1428690",
    "package": "kasual_kasar",
-   "gate_source": "native:vulg",
+   "gate_source": null,
    "nuance_note": "Arti seksual vulgar; arti harfiah tentang paus."
   },
   {
@@ -73832,12 +73798,11 @@
    "kunrei": "ama",
    "misc": [
     "dated",
-    "derog",
     "net-sl",
     "sl",
     "uk"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "biarawati Buddha, biarawati Katolik, (kasar) perempuan jalang",
     "en": "Buddhist nun / Catholic nun / sister / bitch / Amagasaki (city in Hyogo Prefecture) / Amazon (online retailer)",
@@ -73888,7 +73853,6 @@
     }
    ],
    "tags": [
-    "derog",
     "dated",
     "uk",
     "sl",
@@ -73899,7 +73863,7 @@
    ],
    "jmdict_id": "1463390",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Arti kasar 'perempuan jalang' dipakai di internet; arti asli netral."
   },
   {
@@ -75991,10 +75955,9 @@
    "hepburn": "hae",
    "kunrei": "hae",
    "misc": [
-    "derog",
     "uk"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "lalat, orang tak berharga",
     "en": "fly (any insect of infraorder Muscomorpha) / person of no worth / pisher / scrub",
@@ -76045,15 +76008,14 @@
     }
    ],
    "tags": [
-    "uk",
-    "derog"
+    "uk"
    ],
    "pos": [
     "n"
    ],
    "jmdict_id": "1474210",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Arti 'orang tak berharga' bersifat merendahkan"
   },
   {
@@ -77553,10 +77515,9 @@
    "hepburn": "hyakushou",
    "kunrei": "hyakusyou",
    "misc": [
-    "derog",
     "sens"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "petani, orang desa, rakyat jelata",
     "en": "farmer / peasant / farm laborer / farmhand / farming / country bumpkin / yokel / the common people",
@@ -77607,15 +77568,14 @@
     }
    ],
    "tags": [
-    "sens",
-    "derog"
+    "sens"
    ],
    "pos": [
     "n"
    ],
    "jmdict_id": "1488250",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Kasar dan merendahkan bila dipakai untuk menyebut orang."
   },
   {
@@ -79760,12 +79720,11 @@
    "hepburn": "bouzu",
    "kunrei": "bouzu",
    "misc": [
-    "derog",
     "fam",
     "fish",
     "hanaf"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "biksu Buddha, potongan rambut cepak, bocah (kasar), tidak dapat tangkapan (memancing)",
     "en": "Buddhist priest / bonze / close-cropped hair / crew cut / person with a shorn head / boy / sonny / lad / not catching anything / getting skunked / the August 20-point card",
@@ -79836,7 +79795,6 @@
    ],
    "tags": [
     "fam",
-    "derog",
     "fish",
     "hanaf"
    ],
@@ -79845,7 +79803,7 @@
    ],
    "jmdict_id": "1519080",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Sebagai panggilan untuk anak laki-laki terasa merendahkan."
   },
   {
@@ -87662,10 +87620,9 @@
    "hepburn": "jiji",
    "kunrei": "zizi",
    "misc": [
-    "derog",
     "uk"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "kakek, orang tua bangka",
     "en": "old man / old geezer",
@@ -87697,15 +87654,14 @@
     }
    ],
    "tags": [
-    "uk",
-    "derog"
+    "uk"
    ],
    "pos": [
     "n"
    ],
    "jmdict_id": "1584870",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Merendahkan; sebutan kasar untuk pria tua"
   },
   {
@@ -88528,10 +88484,9 @@
    "hepburn": "shimi",
    "kunrei": "simi",
    "misc": [
-    "derog",
     "uk"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "serangga perak, orang yang tak bisa menerapkan bacaan",
     "en": "true bristletail (any insect of order Thysanura, esp. of family Lepismatidae) / Oriental silverfish (Ctenolepisma villosa) / someone who is unable to apply what they have read",
@@ -88582,15 +88537,14 @@
     }
    ],
    "tags": [
-    "uk",
-    "derog"
+    "uk"
    ],
    "pos": [
     "n"
    ],
    "jmdict_id": "1594550",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Merendahkan orang yang banyak baca tapi tak paham"
   },
   {
@@ -89286,10 +89240,9 @@
    "hepburn": "hihi",
    "kunrei": "hihi",
    "misc": [
-    "derog",
     "uk"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "babon, hidung belang, lelaki mesum",
     "en": "baboon / lecher / dirty old man / skirt-chaser",
@@ -89340,15 +89293,14 @@
     }
    ],
    "tags": [
-    "uk",
-    "derog"
+    "uk"
    ],
    "pos": [
     "n"
    ],
    "jmdict_id": "1602110",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Sebagai makian berarti lelaki hidung belang."
   },
   {
@@ -92809,10 +92761,8 @@
    "kanji": "蛆虫",
    "hepburn": "ujimushi",
    "kunrei": "uzimusi",
-   "misc": [
-    "derog"
-   ],
-   "register": "kasar",
+   "misc": [],
+   "register": "standar",
    "meaning": {
     "id": "belatung, cacing, sampah masyarakat",
     "en": "maggot / worm / scum",
@@ -92862,15 +92812,13 @@
      "example_id": "Aku tidak mau bicara dengan orang sampah seperti itu."
     }
    ],
-   "tags": [
-    "derog"
-   ],
+   "tags": [],
    "pos": [
     "n"
    ],
    "jmdict_id": "1628970",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Sering dipakai sebagai hinaan kepada orang."
   },
   {
@@ -93902,10 +93850,9 @@
    "kunrei": "yadoroku",
    "misc": [
     "col",
-    "dated",
-    "vulg"
+    "dated"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "suami (sebutan kasar dan kuno)",
     "en": "husband",
@@ -93945,7 +93892,7 @@
    ],
    "jmdict_id": "1634470",
    "package": "kasual_kasar",
-   "gate_source": "curated:vulg",
+   "gate_source": null,
    "nuance_note": "Sebutan usang dan merendahkan untuk suami sendiri."
   },
   {
@@ -95123,10 +95070,9 @@
    "misc": [
     "chn",
     "on-mim",
-    "sl",
-    "vulg"
+    "sl"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "meong, kucing, hubungan seksual",
     "en": "meow / miaow / cat / sexual intercourse / making out",
@@ -95188,7 +95134,7 @@
    ],
    "jmdict_id": "1648200",
    "package": "kasual_kasar",
-   "gate_source": "curated:vulg",
+   "gate_source": null,
    "nuance_note": "Onomatope kucing, juga slang vulgar untuk seks."
   },
   {
@@ -97327,10 +97273,9 @@
    "kunrei": "tokoroten",
    "misc": [
     "food",
-    "uk",
-    "vulg"
+    "uk"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "agar-agar batang, orgasme prostat",
     "en": "gelidium jelly strips (made from agar-agar) / prostate orgasm",
@@ -97382,15 +97327,14 @@
    ],
    "tags": [
     "uk",
-    "food",
-    "vulg"
+    "food"
    ],
    "pos": [
     "n"
    ],
    "jmdict_id": "1664490",
    "package": "kasual_kasar",
-   "gate_source": "native:vulg",
+   "gate_source": null,
    "nuance_note": "Arti kedua vulgar, dipakai dalam konteks slang."
   },
   {
@@ -99325,10 +99269,8 @@
    "kanji": "土百姓",
    "hepburn": "dobyakushou",
    "kunrei": "dobyakusyou",
-   "misc": [
-    "derog"
-   ],
-   "register": "kasar",
+   "misc": [],
+   "register": "standar",
    "meaning": {
     "id": "petani, orang desa (merendahkan)",
     "en": "farmer / peasant",
@@ -99359,15 +99301,13 @@
      "example_id": "Mereka direndahkan sebagai petani kampungan."
     }
    ],
-   "tags": [
-    "derog"
-   ],
+   "tags": [],
    "pos": [
     "n"
    ],
    "jmdict_id": "1702220",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Kata merendahkan untuk petani atau orang desa."
   },
   {
@@ -100207,10 +100147,9 @@
    "hepburn": "misosuribouzu",
    "kunrei": "misosuribouzu",
    "misc": [
-    "derog",
     "rare"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "biksu rendahan (tukang kerja dapur)",
     "en": "low-ranking monk (tasked with doing kitchen chores) / monk",
@@ -100242,15 +100181,14 @@
     }
    ],
    "tags": [
-    "rare",
-    "derog"
+    "rare"
    ],
    "pos": [
     "n"
    ],
    "jmdict_id": "1722320",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Istilah merendahkan untuk biksu bertugas kasar di dapur kuil."
   },
   {
@@ -101211,10 +101149,8 @@
    "kanji": "水呑百姓",
    "hepburn": "mizunomibyakushou",
    "kunrei": "mizunomibyakusyou",
-   "misc": [
-    "derog"
-   ],
-   "register": "kasar",
+   "misc": [],
+   "register": "standar",
    "meaning": {
     "id": "petani miskin, petani kecil",
     "en": "poor peasant / peasant farmer",
@@ -101245,15 +101181,13 @@
      "example_id": "Petani miskin itu menjalani hidup yang berat."
     }
    ],
-   "tags": [
-    "derog"
-   ],
+   "tags": [],
    "pos": [
     "n"
    ],
    "jmdict_id": "1736960",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Istilah historis merendahkan untuk petani tak bertanah."
   },
   {
@@ -101798,10 +101732,8 @@
    "kanji": "かばん持ち",
    "hepburn": "kabanmochi",
    "kunrei": "kabanmoti",
-   "misc": [
-    "derog"
-   ],
-   "register": "kasar",
+   "misc": [],
+   "register": "standar",
    "meaning": {
     "id": "bawahan, kaki tangan, pembawa tas",
     "en": "private secretary / flunky / someone who is always following around someone of high rank / someone who carries a bag for someone / luggage carrier / carrying a bag",
@@ -101851,15 +101783,13 @@
      "example_id": "Di bandara aku meminta seseorang membawakan tas."
     }
    ],
-   "tags": [
-    "derog"
-   ],
+   "tags": [],
    "pos": [
     "n"
    ],
    "jmdict_id": "1747940",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Sering merendahkan orang yang selalu mengikuti atasan."
   },
   {
@@ -102152,10 +102082,9 @@
    "kunrei": "aobae",
    "misc": [
     "arch",
-    "col",
-    "derog"
+    "col"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "lalat biru, orang yang menjengkelkan",
     "en": "bluebottle fly / little pest",
@@ -102207,15 +102136,14 @@
    ],
    "tags": [
     "col",
-    "arch",
-    "derog"
+    "arch"
    ],
    "pos": [
     "n"
    ],
    "jmdict_id": "1750380",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Kiasan merendahkan untuk orang yang mengganggu."
   },
   {
@@ -103708,10 +103636,8 @@
    "kanji": "道楽息子",
    "hepburn": "dourakumusuko",
    "kunrei": "dourakumusuko",
-   "misc": [
-    "derog"
-   ],
-   "register": "kasar",
+   "misc": [],
+   "register": "standar",
    "meaning": {
     "id": "anak pemboros, anak yang bermoral longgar",
     "en": "prodigal son / wastrel son / son of loose morals",
@@ -103742,15 +103668,13 @@
      "example_id": "Anak pemboros itu menghabiskan seluruh hartanya."
     }
    ],
-   "tags": [
-    "derog"
-   ],
+   "tags": [],
    "pos": [
     "n"
    ],
    "jmdict_id": "1770840",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Hinaan untuk anak yang hobi berfoya-foya."
   },
   {
@@ -103760,10 +103684,8 @@
    "kanji": "虫けら",
    "hepburn": "mushikera",
    "kunrei": "musikera",
-   "misc": [
-    "derog"
-   ],
-   "register": "kasar",
+   "misc": [],
+   "register": "standar",
    "meaning": {
     "id": "cacing, serangga, orang tak berharga",
     "en": "worm / insect / insignificant person / pathetic person",
@@ -103813,15 +103735,13 @@
      "example_id": "Kau ini tak beda dengan cacing."
     }
    ],
-   "tags": [
-    "derog"
-   ],
+   "tags": [],
    "pos": [
     "n"
    ],
    "jmdict_id": "1771300",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Secara kiasan menghina orang sebagai makhluk rendah."
   },
   {
@@ -104418,10 +104338,8 @@
    "kanji": "河原乞食",
    "hepburn": "kawarakojiki",
    "kunrei": "kawarakoziki",
-   "misc": [
-    "derog"
-   ],
-   "register": "kasar",
+   "misc": [],
+   "register": "standar",
    "meaning": {
     "id": "aktor, pemain sandiwara, pengemis sungai",
     "en": "actors / players / riverbank beggars",
@@ -104452,15 +104370,13 @@
      "example_id": "Dahulu para aktor disebut pengemis sungai dan dipandang rendah."
     }
    ],
-   "tags": [
-    "derog"
-   ],
+   "tags": [],
    "pos": [
     "n"
    ],
    "jmdict_id": "1778450",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Hinaan lama terhadap para aktor."
   },
   {
@@ -104472,10 +104388,9 @@
    "kunrei": "kawaramono",
    "misc": [
     "arch",
-    "derog",
     "hist"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "pekerja kelas sosial terendah, aktor kabuki, orang teater",
     "en": "labourer or entertainer of the lowest social rank (in medieval Japan) / kabuki actor (Edo period) / theatre people",
@@ -104527,7 +104442,6 @@
    ],
    "tags": [
     "hist",
-    "derog",
     "arch"
    ],
    "pos": [
@@ -104535,7 +104449,7 @@
    ],
    "jmdict_id": "1778460",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Istilah sejarah yang merendahkan."
   },
   {
@@ -104821,11 +104735,10 @@
    "hepburn": "ubasuteyama",
    "kunrei": "ubasuteyama",
    "misc": [
-    "derog",
     "obs",
     "sl"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "gunung tempat membuang orang tua (legenda), posisi buangan bagi karyawan tak berguna, kampus khusus perempuan",
     "en": "mountain where old people were abandoned (according to legend) / position or division in a company to which an old and ineffective person is transferred / women's college",
@@ -104877,15 +104790,14 @@
    ],
    "tags": [
     "obs",
-    "sl",
-    "derog"
+    "sl"
    ],
    "pos": [
     "n"
    ],
    "jmdict_id": "1783420",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Istilah merendahkan; sering dipakai untuk posisi kerja yang tersisih."
   },
   {
@@ -106880,10 +106792,8 @@
    "kanji": "木っ端役人",
    "hepburn": "koppayakunin",
    "kunrei": "koppayakunin",
-   "misc": [
-    "derog"
-   ],
-   "register": "kasar",
+   "misc": [],
+   "register": "standar",
    "meaning": {
     "id": "pejabat rendahan, pegawai kecil",
     "en": "petty official / minor official",
@@ -106914,15 +106824,13 @@
      "example_id": "Percuma bicara apa pun kepada pejabat rendahan itu."
     }
    ],
-   "tags": [
-    "derog"
-   ],
+   "tags": [],
    "pos": [
     "n"
    ],
    "jmdict_id": "1807590",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Merendahkan pejabat berpangkat rendah"
   },
   {
@@ -124871,10 +124779,9 @@
    "kunrei": "pasiri",
    "misc": [
     "abbr",
-    "sl",
-    "vulg"
+    "sl"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "pesuruh, orang suruhan",
     "en": "gofer / dogsbody / person who is made to do things or get things for someone else",
@@ -124933,7 +124840,7 @@
    ],
    "jmdict_id": "1928660",
    "package": "kasual_kasar",
-   "gate_source": "curated:vulg",
+   "gate_source": null,
    "nuance_note": "Sebutan kasar untuk orang yang selalu disuruh-suruh."
   },
   {
@@ -126351,10 +126258,9 @@
    "hepburn": "kobanzame",
    "kunrei": "kobanzame",
    "misc": [
-    "derog",
     "uk"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "ikan remora, orang yang menumpang hidup orang lain",
     "en": "remora (any fish of family Echeneidae) / suckerfish / sharksucker / live sharksucker (Echeneis naucrates) / person who attaches themself to someone else for personal gain / hanger-on",
@@ -126405,15 +126311,14 @@
     }
    ],
    "tags": [
-    "uk",
-    "derog"
+    "uk"
    ],
    "pos": [
     "n"
    ],
    "jmdict_id": "1956460",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Secara kiasan merendahkan orang yang membonceng orang lain."
   },
   {
@@ -133800,12 +133705,11 @@
    "hepburn": "rashamen",
    "kunrei": "rasyamen",
    "misc": [
-    "derog",
     "obs",
     "rare",
     "uk"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "domba; gundik orang asing (istilah lama, merendahkan)",
     "en": "sheep / foreigner's mistress",
@@ -133858,15 +133762,14 @@
    "tags": [
     "rare",
     "uk",
-    "obs",
-    "derog"
+    "obs"
    ],
    "pos": [
     "n"
    ],
    "jmdict_id": "2018960",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Istilah usang dan merendahkan; jangan dipakai sembarangan."
   },
   {
@@ -139487,10 +139390,8 @@
    "kanji": "乞食坊主",
    "hepburn": "kojikibouzu",
    "kunrei": "kozikibouzu",
-   "misc": [
-    "derog"
-   ],
-   "register": "kasar",
+   "misc": [],
+   "register": "standar",
    "meaning": {
     "id": "biksu Buddha (sebutan merendahkan)",
     "en": "Buddhist monk",
@@ -139521,15 +139422,13 @@
      "example_id": "Jangan panggil aku 'biksu pengemis'."
     }
    ],
-   "tags": [
-    "derog"
-   ],
+   "tags": [],
    "pos": [
     "n"
    ],
    "jmdict_id": "2040410",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Sebutan merendahkan untuk biksu yang dianggap seperti pengemis."
   },
   {
@@ -139717,10 +139616,8 @@
    "kanji": "説教坊主",
    "hepburn": "sekkyoubouzu",
    "kunrei": "sekkyoubouzu",
-   "misc": [
-    "derog"
-   ],
-   "register": "kasar",
+   "misc": [],
+   "register": "standar",
    "meaning": {
     "id": "pendeta tukang khotbah (hinaan)",
     "en": "tub-thumping preacher / preacher (priest) who is good at delivering a sermon / pulpiteer",
@@ -139751,15 +139648,13 @@
      "example_id": "Khotbah pendeta itu terlalu panjang."
     }
    ],
-   "tags": [
-    "derog"
-   ],
+   "tags": [],
    "pos": [
     "n"
    ],
    "jmdict_id": "2048450",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Hinaan untuk pendeta yang pandai berkhotbah."
   },
   {
@@ -145711,10 +145606,9 @@
    "hepburn": "chaka",
    "kunrei": "tyaka",
    "misc": [
-    "sl",
-    "vulg"
+    "sl"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "pistol, senjata api genggam",
     "en": "pistol / handgun",
@@ -145753,7 +145647,7 @@
    ],
    "jmdict_id": "2069250",
    "package": "kasual_kasar",
-   "gate_source": "curated:vulg",
+   "gate_source": null,
    "nuance_note": "Slang dunia kriminal untuk pistol"
   },
   {
@@ -154919,10 +154813,9 @@
    "kunrei": "isekoziki",
    "misc": [
     "arch",
-    "derog",
     "hist"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "pengemis di Kuil Ise; pedagang Ise yang kaya tapi pelit",
     "en": "beggars at the Ise Grand Shrine / successful but stingy merchants from Ise",
@@ -154974,7 +154867,6 @@
    ],
    "tags": [
     "hist",
-    "derog",
     "arch"
    ],
    "pos": [
@@ -154982,7 +154874,7 @@
    ],
    "jmdict_id": "2095450",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Istilah kuno dan merendahkan"
   },
   {
@@ -156052,10 +155944,8 @@
    "kanji": "番太",
    "hepburn": "banta",
    "kunrei": "banta",
-   "misc": [
-    "vulg"
-   ],
-   "register": "kasar",
+   "misc": [],
+   "register": "standar",
    "meaning": {
     "id": "penjaga malam (berkonotasi rendah)",
     "en": "watchman (implies low rank or burakumin status)",
@@ -156086,15 +155976,13 @@
      "example_id": "Dia marah karena disebut 'banta'."
     }
    ],
-   "tags": [
-    "vulg"
-   ],
+   "tags": [],
    "pos": [
     "n"
    ],
    "jmdict_id": "2095850",
    "package": "kasual_kasar",
-   "gate_source": "native:vulg",
+   "gate_source": null,
    "nuance_note": "Kasar; menyiratkan status rendah atau burakumin"
   },
   {
@@ -173061,10 +172949,9 @@
    "misc": [
     "col",
     "sl",
-    "uk",
-    "vulg"
+    "uk"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "sajian dengan kuah disiramkan, cipratan, (vulgar) ejakulasi ke wajah",
     "en": "dish made by pouring broth over something (esp. bukkake soba) / splashing on / splashing at / bukkake (ejaculation onto someone's face)",
@@ -173117,15 +173004,14 @@
    "tags": [
     "uk",
     "col",
-    "sl",
-    "vulg"
+    "sl"
    ],
    "pos": [
     "n"
    ],
    "jmdict_id": "2131190",
    "package": "kasual_kasar",
-   "gate_source": "native:vulg",
+   "gate_source": null,
    "nuance_note": "Bisa berarti masakan; dalam slang vulgar bermakna seksual."
   },
   {
@@ -174538,10 +174424,8 @@
    "kanji": "口枷",
    "hepburn": "kuchikase",
    "kunrei": "kutikase",
-   "misc": [
-    "vulg"
-   ],
-   "register": "kasar",
+   "misc": [],
+   "register": "standar",
    "meaning": {
     "id": "penutup mulut, bungkam (gag)",
     "en": "(mouth) gag / muzzle",
@@ -174572,15 +174456,13 @@
      "example_id": "Mulutnya ditutup sehingga tidak bisa bicara."
     }
    ],
-   "tags": [
-    "vulg"
-   ],
+   "tags": [],
    "pos": [
     "n"
    ],
    "jmdict_id": "2140130",
    "package": "kasual_kasar",
-   "gate_source": "native:vulg",
+   "gate_source": null,
    "nuance_note": "Bermakna vulgar; alat untuk membungkam mulut."
   },
   {
@@ -179218,10 +179100,9 @@
    "misc": [
     "col",
     "rare",
-    "sens",
-    "vulg"
+    "sens"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "stempel karet",
     "en": "rubber stamp",
@@ -179262,7 +179143,7 @@
    ],
    "jmdict_id": "2157190",
    "package": "kasual_kasar",
-   "gate_source": "curated:vulg",
+   "gate_source": null,
    "nuance_note": "Mengandung kata sensitif めくら; sebaiknya dihindari."
   },
   {
@@ -181408,10 +181289,8 @@
    "kanji": "蚊トンボ",
    "hepburn": "katonbo",
    "kunrei": "katonbo",
-   "misc": [
-    "derog"
-   ],
-   "register": "kasar",
+   "misc": [],
+   "register": "standar",
    "meaning": {
     "id": "lalat bangau (serangga Tipulidae), orang jangkung kurus",
     "en": "crane fly / daddy longlegs (insect of family Tipulidae) / a tall, gangly person / string bean",
@@ -181461,15 +181340,13 @@
      "example_id": "Dia tinggi kurus seperti lalat bangau."
     }
    ],
-   "tags": [
-    "derog"
-   ],
+   "tags": [],
    "pos": [
     "n"
    ],
    "jmdict_id": "2163830",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Sebutan merendahkan untuk orang yang tinggi kurus."
   },
   {
@@ -188892,11 +188769,10 @@
    "hepburn": "dasaitama",
    "kunrei": "dasaitama",
    "misc": [
-    "derog",
     "sl",
     "uk"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "Prefektur Saitama (sebutan ejekan)",
     "en": "Saitama Prefecture",
@@ -188929,15 +188805,14 @@
    ],
    "tags": [
     "uk",
-    "sl",
-    "derog"
+    "sl"
    ],
    "pos": [
     "n"
    ],
    "jmdict_id": "2202780",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Julukan ejekan; ダ dari ダサい (norak)."
   },
   {
@@ -193310,10 +193185,9 @@
    "kunrei": "wasou",
    "misc": [
     "arch",
-    "derog",
     "fam"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "biksu, pendeta (merendahkan)",
     "en": "monk",
@@ -193346,15 +193220,14 @@
    ],
    "tags": [
     "arch",
-    "fam",
-    "derog"
+    "fam"
    ],
    "pos": [
     "n"
    ],
    "jmdict_id": "2220840",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Istilah usang dan merendahkan untuk biksu Buddha."
   },
   {
@@ -196362,10 +196235,9 @@
    "kunrei": "yatuko",
    "misc": [
     "arch",
-    "derog",
     "hum"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "budak, pelayan, hamba",
     "en": "slave / retainer / servant / captive / varlet / I / me",
@@ -196417,7 +196289,6 @@
    ],
    "tags": [
     "arch",
-    "derog",
     "hum"
    ],
    "pos": [
@@ -196426,7 +196297,7 @@
    ],
    "jmdict_id": "2228350",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Kata arkais merendahkan; juga dipakai sebagai kata ganti 'aku' rendahan"
   },
   {
@@ -196436,10 +196307,8 @@
    "kanji": "諸蕃",
    "hepburn": "shoban",
    "kunrei": "syoban",
-   "misc": [
-    "derog"
-   ],
-   "register": "kasar",
+   "misc": [],
+   "register": "standar",
    "meaning": {
     "id": "negeri asing, klan berdarah asing",
     "en": "foreign lands / clans supposedly descended from foreign lineage (i.e. Chinese or Korean)",
@@ -196470,15 +196339,13 @@
      "example_id": "Orang-orang yang datang dari negeri asing."
     }
    ],
-   "tags": [
-    "derog"
-   ],
+   "tags": [],
    "pos": [
     "n"
    ],
    "jmdict_id": "2228430",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Istilah arkais merendahkan untuk negeri atau klan asing"
   },
   {
@@ -200904,10 +200771,9 @@
    "hepburn": "nitarigai",
    "kunrei": "nitarigai",
    "misc": [
-    "sl",
-    "vulg"
+    "sl"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "kerang nitary (Mytilus coruscus), alat bantu masturbasi pria",
     "en": "Korean mussel (Mytilus coruscus) / silicone receptacle used for male masturbation",
@@ -200965,7 +200831,7 @@
    ],
    "jmdict_id": "2247500",
    "package": "kasual_kasar",
-   "gate_source": "curated:vulg",
+   "gate_source": null,
    "nuance_note": "Slang; makna kedua bersifat vulgar."
   },
   {
@@ -229398,10 +229264,9 @@
    "hepburn": "yamagarasu",
    "kunrei": "yamagarasu",
    "misc": [
-    "arch",
-    "derog"
+    "arch"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "gagak gunung, gagak paruh besar, (kasar) orang berkulit gelap",
     "en": "crow in the mountains / jungle crow (Corvus macrorhynchos) / rook (species of crow, Corvus frugilegus) / dark-skinned person",
@@ -229452,15 +229317,14 @@
     }
    ],
    "tags": [
-    "arch",
-    "derog"
+    "arch"
    ],
    "pos": [
     "n"
    ],
    "jmdict_id": "2564320",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Makna 'orang berkulit gelap' bersifat merendahkan."
   },
   {
@@ -229669,10 +229533,9 @@
    "hepburn": "kosegare",
    "kunrei": "kosegare",
    "misc": [
-    "derog",
     "hum"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "anakku (sendiri), bocah nakal, bajingan",
     "en": "one's son / punk / brat / bastard",
@@ -229723,15 +229586,14 @@
     }
    ],
    "tags": [
-    "hum",
-    "derog"
+    "hum"
    ],
    "pos": [
     "n"
    ],
    "jmdict_id": "2565820",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Rendah diri saat merujuk anak sendiri; menghina saat ke orang lain"
   },
   {
@@ -236614,10 +236476,9 @@
    "hepburn": "sujimono",
    "kunrei": "suzimono",
    "misc": [
-    "col",
-    "vulg"
+    "col"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "yakuza, preman",
     "en": "yakuza",
@@ -236656,7 +236517,7 @@
    ],
    "jmdict_id": "2603450",
    "package": "kasual_kasar",
-   "gate_source": "curated:vulg",
+   "gate_source": null,
    "nuance_note": "Sebutan slang untuk anggota yakuza."
   },
   {
@@ -236897,10 +236758,9 @@
    "hepburn": "mappo",
    "kunrei": "mappo",
    "misc": [
-    "sl",
-    "vulg"
+    "sl"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "polisi, polisi (bahasa slang)",
     "en": "police officer / cop",
@@ -236958,7 +236818,7 @@
    ],
    "jmdict_id": "2610630",
    "package": "kasual_kasar",
-   "gate_source": "curated:vulg",
+   "gate_source": null,
    "nuance_note": "Slang lama dan agak merendahkan untuk polisi."
   },
   {
@@ -246924,10 +246784,9 @@
    "hepburn": "kumadebaba",
    "kunrei": "kumadebaba",
    "misc": [
-    "arch",
-    "derog"
+    "arch"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "bidan (sebutan kasar)",
     "en": "midwife",
@@ -246959,15 +246818,14 @@
     }
    ],
    "tags": [
-    "arch",
-    "derog"
+    "arch"
    ],
    "pos": [
     "n"
    ],
    "jmdict_id": "2667350",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Kata arkais dan merendahkan; jangan dipakai sopan."
   },
   {
@@ -250249,10 +250107,8 @@
    "kanji": "道楽娘",
    "hepburn": "dourakumusume",
    "kunrei": "dourakumusume",
-   "misc": [
-    "derog"
-   ],
-   "register": "kasar",
+   "misc": [],
+   "register": "standar",
    "meaning": {
     "id": "anak pemboros, gadis berkelakuan bebas",
     "en": "prodigal daughter / daughter of loose morals",
@@ -250283,15 +250139,13 @@
      "example_id": "Gadis berkelakuan bebas itu bikin repot."
     }
    ],
-   "tags": [
-    "derog"
-   ],
+   "tags": [],
    "pos": [
     "n"
    ],
    "jmdict_id": "2695470",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Sebutan merendahkan untuk anak perempuan"
   },
   {
@@ -264883,10 +264737,9 @@
    "hepburn": "miku",
    "kunrei": "miku",
    "misc": [
-    "sl",
-    "vulg"
+    "sl"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "senjata tajam (untuk kejahatan)",
     "en": "sword, dagger, etc. used in crime",
@@ -264925,7 +264778,7 @@
    ],
    "jmdict_id": "2733420",
    "package": "kasual_kasar",
-   "gate_source": "curated:vulg",
+   "gate_source": null,
    "nuance_note": "Slang polisi untuk pedang atau pisau yang dipakai dalam kejahatan"
   },
   {
@@ -271739,10 +271592,8 @@
    "kanji": "盗人猫",
    "hepburn": "nusuttoneko",
    "kunrei": "nusuttoneko",
-   "misc": [
-    "derog"
-   ],
-   "register": "kasar",
+   "misc": [],
+   "register": "standar",
    "meaning": {
     "id": "kucing pencuri, perusak rumah tangga",
     "en": "thieving cat / adulterer / homewrecker",
@@ -271773,15 +271624,13 @@
      "example_id": "Dasar perusak rumah tangga, berani sekali dia."
     }
    ],
-   "tags": [
-    "derog"
-   ],
+   "tags": [],
    "pos": [
     "n"
    ],
    "jmdict_id": "2750520",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Kiasan merendahkan untuk perebut pasangan"
   },
   {
@@ -272059,10 +271908,8 @@
    "kanji": "死に馬",
    "hepburn": "shiniuma",
    "kunrei": "siniuma",
-   "misc": [
-    "derog"
-   ],
-   "register": "kasar",
+   "misc": [],
+   "register": "standar",
    "meaning": {
     "id": "kuda mati, kuda tak berguna",
     "en": "dead horse / stupid horse / useless horse / crowbait",
@@ -272093,15 +271940,13 @@
      "example_id": "Dasar orang tak berguna, tapi sok hebat."
     }
    ],
-   "tags": [
-    "derog"
-   ],
+   "tags": [],
    "pos": [
     "n"
    ],
    "jmdict_id": "2751000",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Makian merendahkan, kiasan untuk orang tak berguna"
   },
   {
@@ -273555,10 +273400,9 @@
    "hepburn": "oniyome",
    "kunrei": "oniyome",
    "misc": [
-    "col",
-    "derog"
+    "col"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "Istri kejam, istri yang menakutkan",
     "en": "cruel wife / termagant wife / wife from hell",
@@ -273590,15 +273434,14 @@
     }
    ],
    "tags": [
-    "col",
-    "derog"
+    "col"
    ],
    "pos": [
     "n"
    ],
    "jmdict_id": "2755610",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Sebutan merendahkan; sering dipakai bercanda"
   },
   {
@@ -275462,10 +275305,9 @@
    "hepburn": "shirobuta",
    "kunrei": "sirobuta",
    "misc": [
-    "derog",
     "sl"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "babi putih, sebutan rasis untuk orang kulit putih",
     "en": "white pig / white person",
@@ -275497,15 +275339,14 @@
     }
    ],
    "tags": [
-    "sl",
-    "derog"
+    "sl"
    ],
    "pos": [
     "n"
    ],
    "jmdict_id": "2763260",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Istilah rasis dan merendahkan terhadap orang kulit putih"
   },
   {
@@ -278175,10 +278016,9 @@
    "kunrei": "kankutyou",
    "misc": [
     "Buddh",
-    "derog",
     "id"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "burung kankuchō (burung khayalan), orang malas yang enggan berlatih asketis",
     "en": "cold-suffering bird / kankuchō / imaginary bird said to live in the Himalayas who forgets the cold of night as soon as morning comes / (lazy) person who is poor at practicing asceticism / person unlikely to reach satori",
@@ -278230,15 +278070,14 @@
    ],
    "tags": [
     "Buddh",
-    "id",
-    "derog"
+    "id"
    ],
    "pos": [
     "n"
    ],
    "jmdict_id": "2775220",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Istilah Buddha yang juga dipakai menghina orang malas berlatih"
   },
   {
@@ -279242,10 +279081,8 @@
    "kanji": "三一侍",
    "hepburn": "sanpinzamurai",
    "kunrei": "sanpinzamurai",
-   "misc": [
-    "derog"
-   ],
-   "register": "kasar",
+   "misc": [],
+   "register": "standar",
    "meaning": {
     "id": "samurai pangkat rendah, samurai kelas paling bawah",
     "en": "low-ranking samurai / samurai of the lowest rank",
@@ -279276,15 +279113,13 @@
      "example_id": "Sanpinzamurai adalah samurai kelas paling bawah."
     }
    ],
-   "tags": [
-    "derog"
-   ],
+   "tags": [],
    "pos": [
     "n"
    ],
    "jmdict_id": "2780980",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Istilah merendahkan dari zaman Edo"
   },
   {
@@ -279546,10 +279381,9 @@
    "hepburn": "sanpin",
    "kunrei": "sanpin",
    "misc": [
-    "abbr",
-    "derog"
+    "abbr"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "samurai pangkat rendah, lemparan tiga dan satu (dadu)",
     "en": "low-ranking samurai / rolling three and one (in a dice game)",
@@ -279600,15 +279434,14 @@
     }
    ],
    "tags": [
-    "abbr",
-    "derog"
+    "abbr"
    ],
    "pos": [
     "n"
    ],
    "jmdict_id": "2782560",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Istilah merendahkan; juga nama hasil dadu"
   },
   {
@@ -279618,10 +279451,8 @@
    "kanji": "三一奴",
    "hepburn": "sanpin'yakko",
    "kunrei": "sanpin'yakko",
-   "misc": [
-    "derog"
-   ],
-   "register": "kasar",
+   "misc": [],
+   "register": "standar",
    "meaning": {
     "id": "samurai pangkat rendah, pelayan rendahan",
     "en": "low-ranking samurai",
@@ -279652,15 +279483,13 @@
      "example_id": "Sanpin'yakko adalah samurai pekerja rendahan."
     }
    ],
-   "tags": [
-    "derog"
-   ],
+   "tags": [],
    "pos": [
     "n"
    ],
    "jmdict_id": "2782570",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Istilah merendahkan dari zaman Edo"
   },
   {
@@ -287241,10 +287070,9 @@
    "hepburn": "torabako",
    "kunrei": "torabako",
    "misc": [
-    "sl",
-    "vulg"
+    "sl"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "sel tahanan orang mabuk, sel khusus pemabuk",
     "en": "drunk tank / cell for holding drunks",
@@ -287283,7 +287111,7 @@
    ],
    "jmdict_id": "2804480",
    "package": "kasual_kasar",
-   "gate_source": "curated:vulg",
+   "gate_source": null,
    "nuance_note": "Istilah slang polisi untuk menahan pemabuk."
   },
   {
@@ -291301,10 +291129,9 @@
    "hepburn": "gensai",
    "kunrei": "gensai",
    "misc": [
-    "derog",
     "rare"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "istri, perempuan, pelacur",
     "en": "wife / woman / prostitute / streetwalker",
@@ -291355,7 +291182,6 @@
     }
    ],
    "tags": [
-    "derog",
     "rare"
    ],
    "pos": [
@@ -291363,7 +291189,7 @@
    ],
    "jmdict_id": "2817850",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Kata langka dan merendahkan; makna bergeser ke 'pelacur'."
   },
   {
@@ -300826,10 +300652,9 @@
    "hepburn": "maruhi",
    "kunrei": "maruhi",
    "misc": [
-    "sl",
-    "vulg"
+    "sl"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "tersangka",
     "en": "suspect",
@@ -300868,7 +300693,7 @@
    ],
    "jmdict_id": "2827962",
    "package": "kasual_kasar",
-   "gate_source": "curated:vulg",
+   "gate_source": null,
    "nuance_note": "Jargon polisi; マル adalah simbol untuk tersangka"
   },
   {
@@ -304453,10 +304278,8 @@
    "kanji": "犬っころ",
    "hepburn": "inukkoro",
    "kunrei": "inukkoro",
-   "misc": [
-    "derog"
-   ],
-   "register": "kasar",
+   "misc": [],
+   "register": "standar",
    "meaning": {
     "id": "anjing kecil, anjing kampung, dasar anjing",
     "en": "pup / puppy / whelp / damn dog / mutt",
@@ -304487,15 +304310,13 @@
      "example_id": "Dasar anjing ini, berani-beraninya menggigit."
     }
    ],
-   "tags": [
-    "derog"
-   ],
+   "tags": [],
    "pos": [
     "n"
    ],
    "jmdict_id": "2829712",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Rendahan; bisa berarti sayang atau menghina."
   },
   {
@@ -305133,10 +304954,8 @@
    "kanji": "どん百姓",
    "hepburn": "donbyakushou",
    "kunrei": "donbyakusyou",
-   "misc": [
-    "derog"
-   ],
-   "register": "kasar",
+   "misc": [],
+   "register": "standar",
    "meaning": {
     "id": "petani miskin, petani melarat",
     "en": "dirt-poor farmer",
@@ -305167,15 +304986,13 @@
      "example_id": "Saya direndahkan sebagai petani melarat."
     }
    ],
-   "tags": [
-    "derog"
-   ],
+   "tags": [],
    "pos": [
     "n"
    ],
    "jmdict_id": "2829923",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Rendahan; どん menambah nada menghina."
   },
   {
@@ -305524,11 +305341,10 @@
    "hepburn": "tonkin",
    "kunrei": "tonkin",
    "misc": [
-    "derog",
     "joc",
     "sl"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "Tokyo (sebutan ejekan), Tonkin",
     "en": "Tokyo",
@@ -305561,7 +305377,6 @@
    ],
    "tags": [
     "joc",
-    "derog",
     "sl"
    ],
    "pos": [
@@ -305569,7 +305384,7 @@
    ],
    "jmdict_id": "2829951",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Sebutan ejekan untuk Tokyo; dari 東京."
   },
   {
@@ -341680,10 +341495,9 @@
    "hepburn": "hatakegatana",
    "kunrei": "hatakegatana",
    "misc": [
-    "arch",
-    "derog"
+    "arch"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "pedang petani (hinaan)",
     "en": "peasant's sword",
@@ -341734,7 +341548,6 @@
     }
    ],
    "tags": [
-    "derog",
     "arch"
    ],
    "pos": [
@@ -341742,7 +341555,7 @@
    ],
    "jmdict_id": "2840636",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Istilah kuno yang menghina pedang buatan petani"
   },
   {
@@ -367618,11 +367431,10 @@
    "kunrei": "karasukanzaemon",
    "misc": [
     "arch",
-    "derog",
     "joc",
     "obs"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "gagak, Pak Gagak; orang berkulit gelap; tak punya uang",
     "en": "crow / Mr Crow / tanned person / dark-skinned person / being penniless",
@@ -367675,7 +367487,6 @@
    "tags": [
     "obs",
     "joc",
-    "derog",
     "arch"
    ],
    "pos": [
@@ -367683,7 +367494,7 @@
    ],
    "jmdict_id": "2847139",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Istilah usang dan merendahkan, bisa berarti orang gelap atau bokek"
   },
   {
@@ -375343,11 +375154,8 @@
    "kanji": "メス豚",
    "hepburn": "mesubuta",
    "kunrei": "mesubuta",
-   "misc": [
-    "derog",
-    "vulg"
-   ],
-   "register": "kasar",
+   "misc": [],
+   "register": "standar",
    "meaning": {
     "id": "babi betina, (hinaan) perempuan gemuk, perempuan vulgar",
     "en": "female pig / sow / fat woman / vulgar woman / slut",
@@ -375397,16 +375205,13 @@
      "example_id": "Tidak usah tanggapi perempuan vulgar seperti itu."
     }
    ],
-   "tags": [
-    "derog",
-    "vulg"
-   ],
+   "tags": [],
    "pos": [
     "n"
    ],
    "jmdict_id": "2848870",
    "package": "kasual_kasar",
-   "gate_source": "native:derog,vulg",
+   "gate_source": null,
    "nuance_note": "Hinaan kasar; arti harfiah babi betina"
   },
   {
@@ -385760,10 +385565,9 @@
    "misc": [
     "rare",
     "sl",
-    "uk",
-    "vulg"
+    "uk"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "telur kupas; (slang) wanita telanjang",
     "en": "peeled egg / fully naked woman",
@@ -385823,7 +385627,7 @@
    ],
    "jmdict_id": "2851647",
    "package": "kasual_kasar",
-   "gate_source": "curated:vulg",
+   "gate_source": null,
    "nuance_note": "Arti slang hanya dalam konteks dewasa."
   },
   {
@@ -387090,10 +386894,9 @@
    "hepburn": "shitatsuma",
    "kunrei": "sitatuma",
    "misc": [
-    "sl",
-    "vulg"
+    "sl"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "istri yang berselingkuh",
     "en": "wife who has had an affair",
@@ -387151,7 +386954,7 @@
    ],
    "jmdict_id": "2852260",
    "package": "kasual_kasar",
-   "gate_source": "curated:vulg",
+   "gate_source": null,
    "nuance_note": "Istilah slang kasar, dari 下 (shita) + 妻 (tsuma)."
   },
   {
@@ -407454,10 +407257,8 @@
    "kanji": "田吾作",
    "hepburn": "tagosaku",
    "kunrei": "tagosaku",
-   "misc": [
-    "derog"
-   ],
-   "register": "kasar",
+   "misc": [],
+   "register": "standar",
    "meaning": {
     "id": "petani, orang udik, orang kampung",
     "en": "farmer / bumpkin / yokel / peasant",
@@ -407488,15 +407289,13 @@
      "example_id": "Penampilanmu seperti orang udik."
     }
    ],
-   "tags": [
-    "derog"
-   ],
+   "tags": [],
    "pos": [
     "n"
    ],
    "jmdict_id": "2858946",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Sebutan merendahkan untuk orang desa atau petani."
   },
   {
@@ -431362,10 +431161,9 @@
    "hepburn": "nyuuniku",
    "kunrei": "nyuuniku",
    "misc": [
-    "sl",
-    "vulg"
+    "sl"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "daging dada, payudara besar",
     "en": "breast meat (e.g. of chicken) / big boobs / huge tits",
@@ -431416,15 +431214,14 @@
     }
    ],
    "tags": [
-    "sl",
-    "vulg"
+    "sl"
    ],
    "pos": [
     "n"
    ],
    "jmdict_id": "2863379",
    "package": "kasual_kasar",
-   "gate_source": "native:vulg",
+   "gate_source": null,
    "nuance_note": "Bisa berarti daging ayam atau slang vulgar payudara."
   },
   {
@@ -433422,10 +433219,9 @@
    "misc": [
     "abbr",
     "col",
-    "uk",
-    "vulg"
+    "uk"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "angsa liar, kepala penis",
     "en": "wild goose / glans / head of a penis",
@@ -433485,7 +433281,7 @@
    ],
    "jmdict_id": "2863845",
    "package": "kasual_kasar",
-   "gate_source": "curated:vulg",
+   "gate_source": null,
    "nuance_note": "Selain angsa, juga slang vulgar untuk alat vital"
   },
   {
@@ -449753,11 +449549,10 @@
    "hepburn": "daihanminkoku",
    "kunrei": "daihanminkoku",
    "misc": [
-    "derog",
     "joc",
     "net-sl"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "Osaka (sebutan bercanda bernada mengejek)",
     "en": "Osaka",
@@ -449808,7 +449603,6 @@
     }
    ],
    "tags": [
-    "derog",
     "joc",
     "net-sl"
    ],
@@ -449817,7 +449611,7 @@
    ],
    "jmdict_id": "2868545",
    "package": "kasual_kasar",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Sebutan bercanda yang mengejek Osaka seolah negara sendiri; bisa menyinggung."
   },
   {
@@ -467395,10 +467189,9 @@
    "hepburn": "bashita",
    "kunrei": "basita",
    "misc": [
-    "sl",
-    "vulg"
+    "sl"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "cewekku, istri, pacar",
     "en": "(one's) woman / wife / girlfriend",
@@ -467456,7 +467249,7 @@
    ],
    "jmdict_id": "2872177",
    "package": "kasual_kasar",
-   "gate_source": "curated:vulg",
+   "gate_source": null,
    "nuance_note": "Slang maskulin, bisa merujuk istri atau pacar"
   },
   {

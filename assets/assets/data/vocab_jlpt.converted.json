@@ -51068,10 +51068,9 @@
    "hepburn": "kedamono",
    "kunrei": "kedamono",
    "misc": [
-    "sl",
-    "vulg"
+    "sl"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "binatang, buas, orang biadab",
     "en": "beast / brute / animal / animal with human characteristics",
@@ -51129,7 +51128,7 @@
    ],
    "jmdict_id": "1335590",
    "package": "jlpt_n1",
-   "gate_source": "curated:vulg",
+   "gate_source": null,
    "nuance_note": "Sebagai slang merendahkan orang yang brutal."
   },
   {
@@ -184858,10 +184857,9 @@
    "kunrei": "yakko",
    "misc": [
     "abbr",
-    "arch",
-    "derog"
+    "arch"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "pelayan (pengikut samurai), orang kepercayaan, dia (merendahkan)",
     "en": "servant (esp. a samurai's attendant) / chivalrous man (Edo period) / cubed tofu (often served cold) / kite shaped like an Edo-period footman / Edo-period hairstyle worn by samurai's attendants / enslavement (of a woman; Edo-period punishment for her own or her husband's crime) / he / she / him / her",
@@ -184913,8 +184911,7 @@
    ],
    "tags": [
     "abbr",
-    "arch",
-    "derog"
+    "arch"
    ],
    "pos": [
     "n",
@@ -184922,7 +184919,7 @@
    ],
    "jmdict_id": "1445630",
    "package": "jlpt_n1",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Kuno dan merendahkan; kini sering jadi sebutan kasar 'dia'."
   },
   {

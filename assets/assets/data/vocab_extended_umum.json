@@ -133257,10 +133257,9 @@
    "hepburn": "kojiki",
    "kunrei": "koziki",
    "misc": [
-    "sens",
-    "vulg"
+    "sens"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "pengemis, mengemis",
     "en": "beggar / begging",
@@ -133301,7 +133300,7 @@
    ],
    "jmdict_id": "1271620",
    "package": "umum",
-   "gate_source": "curated:vulg",
+   "gate_source": null,
    "nuance_note": "Kata sensitif, bisa merendahkan"
   },
   {
@@ -221396,10 +221395,9 @@
     "arch",
     "dated",
     "hon",
-    "sens",
-    "vulg"
+    "sens"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "pelayan wanita, babu, pramusaji (penginapan tradisional)",
     "en": "maidservant / housemaid / maid / hostess (in a ryokan) / waitress (in a traditional restaurant) / court lady / lady",
@@ -221460,7 +221458,7 @@
    ],
    "jmdict_id": "1345370",
    "package": "umum",
-   "gate_source": "curated:vulg",
+   "gate_source": null,
    "nuance_note": "Usang dan kini terasa merendahkan; hindari pemakaian"
   },
   {

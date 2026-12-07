@@ -40918,10 +40918,9 @@
    "hepburn": "piza",
    "kunrei": "piza",
    "misc": [
-    "derog",
     "net-sl"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "pizza",
     "en": "pizza / fat, ugly person",
@@ -40972,7 +40971,6 @@
     }
    ],
    "tags": [
-    "derog",
     "net-sl"
    ],
    "pos": [
@@ -40980,7 +40978,7 @@
    ],
    "jmdict_id": "1106620",
    "package": "themed",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Dalam slang internet, ejekan untuk orang gemuk dan jelek."
   },
   {
@@ -46797,10 +46795,9 @@
    "hepburn": "inu",
    "kunrei": "inu",
    "misc": [
-    "derog",
     "uk"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "anjing, mata-mata, penjilat",
     "en": "dog (Canis (lupus) familiaris) / canine / squealer / rat / snitch / informer / informant / spy / loser / asshole / counterfeit / inferior / useless / wasteful",
@@ -46851,7 +46848,6 @@
     }
    ],
    "tags": [
-    "derog",
     "uk"
    ],
    "pos": [
@@ -46860,7 +46856,7 @@
    ],
    "jmdict_id": "1258330",
    "package": "themed",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Arti utama hewan; sebagai umpatan berarti pengkhianat."
   },
   {
@@ -47593,10 +47589,8 @@
    "kanji": "豚",
    "hepburn": "buta",
    "kunrei": "buta",
-   "misc": [
-    "derog"
-   ],
-   "register": "kasar",
+   "misc": [],
+   "register": "standar",
    "meaning": {
     "id": "babi, daging babi, si gendut (hinaan)",
     "en": "pig (Sus scrofa domesticus) / pork / fatso / fatty",
@@ -47646,15 +47640,13 @@
      "example_id": "Si gendut itu mengeluh lagi."
     }
    ],
-   "tags": [
-    "derog"
-   ],
+   "tags": [],
    "pos": [
     "n"
    ],
    "jmdict_id": "1457390",
    "package": "themed",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Sebagai hinaan berarti 'si gendut'."
   },
   {
@@ -48383,10 +48375,9 @@
    "kunrei": "saru",
    "misc": [
     "arch",
-    "derog",
     "uk"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "monyet, kera, orang licik",
     "en": "monkey (esp. the Japanese macaque, Macaca fuscata) / ape / non-human primate / sly person / idiot / hick / sliding wooden bolt (for holding a door or window shut) / clasp used to control the height of a pot-hook / bathhouse prostitute",
@@ -48438,7 +48429,6 @@
    ],
    "tags": [
     "uk",
-    "derog",
     "arch"
    ],
    "pos": [
@@ -48446,7 +48436,7 @@
    ],
    "jmdict_id": "1177390",
    "package": "themed",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Bisa jadi hinaan kasar untuk orang licik atau bodoh."
   },
   {
@@ -49011,10 +49001,9 @@
    "kunrei": "koumori",
    "misc": [
     "abbr",
-    "derog",
     "uk"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "kelelawar, orang yang bermuka dua",
     "en": "bat (Chiroptera spp.) / umbrella / opportunist / turncoat",
@@ -49066,15 +49055,14 @@
    ],
    "tags": [
     "uk",
-    "abbr",
-    "derog"
+    "abbr"
    ],
    "pos": [
     "n"
    ],
    "jmdict_id": "1572090",
    "package": "themed",
-   "gate_source": "native:derog",
+   "gate_source": null,
    "nuance_note": "Bisa jadi hinaan untuk orang yang bermuka dua."
   },
   {
@@ -49157,10 +49145,9 @@
    "kunrei": "maguro",
    "misc": [
     "sl",
-    "uk",
-    "vulg"
+    "uk"
    ],
-   "register": "kasar",
+   "register": "standar",
    "meaning": {
     "id": "tuna, orang yang pasif saat berhubungan intim",
     "en": "tuna (Thunnus spp.; esp. the Pacific bluefin) / dead fish (person who is unresponsive or passive during sex) / starfish / body of a person struck by a train / person unconscious due to alcohol",
@@ -49212,15 +49199,14 @@
    ],
    "tags": [
     "uk",
-    "sl",
-    "vulg"
+    "sl"
    ],
    "pos": [
     "n"
    ],
    "jmdict_id": "1524880",
    "package": "themed",
-   "gate_source": "native:vulg",
+   "gate_source": null,
    "nuance_note": "Dalam slang vulgar, berarti orang yang pasif saat berhubungan intim."
   },
   {

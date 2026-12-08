@@ -26412,6 +26412,61 @@
    "nuance_note": "Dibaca くがつ, bukan きゅうがつ."
   },
   {
+   "id": "2220410#くひゃく",
+   "level": "common",
+   "kana": "くひゃく",
+   "kanji": "九百",
+   "hepburn": "kuhyaku",
+   "kunrei": "kuhyaku",
+   "misc": [
+    "arch",
+    "derog"
+   ],
+   "register": "kasar",
+   "meaning": {
+    "id": "orang bodoh",
+    "en": "fool / idiot",
+    "senses": [
+     {
+      "condition": "Ejekan arkais",
+      "meaning": "orang bodoh",
+      "explanation": "九百 dibaca くひゃく adalah ejekan arkais yang berarti orang bodoh.",
+      "example": {
+       "jp": "あいつは九百だな。",
+       "jp_kana": "あいつはくひゃくだな。",
+       "romaji": "aitsu wa kuhyaku da na.",
+       "id": "Orang itu memang bodoh ya."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Orang bodoh",
+   "theme": "Umum",
+   "explanation": "九百 dibaca くひゃく adalah ejekan arkais yang berarti orang bodoh.",
+   "contexts": [
+    {
+     "condition": "Ejekan arkais",
+     "context_meaning": "orang bodoh",
+     "example_ja": "あいつは九百だな。",
+     "example_kana": "あいつはくひゃくだな。",
+     "example_romaji": "aitsu wa kuhyaku da na.",
+     "example_id": "Orang itu memang bodoh ya."
+    }
+   ],
+   "tags": [
+    "arch",
+    "derog"
+   ],
+   "pos": [
+    "n"
+   ],
+   "jmdict_id": "2220410#くひゃく",
+   "package": "themed",
+   "kind": "word",
+   "gate_source": "native:derog",
+   "nuance_note": "Makna 'orang bodoh' bersifat arkais dan menghina."
+  },
+  {
    "id": "1277820",
    "level": "common",
    "kana": "くじゃく",
@@ -28296,42 +28351,28 @@
    "kanji": "九百",
    "hepburn": "kyuuhyaku",
    "kunrei": "kyuuhyaku",
-   "misc": [
-    "arch",
-    "derog"
-   ],
-   "register": "kasar",
+   "misc": [],
+   "register": "standar",
    "meaning": {
     "id": "sembilan ratus, 900",
-    "en": "900 / nine hundred / fool / idiot",
+    "en": "900 / nine hundred",
     "senses": [
      {
       "condition": "Menyebut angka",
       "meaning": "sembilan ratus",
-      "explanation": "九百 dibaca きゅうひゃく dan berarti sembilan ratus. Dalam bahasa lama, kata ini juga dipakai sebagai ejekan yang berarti orang bodoh.",
+      "explanation": "九百 dibaca きゅうひゃく dan berarti sembilan ratus.",
       "example": {
        "jp": "九百円を支払いました。",
        "jp_kana": "きゅうひゃくえんをしはらいました。",
        "romaji": "kyuuhyaku en o shiharaimashita.",
        "id": "Saya membayar sembilan ratus yen."
       }
-     },
-     {
-      "condition": "Ejekan arkais",
-      "meaning": "orang bodoh",
-      "explanation": "九百 dibaca きゅうひゃく dan berarti sembilan ratus. Dalam bahasa lama, kata ini juga dipakai sebagai ejekan yang berarti orang bodoh.",
-      "example": {
-       "jp": "あいつは九百だな。",
-       "jp_kana": "あいつはきゅうひゃくだな。",
-       "romaji": "aitsu wa kyuuhyaku da na.",
-       "id": "Orang itu memang bodoh ya."
-      }
      }
     ]
    },
    "game_meaning": "Sembilan ratus",
    "theme": "Umum",
-   "explanation": "九百 dibaca きゅうひゃく dan berarti sembilan ratus. Dalam bahasa lama, kata ini juga dipakai sebagai ejekan yang berarti orang bodoh.",
+   "explanation": "九百 dibaca きゅうひゃく dan berarti sembilan ratus.",
    "contexts": [
     {
      "condition": "Menyebut angka",
@@ -28340,29 +28381,17 @@
      "example_kana": "きゅうひゃくえんをしはらいました。",
      "example_romaji": "kyuuhyaku en o shiharaimashita.",
      "example_id": "Saya membayar sembilan ratus yen."
-    },
-    {
-     "condition": "Ejekan arkais",
-     "context_meaning": "orang bodoh",
-     "example_ja": "あいつは九百だな。",
-     "example_kana": "あいつはきゅうひゃくだな。",
-     "example_romaji": "aitsu wa kyuuhyaku da na.",
-     "example_id": "Orang itu memang bodoh ya."
     }
    ],
-   "tags": [
-    "arch",
-    "derog"
-   ],
+   "tags": [],
    "pos": [
-    "num",
-    "n"
+    "num"
    ],
    "jmdict_id": "2220410",
    "package": "themed",
    "kind": "word",
-   "gate_source": "native:derog",
-   "nuance_note": "Makna 'orang bodoh' bersifat arkais dan menghina."
+   "gate_source": null,
+   "nuance_note": null
   },
   {
    "id": "1578160",

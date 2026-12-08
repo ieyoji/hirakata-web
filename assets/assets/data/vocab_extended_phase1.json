@@ -685,6 +685,97 @@
    "nuance_note": "Bentuk kasar dari ばかじゃないの; nada mengejek."
   },
   {
+   "id": "1010240",
+   "level": "common",
+   "kana": "ばかり",
+   "kanji": null,
+   "hepburn": "bakari",
+   "kunrei": "bakari",
+   "misc": [
+    "uk"
+   ],
+   "register": "standar",
+   "meaning": {
+    "id": "hanya, cuma, sekitar, baru saja",
+    "en": "only / merely / nothing but / no more than / approximately / about / just (finished, etc.) / as if to / (as though) about to / going to / on the point of / at any minute / indicates emphasis / always / constantly",
+    "senses": [
+     {
+      "condition": "Membatasi pilihan (hanya)",
+      "meaning": "hanya, cuma",
+      "explanation": "Partikel ばかり memiliki beberapa makna tergantung konteks. Bisa berarti 'hanya/saja' seperti だけ, bisa berarti 'sekitar/perkiraan' jumlah, dan bisa berarti 'baru saja' setelah kata kerja bentuk た. Karena banyak makna, penting memperhatikan kata yang mengikutinya.",
+      "example": {
+       "jp": "肉ばかりたべています。",
+       "jp_kana": "にくばかりたべています。",
+       "romaji": "Niku bakari tabete imasu.",
+       "id": "Saya hanya makan daging terus."
+      }
+     },
+     {
+      "condition": "Perkiraan jumlah (sekitar)",
+      "meaning": "sekitar, kira-kira",
+      "explanation": "Partikel ばかり memiliki beberapa makna tergantung konteks. Bisa berarti 'hanya/saja' seperti だけ, bisa berarti 'sekitar/perkiraan' jumlah, dan bisa berarti 'baru saja' setelah kata kerja bentuk た. Karena banyak makna, penting memperhatikan kata yang mengikutinya.",
+      "example": {
+       "jp": "十分ばかりまってください。",
+       "jp_kana": "じゅっぷんばかりまってください。",
+       "romaji": "Juppun bakari matte kudasai.",
+       "id": "Tolong tunggu sekitar sepuluh menit."
+      }
+     },
+     {
+      "condition": "Baru saja selesai",
+      "meaning": "baru saja",
+      "explanation": "Partikel ばかり memiliki beberapa makna tergantung konteks. Bisa berarti 'hanya/saja' seperti だけ, bisa berarti 'sekitar/perkiraan' jumlah, dan bisa berarti 'baru saja' setelah kata kerja bentuk た. Karena banyak makna, penting memperhatikan kata yang mengikutinya.",
+      "example": {
+       "jp": "ごはんをたべたばかりです。",
+       "jp_kana": "ごはんをたべたばかりです。",
+       "romaji": "Gohan o tabeta bakari desu.",
+       "id": "Saya baru saja makan nasi."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Hanya",
+   "theme": "Umum",
+   "explanation": "Partikel ばかり memiliki beberapa makna tergantung konteks. Bisa berarti 'hanya/saja' seperti だけ, bisa berarti 'sekitar/perkiraan' jumlah, dan bisa berarti 'baru saja' setelah kata kerja bentuk た. Karena banyak makna, penting memperhatikan kata yang mengikutinya.",
+   "contexts": [
+    {
+     "condition": "Membatasi pilihan (hanya)",
+     "context_meaning": "hanya, cuma",
+     "example_ja": "肉ばかりたべています。",
+     "example_kana": "にくばかりたべています。",
+     "example_romaji": "Niku bakari tabete imasu.",
+     "example_id": "Saya hanya makan daging terus."
+    },
+    {
+     "condition": "Perkiraan jumlah (sekitar)",
+     "context_meaning": "sekitar, kira-kira",
+     "example_ja": "十分ばかりまってください。",
+     "example_kana": "じゅっぷんばかりまってください。",
+     "example_romaji": "Juppun bakari matte kudasai.",
+     "example_id": "Tolong tunggu sekitar sepuluh menit."
+    },
+    {
+     "condition": "Baru saja selesai",
+     "context_meaning": "baru saja",
+     "example_ja": "ごはんをたべたばかりです。",
+     "example_kana": "ごはんをたべたばかりです。",
+     "example_romaji": "Gohan o tabeta bakari desu.",
+     "example_id": "Saya baru saja makan nasi."
+    }
+   ],
+   "tags": [
+    "uk"
+   ],
+   "pos": [
+    "prt"
+   ],
+   "jmdict_id": "1010240",
+   "package": "phase1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": "Bisa berarti 'hanya', 'sekitar', atau 'baru saja' tergantung konteks."
+  },
+  {
    "id": "1098600",
    "level": "common",
    "kana": "バズ",
@@ -3243,6 +3334,477 @@
    "nuance_note": "Kata arkais; dulu juga berarti orang berpangkat rendah."
   },
   {
+   "id": "2039350",
+   "level": "common",
+   "kana": "ごふん",
+   "kanji": "五分",
+   "hepburn": "gofun",
+   "kunrei": "gohun",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "lima menit",
+    "en": "five minutes",
+    "senses": [
+     {
+      "condition": "Menyebut durasi waktu",
+      "meaning": "Lima menit",
+      "explanation": "五分 (ごふん) berarti lima menit, satuan waktu. Kata ini dibentuk dari 五 (lima) dan 分 (menit). Dalam konteks lain, 五分 juga bisa berarti 'setengah' atau 'lima bagian', tetapi sebagai penunjuk waktu dibaca ごふん.",
+      "example": {
+       "jp": "五分後に出発します。",
+       "jp_kana": "ごふんごにしゅっぱつします。",
+       "romaji": "Gofun go ni shuppatsu shimasu.",
+       "id": "Kami akan berangkat lima menit lagi."
+      }
+     },
+     {
+      "condition": "Menyebut waktu tertentu",
+      "meaning": "Lewat lima menit",
+      "explanation": "五分 (ごふん) berarti lima menit, satuan waktu. Kata ini dibentuk dari 五 (lima) dan 分 (menit). Dalam konteks lain, 五分 juga bisa berarti 'setengah' atau 'lima bagian', tetapi sebagai penunjuk waktu dibaca ごふん.",
+      "example": {
+       "jp": "三時五分です。",
+       "jp_kana": "さんじごふんです。",
+       "romaji": "Sanji gofun desu.",
+       "id": "Sekarang pukul tiga lewat lima menit."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Lima menit",
+   "theme": "Umum",
+   "explanation": "五分 (ごふん) berarti lima menit, satuan waktu. Kata ini dibentuk dari 五 (lima) dan 分 (menit). Dalam konteks lain, 五分 juga bisa berarti 'setengah' atau 'lima bagian', tetapi sebagai penunjuk waktu dibaca ごふん.",
+   "contexts": [
+    {
+     "condition": "Menyebut durasi waktu",
+     "context_meaning": "Lima menit",
+     "example_ja": "五分後に出発します。",
+     "example_kana": "ごふんごにしゅっぱつします。",
+     "example_romaji": "Gofun go ni shuppatsu shimasu.",
+     "example_id": "Kami akan berangkat lima menit lagi."
+    },
+    {
+     "condition": "Menyebut waktu tertentu",
+     "context_meaning": "Lewat lima menit",
+     "example_ja": "三時五分です。",
+     "example_kana": "さんじごふんです。",
+     "example_romaji": "Sanji gofun desu.",
+     "example_id": "Sekarang pukul tiga lewat lima menit."
+    }
+   ],
+   "tags": [],
+   "pos": [
+    "n"
+   ],
+   "jmdict_id": "2039350",
+   "package": "phase1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
+   "id": "2220460",
+   "level": "common",
+   "kana": "ごひゃくまん",
+   "kanji": "五百万",
+   "hepburn": "gohyakuman",
+   "kunrei": "gohyakuman",
+   "misc": [
+    "arch"
+   ],
+   "register": "standar",
+   "meaning": {
+    "id": "lima juta, banyak sekali",
+    "en": "5,000,000 / five million / many",
+    "senses": [
+     {
+      "condition": "Menyebut jumlah angka",
+      "meaning": "Lima juta",
+      "explanation": "五百万 (ごひゃくまん) berarti lima juta (5.000.000), dibentuk dari 五百 (lima ratus) dan 万 (sepuluh ribu). Kata ini ditandai sebagai bentuk arkais (arch), sehingga kini lebih jarang muncul dalam percakapan sehari-hari. Dalam teks lama, kata ini juga bisa bermakna kiasan 'banyak sekali'.",
+      "example": {
+       "jp": "賞金は五百万円だった。",
+       "jp_kana": "しょうきんはごひゃくまんえんだった。",
+       "romaji": "Shoukin wa gohyakuman en datta.",
+       "id": "Hadiah uangnya lima juta yen."
+      }
+     },
+     {
+      "condition": "Kiasan jumlah sangat banyak",
+      "meaning": "Banyak sekali",
+      "explanation": "五百万 (ごひゃくまん) berarti lima juta (5.000.000), dibentuk dari 五百 (lima ratus) dan 万 (sepuluh ribu). Kata ini ditandai sebagai bentuk arkais (arch), sehingga kini lebih jarang muncul dalam percakapan sehari-hari. Dalam teks lama, kata ini juga bisa bermakna kiasan 'banyak sekali'.",
+      "example": {
+       "jp": "五百万の民が集まった。",
+       "jp_kana": "ごひゃくまんのたみがあつまった。",
+       "romaji": "Gohyakuman no tami ga atsumatta.",
+       "id": "Rakyat yang tak terhitung banyaknya berkumpul."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Lima juta",
+   "theme": "Umum",
+   "explanation": "五百万 (ごひゃくまん) berarti lima juta (5.000.000), dibentuk dari 五百 (lima ratus) dan 万 (sepuluh ribu). Kata ini ditandai sebagai bentuk arkais (arch), sehingga kini lebih jarang muncul dalam percakapan sehari-hari. Dalam teks lama, kata ini juga bisa bermakna kiasan 'banyak sekali'.",
+   "contexts": [
+    {
+     "condition": "Menyebut jumlah angka",
+     "context_meaning": "Lima juta",
+     "example_ja": "賞金は五百万円だった。",
+     "example_kana": "しょうきんはごひゃくまんえんだった。",
+     "example_romaji": "Shoukin wa gohyakuman en datta.",
+     "example_id": "Hadiah uangnya lima juta yen."
+    },
+    {
+     "condition": "Kiasan jumlah sangat banyak",
+     "context_meaning": "Banyak sekali",
+     "example_ja": "五百万の民が集まった。",
+     "example_kana": "ごひゃくまんのたみがあつまった。",
+     "example_romaji": "Gohyakuman no tami ga atsumatta.",
+     "example_id": "Rakyat yang tak terhitung banyaknya berkumpul."
+    }
+   ],
+   "tags": [
+    "arch"
+   ],
+   "pos": [
+    "num",
+    "n"
+   ],
+   "jmdict_id": "2220460",
+   "package": "phase1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": "Bentuk arkais; kini jarang dipakai"
+  },
+  {
+   "id": "themed_011c4ec25baf",
+   "level": "common",
+   "kana": "ごじはん",
+   "kanji": "五時半",
+   "hepburn": "gojihan",
+   "kunrei": "gozihan",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "jam setengah enam",
+    "en": "half past five / five thirty",
+    "senses": [
+     {
+      "condition": "Menyebut waktu kegiatan",
+      "meaning": "jam setengah enam",
+      "explanation": "Menyatakan waktu pukul 5 lewat 30 menit, atau dalam bahasa Indonesia 'jam setengah enam'. Dibentuk dari 五時 (jam lima) dan 半 (setengah). Perhatikan perbedaan cara pandang: bahasa Jepang menyebut 'jam lima + setengah', bukan 'setengah menuju enam'.",
+      "example": {
+       "jp": "五時半におきます。",
+       "jp_kana": "ごじはんにおきます。",
+       "romaji": "Gojihan ni okimasu.",
+       "id": "Saya bangun jam setengah enam."
+      }
+     },
+     {
+      "condition": "Menanyakan waktu",
+      "meaning": "jam setengah enam",
+      "explanation": "Menyatakan waktu pukul 5 lewat 30 menit, atau dalam bahasa Indonesia 'jam setengah enam'. Dibentuk dari 五時 (jam lima) dan 半 (setengah). Perhatikan perbedaan cara pandang: bahasa Jepang menyebut 'jam lima + setengah', bukan 'setengah menuju enam'.",
+      "example": {
+       "jp": "いま五時半です。",
+       "jp_kana": "いまごじはんです。",
+       "romaji": "Ima gojihan desu.",
+       "id": "Sekarang jam setengah enam."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Jam setengah enam",
+   "theme": "Umum",
+   "explanation": "Menyatakan waktu pukul 5 lewat 30 menit, atau dalam bahasa Indonesia 'jam setengah enam'. Dibentuk dari 五時 (jam lima) dan 半 (setengah). Perhatikan perbedaan cara pandang: bahasa Jepang menyebut 'jam lima + setengah', bukan 'setengah menuju enam'.",
+   "contexts": [
+    {
+     "condition": "Menyebut waktu kegiatan",
+     "context_meaning": "jam setengah enam",
+     "example_ja": "五時半におきます。",
+     "example_kana": "ごじはんにおきます。",
+     "example_romaji": "Gojihan ni okimasu.",
+     "example_id": "Saya bangun jam setengah enam."
+    },
+    {
+     "condition": "Menanyakan waktu",
+     "context_meaning": "jam setengah enam",
+     "example_ja": "いま五時半です。",
+     "example_kana": "いまごじはんです。",
+     "example_romaji": "Ima gojihan desu.",
+     "example_id": "Sekarang jam setengah enam."
+    }
+   ],
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_011c4ec25baf",
+   "package": "phase1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
+   "id": "themed_a94cd0ec1e21",
+   "level": "common",
+   "kana": "ごじじゅっぷん",
+   "kanji": "五時十分",
+   "hepburn": "gojijuppun",
+   "kunrei": "gozizyuppun",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "jam lima lewat sepuluh menit",
+    "en": "ten past five / five ten",
+    "senses": [
+     {
+      "condition": "Menyebut waktu kegiatan",
+      "meaning": "jam lima lewat sepuluh menit",
+      "explanation": "Menyatakan waktu pukul 5 lewat 10 menit. Dibentuk dari 五時 (jam lima) dan 十分 (sepuluh menit). Perhatikan bunyi じゅっぷん untuk 'sepuluh menit'.",
+      "example": {
+       "jp": "五時十分にでます。",
+       "jp_kana": "ごじじゅっぷんにでます。",
+       "romaji": "Goji juppun ni demasu.",
+       "id": "Saya berangkat jam lima lewat sepuluh menit."
+      }
+     },
+     {
+      "condition": "Menanyakan waktu",
+      "meaning": "jam lima lewat sepuluh menit",
+      "explanation": "Menyatakan waktu pukul 5 lewat 10 menit. Dibentuk dari 五時 (jam lima) dan 十分 (sepuluh menit). Perhatikan bunyi じゅっぷん untuk 'sepuluh menit'.",
+      "example": {
+       "jp": "いま五時十分です。",
+       "jp_kana": "いまごじじゅっぷんです。",
+       "romaji": "Ima goji juppun desu.",
+       "id": "Sekarang jam lima lewat sepuluh menit."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Jam lima lewat sepuluh",
+   "theme": "Umum",
+   "explanation": "Menyatakan waktu pukul 5 lewat 10 menit. Dibentuk dari 五時 (jam lima) dan 十分 (sepuluh menit). Perhatikan bunyi じゅっぷん untuk 'sepuluh menit'.",
+   "contexts": [
+    {
+     "condition": "Menyebut waktu kegiatan",
+     "context_meaning": "jam lima lewat sepuluh menit",
+     "example_ja": "五時十分にでます。",
+     "example_kana": "ごじじゅっぷんにでます。",
+     "example_romaji": "Goji juppun ni demasu.",
+     "example_id": "Saya berangkat jam lima lewat sepuluh menit."
+    },
+    {
+     "condition": "Menanyakan waktu",
+     "context_meaning": "jam lima lewat sepuluh menit",
+     "example_ja": "いま五時十分です。",
+     "example_kana": "いまごじじゅっぷんです。",
+     "example_romaji": "Ima goji juppun desu.",
+     "example_id": "Sekarang jam lima lewat sepuluh menit."
+    }
+   ],
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_a94cd0ec1e21",
+   "package": "phase1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
+   "id": "themed_8656b81cbcd7",
+   "level": "common",
+   "kana": "ごじじゅうごふん",
+   "kanji": "五時十五分",
+   "hepburn": "gojijuugofun",
+   "kunrei": "gozizyuugohun",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "jam lima lewat lima belas menit",
+    "en": "quarter past five / five fifteen",
+    "senses": [
+     {
+      "condition": "Menyebut waktu kegiatan",
+      "meaning": "jam lima lewat lima belas menit",
+      "explanation": "Menyatakan waktu pukul 5 lewat 15 menit. Dibentuk dari 五時 (jam lima) dan 十五分 (lima belas menit). Perhatikan bunyi ふん setelah 五.",
+      "example": {
+       "jp": "五時十五分にあいましょう。",
+       "jp_kana": "ごじじゅうごふんにあいましょう。",
+       "romaji": "Goji juugofun ni aimashou.",
+       "id": "Ayo bertemu jam lima lewat lima belas menit."
+      }
+     },
+     {
+      "condition": "Menanyakan waktu",
+      "meaning": "jam lima lewat lima belas menit",
+      "explanation": "Menyatakan waktu pukul 5 lewat 15 menit. Dibentuk dari 五時 (jam lima) dan 十五分 (lima belas menit). Perhatikan bunyi ふん setelah 五.",
+      "example": {
+       "jp": "いま五時十五分です。",
+       "jp_kana": "いまごじじゅうごふんです。",
+       "romaji": "Ima goji juugofun desu.",
+       "id": "Sekarang jam lima lewat lima belas menit."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Jam lima lewat lima belas",
+   "theme": "Umum",
+   "explanation": "Menyatakan waktu pukul 5 lewat 15 menit. Dibentuk dari 五時 (jam lima) dan 十五分 (lima belas menit). Perhatikan bunyi ふん setelah 五.",
+   "contexts": [
+    {
+     "condition": "Menyebut waktu kegiatan",
+     "context_meaning": "jam lima lewat lima belas menit",
+     "example_ja": "五時十五分にあいましょう。",
+     "example_kana": "ごじじゅうごふんにあいましょう。",
+     "example_romaji": "Goji juugofun ni aimashou.",
+     "example_id": "Ayo bertemu jam lima lewat lima belas menit."
+    },
+    {
+     "condition": "Menanyakan waktu",
+     "context_meaning": "jam lima lewat lima belas menit",
+     "example_ja": "いま五時十五分です。",
+     "example_kana": "いまごじじゅうごふんです。",
+     "example_romaji": "Ima goji juugofun desu.",
+     "example_id": "Sekarang jam lima lewat lima belas menit."
+    }
+   ],
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_8656b81cbcd7",
+   "package": "phase1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
+   "id": "themed_14098f49a083",
+   "level": "common",
+   "kana": "ごじさんじゅっぷん",
+   "kanji": "五時三十分",
+   "hepburn": "gojisanjuppun",
+   "kunrei": "gozisanzyuppun",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "jam lima lewat tiga puluh menit",
+    "en": "half past five / five thirty",
+    "senses": [
+     {
+      "condition": "Menyebut waktu kegiatan",
+      "meaning": "jam lima lewat tiga puluh menit",
+      "explanation": "Menyatakan waktu pukul 5 lewat 30 menit. Dibentuk dari 五時 (jam lima) dan 三十分 (tiga puluh menit). Sama artinya dengan 五時半 (jam setengah enam).",
+      "example": {
+       "jp": "五時三十分にかえります。",
+       "jp_kana": "ごじさんじゅっぷんにかえります。",
+       "romaji": "Goji sanjuppun ni kaerimasu.",
+       "id": "Saya pulang jam lima lewat tiga puluh menit."
+      }
+     },
+     {
+      "condition": "Menanyakan waktu",
+      "meaning": "jam lima lewat tiga puluh menit",
+      "explanation": "Menyatakan waktu pukul 5 lewat 30 menit. Dibentuk dari 五時 (jam lima) dan 三十分 (tiga puluh menit). Sama artinya dengan 五時半 (jam setengah enam).",
+      "example": {
+       "jp": "いま五時三十分です。",
+       "jp_kana": "いまごじさんじゅっぷんです。",
+       "romaji": "Ima goji sanjuppun desu.",
+       "id": "Sekarang jam lima lewat tiga puluh menit."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Jam lima lewat tiga puluh",
+   "theme": "Umum",
+   "explanation": "Menyatakan waktu pukul 5 lewat 30 menit. Dibentuk dari 五時 (jam lima) dan 三十分 (tiga puluh menit). Sama artinya dengan 五時半 (jam setengah enam).",
+   "contexts": [
+    {
+     "condition": "Menyebut waktu kegiatan",
+     "context_meaning": "jam lima lewat tiga puluh menit",
+     "example_ja": "五時三十分にかえります。",
+     "example_kana": "ごじさんじゅっぷんにかえります。",
+     "example_romaji": "Goji sanjuppun ni kaerimasu.",
+     "example_id": "Saya pulang jam lima lewat tiga puluh menit."
+    },
+    {
+     "condition": "Menanyakan waktu",
+     "context_meaning": "jam lima lewat tiga puluh menit",
+     "example_ja": "いま五時三十分です。",
+     "example_kana": "いまごじさんじゅっぷんです。",
+     "example_romaji": "Ima goji sanjuppun desu.",
+     "example_id": "Sekarang jam lima lewat tiga puluh menit."
+    }
+   ],
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_14098f49a083",
+   "package": "phase1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
+   "id": "themed_44192460f3bb",
+   "level": "common",
+   "kana": "ごじゅうまん",
+   "kanji": "五十万",
+   "hepburn": "gojuuman",
+   "kunrei": "gozyuuman",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "lima ratus ribu",
+    "en": "five hundred thousand",
+    "senses": [
+     {
+      "condition": "Menyebut harga",
+      "meaning": "lima ratus ribu",
+      "explanation": "Angka 500.000 dalam bahasa Jepang. Dibentuk dari 五十 (lima puluh) dan 万 (sepuluh ribu), sehingga 50 × 10.000 = 500.000. Umum dipakai untuk harga, gaji, atau tabungan.",
+      "example": {
+       "jp": "このカメラは五十万です。",
+       "jp_kana": "このかめらはごじゅうまんです。",
+       "romaji": "Kono kamera wa gojuuman desu.",
+       "id": "Kamera ini lima ratus ribu."
+      }
+     },
+     {
+      "condition": "Menyebut tabungan",
+      "meaning": "lima ratus ribu",
+      "explanation": "Angka 500.000 dalam bahasa Jepang. Dibentuk dari 五十 (lima puluh) dan 万 (sepuluh ribu), sehingga 50 × 10.000 = 500.000. Umum dipakai untuk harga, gaji, atau tabungan.",
+      "example": {
+       "jp": "五十万えんためました。",
+       "jp_kana": "ごじゅうまんえんためました。",
+       "romaji": "Gojuuman en tamemashita.",
+       "id": "Saya menabung lima ratus ribu yen."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Lima ratus ribu",
+   "theme": "Umum",
+   "explanation": "Angka 500.000 dalam bahasa Jepang. Dibentuk dari 五十 (lima puluh) dan 万 (sepuluh ribu), sehingga 50 × 10.000 = 500.000. Umum dipakai untuk harga, gaji, atau tabungan.",
+   "contexts": [
+    {
+     "condition": "Menyebut harga",
+     "context_meaning": "lima ratus ribu",
+     "example_ja": "このカメラは五十万です。",
+     "example_kana": "このかめらはごじゅうまんです。",
+     "example_romaji": "Kono kamera wa gojuuman desu.",
+     "example_id": "Kamera ini lima ratus ribu."
+    },
+    {
+     "condition": "Menyebut tabungan",
+     "context_meaning": "lima ratus ribu",
+     "example_ja": "五十万えんためました。",
+     "example_kana": "ごじゅうまんえんためました。",
+     "example_romaji": "Gojuuman en tamemashita.",
+     "example_id": "Saya menabung lima ratus ribu yen."
+    }
+   ],
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_44192460f3bb",
+   "package": "phase1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
    "id": "2028920",
    "level": "common",
    "kana": "は",
@@ -3309,6 +3871,123 @@
    "kind": "word",
    "gate_source": null,
    "nuance_note": "Dibaca 'wa' saat menjadi partikel"
+  },
+  {
+   "id": "2220450",
+   "level": "common",
+   "kana": "はちじゅうまん",
+   "kanji": "八十万",
+   "hepburn": "hachijuuman",
+   "kunrei": "hatizyuuman",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "delapan ratus ribu",
+    "en": "800,000 / eight hundred thousand",
+    "senses": [
+     {
+      "condition": "Menyebut jumlah angka",
+      "meaning": "Delapan ratus ribu",
+      "explanation": "八十万 (はちじゅうまん) adalah bilangan delapan ratus ribu (800.000). Kata ini dibentuk dari 八十 (delapan puluh) ditambah 万 (sepuluh ribu), sehingga 80 × 10.000. Dipakai dalam konteks hitungan jumlah, harga, atau statistik.",
+      "example": {
+       "jp": "人口は八十万人です。",
+       "jp_kana": "じんこうははちじゅうまんにんです。",
+       "romaji": "Jinkou wa hachijuuman nin desu.",
+       "id": "Populasinya delapan ratus ribu orang."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Delapan ratus ribu",
+   "theme": "Umum",
+   "explanation": "八十万 (はちじゅうまん) adalah bilangan delapan ratus ribu (800.000). Kata ini dibentuk dari 八十 (delapan puluh) ditambah 万 (sepuluh ribu), sehingga 80 × 10.000. Dipakai dalam konteks hitungan jumlah, harga, atau statistik.",
+   "contexts": [
+    {
+     "condition": "Menyebut jumlah angka",
+     "context_meaning": "Delapan ratus ribu",
+     "example_ja": "人口は八十万人です。",
+     "example_kana": "じんこうははちじゅうまんにんです。",
+     "example_romaji": "Jinkou wa hachijuuman nin desu.",
+     "example_id": "Populasinya delapan ratus ribu orang."
+    }
+   ],
+   "tags": [],
+   "pos": [
+    "num"
+   ],
+   "jmdict_id": "2220450",
+   "package": "phase1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
+   "id": "2220430",
+   "level": "common",
+   "kana": "はちまん",
+   "kanji": "八万",
+   "hepburn": "hachiman",
+   "kunrei": "hatiman",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "delapan puluh ribu, banyak",
+    "en": "80000 / many",
+    "senses": [
+     {
+      "condition": "Menyebut jumlah angka",
+      "meaning": "Delapan puluh ribu",
+      "explanation": "八万 (はちまん) adalah bilangan delapan puluh ribu (80.000). Dalam bahasa Jepang, angka besar disusun dengan satuan 万 (man = sepuluh ribu), sehingga 八万 berarti 8 × 10.000. Selain sebagai angka, kata ini kadang dipakai secara kiasan untuk menyatakan jumlah yang sangat banyak.",
+      "example": {
+       "jp": "この車は八万円です。",
+       "jp_kana": "このくるまははちまんえんです。",
+       "romaji": "Kono kuruma wa hachiman en desu.",
+       "id": "Mobil ini harganya delapan puluh ribu yen."
+      }
+     },
+     {
+      "condition": "Kiasan jumlah sangat banyak",
+      "meaning": "Banyak sekali",
+      "explanation": "八万 (はちまん) adalah bilangan delapan puluh ribu (80.000). Dalam bahasa Jepang, angka besar disusun dengan satuan 万 (man = sepuluh ribu), sehingga 八万 berarti 8 × 10.000. Selain sebagai angka, kata ini kadang dipakai secara kiasan untuk menyatakan jumlah yang sangat banyak.",
+      "example": {
+       "jp": "八万の敵が押し寄せた。",
+       "jp_kana": "はちまんのてきがおしよせた。",
+       "romaji": "Hachiman no teki ga oshiyoseta.",
+       "id": "Musuh yang tak terhitung banyaknya menyerbu."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Delapan puluh ribu",
+   "theme": "Umum",
+   "explanation": "八万 (はちまん) adalah bilangan delapan puluh ribu (80.000). Dalam bahasa Jepang, angka besar disusun dengan satuan 万 (man = sepuluh ribu), sehingga 八万 berarti 8 × 10.000. Selain sebagai angka, kata ini kadang dipakai secara kiasan untuk menyatakan jumlah yang sangat banyak.",
+   "contexts": [
+    {
+     "condition": "Menyebut jumlah angka",
+     "context_meaning": "Delapan puluh ribu",
+     "example_ja": "この車は八万円です。",
+     "example_kana": "このくるまははちまんえんです。",
+     "example_romaji": "Kono kuruma wa hachiman en desu.",
+     "example_id": "Mobil ini harganya delapan puluh ribu yen."
+    },
+    {
+     "condition": "Kiasan jumlah sangat banyak",
+     "context_meaning": "Banyak sekali",
+     "example_ja": "八万の敵が押し寄せた。",
+     "example_kana": "はちまんのてきがおしよせた。",
+     "example_romaji": "Hachiman no teki ga oshiyoseta.",
+     "example_id": "Musuh yang tak terhitung banyaknya menyerbu."
+    }
+   ],
+   "tags": [],
+   "pos": [
+    "n"
+   ],
+   "jmdict_id": "2220430",
+   "package": "phase1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": "Bisa bermakna kiasan 'banyak sekali'"
   },
   {
    "id": "2833281",
@@ -3378,6 +4057,55 @@
    "kind": "word",
    "gate_source": null,
    "nuance_note": "Bisa juga kiasan untuk rasa jijik."
+  },
+  {
+   "id": "1476985",
+   "level": "common",
+   "kana": "はっぴゃくまん",
+   "kanji": "八百万",
+   "hepburn": "happyakuman",
+   "kunrei": "happyakuman",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "delapan juta",
+    "en": "8,000,000 / eight million",
+    "senses": [
+     {
+      "condition": "Menyebut jumlah angka",
+      "meaning": "Delapan juta",
+      "explanation": "八百万 (はっぴゃくまん) adalah bilangan delapan juta (8.000.000). Kata ini dibentuk dari 八百 (delapan ratus) dan 万 (sepuluh ribu). Perhatikan bahwa 八百万 juga muncul dalam istilah mitologi 八百万の神 (yaoyorozu no kami) yang dibaca berbeda, tetapi sebagai angka biasa dibaca はっぴゃくまん.",
+      "example": {
+       "jp": "その都市の人口は八百万だ。",
+       "jp_kana": "そのとしのじんこうははっぴゃくまんだ。",
+       "romaji": "Sono toshi no jinkou wa happyakuman da.",
+       "id": "Populasi kota itu delapan juta."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Delapan juta",
+   "theme": "Umum",
+   "explanation": "八百万 (はっぴゃくまん) adalah bilangan delapan juta (8.000.000). Kata ini dibentuk dari 八百 (delapan ratus) dan 万 (sepuluh ribu). Perhatikan bahwa 八百万 juga muncul dalam istilah mitologi 八百万の神 (yaoyorozu no kami) yang dibaca berbeda, tetapi sebagai angka biasa dibaca はっぴゃくまん.",
+   "contexts": [
+    {
+     "condition": "Menyebut jumlah angka",
+     "context_meaning": "Delapan juta",
+     "example_ja": "その都市の人口は八百万だ。",
+     "example_kana": "そのとしのじんこうははっぴゃくまんだ。",
+     "example_romaji": "Sono toshi no jinkou wa happyakuman da.",
+     "example_id": "Populasi kota itu delapan juta."
+    }
+   ],
+   "tags": [],
+   "pos": [
+    "num"
+   ],
+   "jmdict_id": "1476985",
+   "package": "phase1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
   },
   {
    "id": "2029000",
@@ -3834,6 +4562,123 @@
    "kind": "word",
    "gate_source": "curated:vulg",
    "nuance_note": "Ungkapan kesal; bentuk kasar dari 意味わかんない"
+  },
+  {
+   "id": "1166290",
+   "level": "common",
+   "kana": "いっぷん",
+   "kanji": "一分",
+   "hepburn": "ippun",
+   "kunrei": "ippun",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "satu menit",
+    "en": "one minute",
+    "senses": [
+     {
+      "condition": "Menyebut durasi waktu",
+      "meaning": "Satu menit",
+      "explanation": "一分 (いっぷん) berarti satu menit, satuan waktu. Kata ini dibentuk dari 一 (satu) dan 分 (menit). Perhatikan bahwa 分 memiliki banyak cara baca dan makna lain (misalnya 'bagian' atau 'porsi'), tetapi dalam konteks waktu dibaca ぷん.",
+      "example": {
+       "jp": "一分だけ待ってください。",
+       "jp_kana": "いっぷんだけまってください。",
+       "romaji": "Ippun dake matte kudasai.",
+       "id": "Tolong tunggu satu menit saja."
+      }
+     },
+     {
+      "condition": "Menyebut waktu tertentu",
+      "meaning": "Lewat satu menit",
+      "explanation": "一分 (いっぷん) berarti satu menit, satuan waktu. Kata ini dibentuk dari 一 (satu) dan 分 (menit). Perhatikan bahwa 分 memiliki banyak cara baca dan makna lain (misalnya 'bagian' atau 'porsi'), tetapi dalam konteks waktu dibaca ぷん.",
+      "example": {
+       "jp": "今、一時一分です。",
+       "jp_kana": "いま、いちじいっぷんです。",
+       "romaji": "Ima, ichiji ippun desu.",
+       "id": "Sekarang pukul satu lewat satu menit."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Satu menit",
+   "theme": "Umum",
+   "explanation": "一分 (いっぷん) berarti satu menit, satuan waktu. Kata ini dibentuk dari 一 (satu) dan 分 (menit). Perhatikan bahwa 分 memiliki banyak cara baca dan makna lain (misalnya 'bagian' atau 'porsi'), tetapi dalam konteks waktu dibaca ぷん.",
+   "contexts": [
+    {
+     "condition": "Menyebut durasi waktu",
+     "context_meaning": "Satu menit",
+     "example_ja": "一分だけ待ってください。",
+     "example_kana": "いっぷんだけまってください。",
+     "example_romaji": "Ippun dake matte kudasai.",
+     "example_id": "Tolong tunggu satu menit saja."
+    },
+    {
+     "condition": "Menyebut waktu tertentu",
+     "context_meaning": "Lewat satu menit",
+     "example_ja": "今、一時一分です。",
+     "example_kana": "いま、いちじいっぷんです。",
+     "example_romaji": "Ima, ichiji ippun desu.",
+     "example_id": "Sekarang pukul satu lewat satu menit."
+    }
+   ],
+   "tags": [],
+   "pos": [
+    "n"
+   ],
+   "jmdict_id": "1166290",
+   "package": "phase1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
+   "id": "2835274",
+   "level": "common",
+   "kana": "いっせんまん",
+   "kanji": "一千万",
+   "hepburn": "issenman",
+   "kunrei": "issenman",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "sepuluh juta",
+    "en": "10,000,000 / ten million",
+    "senses": [
+     {
+      "condition": "Menyebut jumlah angka",
+      "meaning": "Sepuluh juta",
+      "explanation": "一千万 (いっせんまん) berarti sepuluh juta (10.000.000). Kata ini dibentuk dari 一千 (seribu) dan 万 (sepuluh ribu), sehingga 1.000 × 10.000. Dipakai dalam konteks jumlah besar seperti uang, populasi, atau statistik.",
+      "example": {
+       "jp": "一千万円を稼いだ。",
+       "jp_kana": "いっせんまんえんをかせいだ。",
+       "romaji": "Issenman en o kaseida.",
+       "id": "Dia menghasilkan sepuluh juta yen."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Sepuluh juta",
+   "theme": "Umum",
+   "explanation": "一千万 (いっせんまん) berarti sepuluh juta (10.000.000). Kata ini dibentuk dari 一千 (seribu) dan 万 (sepuluh ribu), sehingga 1.000 × 10.000. Dipakai dalam konteks jumlah besar seperti uang, populasi, atau statistik.",
+   "contexts": [
+    {
+     "condition": "Menyebut jumlah angka",
+     "context_meaning": "Sepuluh juta",
+     "example_ja": "一千万円を稼いだ。",
+     "example_kana": "いっせんまんえんをかせいだ。",
+     "example_romaji": "Issenman en o kaseida.",
+     "example_id": "Dia menghasilkan sepuluh juta yen."
+    }
+   ],
+   "tags": [],
+   "pos": [
+    "num"
+   ],
+   "jmdict_id": "2835274",
+   "package": "phase1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
   },
   {
    "id": "themed_9a47fdcb6842",
@@ -5359,6 +6204,204 @@
    "nuance_note": "Ungkapan populer untuk hal yang bikin hati berdebar"
   },
   {
+   "id": "themed_92ee4d1ff291",
+   "level": "common",
+   "kana": "きゅうひゃくまん",
+   "kanji": "九百万",
+   "hepburn": "kyuuhyakuman",
+   "kunrei": "kyuuhyakuman",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "sembilan juta",
+    "en": "nine million",
+    "senses": [
+     {
+      "condition": "Menyebut harga besar",
+      "meaning": "sembilan juta",
+      "explanation": "Angka 9.000.000 dalam bahasa Jepang. Dibentuk dari 九百 (sembilan ratus) dan 万 (sepuluh ribu), sehingga 900 × 10.000 = 9.000.000. Dipakai untuk harga besar, gaji, atau biaya.",
+      "example": {
+       "jp": "このいえは九百万です。",
+       "jp_kana": "このいえはきゅうひゃくまんです。",
+       "romaji": "Kono ie wa kyuuhyakuman desu.",
+       "id": "Rumah ini sembilan juta."
+      }
+     },
+     {
+      "condition": "Menyebut biaya",
+      "meaning": "sembilan juta",
+      "explanation": "Angka 9.000.000 dalam bahasa Jepang. Dibentuk dari 九百 (sembilan ratus) dan 万 (sepuluh ribu), sehingga 900 × 10.000 = 9.000.000. Dipakai untuk harga besar, gaji, atau biaya.",
+      "example": {
+       "jp": "九百万えんかかりました。",
+       "jp_kana": "きゅうひゃくまんえんかかりました。",
+       "romaji": "Kyuuhyakuman en kakarimashita.",
+       "id": "Biayanya sembilan juta yen."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Sembilan juta",
+   "theme": "Umum",
+   "explanation": "Angka 9.000.000 dalam bahasa Jepang. Dibentuk dari 九百 (sembilan ratus) dan 万 (sepuluh ribu), sehingga 900 × 10.000 = 9.000.000. Dipakai untuk harga besar, gaji, atau biaya.",
+   "contexts": [
+    {
+     "condition": "Menyebut harga besar",
+     "context_meaning": "sembilan juta",
+     "example_ja": "このいえは九百万です。",
+     "example_kana": "このいえはきゅうひゃくまんです。",
+     "example_romaji": "Kono ie wa kyuuhyakuman desu.",
+     "example_id": "Rumah ini sembilan juta."
+    },
+    {
+     "condition": "Menyebut biaya",
+     "context_meaning": "sembilan juta",
+     "example_ja": "九百万えんかかりました。",
+     "example_kana": "きゅうひゃくまんえんかかりました。",
+     "example_romaji": "Kyuuhyakuman en kakarimashita.",
+     "example_id": "Biayanya sembilan juta yen."
+    }
+   ],
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_92ee4d1ff291",
+   "package": "phase1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
+   "id": "themed_ff30808ee248",
+   "level": "common",
+   "kana": "きゅうじゅうまん",
+   "kanji": "九十万",
+   "hepburn": "kyuujuuman",
+   "kunrei": "kyuuzyuuman",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "sembilan ratus ribu",
+    "en": "nine hundred thousand",
+    "senses": [
+     {
+      "condition": "Menyebut harga",
+      "meaning": "sembilan ratus ribu",
+      "explanation": "Angka 900.000 dalam bahasa Jepang. Dibentuk dari 九十 (sembilan puluh) dan 万 (sepuluh ribu), sehingga 90 × 10.000 = 900.000. Dipakai untuk harga, gaji, atau biaya.",
+      "example": {
+       "jp": "このとけいは九十万です。",
+       "jp_kana": "このとけいはきゅうじゅうまんです。",
+       "romaji": "Kono tokei wa kyuujuuman desu.",
+       "id": "Jam tangan ini sembilan ratus ribu."
+      }
+     },
+     {
+      "condition": "Menyebut biaya",
+      "meaning": "sembilan ratus ribu",
+      "explanation": "Angka 900.000 dalam bahasa Jepang. Dibentuk dari 九十 (sembilan puluh) dan 万 (sepuluh ribu), sehingga 90 × 10.000 = 900.000. Dipakai untuk harga, gaji, atau biaya.",
+      "example": {
+       "jp": "九十万えんかかりました。",
+       "jp_kana": "きゅうじゅうまんえんかかりました。",
+       "romaji": "Kyuujuuman en kakarimashita.",
+       "id": "Biayanya sembilan ratus ribu yen."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Sembilan ratus ribu",
+   "theme": "Umum",
+   "explanation": "Angka 900.000 dalam bahasa Jepang. Dibentuk dari 九十 (sembilan puluh) dan 万 (sepuluh ribu), sehingga 90 × 10.000 = 900.000. Dipakai untuk harga, gaji, atau biaya.",
+   "contexts": [
+    {
+     "condition": "Menyebut harga",
+     "context_meaning": "sembilan ratus ribu",
+     "example_ja": "このとけいは九十万です。",
+     "example_kana": "このとけいはきゅうじゅうまんです。",
+     "example_romaji": "Kono tokei wa kyuujuuman desu.",
+     "example_id": "Jam tangan ini sembilan ratus ribu."
+    },
+    {
+     "condition": "Menyebut biaya",
+     "context_meaning": "sembilan ratus ribu",
+     "example_ja": "九十万えんかかりました。",
+     "example_kana": "きゅうじゅうまんえんかかりました。",
+     "example_romaji": "Kyuujuuman en kakarimashita.",
+     "example_id": "Biayanya sembilan ratus ribu yen."
+    }
+   ],
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_ff30808ee248",
+   "package": "phase1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
+   "id": "themed_2bb5ea1f342d",
+   "level": "common",
+   "kana": "きゅうまん",
+   "kanji": "九万",
+   "hepburn": "kyuuman",
+   "kunrei": "kyuuman",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "sembilan puluh ribu",
+    "en": "ninety thousand",
+    "senses": [
+     {
+      "condition": "Menyebut harga",
+      "meaning": "sembilan puluh ribu",
+      "explanation": "Angka 90.000 dalam bahasa Jepang. Dibentuk dari 九 (sembilan) dan 万 (sepuluh ribu), sehingga 9 × 10.000 = 90.000. Dipakai untuk harga, uang, atau jumlah.",
+      "example": {
+       "jp": "このいすは九万です。",
+       "jp_kana": "このいすはきゅうまんです。",
+       "romaji": "Kono isu wa kyuuman desu.",
+       "id": "Kursi ini sembilan puluh ribu."
+      }
+     },
+     {
+      "condition": "Menyebut jumlah uang",
+      "meaning": "sembilan puluh ribu",
+      "explanation": "Angka 90.000 dalam bahasa Jepang. Dibentuk dari 九 (sembilan) dan 万 (sepuluh ribu), sehingga 9 × 10.000 = 90.000. Dipakai untuk harga, uang, atau jumlah.",
+      "example": {
+       "jp": "九万えんかかりました。",
+       "jp_kana": "きゅうまんえんかかりました。",
+       "romaji": "Kyuuman en kakarimashita.",
+       "id": "Biayanya sembilan puluh ribu yen."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Sembilan puluh ribu",
+   "theme": "Umum",
+   "explanation": "Angka 90.000 dalam bahasa Jepang. Dibentuk dari 九 (sembilan) dan 万 (sepuluh ribu), sehingga 9 × 10.000 = 90.000. Dipakai untuk harga, uang, atau jumlah.",
+   "contexts": [
+    {
+     "condition": "Menyebut harga",
+     "context_meaning": "sembilan puluh ribu",
+     "example_ja": "このいすは九万です。",
+     "example_kana": "このいすはきゅうまんです。",
+     "example_romaji": "Kono isu wa kyuuman desu.",
+     "example_id": "Kursi ini sembilan puluh ribu."
+    },
+    {
+     "condition": "Menyebut jumlah uang",
+     "context_meaning": "sembilan puluh ribu",
+     "example_ja": "九万えんかかりました。",
+     "example_kana": "きゅうまんえんかかりました。",
+     "example_romaji": "Kyuuman en kakarimashita.",
+     "example_id": "Biayanya sembilan puluh ribu yen."
+    }
+   ],
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_2bb5ea1f342d",
+   "package": "phase1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
    "id": "1525680",
    "level": "common",
    "kana": "まで",
@@ -6374,6 +7417,204 @@
    "nuance_note": "Bentuk kasual-kasar, menantang orang yang dianggap meremehkan."
   },
   {
+   "id": "themed_568bac4fc76b",
+   "level": "common",
+   "kana": "ななひゃくまん",
+   "kanji": "七百万",
+   "hepburn": "nanahyakuman",
+   "kunrei": "nanahyakuman",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "tujuh juta",
+    "en": "seven million",
+    "senses": [
+     {
+      "condition": "Menyebut harga besar",
+      "meaning": "tujuh juta",
+      "explanation": "Angka 7.000.000 dalam bahasa Jepang. Dibentuk dari 七百 (tujuh ratus) dan 万 (sepuluh ribu), sehingga 700 × 10.000 = 7.000.000. Dipakai untuk harga besar, gaji, atau biaya.",
+      "example": {
+       "jp": "このいえは七百万です。",
+       "jp_kana": "このいえはななひゃくまんです。",
+       "romaji": "Kono ie wa nanahyakuman desu.",
+       "id": "Rumah ini tujuh juta."
+      }
+     },
+     {
+      "condition": "Menyebut jumlah uang",
+      "meaning": "tujuh juta",
+      "explanation": "Angka 7.000.000 dalam bahasa Jepang. Dibentuk dari 七百 (tujuh ratus) dan 万 (sepuluh ribu), sehingga 700 × 10.000 = 7.000.000. Dipakai untuk harga besar, gaji, atau biaya.",
+      "example": {
+       "jp": "七百万えんもっています。",
+       "jp_kana": "ななひゃくまんえんもっています。",
+       "romaji": "Nanahyakuman en motte imasu.",
+       "id": "Saya membawa tujuh juta yen."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Tujuh juta",
+   "theme": "Umum",
+   "explanation": "Angka 7.000.000 dalam bahasa Jepang. Dibentuk dari 七百 (tujuh ratus) dan 万 (sepuluh ribu), sehingga 700 × 10.000 = 7.000.000. Dipakai untuk harga besar, gaji, atau biaya.",
+   "contexts": [
+    {
+     "condition": "Menyebut harga besar",
+     "context_meaning": "tujuh juta",
+     "example_ja": "このいえは七百万です。",
+     "example_kana": "このいえはななひゃくまんです。",
+     "example_romaji": "Kono ie wa nanahyakuman desu.",
+     "example_id": "Rumah ini tujuh juta."
+    },
+    {
+     "condition": "Menyebut jumlah uang",
+     "context_meaning": "tujuh juta",
+     "example_ja": "七百万えんもっています。",
+     "example_kana": "ななひゃくまんえんもっています。",
+     "example_romaji": "Nanahyakuman en motte imasu.",
+     "example_id": "Saya membawa tujuh juta yen."
+    }
+   ],
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_568bac4fc76b",
+   "package": "phase1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
+   "id": "themed_3f46813c0699",
+   "level": "common",
+   "kana": "ななじゅうまん",
+   "kanji": "七十万",
+   "hepburn": "nanajuuman",
+   "kunrei": "nanazyuuman",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "tujuh ratus ribu",
+    "en": "seven hundred thousand",
+    "senses": [
+     {
+      "condition": "Menyebut harga",
+      "meaning": "tujuh ratus ribu",
+      "explanation": "Angka 700.000 dalam bahasa Jepang. Dibentuk dari 七十 (tujuh puluh) dan 万 (sepuluh ribu), sehingga 70 × 10.000 = 700.000. Umum dipakai untuk harga, gaji, atau biaya.",
+      "example": {
+       "jp": "このくるまは七十万です。",
+       "jp_kana": "このくるまはななじゅうまんです。",
+       "romaji": "Kono kuruma wa nanajuuman desu.",
+       "id": "Mobil ini tujuh ratus ribu."
+      }
+     },
+     {
+      "condition": "Menyebut jumlah uang",
+      "meaning": "tujuh ratus ribu",
+      "explanation": "Angka 700.000 dalam bahasa Jepang. Dibentuk dari 七十 (tujuh puluh) dan 万 (sepuluh ribu), sehingga 70 × 10.000 = 700.000. Umum dipakai untuk harga, gaji, atau biaya.",
+      "example": {
+       "jp": "七十万えんもっています。",
+       "jp_kana": "ななじゅうまんえんもっています。",
+       "romaji": "Nanajuuman en motte imasu.",
+       "id": "Saya membawa tujuh ratus ribu yen."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Tujuh ratus ribu",
+   "theme": "Umum",
+   "explanation": "Angka 700.000 dalam bahasa Jepang. Dibentuk dari 七十 (tujuh puluh) dan 万 (sepuluh ribu), sehingga 70 × 10.000 = 700.000. Umum dipakai untuk harga, gaji, atau biaya.",
+   "contexts": [
+    {
+     "condition": "Menyebut harga",
+     "context_meaning": "tujuh ratus ribu",
+     "example_ja": "このくるまは七十万です。",
+     "example_kana": "このくるまはななじゅうまんです。",
+     "example_romaji": "Kono kuruma wa nanajuuman desu.",
+     "example_id": "Mobil ini tujuh ratus ribu."
+    },
+    {
+     "condition": "Menyebut jumlah uang",
+     "context_meaning": "tujuh ratus ribu",
+     "example_ja": "七十万えんもっています。",
+     "example_kana": "ななじゅうまんえんもっています。",
+     "example_romaji": "Nanajuuman en motte imasu.",
+     "example_id": "Saya membawa tujuh ratus ribu yen."
+    }
+   ],
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_3f46813c0699",
+   "package": "phase1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
+   "id": "themed_b500b0cdf0e6",
+   "level": "common",
+   "kana": "ななまん",
+   "kanji": "七万",
+   "hepburn": "nanaman",
+   "kunrei": "nanaman",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "tujuh puluh ribu",
+    "en": "seventy thousand",
+    "senses": [
+     {
+      "condition": "Menyebut harga",
+      "meaning": "tujuh puluh ribu",
+      "explanation": "Angka 70.000 dalam bahasa Jepang. Dibentuk dari 七 (tujuh) dan 万 (sepuluh ribu), sehingga 7 × 10.000 = 70.000. Umum dipakai untuk harga dan jumlah uang.",
+      "example": {
+       "jp": "このパソコンは七万です。",
+       "jp_kana": "このぱそこんはななまんです。",
+       "romaji": "Kono pasokon wa nanaman desu.",
+       "id": "Komputer ini tujuh puluh ribu."
+      }
+     },
+     {
+      "condition": "Menyebut jumlah uang",
+      "meaning": "tujuh puluh ribu",
+      "explanation": "Angka 70.000 dalam bahasa Jepang. Dibentuk dari 七 (tujuh) dan 万 (sepuluh ribu), sehingga 7 × 10.000 = 70.000. Umum dipakai untuk harga dan jumlah uang.",
+      "example": {
+       "jp": "七万えんもっています。",
+       "jp_kana": "ななまんえんもっています。",
+       "romaji": "Nanaman en motte imasu.",
+       "id": "Saya membawa tujuh puluh ribu yen."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Tujuh puluh ribu",
+   "theme": "Umum",
+   "explanation": "Angka 70.000 dalam bahasa Jepang. Dibentuk dari 七 (tujuh) dan 万 (sepuluh ribu), sehingga 7 × 10.000 = 70.000. Umum dipakai untuk harga dan jumlah uang.",
+   "contexts": [
+    {
+     "condition": "Menyebut harga",
+     "context_meaning": "tujuh puluh ribu",
+     "example_ja": "このパソコンは七万です。",
+     "example_kana": "このぱそこんはななまんです。",
+     "example_romaji": "Kono pasokon wa nanaman desu.",
+     "example_id": "Komputer ini tujuh puluh ribu."
+    },
+    {
+     "condition": "Menyebut jumlah uang",
+     "context_meaning": "tujuh puluh ribu",
+     "example_ja": "七万えんもっています。",
+     "example_kana": "ななまんえんもっています。",
+     "example_romaji": "Nanaman en motte imasu.",
+     "example_id": "Saya membawa tujuh puluh ribu yen."
+    }
+   ],
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_b500b0cdf0e6",
+   "package": "phase1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
    "id": "themed_80690b99c65f",
    "level": "common",
    "kana": "なにさまだよ",
@@ -6792,6 +8033,72 @@
    "nuance_note": "Tidur kembali setelah sempat bangun pagi"
   },
   {
+   "id": "themed_ac80522bdb69",
+   "level": "common",
+   "kana": "にひゃくまん",
+   "kanji": "二百万",
+   "hepburn": "nihyakuman",
+   "kunrei": "nihyakuman",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "dua juta",
+    "en": "two million",
+    "senses": [
+     {
+      "condition": "Menyebut harga besar",
+      "meaning": "dua juta",
+      "explanation": "Angka 2.000.000 dalam bahasa Jepang. Dibentuk dari 二百 (dua ratus) dan 万 (sepuluh ribu), sehingga 200 × 10.000 = 2.000.000. Sering dipakai untuk harga besar, gaji, atau tabungan.",
+      "example": {
+       "jp": "このくるまは二百万です。",
+       "jp_kana": "このくるまはにひゃくまんです。",
+       "romaji": "Kono kuruma wa nihyakuman desu.",
+       "id": "Mobil ini dua juta."
+      }
+     },
+     {
+      "condition": "Menyebut tabungan",
+      "meaning": "dua juta",
+      "explanation": "Angka 2.000.000 dalam bahasa Jepang. Dibentuk dari 二百 (dua ratus) dan 万 (sepuluh ribu), sehingga 200 × 10.000 = 2.000.000. Sering dipakai untuk harga besar, gaji, atau tabungan.",
+      "example": {
+       "jp": "二百万えんためました。",
+       "jp_kana": "にひゃくまんえんためました。",
+       "romaji": "Nihyakuman en tamemashita.",
+       "id": "Saya menabung dua juta yen."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Dua juta",
+   "theme": "Umum",
+   "explanation": "Angka 2.000.000 dalam bahasa Jepang. Dibentuk dari 二百 (dua ratus) dan 万 (sepuluh ribu), sehingga 200 × 10.000 = 2.000.000. Sering dipakai untuk harga besar, gaji, atau tabungan.",
+   "contexts": [
+    {
+     "condition": "Menyebut harga besar",
+     "context_meaning": "dua juta",
+     "example_ja": "このくるまは二百万です。",
+     "example_kana": "このくるまはにひゃくまんです。",
+     "example_romaji": "Kono kuruma wa nihyakuman desu.",
+     "example_id": "Mobil ini dua juta."
+    },
+    {
+     "condition": "Menyebut tabungan",
+     "context_meaning": "dua juta",
+     "example_ja": "二百万えんためました。",
+     "example_kana": "にひゃくまんえんためました。",
+     "example_romaji": "Nihyakuman en tamemashita.",
+     "example_id": "Saya menabung dua juta yen."
+    }
+   ],
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_ac80522bdb69",
+   "package": "phase1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
    "id": "2618810",
    "level": "common",
    "kana": "ニート",
@@ -6843,6 +8150,72 @@
    "kind": "word",
    "gate_source": null,
    "nuance_note": "Akronim Inggris, sering dipakai untuk generasi muda"
+  },
+  {
+   "id": "themed_730ccc077ac0",
+   "level": "common",
+   "kana": "にじゅうまん",
+   "kanji": "二十万",
+   "hepburn": "nijuuman",
+   "kunrei": "nizyuuman",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "dua ratus ribu",
+    "en": "two hundred thousand",
+    "senses": [
+     {
+      "condition": "Menyebut harga barang mahal",
+      "meaning": "dua ratus ribu",
+      "explanation": "Angka 200.000 dalam bahasa Jepang. Dibentuk dari 二十 (dua puluh) dan 万 (sepuluh ribu), sehingga 20 × 10.000 = 200.000. Sering dipakai untuk harga barang mahal atau gaji.",
+      "example": {
+       "jp": "このかばんは二十万です。",
+       "jp_kana": "このかばんはにじゅうまんです。",
+       "romaji": "Kono kaban wa nijuuman desu.",
+       "id": "Tas ini dua ratus ribu."
+      }
+     },
+     {
+      "condition": "Menyebut jumlah uang",
+      "meaning": "dua ratus ribu",
+      "explanation": "Angka 200.000 dalam bahasa Jepang. Dibentuk dari 二十 (dua puluh) dan 万 (sepuluh ribu), sehingga 20 × 10.000 = 200.000. Sering dipakai untuk harga barang mahal atau gaji.",
+      "example": {
+       "jp": "二十万えんかりました。",
+       "jp_kana": "にじゅうまんえんかりました。",
+       "romaji": "Nijuuman en karimashita.",
+       "id": "Saya meminjam dua ratus ribu yen."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Dua ratus ribu",
+   "theme": "Umum",
+   "explanation": "Angka 200.000 dalam bahasa Jepang. Dibentuk dari 二十 (dua puluh) dan 万 (sepuluh ribu), sehingga 20 × 10.000 = 200.000. Sering dipakai untuk harga barang mahal atau gaji.",
+   "contexts": [
+    {
+     "condition": "Menyebut harga barang mahal",
+     "context_meaning": "dua ratus ribu",
+     "example_ja": "このかばんは二十万です。",
+     "example_kana": "このかばんはにじゅうまんです。",
+     "example_romaji": "Kono kaban wa nijuuman desu.",
+     "example_id": "Tas ini dua ratus ribu."
+    },
+    {
+     "condition": "Menyebut jumlah uang",
+     "context_meaning": "dua ratus ribu",
+     "example_ja": "二十万えんかりました。",
+     "example_kana": "にじゅうまんえんかりました。",
+     "example_romaji": "Nijuuman en karimashita.",
+     "example_id": "Saya meminjam dua ratus ribu yen."
+    }
+   ],
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_730ccc077ac0",
+   "package": "phase1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
   },
   {
    "id": "2826713",
@@ -7510,6 +8883,204 @@
    "nuance_note": "Bisa untuk benda rusak maupun orang tak becus."
   },
   {
+   "id": "themed_e5baa5b6486b",
+   "level": "common",
+   "kana": "ろくじゅうまん",
+   "kanji": "六十万",
+   "hepburn": "rokujuuman",
+   "kunrei": "rokuzyuuman",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "enam ratus ribu",
+    "en": "six hundred thousand",
+    "senses": [
+     {
+      "condition": "Menyebut harga",
+      "meaning": "enam ratus ribu",
+      "explanation": "Angka 600.000 dalam bahasa Jepang. Dibentuk dari 六十 (enam puluh) dan 万 (sepuluh ribu), sehingga 60 × 10.000 = 600.000. Dipakai untuk harga, gaji, atau biaya.",
+      "example": {
+       "jp": "このくるまは六十万です。",
+       "jp_kana": "このくるまはろくじゅうまんです。",
+       "romaji": "Kono kuruma wa rokujuuman desu.",
+       "id": "Mobil ini enam ratus ribu."
+      }
+     },
+     {
+      "condition": "Menyebut biaya",
+      "meaning": "enam ratus ribu",
+      "explanation": "Angka 600.000 dalam bahasa Jepang. Dibentuk dari 六十 (enam puluh) dan 万 (sepuluh ribu), sehingga 60 × 10.000 = 600.000. Dipakai untuk harga, gaji, atau biaya.",
+      "example": {
+       "jp": "六十万えんかかりました。",
+       "jp_kana": "ろくじゅうまんえんかかりました。",
+       "romaji": "Rokujuuman en kakarimashita.",
+       "id": "Biayanya enam ratus ribu yen."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Enam ratus ribu",
+   "theme": "Umum",
+   "explanation": "Angka 600.000 dalam bahasa Jepang. Dibentuk dari 六十 (enam puluh) dan 万 (sepuluh ribu), sehingga 60 × 10.000 = 600.000. Dipakai untuk harga, gaji, atau biaya.",
+   "contexts": [
+    {
+     "condition": "Menyebut harga",
+     "context_meaning": "enam ratus ribu",
+     "example_ja": "このくるまは六十万です。",
+     "example_kana": "このくるまはろくじゅうまんです。",
+     "example_romaji": "Kono kuruma wa rokujuuman desu.",
+     "example_id": "Mobil ini enam ratus ribu."
+    },
+    {
+     "condition": "Menyebut biaya",
+     "context_meaning": "enam ratus ribu",
+     "example_ja": "六十万えんかかりました。",
+     "example_kana": "ろくじゅうまんえんかかりました。",
+     "example_romaji": "Rokujuuman en kakarimashita.",
+     "example_id": "Biayanya enam ratus ribu yen."
+    }
+   ],
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_e5baa5b6486b",
+   "package": "phase1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
+   "id": "themed_f7889c2ea87e",
+   "level": "common",
+   "kana": "ろくまん",
+   "kanji": "六万",
+   "hepburn": "rokuman",
+   "kunrei": "rokuman",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "enam puluh ribu",
+    "en": "sixty thousand",
+    "senses": [
+     {
+      "condition": "Menyebut harga",
+      "meaning": "enam puluh ribu",
+      "explanation": "Angka 60.000 dalam bahasa Jepang. Dibentuk dari 六 (enam) dan 万 (sepuluh ribu), sehingga 6 × 10.000 = 60.000. Dipakai untuk harga, uang, atau jumlah.",
+      "example": {
+       "jp": "このカメラは六万です。",
+       "jp_kana": "このかめらはろくまんです。",
+       "romaji": "Kono kamera wa rokuman desu.",
+       "id": "Kamera ini enam puluh ribu."
+      }
+     },
+     {
+      "condition": "Menyebut jumlah uang",
+      "meaning": "enam puluh ribu",
+      "explanation": "Angka 60.000 dalam bahasa Jepang. Dibentuk dari 六 (enam) dan 万 (sepuluh ribu), sehingga 6 × 10.000 = 60.000. Dipakai untuk harga, uang, atau jumlah.",
+      "example": {
+       "jp": "六万えんかかります。",
+       "jp_kana": "ろくまんえんかかります。",
+       "romaji": "Rokuman en kakarimasu.",
+       "id": "Biayanya enam puluh ribu yen."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Enam puluh ribu",
+   "theme": "Umum",
+   "explanation": "Angka 60.000 dalam bahasa Jepang. Dibentuk dari 六 (enam) dan 万 (sepuluh ribu), sehingga 6 × 10.000 = 60.000. Dipakai untuk harga, uang, atau jumlah.",
+   "contexts": [
+    {
+     "condition": "Menyebut harga",
+     "context_meaning": "enam puluh ribu",
+     "example_ja": "このカメラは六万です。",
+     "example_kana": "このかめらはろくまんです。",
+     "example_romaji": "Kono kamera wa rokuman desu.",
+     "example_id": "Kamera ini enam puluh ribu."
+    },
+    {
+     "condition": "Menyebut jumlah uang",
+     "context_meaning": "enam puluh ribu",
+     "example_ja": "六万えんかかります。",
+     "example_kana": "ろくまんえんかかります。",
+     "example_romaji": "Rokuman en kakarimasu.",
+     "example_id": "Biayanya enam puluh ribu yen."
+    }
+   ],
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_f7889c2ea87e",
+   "package": "phase1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
+   "id": "themed_e4f8e8942da2",
+   "level": "common",
+   "kana": "ろっぴゃくまん",
+   "kanji": "六百万",
+   "hepburn": "roppyakuman",
+   "kunrei": "roppyakuman",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "enam juta",
+    "en": "six million",
+    "senses": [
+     {
+      "condition": "Menyebut harga besar",
+      "meaning": "enam juta",
+      "explanation": "Angka 6.000.000 dalam bahasa Jepang. Dibentuk dari 六百 (enam ratus) dan 万 (sepuluh ribu), sehingga 600 × 10.000 = 6.000.000. Perhatikan perubahan bunyi ろくひゃく menjadi ろっぴゃく.",
+      "example": {
+       "jp": "このいえは六百万です。",
+       "jp_kana": "このいえはろっぴゃくまんです。",
+       "romaji": "Kono ie wa roppyakuman desu.",
+       "id": "Rumah ini enam juta."
+      }
+     },
+     {
+      "condition": "Menyebut biaya",
+      "meaning": "enam juta",
+      "explanation": "Angka 6.000.000 dalam bahasa Jepang. Dibentuk dari 六百 (enam ratus) dan 万 (sepuluh ribu), sehingga 600 × 10.000 = 6.000.000. Perhatikan perubahan bunyi ろくひゃく menjadi ろっぴゃく.",
+      "example": {
+       "jp": "六百万えんかかりました。",
+       "jp_kana": "ろっぴゃくまんえんかかりました。",
+       "romaji": "Roppyakuman en kakarimashita.",
+       "id": "Biayanya enam juta yen."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Enam juta",
+   "theme": "Umum",
+   "explanation": "Angka 6.000.000 dalam bahasa Jepang. Dibentuk dari 六百 (enam ratus) dan 万 (sepuluh ribu), sehingga 600 × 10.000 = 6.000.000. Perhatikan perubahan bunyi ろくひゃく menjadi ろっぴゃく.",
+   "contexts": [
+    {
+     "condition": "Menyebut harga besar",
+     "context_meaning": "enam juta",
+     "example_ja": "このいえは六百万です。",
+     "example_kana": "このいえはろっぴゃくまんです。",
+     "example_romaji": "Kono ie wa roppyakuman desu.",
+     "example_id": "Rumah ini enam juta."
+    },
+    {
+     "condition": "Menyebut biaya",
+     "context_meaning": "enam juta",
+     "example_ja": "六百万えんかかりました。",
+     "example_kana": "ろっぴゃくまんえんかかりました。",
+     "example_romaji": "Roppyakuman en kakarimashita.",
+     "example_id": "Biayanya enam juta yen."
+    }
+   ],
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_e4f8e8942da2",
+   "package": "phase1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
    "id": "1840660",
    "level": "common",
    "kana": "ろうがい",
@@ -7782,6 +9353,204 @@
    "nuance_note": "最低 menekankan kerendahan moral seseorang."
   },
   {
+   "id": "themed_75f24c8fe39b",
+   "level": "common",
+   "kana": "さんびゃくまん",
+   "kanji": "三百万",
+   "hepburn": "sanbyakuman",
+   "kunrei": "sanbyakuman",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "tiga juta",
+    "en": "three million",
+    "senses": [
+     {
+      "condition": "Menyebut harga besar",
+      "meaning": "tiga juta",
+      "explanation": "Angka 3.000.000 dalam bahasa Jepang. Dibentuk dari 三百 (tiga ratus) dan 万 (sepuluh ribu), sehingga 300 × 10.000 = 3.000.000. Perhatikan perubahan bunyi ひゃく menjadi びゃく.",
+      "example": {
+       "jp": "このくるまは三百万です。",
+       "jp_kana": "このくるまはさんびゃくまんです。",
+       "romaji": "Kono kuruma wa sanbyakuman desu.",
+       "id": "Mobil ini tiga juta."
+      }
+     },
+     {
+      "condition": "Menyebut biaya",
+      "meaning": "tiga juta",
+      "explanation": "Angka 3.000.000 dalam bahasa Jepang. Dibentuk dari 三百 (tiga ratus) dan 万 (sepuluh ribu), sehingga 300 × 10.000 = 3.000.000. Perhatikan perubahan bunyi ひゃく menjadi びゃく.",
+      "example": {
+       "jp": "三百万えんかかりました。",
+       "jp_kana": "さんびゃくまんえんかかりました。",
+       "romaji": "Sanbyakuman en kakarimashita.",
+       "id": "Biayanya tiga juta yen."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Tiga juta",
+   "theme": "Umum",
+   "explanation": "Angka 3.000.000 dalam bahasa Jepang. Dibentuk dari 三百 (tiga ratus) dan 万 (sepuluh ribu), sehingga 300 × 10.000 = 3.000.000. Perhatikan perubahan bunyi ひゃく menjadi びゃく.",
+   "contexts": [
+    {
+     "condition": "Menyebut harga besar",
+     "context_meaning": "tiga juta",
+     "example_ja": "このくるまは三百万です。",
+     "example_kana": "このくるまはさんびゃくまんです。",
+     "example_romaji": "Kono kuruma wa sanbyakuman desu.",
+     "example_id": "Mobil ini tiga juta."
+    },
+    {
+     "condition": "Menyebut biaya",
+     "context_meaning": "tiga juta",
+     "example_ja": "三百万えんかかりました。",
+     "example_kana": "さんびゃくまんえんかかりました。",
+     "example_romaji": "Sanbyakuman en kakarimashita.",
+     "example_id": "Biayanya tiga juta yen."
+    }
+   ],
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_75f24c8fe39b",
+   "package": "phase1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
+   "id": "themed_76fb136f7897",
+   "level": "common",
+   "kana": "さんじゅうまん",
+   "kanji": "三十万",
+   "hepburn": "sanjuuman",
+   "kunrei": "sanzyuuman",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "tiga ratus ribu",
+    "en": "three hundred thousand",
+    "senses": [
+     {
+      "condition": "Menyebut harga",
+      "meaning": "tiga ratus ribu",
+      "explanation": "Angka 300.000 dalam bahasa Jepang. Dibentuk dari 三十 (tiga puluh) dan 万 (sepuluh ribu), sehingga 30 × 10.000 = 300.000. Umum dipakai untuk harga, gaji, atau biaya.",
+      "example": {
+       "jp": "このとけいは三十万です。",
+       "jp_kana": "このとけいはさんじゅうまんです。",
+       "romaji": "Kono tokei wa sanjuuman desu.",
+       "id": "Jam tangan ini tiga ratus ribu."
+      }
+     },
+     {
+      "condition": "Menyebut biaya",
+      "meaning": "tiga ratus ribu",
+      "explanation": "Angka 300.000 dalam bahasa Jepang. Dibentuk dari 三十 (tiga puluh) dan 万 (sepuluh ribu), sehingga 30 × 10.000 = 300.000. Umum dipakai untuk harga, gaji, atau biaya.",
+      "example": {
+       "jp": "りょこうに三十万えんかかります。",
+       "jp_kana": "りょこうにさんじゅうまんえんかかります。",
+       "romaji": "Ryokou ni sanjuuman en kakarimasu.",
+       "id": "Perjalanan memakan biaya tiga ratus ribu yen."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Tiga ratus ribu",
+   "theme": "Umum",
+   "explanation": "Angka 300.000 dalam bahasa Jepang. Dibentuk dari 三十 (tiga puluh) dan 万 (sepuluh ribu), sehingga 30 × 10.000 = 300.000. Umum dipakai untuk harga, gaji, atau biaya.",
+   "contexts": [
+    {
+     "condition": "Menyebut harga",
+     "context_meaning": "tiga ratus ribu",
+     "example_ja": "このとけいは三十万です。",
+     "example_kana": "このとけいはさんじゅうまんです。",
+     "example_romaji": "Kono tokei wa sanjuuman desu.",
+     "example_id": "Jam tangan ini tiga ratus ribu."
+    },
+    {
+     "condition": "Menyebut biaya",
+     "context_meaning": "tiga ratus ribu",
+     "example_ja": "りょこうに三十万えんかかります。",
+     "example_kana": "りょこうにさんじゅうまんえんかかります。",
+     "example_romaji": "Ryokou ni sanjuuman en kakarimasu.",
+     "example_id": "Perjalanan memakan biaya tiga ratus ribu yen."
+    }
+   ],
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_76fb136f7897",
+   "package": "phase1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
+   "id": "themed_e0f6848af515",
+   "level": "common",
+   "kana": "さんまん",
+   "kanji": "三万",
+   "hepburn": "sanman",
+   "kunrei": "sanman",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "tiga puluh ribu",
+    "en": "thirty thousand",
+    "senses": [
+     {
+      "condition": "Menyebut harga barang",
+      "meaning": "tiga puluh ribu",
+      "explanation": "Angka 30.000 dalam bahasa Jepang. Dibentuk dari 三 (tiga) dan 万 (sepuluh ribu), sehingga 3 × 10.000 = 30.000. Sering dipakai untuk menyebut harga, jumlah uang, atau jumlah barang.",
+      "example": {
+       "jp": "このかばんは三万です。",
+       "jp_kana": "このかばんはさんまんです。",
+       "romaji": "Kono kaban wa sanman desu.",
+       "id": "Tas ini tiga puluh ribu."
+      }
+     },
+     {
+      "condition": "Menyebut jumlah uang",
+      "meaning": "tiga puluh ribu",
+      "explanation": "Angka 30.000 dalam bahasa Jepang. Dibentuk dari 三 (tiga) dan 万 (sepuluh ribu), sehingga 3 × 10.000 = 30.000. Sering dipakai untuk menyebut harga, jumlah uang, atau jumlah barang.",
+      "example": {
+       "jp": "三万えんかります。",
+       "jp_kana": "さんまんえんかります。",
+       "romaji": "Sanman en karimasu.",
+       "id": "Saya meminjam tiga puluh ribu yen."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Tiga puluh ribu",
+   "theme": "Umum",
+   "explanation": "Angka 30.000 dalam bahasa Jepang. Dibentuk dari 三 (tiga) dan 万 (sepuluh ribu), sehingga 3 × 10.000 = 30.000. Sering dipakai untuk menyebut harga, jumlah uang, atau jumlah barang.",
+   "contexts": [
+    {
+     "condition": "Menyebut harga barang",
+     "context_meaning": "tiga puluh ribu",
+     "example_ja": "このかばんは三万です。",
+     "example_kana": "このかばんはさんまんです。",
+     "example_romaji": "Kono kaban wa sanman desu.",
+     "example_id": "Tas ini tiga puluh ribu."
+    },
+    {
+     "condition": "Menyebut jumlah uang",
+     "context_meaning": "tiga puluh ribu",
+     "example_ja": "三万えんかります。",
+     "example_kana": "さんまんえんかります。",
+     "example_romaji": "Sanman en karimasu.",
+     "example_id": "Saya meminjam tiga puluh ribu yen."
+    }
+   ],
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_e0f6848af515",
+   "package": "phase1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
    "id": "1389250",
    "level": "common",
    "kana": "せんまん",
@@ -7902,6 +9671,93 @@
    "kind": "word",
    "gate_source": null,
    "nuance_note": "Sindiran humoris untuk pekerja yang diperas perusahaan"
+  },
+  {
+   "id": "1005460",
+   "level": "common",
+   "kana": "しか",
+   "kanji": null,
+   "hepburn": "shika",
+   "kunrei": "sika",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "hanya, cuma, kecuali",
+    "en": "nothing but / except / no more than",
+    "senses": [
+     {
+      "condition": "Membatasi jumlah",
+      "meaning": "hanya",
+      "explanation": "Partikel しか menekankan batasan 'hanya' dan selalu diikuti bentuk negatif pada akhir kalimat. Artinya menekankan bahwa tidak ada pilihan lain selain yang disebutkan. Berbeda dengan だけ yang memakai kalimat positif.",
+      "example": {
+       "jp": "水しかのみません。",
+       "jp_kana": "みずしかのみません。",
+       "romaji": "Mizu shika nomimasen.",
+       "id": "Saya hanya minum air."
+      }
+     },
+     {
+      "condition": "Membatasi pilihan",
+      "meaning": "hanya",
+      "explanation": "Partikel しか menekankan batasan 'hanya' dan selalu diikuti bentuk negatif pada akhir kalimat. Artinya menekankan bahwa tidak ada pilihan lain selain yang disebutkan. Berbeda dengan だけ yang memakai kalimat positif.",
+      "example": {
+       "jp": "日本語しかはなせません。",
+       "jp_kana": "にほんごしかはなせません。",
+       "romaji": "Nihongo shika hanasemasen.",
+       "id": "Saya hanya bisa berbicara bahasa Jepang."
+      }
+     },
+     {
+      "condition": "Menyatakan tidak ada yang lain",
+      "meaning": "hanya",
+      "explanation": "Partikel しか menekankan batasan 'hanya' dan selalu diikuti bentuk negatif pada akhir kalimat. Artinya menekankan bahwa tidak ada pilihan lain selain yang disebutkan. Berbeda dengan だけ yang memakai kalimat positif.",
+      "example": {
+       "jp": "千円しかありません。",
+       "jp_kana": "せんえんしかありません。",
+       "romaji": "Sen en shika arimasen.",
+       "id": "Saya hanya punya seribu yen."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Hanya",
+   "theme": "Umum",
+   "explanation": "Partikel しか menekankan batasan 'hanya' dan selalu diikuti bentuk negatif pada akhir kalimat. Artinya menekankan bahwa tidak ada pilihan lain selain yang disebutkan. Berbeda dengan だけ yang memakai kalimat positif.",
+   "contexts": [
+    {
+     "condition": "Membatasi jumlah",
+     "context_meaning": "hanya",
+     "example_ja": "水しかのみません。",
+     "example_kana": "みずしかのみません。",
+     "example_romaji": "Mizu shika nomimasen.",
+     "example_id": "Saya hanya minum air."
+    },
+    {
+     "condition": "Membatasi pilihan",
+     "context_meaning": "hanya",
+     "example_ja": "日本語しかはなせません。",
+     "example_kana": "にほんごしかはなせません。",
+     "example_romaji": "Nihongo shika hanasemasen.",
+     "example_id": "Saya hanya bisa berbicara bahasa Jepang."
+    },
+    {
+     "condition": "Menyatakan tidak ada yang lain",
+     "context_meaning": "hanya",
+     "example_ja": "千円しかありません。",
+     "example_kana": "せんえんしかありません。",
+     "example_romaji": "Sen en shika arimasen.",
+     "example_id": "Saya hanya punya seribu yen."
+    }
+   ],
+   "tags": [],
+   "pos": [
+    "prt"
+   ],
+   "jmdict_id": "1005460",
+   "package": "phase1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": "Selalu dipakai dengan kata kerja bentuk negatif."
   },
   {
    "id": "themed_db61ca00e0d1",
@@ -9645,6 +11501,273 @@
    "kind": "word",
    "gate_source": null,
    "nuance_note": "Menambah penekanan atau memberi tahu lawan bicara"
+  },
+  {
+   "id": "2667510",
+   "level": "common",
+   "kana": "よね",
+   "kanji": null,
+   "hepburn": "yone",
+   "kunrei": "yone",
+   "misc": [],
+   "register": "kasual",
+   "meaning": {
+    "id": "kan?, ya kan?",
+    "en": "isn't that right?",
+    "senses": [
+     {
+      "condition": "Mencari persetujuan",
+      "meaning": "kan?, ya kan?",
+      "explanation": "よね adalah gabungan partikel akhir kalimat よ (menegaskan) dan ね (meminta persetujuan). Dipakai saat pembicara cukup yakin akan pendapatnya tetapi ingin mengonfirmasi atau mencari persetujuan lawan bicara. Nadanya lebih menegaskan dibanding ね saja.",
+      "example": {
+       "jp": "このケーキ、おいしいよね。",
+       "jp_kana": "このけーき、おいしいよね。",
+       "romaji": "Kono keeki, oishii yone.",
+       "id": "Kue ini enak, kan?"
+      }
+     },
+     {
+      "condition": "Mengonfirmasi informasi",
+      "meaning": "ya kan?",
+      "explanation": "よね adalah gabungan partikel akhir kalimat よ (menegaskan) dan ね (meminta persetujuan). Dipakai saat pembicara cukup yakin akan pendapatnya tetapi ingin mengonfirmasi atau mencari persetujuan lawan bicara. Nadanya lebih menegaskan dibanding ね saja.",
+      "example": {
+       "jp": "あしたはやすみだよね。",
+       "jp_kana": "あしたはやすみだよね。",
+       "romaji": "Ashita wa yasumi da yone.",
+       "id": "Besok libur, ya kan?"
+      }
+     }
+    ]
+   },
+   "game_meaning": "Kan?",
+   "theme": "Umum",
+   "explanation": "よね adalah gabungan partikel akhir kalimat よ (menegaskan) dan ね (meminta persetujuan). Dipakai saat pembicara cukup yakin akan pendapatnya tetapi ingin mengonfirmasi atau mencari persetujuan lawan bicara. Nadanya lebih menegaskan dibanding ね saja.",
+   "contexts": [
+    {
+     "condition": "Mencari persetujuan",
+     "context_meaning": "kan?, ya kan?",
+     "example_ja": "このケーキ、おいしいよね。",
+     "example_kana": "このけーき、おいしいよね。",
+     "example_romaji": "Kono keeki, oishii yone.",
+     "example_id": "Kue ini enak, kan?"
+    },
+    {
+     "condition": "Mengonfirmasi informasi",
+     "context_meaning": "ya kan?",
+     "example_ja": "あしたはやすみだよね。",
+     "example_kana": "あしたはやすみだよね。",
+     "example_romaji": "Ashita wa yasumi da yone.",
+     "example_id": "Besok libur, ya kan?"
+    }
+   ],
+   "tags": [],
+   "pos": [
+    "exp",
+    "prt"
+   ],
+   "jmdict_id": "2667510",
+   "package": "phase1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": "Gabungan partikel よ dan ね, dipakai saat mencari persetujuan."
+  },
+  {
+   "id": "themed_9e5b182377dd",
+   "level": "common",
+   "kana": "よんひゃくまん",
+   "kanji": "四百万",
+   "hepburn": "yonhyakuman",
+   "kunrei": "yonhyakuman",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "empat juta",
+    "en": "four million",
+    "senses": [
+     {
+      "condition": "Menyebut harga besar",
+      "meaning": "empat juta",
+      "explanation": "Angka 4.000.000 dalam bahasa Jepang. Dibentuk dari 四百 (empat ratus) dan 万 (sepuluh ribu), sehingga 400 × 10.000 = 4.000.000. Dipakai untuk harga besar, gaji, atau biaya.",
+      "example": {
+       "jp": "このくるまは四百万です。",
+       "jp_kana": "このくるまはよんひゃくまんです。",
+       "romaji": "Kono kuruma wa yonhyakuman desu.",
+       "id": "Mobil ini empat juta."
+      }
+     },
+     {
+      "condition": "Menyebut jumlah uang",
+      "meaning": "empat juta",
+      "explanation": "Angka 4.000.000 dalam bahasa Jepang. Dibentuk dari 四百 (empat ratus) dan 万 (sepuluh ribu), sehingga 400 × 10.000 = 4.000.000. Dipakai untuk harga besar, gaji, atau biaya.",
+      "example": {
+       "jp": "四百万えんはらいました。",
+       "jp_kana": "よんひゃくまんえんはらいました。",
+       "romaji": "Yonhyakuman en haraimashita.",
+       "id": "Saya membayar empat juta yen."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Empat juta",
+   "theme": "Umum",
+   "explanation": "Angka 4.000.000 dalam bahasa Jepang. Dibentuk dari 四百 (empat ratus) dan 万 (sepuluh ribu), sehingga 400 × 10.000 = 4.000.000. Dipakai untuk harga besar, gaji, atau biaya.",
+   "contexts": [
+    {
+     "condition": "Menyebut harga besar",
+     "context_meaning": "empat juta",
+     "example_ja": "このくるまは四百万です。",
+     "example_kana": "このくるまはよんひゃくまんです。",
+     "example_romaji": "Kono kuruma wa yonhyakuman desu.",
+     "example_id": "Mobil ini empat juta."
+    },
+    {
+     "condition": "Menyebut jumlah uang",
+     "context_meaning": "empat juta",
+     "example_ja": "四百万えんはらいました。",
+     "example_kana": "よんひゃくまんえんはらいました。",
+     "example_romaji": "Yonhyakuman en haraimashita.",
+     "example_id": "Saya membayar empat juta yen."
+    }
+   ],
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_9e5b182377dd",
+   "package": "phase1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
+   "id": "themed_67e36e29f160",
+   "level": "common",
+   "kana": "よんじゅうまん",
+   "kanji": "四十万",
+   "hepburn": "yonjuuman",
+   "kunrei": "yonzyuuman",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "empat ratus ribu",
+    "en": "four hundred thousand",
+    "senses": [
+     {
+      "condition": "Menyebut harga",
+      "meaning": "empat ratus ribu",
+      "explanation": "Angka 400.000 dalam bahasa Jepang. Dibentuk dari 四十 (empat puluh) dan 万 (sepuluh ribu), sehingga 40 × 10.000 = 400.000. Dipakai untuk harga, gaji, atau biaya.",
+      "example": {
+       "jp": "このパソコンは四十万です。",
+       "jp_kana": "このぱそこんはよんじゅうまんです。",
+       "romaji": "Kono pasokon wa yonjuuman desu.",
+       "id": "Komputer ini empat ratus ribu."
+      }
+     },
+     {
+      "condition": "Menyebut jumlah uang",
+      "meaning": "empat ratus ribu",
+      "explanation": "Angka 400.000 dalam bahasa Jepang. Dibentuk dari 四十 (empat puluh) dan 万 (sepuluh ribu), sehingga 40 × 10.000 = 400.000. Dipakai untuk harga, gaji, atau biaya.",
+      "example": {
+       "jp": "四十万えんはらいました。",
+       "jp_kana": "よんじゅうまんえんはらいました。",
+       "romaji": "Yonjuuman en haraimashita.",
+       "id": "Saya membayar empat ratus ribu yen."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Empat ratus ribu",
+   "theme": "Umum",
+   "explanation": "Angka 400.000 dalam bahasa Jepang. Dibentuk dari 四十 (empat puluh) dan 万 (sepuluh ribu), sehingga 40 × 10.000 = 400.000. Dipakai untuk harga, gaji, atau biaya.",
+   "contexts": [
+    {
+     "condition": "Menyebut harga",
+     "context_meaning": "empat ratus ribu",
+     "example_ja": "このパソコンは四十万です。",
+     "example_kana": "このぱそこんはよんじゅうまんです。",
+     "example_romaji": "Kono pasokon wa yonjuuman desu.",
+     "example_id": "Komputer ini empat ratus ribu."
+    },
+    {
+     "condition": "Menyebut jumlah uang",
+     "context_meaning": "empat ratus ribu",
+     "example_ja": "四十万えんはらいました。",
+     "example_kana": "よんじゅうまんえんはらいました。",
+     "example_romaji": "Yonjuuman en haraimashita.",
+     "example_id": "Saya membayar empat ratus ribu yen."
+    }
+   ],
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_67e36e29f160",
+   "package": "phase1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
+   "id": "themed_bcfdc6826a95",
+   "level": "common",
+   "kana": "よんまん",
+   "kanji": "四万",
+   "hepburn": "yonman",
+   "kunrei": "yonman",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "empat puluh ribu",
+    "en": "forty thousand",
+    "senses": [
+     {
+      "condition": "Menyebut harga",
+      "meaning": "empat puluh ribu",
+      "explanation": "Angka 40.000 dalam bahasa Jepang. Dibentuk dari 四 (empat) dan 万 (sepuluh ribu), sehingga 4 × 10.000 = 40.000. Umum dipakai untuk harga dan jumlah uang.",
+      "example": {
+       "jp": "このとけいは四万です。",
+       "jp_kana": "このとけいはよんまんです。",
+       "romaji": "Kono tokei wa yonman desu.",
+       "id": "Jam tangan ini empat puluh ribu."
+      }
+     },
+     {
+      "condition": "Menyebut jumlah uang",
+      "meaning": "empat puluh ribu",
+      "explanation": "Angka 40.000 dalam bahasa Jepang. Dibentuk dari 四 (empat) dan 万 (sepuluh ribu), sehingga 4 × 10.000 = 40.000. Umum dipakai untuk harga dan jumlah uang.",
+      "example": {
+       "jp": "四万えんはらいます。",
+       "jp_kana": "よんまんえんはらいます。",
+       "romaji": "Yonman en haraimasu.",
+       "id": "Saya membayar empat puluh ribu yen."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Empat puluh ribu",
+   "theme": "Umum",
+   "explanation": "Angka 40.000 dalam bahasa Jepang. Dibentuk dari 四 (empat) dan 万 (sepuluh ribu), sehingga 4 × 10.000 = 40.000. Umum dipakai untuk harga dan jumlah uang.",
+   "contexts": [
+    {
+     "condition": "Menyebut harga",
+     "context_meaning": "empat puluh ribu",
+     "example_ja": "このとけいは四万です。",
+     "example_kana": "このとけいはよんまんです。",
+     "example_romaji": "Kono tokei wa yonman desu.",
+     "example_id": "Jam tangan ini empat puluh ribu."
+    },
+    {
+     "condition": "Menyebut jumlah uang",
+     "context_meaning": "empat puluh ribu",
+     "example_ja": "四万えんはらいます。",
+     "example_kana": "よんまんえんはらいます。",
+     "example_romaji": "Yonman en haraimasu.",
+     "example_id": "Saya membayar empat puluh ribu yen."
+    }
+   ],
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_bcfdc6826a95",
+   "package": "phase1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
   }
  ]
 }

@@ -279056,6 +279056,84 @@
    "nuance_note": "Bentuk hormat dari する; dipakai untuk perbuatan orang yang dihormati."
   },
   {
+   "id": "1529560",
+   "level": "N3",
+   "kana": "なし",
+   "kanji": "無し",
+   "hepburn": "nashi",
+   "kunrei": "nasi",
+   "misc": [
+    "arch",
+    "col",
+    "uk"
+   ],
+   "register": "kasual",
+   "meaning": {
+    "id": "tanpa, tidak ada, tidak bisa diterima",
+    "en": "without / unacceptable / not alright / unsatisfactory / nonexistent / not being (there)",
+    "senses": [
+     {
+      "condition": "Menyatakan tanpa sesuatu",
+      "meaning": "tanpa",
+      "explanation": "なし dalam pemakaian ini berarti 'tanpa' atau 'tidak ada', sering dipakai sebagai akhiran pada kata majemuk. Dalam percakapan lama juga bisa berarti 'tidak bisa diterima' atau 'tidak memuaskan'.",
+      "example": {
+       "jp": "砂糖なしのコーヒーをください。",
+       "jp_kana": "さとうなしのこーひーをください。",
+       "romaji": "satou nashi no koohii o kudasai.",
+       "id": "Tolong beri saya kopi tanpa gula."
+      }
+     },
+     {
+      "condition": "Menyatakan tidak ada",
+      "meaning": "tidak ada",
+      "explanation": "なし dalam pemakaian ini berarti 'tanpa' atau 'tidak ada', sering dipakai sebagai akhiran pada kata majemuk. Dalam percakapan lama juga bisa berarti 'tidak bisa diterima' atau 'tidak memuaskan'.",
+      "example": {
+       "jp": "返事なしでは先に進めない。",
+       "jp_kana": "へんじなしではさきにすすめない。",
+       "romaji": "henji nashi de wa saki ni susumenai.",
+       "id": "Tanpa jawaban, kita tidak bisa melanjutkan."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Tanpa",
+   "theme": "Umum",
+   "explanation": "なし dalam pemakaian ini berarti 'tanpa' atau 'tidak ada', sering dipakai sebagai akhiran pada kata majemuk. Dalam percakapan lama juga bisa berarti 'tidak bisa diterima' atau 'tidak memuaskan'.",
+   "contexts": [
+    {
+     "condition": "Menyatakan tanpa sesuatu",
+     "context_meaning": "tanpa",
+     "example_ja": "砂糖なしのコーヒーをください。",
+     "example_kana": "さとうなしのこーひーをください。",
+     "example_romaji": "satou nashi no koohii o kudasai.",
+     "example_id": "Tolong beri saya kopi tanpa gula."
+    },
+    {
+     "condition": "Menyatakan tidak ada",
+     "context_meaning": "tidak ada",
+     "example_ja": "返事なしでは先に進めない。",
+     "example_kana": "へんじなしではさきにすすめない。",
+     "example_romaji": "henji nashi de wa saki ni susumenai.",
+     "example_id": "Tanpa jawaban, kita tidak bisa melanjutkan."
+    }
+   ],
+   "tags": [
+    "uk",
+    "col",
+    "arch"
+   ],
+   "pos": [
+    "n",
+    "n-suf",
+    "adj-ku"
+   ],
+   "jmdict_id": "1529560",
+   "package": "jlpt_n3",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": "Bentuk kolokial/arkais; sering muncul sebagai akhiran seperti 〜なし."
+  },
+  {
    "id": "2861111",
    "level": "N2",
    "kana": "なす",

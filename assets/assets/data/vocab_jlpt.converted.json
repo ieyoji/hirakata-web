@@ -15683,13 +15683,13 @@
     "senses": [
      {
       "condition": "Menerima titipan barang",
-      "meaning": "Menitipkan (menerima titipan)",
+      "meaning": "Menjaga titipan barang",
       "explanation": "Berarti menerima titipan atau bertanggung jawab menjaga sesuatu untuk orang lain. Sudut pandangnya adalah pihak yang menerima, bukan yang menitipkan.",
       "example": {
        "jp": "荷物を預かってもらえますか。",
        "jp_kana": "にもつをあずかってもらえますか。",
        "romaji": "nimotsu o azukatte moraemasu ka.",
-       "id": "Bisakah Anda menitipkan barang saya?"
+       "id": "Bisakah Anda menjaga barang saya?"
       }
      },
      {
@@ -15711,11 +15711,11 @@
    "contexts": [
     {
      "condition": "Menerima titipan barang",
-     "context_meaning": "Menitipkan (menerima titipan)",
+     "context_meaning": "Menjaga titipan barang",
      "example_ja": "荷物を預かってもらえますか。",
      "example_kana": "にもつをあずかってもらえますか。",
      "example_romaji": "nimotsu o azukatte moraemasu ka.",
-     "example_id": "Bisakah Anda menitipkan barang saya?"
+     "example_id": "Bisakah Anda menjaga barang saya?"
     },
     {
      "condition": "Bertanggung jawab menjaga",
@@ -29312,13 +29312,13 @@
      },
      {
       "condition": "Ledakan ekonomi",
-      "meaning": "boomen ekonomi",
+      "meaning": "ledakan ekonomi",
       "explanation": "ブーム berarti lonjakan popularitas atau tren yang sedang digandrungi banyak orang dalam suatu periode. Kata ini juga dipakai untuk ledakan ekonomi atau lonjakan permintaan.",
       "example": {
        "jp": "戦後の経済ブームについて学んだ。",
        "jp_kana": "せんごのけいざいブームについてまなんだ。",
        "romaji": "sengo no keizai buumu ni tsuite mananda.",
-       "id": "Aku belajar tentang boomen ekonomi pascaperang."
+       "id": "Aku belajar tentang ledakan ekonomi pascaperang."
       }
      }
     ]
@@ -29337,11 +29337,11 @@
     },
     {
      "condition": "Ledakan ekonomi",
-     "context_meaning": "boomen ekonomi",
+     "context_meaning": "ledakan ekonomi",
      "example_ja": "戦後の経済ブームについて学んだ。",
      "example_kana": "せんごのけいざいブームについてまなんだ。",
      "example_romaji": "sengo no keizai buumu ni tsuite mananda.",
-     "example_id": "Aku belajar tentang boomen ekonomi pascaperang."
+     "example_id": "Aku belajar tentang ledakan ekonomi pascaperang."
     }
    ],
    "tags": [],
@@ -43734,7 +43734,7 @@
     "senses": [
      {
       "condition": "Memecahkan kebuntuan negosiasi",
-      "meaning": "membuka jalan buntu",
+      "meaning": "Memecahkan kebuntuan",
       "explanation": "Berarti memecahkan atau membuka situasi buntu (deadlock), misalnya dalam negosiasi atau masalah. Sering dipakai dalam bentuk 打開する.",
       "example": {
        "jp": "事態の打開を図る。",
@@ -43751,7 +43751,7 @@
    "contexts": [
     {
      "condition": "Memecahkan kebuntuan negosiasi",
-     "context_meaning": "membuka jalan buntu",
+     "context_meaning": "Memecahkan kebuntuan",
      "example_ja": "事態の打開を図る。",
      "example_kana": "じたいのだかいをはかる。",
      "example_romaji": "jitai no dakai o hakaru.",
@@ -286711,7 +286711,7 @@
        "jp": "彼は私をじっと睨んだ。",
        "jp_kana": "かれはわたしをじっとにらんだ。",
        "romaji": "Kare wa watashi o jitto niramda.",
-       "id": "Dia membelalak ke arah saya."
+       "id": "Dia menatap tajam ke arah saya."
       }
      },
      {
@@ -286737,7 +286737,7 @@
      "example_ja": "彼は私をじっと睨んだ。",
      "example_kana": "かれはわたしをじっとにらんだ。",
      "example_romaji": "Kare wa watashi o jitto niramda.",
-     "example_id": "Dia membelalak ke arah saya."
+     "example_id": "Dia menatap tajam ke arah saya."
     },
     {
      "condition": "Mengawasi orang",

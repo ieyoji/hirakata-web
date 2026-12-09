@@ -1164,7 +1164,7 @@
      {
       "condition": "Kenaikan atau pendapatan",
       "meaning": "Pendapatan",
-      "explanation": "Memiliki banyak makna tergantung konteks, mulai dari kenaikan, pendapatan, hingga selesainya sesuatu. Dalam dunia kuliner, khususnya restoran sushi, kata ini berarti teh hijau.",
+      "explanation": "Memiliki banyak makna tergantung konteks, mulai dari kenaikan, pendapatan, hingga selesainya sesuatu. Dalam dunia kuliner, khususnya restoran sushi, kata ini berarti teh hijau. Makna lain yang juga perlu diketahui: penyelesaian.",
       "example": {
        "jp": "今月の上がりはいい。",
        "jp_kana": "こんげつのあがりはいい。",
@@ -1175,7 +1175,7 @@
      {
       "condition": "Teh hijau di restoran sushi",
       "meaning": "Teh hijau",
-      "explanation": "Memiliki banyak makna tergantung konteks, mulai dari kenaikan, pendapatan, hingga selesainya sesuatu. Dalam dunia kuliner, khususnya restoran sushi, kata ini berarti teh hijau.",
+      "explanation": "Memiliki banyak makna tergantung konteks, mulai dari kenaikan, pendapatan, hingga selesainya sesuatu. Dalam dunia kuliner, khususnya restoran sushi, kata ini berarti teh hijau. Makna lain yang juga perlu diketahui: penyelesaian.",
       "example": {
        "jp": "上がりをください。",
        "jp_kana": "あがりをください。",
@@ -1186,7 +1186,7 @@
      {
       "condition": "Selesainya suatu pekerjaan",
       "meaning": "Selesai",
-      "explanation": "Memiliki banyak makna tergantung konteks, mulai dari kenaikan, pendapatan, hingga selesainya sesuatu. Dalam dunia kuliner, khususnya restoran sushi, kata ini berarti teh hijau.",
+      "explanation": "Memiliki banyak makna tergantung konteks, mulai dari kenaikan, pendapatan, hingga selesainya sesuatu. Dalam dunia kuliner, khususnya restoran sushi, kata ini berarti teh hijau. Makna lain yang juga perlu diketahui: penyelesaian.",
       "example": {
        "jp": "仕事の上がりが早い。",
        "jp_kana": "しごとのあがりがはやい。",
@@ -1198,7 +1198,7 @@
    },
    "game_meaning": "Kenaikan",
    "theme": "Umum",
-   "explanation": "Memiliki banyak makna tergantung konteks, mulai dari kenaikan, pendapatan, hingga selesainya sesuatu. Dalam dunia kuliner, khususnya restoran sushi, kata ini berarti teh hijau.",
+   "explanation": "Memiliki banyak makna tergantung konteks, mulai dari kenaikan, pendapatan, hingga selesainya sesuatu. Dalam dunia kuliner, khususnya restoran sushi, kata ini berarti teh hijau. Makna lain yang juga perlu diketahui: penyelesaian.",
    "contexts": [
     {
      "condition": "Kenaikan atau pendapatan",
@@ -1355,12 +1355,12 @@
    ],
    "register": "standar",
    "meaning": {
-    "id": "memberi, menaikkan, mengangkat",
+    "id": "menaikkan, memberi, mengangkat",
     "en": "to raise / to elevate / to move something (to a higher place) / to put onto (e.g. a shelf) / to increase (price, quality, status, etc.) / to raise (a wage) / to show someone (into a room) / to let in (e.g. a guest) / to give / to enrol (one's child in school) / to enroll / to send (one's child; e.g. to college) / to develop (talent, skill, etc.) / to improve / to earn (something desirable) / to achieve (e.g. a good result) / to obtain / to promote (someone) / to complete / to finish / to make (a loud sound) / to raise (one's voice) / to raise (one's gaze) / to lift up (one's face) / to look up / to do up (one's hair) / to offer up (incense, a prayer, etc.) to the gods (or Buddha, etc.) / to praise / to commend / to flatter / to make do (with less expenses than expected) / to cover expenses (with a given amount) / to set costs / to finish (one's studies) / to complete (a lesson) / to pass (e.g. a class) / to upload (e.g. an image) / to publish (on the internet) / to post / to raise someone's spirits / to cheer someone up / to enhance a mood / (of the tide) to come in / to rise / to increase (of market price) / to rise (of stock prices) / to vomit / to throw up / to do for (the sake of someone else) / to complete ... / to humbly do ...",
     "senses": [
      {
       "condition": "Memberi barang",
-      "meaning": "memberi",
+      "meaning": "Menaikkan; memberi",
       "explanation": "上げる berarti menaikkan atau mengangkat sesuatu ke posisi lebih tinggi. Dalam pemakaian sehari-hari juga berarti memberi, dan sebagai kata bantu menunjukkan tindakan yang dilakukan untuk orang lain.",
       "example": {
        "jp": "友達にプレゼントを上げました。",
@@ -1393,13 +1393,13 @@
      }
     ]
    },
-   "game_meaning": "Memberi",
+   "game_meaning": "Menaikkan; memberi",
    "theme": "Umum",
    "explanation": "上げる berarti menaikkan atau mengangkat sesuatu ke posisi lebih tinggi. Dalam pemakaian sehari-hari juga berarti memberi, dan sebagai kata bantu menunjukkan tindakan yang dilakukan untuk orang lain.",
    "contexts": [
     {
      "condition": "Memberi barang",
-     "context_meaning": "memberi",
+     "context_meaning": "Menaikkan; memberi",
      "example_ja": "友達にプレゼントを上げました。",
      "example_kana": "ともだちにプレゼントをあげました。",
      "example_romaji": "Tomodachi ni purezento o agemashita.",
@@ -2415,7 +2415,7 @@
      }
     ]
    },
-   "game_meaning": "Ramah",
+   "game_meaning": "Keramahan",
    "theme": "Umum",
    "explanation": "Menunjukkan sikap ramah dan mudah bergaul seseorang terhadap orang lain. Dalam konteks restoran, kata ini juga dipakai untuk menyebut tagihan atau bon.",
    "contexts": [
@@ -2627,12 +2627,12 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "lawan, pasangan, rekan",
+    "id": "rekan, lawan, pasangan",
     "en": "companion / partner / company / other party / addressee / counterparty / opponent (sports, etc.) / target (of an action) / object (of one's attention)",
     "senses": [
      {
       "condition": "Dalam pertandingan olahraga",
-      "meaning": "lawan",
+      "meaning": "Rekan; lawan",
       "explanation": "相手 merujuk pada pihak lain dalam suatu hubungan atau interaksi. Artinya bisa berubah sesuai situasi: dalam olahraga berarti lawan, dalam percakapan berarti lawan bicara, dan dalam hubungan berarti pasangan.",
       "example": {
        "jp": "相手が強い。",
@@ -2665,13 +2665,13 @@
      }
     ]
    },
-   "game_meaning": "Lawan",
+   "game_meaning": "Rekan; lawan",
    "theme": "Umum",
    "explanation": "相手 merujuk pada pihak lain dalam suatu hubungan atau interaksi. Artinya bisa berubah sesuai situasi: dalam olahraga berarti lawan, dalam percakapan berarti lawan bicara, dan dalam hubungan berarti pasangan.",
    "contexts": [
     {
      "condition": "Dalam pertandingan olahraga",
-     "context_meaning": "lawan",
+     "context_meaning": "Rekan; lawan",
      "example_ja": "相手が強い。",
      "example_kana": "あいてがつよい。",
      "example_romaji": "aite ga tsuyoi.",
@@ -4034,7 +4034,7 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "kepasrahan, menerima kenyataan, menyerah",
+    "id": "kepasrahan, menerima kenyataan, penerimaan",
     "en": "resignation / acceptance / consolation",
     "senses": [
      {
@@ -4050,7 +4050,7 @@
      }
     ]
    },
-   "game_meaning": "Menyerah",
+   "game_meaning": "Kepasrahan; penerimaan",
    "theme": "Umum",
    "explanation": "Menunjukkan sikap menerima kenyataan atau menyerah pada sesuatu yang tidak bisa diubah. Sering mengandung nuansa kelegaan atau kepasrahan.",
    "contexts": [
@@ -4291,12 +4291,12 @@
    "misc": [],
    "register": "formal",
    "meaning": {
-    "id": "memburuk, memburuknya, kemunduran, perburukan",
+    "id": "kemunduran, pemburukan, memburuknya, perburukan",
     "en": "deterioration / getting worse / worsening / aggravation / degeneration / corruption",
     "senses": [
      {
       "condition": "Kondisi kesehatan",
-      "meaning": "memburuk",
+      "meaning": "Kemunduran; pemburukan",
       "explanation": "悪化 berarti keadaan yang menjadi lebih buruk atau memburuk. Kata ini dipakai untuk kondisi kesehatan, situasi ekonomi, cuaca, dan sebagainya.",
       "example": {
        "jp": "父の病状が悪化した。",
@@ -4318,13 +4318,13 @@
      }
     ]
    },
-   "game_meaning": "Memburuk",
+   "game_meaning": "Kemunduran; pemburukan",
    "theme": "Umum",
    "explanation": "悪化 berarti keadaan yang menjadi lebih buruk atau memburuk. Kata ini dipakai untuk kondisi kesehatan, situasi ekonomi, cuaca, dan sebagainya.",
    "contexts": [
     {
      "condition": "Kondisi kesehatan",
-     "context_meaning": "memburuk",
+     "context_meaning": "Kemunduran; pemburukan",
      "example_ja": "父の病状が悪化した。",
      "example_kana": "ちちのびょうじょうがあっかした。",
      "example_romaji": "chichi no byoujou ga akka shita.",
@@ -4588,12 +4588,12 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "kejahatan, keburukan, penjahat",
+    "id": "kejahatan, si jahat, keburukan, penjahat",
     "en": "evil / wickedness / (role of) the villain (in theatre, etc.) / the bad guy",
     "senses": [
      {
       "condition": "Konsep kejahatan",
-      "meaning": "Kejahatan",
+      "meaning": "Kejahatan; si jahat",
       "explanation": "Menunjuk pada konsep kejahatan atau keburukan secara umum. Dalam konteks teater atau film, kata ini berarti peran penjahat.",
       "example": {
        "jp": "善と悪の戦い。",
@@ -4615,13 +4615,13 @@
      }
     ]
    },
-   "game_meaning": "Kejahatan",
+   "game_meaning": "Kejahatan; si jahat",
    "theme": "Umum",
    "explanation": "Menunjuk pada konsep kejahatan atau keburukan secara umum. Dalam konteks teater atau film, kata ini berarti peran penjahat.",
    "contexts": [
     {
      "condition": "Konsep kejahatan",
-     "context_meaning": "Kejahatan",
+     "context_meaning": "Kejahatan; si jahat",
      "example_ja": "善と悪の戦い。",
      "example_kana": "ぜんとあくのたたかい。",
      "example_romaji": "zen to aku no tatakai.",
@@ -5447,7 +5447,7 @@
      }
     ]
    },
-   "game_meaning": "Daun jendela",
+   "game_meaning": "Penutup jendela geser",
    "theme": "Benda",
    "explanation": "雨戸 adalah panel kayu atau logam yang digeser menutupi jendela untuk melindungi rumah dari hujan, angin, dan badai. Biasanya dipasang di luar jendela kaca.",
    "contexts": [
@@ -7252,7 +7252,7 @@
      }
     ]
    },
-   "game_meaning": "Pembunuhan",
+   "game_meaning": "Pembunuhan politik",
    "theme": "Umum",
    "explanation": "「暗殺」berarti pembunuhan yang dilakukan secara diam-diam, umumnya terhadap tokoh politik atau orang penting.",
    "contexts": [
@@ -8009,7 +8009,7 @@
      {
       "condition": "Kenaikan harga",
       "meaning": "naik, kenaikan",
-      "explanation": "アップ adalah kata serapan dari bahasa Inggris yang berarti naik atau kenaikan. Dalam bahasa sehari-hari modern, kata ini juga dipakai untuk mengunggah foto atau konten ke internet.",
+      "explanation": "アップ adalah kata serapan dari bahasa Inggris yang berarti naik atau kenaikan. Dalam bahasa sehari-hari modern, kata ini juga dipakai untuk mengunggah foto atau konten ke internet. Makna lain yang juga perlu diketahui: close-up.",
       "example": {
        "jp": "来月から料金がアップする。",
        "jp_kana": "らいげつからりょうきんがアップする。",
@@ -8020,7 +8020,7 @@
      {
       "condition": "Unggah foto",
       "meaning": "unggah",
-      "explanation": "アップ adalah kata serapan dari bahasa Inggris yang berarti naik atau kenaikan. Dalam bahasa sehari-hari modern, kata ini juga dipakai untuk mengunggah foto atau konten ke internet.",
+      "explanation": "アップ adalah kata serapan dari bahasa Inggris yang berarti naik atau kenaikan. Dalam bahasa sehari-hari modern, kata ini juga dipakai untuk mengunggah foto atau konten ke internet. Makna lain yang juga perlu diketahui: close-up.",
       "example": {
        "jp": "写真をSNSにアップした。",
        "jp_kana": "しゃしんをエスエヌエスにアップした。",
@@ -8032,7 +8032,7 @@
    },
    "game_meaning": "Naik",
    "theme": "Umum",
-   "explanation": "アップ adalah kata serapan dari bahasa Inggris yang berarti naik atau kenaikan. Dalam bahasa sehari-hari modern, kata ini juga dipakai untuk mengunggah foto atau konten ke internet.",
+   "explanation": "アップ adalah kata serapan dari bahasa Inggris yang berarti naik atau kenaikan. Dalam bahasa sehari-hari modern, kata ini juga dipakai untuk mengunggah foto atau konten ke internet. Makna lain yang juga perlu diketahui: close-up.",
    "contexts": [
     {
      "condition": "Kenaikan harga",
@@ -10734,12 +10734,12 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "rami, serat rami, linen",
+    "id": "hemp, linen, serat rami",
     "en": "cannabis (Cannabis sativa) / hemp (plant) / hemp (fiber) / linen / flax / jute",
     "senses": [
      {
       "condition": "Serat rami untuk bahan kain",
-      "meaning": "Rami",
+      "meaning": "Hemp; linen",
       "explanation": "Menunjuk pada tanaman rami atau serat yang dihasilkan darinya. Dalam konteks botani, kata ini juga merujuk pada tanaman ganja.",
       "example": {
        "jp": "麻の服は涼しい。",
@@ -10750,13 +10750,13 @@
      }
     ]
    },
-   "game_meaning": "Rami",
+   "game_meaning": "Hemp; linen",
    "theme": "Umum",
    "explanation": "Menunjuk pada tanaman rami atau serat yang dihasilkan darinya. Dalam konteks botani, kata ini juga merujuk pada tanaman ganja.",
    "contexts": [
     {
      "condition": "Serat rami untuk bahan kain",
-     "context_meaning": "Rami",
+     "context_meaning": "Hemp; linen",
      "example_ja": "麻の服は涼しい。",
      "example_kana": "あさのふくはすずしい。",
      "example_romaji": "asa no fuku wa suzushii.",
@@ -11998,7 +11998,7 @@
    ],
    "register": "standar",
    "meaning": {
-    "id": "tebakan, keberhasilan, sentuhan, sekitar, per",
+    "id": "keberhasilan, tebakan, sentuhan, sekitar, per",
     "en": "hit / success / guess / prediction / affability / friendliness / sensation / touch / bruise (on fruit) / atari / situation in which a stone or chain of stones may be captured on the next move / bite (of a fish on a hook) / strike / per / each",
     "senses": [
      {
@@ -12036,7 +12036,7 @@
      }
     ]
    },
-   "game_meaning": "Tebakan",
+   "game_meaning": "Keberhasilan; tebakan",
    "theme": "Umum",
    "explanation": "当たり memiliki banyak makna tergantung konteks: bisa berarti tebakan yang tepat, keberhasilan, sentuhan, atau sekitar. Sebagai sufiks, kata ini juga berarti 'per' atau 'setiap'.",
    "contexts": [
@@ -12804,7 +12804,7 @@
      }
     ]
    },
-   "game_meaning": "Alamat",
+   "game_meaning": "Nama dan alamat penerima",
    "theme": "Umum",
    "explanation": "Menunjuk pada nama dan alamat penerima yang tertulis di amplop atau paket. Fokusnya pada identitas penerima, bukan lokasi pengirim.",
    "contexts": [
@@ -12887,7 +12887,7 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "menebak, mengenai, menerapkan",
+    "id": "menempelkan, menebak, mengenai, menerapkan",
     "en": "to hit / to expose / to apply (e.g. patch) / to put on / to put against / to hold on / to hold against / to allot / to call on someone (e.g. in class) / to guess (an answer) / to make a hit (e.g. in a lottery)",
     "senses": [
      {
@@ -12903,7 +12903,7 @@
      },
      {
       "condition": "Menebak jawaban",
-      "meaning": "menebak",
+      "meaning": "Menempelkan; menebak",
       "explanation": "当てる adalah bentuk transitif dari 当たる, berarti mengenai atau menempelkan sesuatu pada sasaran. Kata ini juga dipakai untuk menebak jawaban atau memilih nama secara acak.",
       "example": {
        "jp": "答えを当てる。",
@@ -12914,7 +12914,7 @@
      }
     ]
    },
-   "game_meaning": "Menebak",
+   "game_meaning": "Menempelkan; menebak",
    "theme": "Umum",
    "explanation": "当てる adalah bentuk transitif dari 当たる, berarti mengenai atau menempelkan sesuatu pada sasaran. Kata ini juga dipakai untuk menebak jawaban atau memilih nama secara acak.",
    "contexts": [
@@ -12928,7 +12928,7 @@
     },
     {
      "condition": "Menebak jawaban",
-     "context_meaning": "menebak",
+     "context_meaning": "Menempelkan; menebak",
      "example_ja": "答えを当てる。",
      "example_kana": "こたえをあてる。",
      "example_romaji": "kotae o ateru.",
@@ -15678,7 +15678,7 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "menitipkan, menjaga, bertanggung jawab atas",
+    "id": "menjaga titipan, menjaga, bertanggung jawab atas",
     "en": "to look after / to take care of / to keep / to hold on to / to keep in custody / to be put in charge of / to be given responsibility for / to be entrusted with / to withhold (an announcement) / to reserve (judgment) / to leave undecided / to take upon oneself (to do) / to settle (a matter) oneself",
     "senses": [
      {
@@ -15705,7 +15705,7 @@
      }
     ]
    },
-   "game_meaning": "Menitipkan",
+   "game_meaning": "Menjaga titipan",
    "theme": "Umum",
    "explanation": "Berarti menerima titipan atau bertanggung jawab menjaga sesuatu untuk orang lain. Sudut pandangnya adalah pihak yang menerima, bukan yang menitipkan.",
    "contexts": [
@@ -20956,7 +20956,7 @@
      {
       "condition": "Layanan transportasi",
       "meaning": "Penerbangan",
-      "explanation": "便 berarti layanan transportasi seperti penerbangan atau pelayaran, dan juga berarti surat atau pos. Sebagai akhiran sering dipakai untuk menyebut rute, misalnya 東京行き便.",
+      "explanation": "便 berarti layanan transportasi seperti penerbangan atau pelayaran, dan juga berarti surat atau pos. Sebagai akhiran sering dipakai untuk menyebut rute, misalnya 東京行き便. Makna lain yang juga perlu diketahui: kesempatan.",
       "example": {
        "jp": "午後の便で大阪へ行く。",
        "jp_kana": "ごごのびんでおおさかへいく。",
@@ -20967,7 +20967,7 @@
      {
       "condition": "Surat/pos",
       "meaning": "Surat",
-      "explanation": "便 berarti layanan transportasi seperti penerbangan atau pelayaran, dan juga berarti surat atau pos. Sebagai akhiran sering dipakai untuk menyebut rute, misalnya 東京行き便.",
+      "explanation": "便 berarti layanan transportasi seperti penerbangan atau pelayaran, dan juga berarti surat atau pos. Sebagai akhiran sering dipakai untuk menyebut rute, misalnya 東京行き便. Makna lain yang juga perlu diketahui: kesempatan.",
       "example": {
        "jp": "便が届いたら知らせてください。",
        "jp_kana": "びんがとどいたらしらせてください。",
@@ -20979,7 +20979,7 @@
    },
    "game_meaning": "Penerbangan",
    "theme": "Umum",
-   "explanation": "便 berarti layanan transportasi seperti penerbangan atau pelayaran, dan juga berarti surat atau pos. Sebagai akhiran sering dipakai untuk menyebut rute, misalnya 東京行き便.",
+   "explanation": "便 berarti layanan transportasi seperti penerbangan atau pelayaran, dan juga berarti surat atau pos. Sebagai akhiran sering dipakai untuk menyebut rute, misalnya 東京行き便. Makna lain yang juga perlu diketahui: kesempatan.",
    "contexts": [
     {
      "condition": "Layanan transportasi",
@@ -21989,7 +21989,7 @@
      },
      {
       "condition": "Menyumbang uang",
-      "meaning": "donasi",
+      "meaning": "Penggalangan dana; donasi",
       "explanation": "募金 berarti menggalang atau mengumpulkan dana untuk tujuan tertentu, seperti bantuan bencana. Kata ini juga merujuk pada uang yang dikumpulkan itu sendiri.",
       "example": {
        "jp": "被災地に募金した。",
@@ -22000,7 +22000,7 @@
      }
     ]
    },
-   "game_meaning": "Donasi",
+   "game_meaning": "Penggalangan dana; donasi",
    "theme": "Umum",
    "explanation": "募金 berarti menggalang atau mengumpulkan dana untuk tujuan tertentu, seperti bantuan bencana. Kata ini juga merujuk pada uang yang dikumpulkan itu sendiri.",
    "contexts": [
@@ -22014,7 +22014,7 @@
     },
     {
      "condition": "Menyumbang uang",
-     "context_meaning": "donasi",
+     "context_meaning": "Penggalangan dana; donasi",
      "example_ja": "被災地に募金した。",
      "example_kana": "ひさいちにぼきんした。",
      "example_romaji": "hisaichi ni bokin shita.",
@@ -22240,12 +22240,12 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "peternakan, ladang ternak, padang rumput",
+    "id": "ladang ternak, padang rumput",
     "en": "farm (livestock) / stock farm / ranch / station / pasture / meadow / grazing land",
     "senses": [
      {
       "condition": "Peternakan tempat memelihara hewan",
-      "meaning": "Peternakan",
+      "meaning": "Ladang ternak",
       "explanation": "牧場 merujuk pada lahan luas tempat hewan ternak seperti sapi atau kuda dipelihara dan digembalakan. Kata ini mencakup peternakan sekaligus padang rumput penggembalaan.",
       "example": {
        "jp": "牧場で牛を育てている。",
@@ -22267,13 +22267,13 @@
      }
     ]
    },
-   "game_meaning": "Peternakan",
+   "game_meaning": "Ladang ternak",
    "theme": "Tempat",
    "explanation": "牧場 merujuk pada lahan luas tempat hewan ternak seperti sapi atau kuda dipelihara dan digembalakan. Kata ini mencakup peternakan sekaligus padang rumput penggembalaan.",
    "contexts": [
     {
      "condition": "Peternakan tempat memelihara hewan",
-     "context_meaning": "Peternakan",
+     "context_meaning": "Ladang ternak",
      "example_ja": "牧場で牛を育てている。",
      "example_kana": "ぼくじょうでうしをそだてている。",
      "example_romaji": "bokujou de ushi o sodatete iru.",
@@ -23526,7 +23526,7 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "raksasa, sangat besar, luas",
+    "id": "sangat besar, luas",
     "en": "huge / vast / enormous / colossal / extensive / large / swelling / expansion",
     "senses": [
      {
@@ -23553,7 +23553,7 @@
      }
     ]
    },
-   "game_meaning": "Raksasa",
+   "game_meaning": "Sangat besar",
    "theme": "Umum",
    "explanation": "膨大 menggambarkan sesuatu yang sangat besar dalam jumlah atau skala, seperti data, biaya, atau jumlah. Kata ini sering dipakai untuk hal abstrak yang volumenya luar biasa.",
    "contexts": [
@@ -28433,7 +28433,7 @@
    "misc": [],
    "register": "formal",
    "meaning": {
-    "id": "barang, material, logistik, persediaan",
+    "id": "barang, material, persediaan",
     "en": "goods / materials / commodities / resources / supplies",
     "senses": [
      {
@@ -28460,7 +28460,7 @@
      }
     ]
    },
-   "game_meaning": "Logistik",
+   "game_meaning": "Barang; material",
    "theme": "Umum",
    "explanation": "物資 berarti barang atau material yang dibutuhkan, seperti bahan pokok, persediaan, atau logistik. Kata ini sering dipakai dalam konteks bantuan bencana atau kebutuhan militer.",
    "contexts": [
@@ -29296,7 +29296,7 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "boomen, demam tren, ledakan (ekonomi)",
+    "id": "tren, demam tren, ledakan (ekonomi)",
     "en": "boom / craze / fad / (economic) boom / boom (of a boat) / (microphone) boom",
     "senses": [
      {
@@ -29323,7 +29323,7 @@
      }
     ]
    },
-   "game_meaning": "Boomen",
+   "game_meaning": "Tren",
    "theme": "Umum",
    "explanation": "ブーム berarti lonjakan popularitas atau tren yang sedang digandrungi banyak orang dalam suatu periode. Kata ini juga dipakai untuk ledakan ekonomi atau lonjakan permintaan.",
    "contexts": [
@@ -29433,12 +29433,12 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "bel, alarm pribadi",
+    "id": "buzzer, alarm, alarm pribadi",
     "en": "buzzer / personal alarm (loud buzzer to attract attention in case of attack)",
     "senses": [
      {
       "condition": "Bel penanda waktu atau panggilan",
-      "meaning": "bel",
+      "meaning": "Buzzer; alarm",
       "explanation": "ブザー adalah bunyi bel listrik yang digunakan untuk memberi tanda atau memperingatkan. Selain bel biasa, kata ini juga merujuk pada alarm pribadi yang dibunyikan untuk menarik perhatian saat terancam.",
       "example": {
        "jp": "ブザーが鳴ったら教室に入ってください。",
@@ -29460,13 +29460,13 @@
      }
     ]
    },
-   "game_meaning": "Bel",
+   "game_meaning": "Buzzer; alarm",
    "theme": "Benda",
    "explanation": "ブザー adalah bunyi bel listrik yang digunakan untuk memberi tanda atau memperingatkan. Selain bel biasa, kata ini juga merujuk pada alarm pribadi yang dibunyikan untuk menarik perhatian saat terancam.",
    "contexts": [
     {
      "condition": "Bel penanda waktu atau panggilan",
-     "context_meaning": "bel",
+     "context_meaning": "Buzzer; alarm",
      "example_ja": "ブザーが鳴ったら教室に入ってください。",
      "example_kana": "ぶざーがなったらきょうしつにはいってください。",
      "example_romaji": "buzā ga nattara kyōshitsu ni haitte kudasai.",
@@ -29857,7 +29857,7 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "lonceng, bel",
+    "id": "lonceng",
     "en": "chime / bell (e.g. doorbell)",
     "senses": [
      {
@@ -29884,7 +29884,7 @@
      }
     ]
    },
-   "game_meaning": "Bel",
+   "game_meaning": "Lonceng",
    "theme": "Benda",
    "explanation": "チャイム berarti lonceng atau bel, terutama bel pintu dan bel sekolah. Kata ini juga bisa merujuk pada nada dering atau bunyi bel itu sendiri.",
    "contexts": [
@@ -35416,7 +35416,7 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "sesak napas, tercekik, asfiksia",
+    "id": "tercekik, asfiksia",
     "en": "suffocation / choking / asphyxia",
     "senses": [
      {
@@ -35432,7 +35432,7 @@
      }
     ]
    },
-   "game_meaning": "Sesak napas",
+   "game_meaning": "Tercekik",
    "theme": "Umum",
    "explanation": "窒息 berarti kondisi tubuh kekurangan oksigen sehingga sulit bernapas, seperti tercekik atau sesak napas. Kata ini dipakai dalam konteks medis dan keselamatan.",
    "contexts": [
@@ -36863,7 +36863,7 @@
    "misc": [],
    "register": "formal",
    "meaning": {
-    "id": "karya tulis, buku, tulisan",
+    "id": "karya tulis, tulisan",
     "en": "(written) work / book / writings",
     "senses": [
      {
@@ -36879,7 +36879,7 @@
      },
      {
       "condition": "Daftar buku penulis",
-      "meaning": "Buku",
+      "meaning": "Karya tulis",
       "explanation": "著書 berarti buku atau karya tulis yang dihasilkan seseorang, biasanya penulis atau akademisi. Bersifat formal dan sering muncul dalam biografi atau pengantar penulis.",
       "example": {
        "jp": "著書一覧を確認する。",
@@ -36890,7 +36890,7 @@
      }
     ]
    },
-   "game_meaning": "Buku",
+   "game_meaning": "Karya tulis",
    "theme": "Umum",
    "explanation": "著書 berarti buku atau karya tulis yang dihasilkan seseorang, biasanya penulis atau akademisi. Bersifat formal dan sering muncul dalam biografi atau pengantar penulis.",
    "contexts": [
@@ -36904,7 +36904,7 @@
     },
     {
      "condition": "Daftar buku penulis",
-     "context_meaning": "Buku",
+     "context_meaning": "Karya tulis",
      "example_ja": "著書一覧を確認する。",
      "example_kana": "ちょしょいちらんをかくにんする。",
      "example_romaji": "chosho ichiran o kakunin suru.",
@@ -37251,12 +37251,12 @@
    "misc": [],
    "register": "formal",
    "meaning": {
-    "id": "besar dan panjang, raksasa, megah",
+    "id": "besar dan panjang, panjang dan besar, megah",
     "en": "long and large / tall and large / grand / huge",
     "senses": [
      {
       "condition": "Bangunan besar",
-      "meaning": "Raksasa",
+      "meaning": "Panjang dan besar",
       "explanation": "長大 menggambarkan sesuatu yang panjang sekaligus besar, seperti bangunan raksasa atau proyek berskala besar. Kata ini cenderung formal dan sering dipakai dalam tulisan.",
       "example": {
        "jp": "長大な橋が川に架かっている。",
@@ -37278,13 +37278,13 @@
      }
     ]
    },
-   "game_meaning": "Raksasa",
+   "game_meaning": "Panjang dan besar",
    "theme": "Umum",
    "explanation": "長大 menggambarkan sesuatu yang panjang sekaligus besar, seperti bangunan raksasa atau proyek berskala besar. Kata ini cenderung formal dan sering dipakai dalam tulisan.",
    "contexts": [
     {
      "condition": "Bangunan besar",
-     "context_meaning": "Raksasa",
+     "context_meaning": "Panjang dan besar",
      "example_ja": "長大な橋が川に架かっている。",
      "example_kana": "ちょうだいなはしがかわにかかっている。",
      "example_romaji": "choudai na hashi ga kawa ni kakatte iru.",
@@ -37408,7 +37408,7 @@
      },
      {
       "condition": "Film layar lebar",
-      "meaning": "Film panjang",
+      "meaning": "Karya panjang",
       "explanation": "長編 merujuk pada karya yang panjang, seperti novel tebal, film berdurasi panjang, atau puisi panjang. Sering dipakai untuk membedakan dengan karya pendek (短編).",
       "example": {
        "jp": "話題の長編映画を見に行った。",
@@ -37419,7 +37419,7 @@
      }
     ]
    },
-   "game_meaning": "Film panjang",
+   "game_meaning": "Karya panjang",
    "theme": "Umum",
    "explanation": "長編 merujuk pada karya yang panjang, seperti novel tebal, film berdurasi panjang, atau puisi panjang. Sering dipakai untuk membedakan dengan karya pendek (短編).",
    "contexts": [
@@ -37433,7 +37433,7 @@
     },
     {
      "condition": "Film layar lebar",
-     "context_meaning": "Film panjang",
+     "context_meaning": "Karya panjang",
      "example_ja": "話題の長編映画を見に行った。",
      "example_kana": "わだいのちょうへんえいがをみにいった。",
      "example_romaji": "wadai no chouhen eiga o mi ni itta.",
@@ -37839,7 +37839,7 @@
    "misc": [],
    "register": "formal",
    "meaning": {
-    "id": "kepala badan, direktur, sekretaris (pemerintahan)",
+    "id": "kepala badan, pejabat tinggi, sekretaris (pemerintahan)",
     "en": "secretary (government) / director / chief",
     "senses": [
      {
@@ -37855,7 +37855,7 @@
      },
      {
       "condition": "Lembaga penegak hukum",
-      "meaning": "Direktur",
+      "meaning": "Pejabat tinggi",
       "explanation": "長官 adalah sebutan untuk pejabat tinggi yang memimpin sebuah badan atau lembaga pemerintah, seperti 長官 (kepala badan). Dalam konteks pemerintahan diterjemahkan sebagai sekretaris atau direktur jenderal.",
       "example": {
        "jp": "警察庁長官が会見を開いた。",
@@ -37866,7 +37866,7 @@
      }
     ]
    },
-   "game_meaning": "Direktur",
+   "game_meaning": "Pejabat tinggi",
    "theme": "Profesi",
    "explanation": "長官 adalah sebutan untuk pejabat tinggi yang memimpin sebuah badan atau lembaga pemerintah, seperti 長官 (kepala badan). Dalam konteks pemerintahan diterjemahkan sebagai sekretaris atau direktur jenderal.",
    "contexts": [
@@ -37880,7 +37880,7 @@
     },
     {
      "condition": "Lembaga penegak hukum",
-     "context_meaning": "Direktur",
+     "context_meaning": "Pejabat tinggi",
      "example_ja": "警察庁長官が会見を開いた。",
      "example_kana": "けいさつちょうちょうかんがかいけんをひらいた。",
      "example_romaji": "keisatsu-chou choukan ga kaiken o hiraita.",
@@ -39294,7 +39294,7 @@
      }
     ]
    },
-   "game_meaning": "Terhenti",
+   "game_meaning": "Penghentian; terputus",
    "theme": "Umum",
    "explanation": "中断 berarti terhentinya sesuatu di tengah jalan, baik sementara maupun permanen. Dipakai untuk rapat, siaran, pekerjaan, dan sebagainya.",
    "contexts": [
@@ -39792,12 +39792,12 @@
    ],
    "register": "standar",
    "meaning": {
-    "id": "relai, siaran langsung, siaran relay",
+    "id": "relai, relai siaran, siaran relay",
     "en": "relay / hook-up / relay broadcasting",
     "senses": [
      {
       "condition": "Siaran langsung pertandingan",
-      "meaning": "siaran langsung",
+      "meaning": "Relai siaran",
       "explanation": "中継 berarti relai atau siaran langsung dari suatu lokasi, misalnya pertandingan olahraga. Juga bisa berarti menyambung atau merelai sinyal.",
       "example": {
        "jp": "試合はテレビで中継される。",
@@ -39819,13 +39819,13 @@
      }
     ]
    },
-   "game_meaning": "Siaran langsung",
+   "game_meaning": "Relai siaran",
    "theme": "Umum",
    "explanation": "中継 berarti relai atau siaran langsung dari suatu lokasi, misalnya pertandingan olahraga. Juga bisa berarti menyambung atau merelai sinyal.",
    "contexts": [
     {
      "condition": "Siaran langsung pertandingan",
-     "context_meaning": "siaran langsung",
+     "context_meaning": "Relai siaran",
      "example_ja": "試合はテレビで中継される。",
      "example_kana": "しあいはてれびでちゅうけいされる。",
      "example_romaji": "shiai wa terebi de chuukei sareru.",
@@ -43745,7 +43745,7 @@
      }
     ]
    },
-   "game_meaning": "Jalan buntu",
+   "game_meaning": "Memecahkan kebuntuan",
    "theme": "Umum",
    "explanation": "Berarti memecahkan atau membuka situasi buntu (deadlock), misalnya dalam negosiasi atau masalah. Sering dipakai dalam bentuk 打開する.",
    "contexts": [
@@ -44675,7 +44675,7 @@
      }
     ]
    },
-   "game_meaning": "Menegaskan",
+   "game_meaning": "Penegasan; pernyataan tegas",
    "theme": "Umum",
    "explanation": "断言 berarti menyatakan sesuatu dengan tegas dan pasti, tanpa keraguan. Kata ini sering dipakai dalam konteks formal seperti pernyataan resmi atau argumen yang kuat.",
    "contexts": [
@@ -45008,7 +45008,7 @@
      }
     ]
    },
-   "game_meaning": "Truk",
+   "game_meaning": "Truk jungkit",
    "theme": "Umum",
    "explanation": "ダンプ adalah singkatan dari dump truck, yaitu truk pengangkut yang baknya bisa diangkat untuk membuang muatan. Kata ini juga bisa berarti tindakan membuang atau membongkar muatan.",
    "contexts": [
@@ -45071,7 +45071,7 @@
      }
     ]
    },
-   "game_meaning": "Elastis",
+   "game_meaning": "Elastisitas",
    "theme": "Umum",
    "explanation": "弾力 berarti kemampuan suatu benda kembali ke bentuk semula setelah ditekan, atau kelenturan. Kata ini sering dipakai untuk menggambarkan tekstur makanan, bahan, maupun kekenyalan otot.",
    "contexts": [
@@ -46116,7 +46116,7 @@
      }
     ]
    },
-   "game_meaning": "Lolos",
+   "game_meaning": "Lepas dari",
    "theme": "Umum",
    "explanation": "脱する adalah bentuk verba dari 脱 yang berarti lolos atau keluar dari suatu keadaan, bahaya, atau kerangka. Kata ini terdengar lebih formal dan sering muncul dalam tulisan.",
    "contexts": [
@@ -46318,7 +46318,7 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "pengunduran diri, keluar, penarikan diri",
+    "id": "pengunduran diri, mengundurkan diri, penarikan diri",
     "en": "withdrawal (e.g. from an organization) / secession / leaving / pulling out",
     "senses": [
      {
@@ -46334,7 +46334,7 @@
      },
      {
       "condition": "Keluar dari klub",
-      "meaning": "keluar",
+      "meaning": "Mengundurkan diri",
       "explanation": "脱退 berarti keluar atau mengundurkan diri dari suatu organisasi, partai, atau kelompok. Kata ini menekankan tindakan resmi meninggalkan keanggotaan.",
       "example": {
        "jp": "けがでクラブを脱退することになった。",
@@ -46345,7 +46345,7 @@
      }
     ]
    },
-   "game_meaning": "Keluar",
+   "game_meaning": "Mengundurkan diri",
    "theme": "Umum",
    "explanation": "脱退 berarti keluar atau mengundurkan diri dari suatu organisasi, partai, atau kelompok. Kata ini menekankan tindakan resmi meninggalkan keanggotaan.",
    "contexts": [
@@ -46359,7 +46359,7 @@
     },
     {
      "condition": "Keluar dari klub",
-     "context_meaning": "keluar",
+     "context_meaning": "Mengundurkan diri",
      "example_ja": "けがでクラブを脱退することになった。",
      "example_kana": "けがでクラブをだったいすることになった。",
      "example_romaji": "kega de kurabu o dattai suru koto ni natta.",
@@ -47525,7 +47525,7 @@
    ],
    "register": "standar",
    "meaning": {
-    "id": "bisul, benjolan, jerawat",
+    "id": "benjolan, bisul, jerawat",
     "en": "tumour / tumor / growth / boil / ulcer / abscess / rash / pimple",
     "senses": [
      {
@@ -47552,7 +47552,7 @@
      }
     ]
    },
-   "game_meaning": "Bisul",
+   "game_meaning": "Benjolan; bisul",
    "theme": "Umum",
    "explanation": "出来物 merujuk pada benjolan atau pertumbuhan abnormal di kulit, seperti bisul, jerawat, atau abses. Kata ini umum dipakai dalam percakapan sehari-hari tentang masalah kulit.",
    "contexts": [
@@ -52614,14 +52614,16 @@
    "id": "jlpt_4ec7fe1166",
    "level": "N1",
    "kana": "どれどれ",
-   "kanji": "何々",
+   "kanji": "何れ何れ",
    "hepburn": "doredore",
    "kunrei": "doredore",
-   "misc": [],
+   "misc": [
+    "uk"
+   ],
    "register": "kasual",
    "meaning": {
     "id": "yang mana, mana saja",
-    "en": "which (emphatic)",
+    "en": "which / well / now / c'mon",
     "senses": [
      {
       "condition": "Memilih atau memeriksa",
@@ -52649,8 +52651,13 @@
      "example_id": "Mana ya, mana yang bagus ya."
     }
    ],
-   "tags": [],
-   "pos": [],
+   "tags": [
+    "uk"
+   ],
+   "pos": [
+    "pn",
+    "int"
+   ],
    "jmdict_id": "jlpt_4ec7fe1166",
    "package": "jlpt_n1",
    "kind": "word",
@@ -55146,7 +55153,7 @@
    "misc": [],
    "register": "kasual",
    "meaning": {
-    "id": "lagipula, bagaimanapun juga, toh",
+    "id": "bagaimanapun juga, toh",
     "en": "in any case / regardless / either way / after all / no matter what / anyway / since it makes no difference anyway (you might as well ...) / since it won't change the outcome / if you are doing it regardless",
     "senses": [
      {
@@ -55173,7 +55180,7 @@
      }
     ]
    },
-   "game_meaning": "Lagipula",
+   "game_meaning": "Bagaimanapun juga",
    "theme": "Umum",
    "explanation": "どうせ dipakai untuk menyatakan bahwa apa pun yang dilakukan hasilnya tetap sama, sering bernada pasrah. Kata ini biasanya diikuti kesimpulan seperti 'toh percuma'.",
    "contexts": [
@@ -57271,12 +57278,12 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "huruf Latin, huruf alfabet",
+    "id": "huruf inggris, alfabet, huruf alfabet",
     "en": "English letter / alphabetic character",
     "senses": [
      {
       "condition": "Tulisan atau papan nama",
-      "meaning": "huruf Latin",
+      "meaning": "Huruf Inggris; alfabet",
       "explanation": "英字 berarti huruf Latin atau huruf alfabet yang dipakai dalam bahasa Inggris dan banyak bahasa lain. Kata ini menunjuk pada bentuk hurufnya, bukan bahasa Inggris secara keseluruhan.",
       "example": {
        "jp": "看板に英字で店名が書いてある。",
@@ -57287,13 +57294,13 @@
      }
     ]
    },
-   "game_meaning": "Huruf Latin",
+   "game_meaning": "Huruf Inggris; alfabet",
    "theme": "Umum",
    "explanation": "英字 berarti huruf Latin atau huruf alfabet yang dipakai dalam bahasa Inggris dan banyak bahasa lain. Kata ini menunjuk pada bentuk hurufnya, bukan bahasa Inggris secara keseluruhan.",
    "contexts": [
     {
      "condition": "Tulisan atau papan nama",
-     "context_meaning": "huruf Latin",
+     "context_meaning": "Huruf Inggris; alfabet",
      "example_ja": "看板に英字で店名が書いてある。",
      "example_kana": "かんばんにえいじでてんめいがかいてある。",
      "example_romaji": "kanban ni eiji de tenmei ga kaite aru.",
@@ -63416,7 +63423,7 @@
      }
     ]
    },
-   "game_meaning": "Penting",
+   "game_meaning": "Sangat diperlukan",
    "theme": "Umum",
    "explanation": "不可欠 berarti sesuatu yang tidak bisa ditinggalkan atau dihilangkan karena sangat penting. Kata ini sering dipakai untuk hal-hal yang menjadi syarat mutlak dalam suatu proses.",
    "contexts": [
@@ -69789,12 +69796,12 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "tebal, gemuk, besar",
+    "id": "gemuk, tebal, besar",
     "en": "fat / thick / deep (of a voice) / sonorous / daring / shameless / brazen / audacious",
     "senses": [
      {
       "condition": "Ketebalan benda",
-      "meaning": "tebal",
+      "meaning": "Gemuk; tebal",
       "explanation": "太い berarti tebal atau gemuk, dipakai untuk benda seperti batang pohon atau garis, serta untuk suara yang berat. Kata ini juga bisa berarti berani atau kurang ajar dalam konteks kiasan.",
       "example": {
        "jp": "この木は太いです。",
@@ -69816,13 +69823,13 @@
      }
     ]
    },
-   "game_meaning": "Tebal",
+   "game_meaning": "Gemuk; tebal",
    "theme": "Umum",
    "explanation": "太い berarti tebal atau gemuk, dipakai untuk benda seperti batang pohon atau garis, serta untuk suara yang berat. Kata ini juga bisa berarti berani atau kurang ajar dalam konteks kiasan.",
    "contexts": [
     {
      "condition": "Ketebalan benda",
-     "context_meaning": "tebal",
+     "context_meaning": "Gemuk; tebal",
      "example_ja": "この木は太いです。",
      "example_kana": "このきはふといです。",
      "example_romaji": "kono ki wa futoi desu.",
@@ -71241,7 +71248,7 @@
    ],
    "register": "formal",
    "meaning": {
-    "id": "terlampir, berafiliasi, bagian dari",
+    "id": "berafiliasi, bagian dari",
     "en": "being attached (to) / being affiliated (to) / belonging (to) / going with / attached school / affiliated school",
     "senses": [
      {
@@ -71268,7 +71275,7 @@
      }
     ]
    },
-   "game_meaning": "Terlampir",
+   "game_meaning": "Berafiliasi",
    "theme": "Umum",
    "explanation": "Kata benda/sifat yang berarti sesuatu yang melekat atau berafiliasi pada sesuatu yang lebih besar. Sering dipakai untuk sekolah atau lembaga yang menjadi bagian dari universitas.",
    "contexts": [
@@ -72588,7 +72595,7 @@
      }
     ]
    },
-   "game_meaning": "Konferensi",
+   "game_meaning": "Perkumpulan ilmiah; Akademi",
    "theme": "Umum",
    "explanation": "学会 adalah istilah untuk perkumpulan atau organisasi ilmiah, sekaligus untuk pertemuan/konferensi akademik tempat para peneliti mempresentasikan hasil penelitian. Dalam konteks kampus, kata ini paling sering muncul sebagai 'konferensi akademik'.",
    "contexts": [
@@ -73369,7 +73376,7 @@
      }
     ]
    },
-   "game_meaning": "Kelas",
+   "game_meaning": "Tingkat kelas; Tahun ajaran",
    "theme": "Umum",
    "explanation": "学年 berarti tingkat kelas atau tahun ajaran di sekolah, menunjukkan posisi siswa seperti kelas satu atau kelas dua. Kata ini juga bisa merujuk pada kelompok siswa dalam satu tingkat yang sama.",
    "contexts": [
@@ -74047,7 +74054,7 @@
      }
     ]
    },
-   "game_meaning": "Mata",
+   "game_meaning": "Poli mata",
    "theme": "Umum",
    "explanation": "眼科 berarti cabang kedokteran yang menangani penyakit mata. Dalam percakapan sehari-hari, kata ini lebih sering merujuk pada klinik mata tempat pasien berobat.",
    "contexts": [
@@ -77298,7 +77305,7 @@
      }
     ]
    },
-   "game_meaning": "Berlaku",
+   "game_meaning": "Yang berlaku",
    "theme": "Umum",
    "explanation": "現行 berarti sesuatu yang sedang berlaku atau beroperasi pada saat ini, biasanya merujuk pada hukum, peraturan, atau sistem. Kata ini menekankan perbandingan dengan versi lama atau versi yang akan datang.",
    "contexts": [
@@ -77522,7 +77529,7 @@
      }
     ]
    },
-   "game_meaning": "Kebebasan bicara",
+   "game_meaning": "Ucapan; Ekspresi pendapat",
    "theme": "Umum",
    "explanation": "言論 berarti ucapan atau ekspresi pandangan, sering dipakai dalam konteks kebebasan berpendapat dan diskusi publik. Kata ini bernuansa formal.",
    "contexts": [
@@ -78323,12 +78330,12 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "pembatasan, terbatas, membatasi",
+    "id": "pembatasan, membatasi",
     "en": "limit / restriction",
     "senses": [
      {
       "condition": "Produk edisi terbatas",
-      "meaning": "terbatas",
+      "meaning": "Pembatasan",
       "explanation": "限定 berarti membatasi atau menetapkan batas pada sesuatu, dan sering dipakai untuk produk edisi terbatas atau penawaran khusus. Kata ini menekankan bahwa jumlah atau cakupannya sengaja dibatasi.",
       "example": {
        "jp": "限定販売の商品を買った。",
@@ -78350,13 +78357,13 @@
      }
     ]
    },
-   "game_meaning": "Terbatas",
+   "game_meaning": "Pembatasan",
    "theme": "Umum",
    "explanation": "限定 berarti membatasi atau menetapkan batas pada sesuatu, dan sering dipakai untuk produk edisi terbatas atau penawaran khusus. Kata ini menekankan bahwa jumlah atau cakupannya sengaja dibatasi.",
    "contexts": [
     {
      "condition": "Produk edisi terbatas",
-     "context_meaning": "terbatas",
+     "context_meaning": "Pembatasan",
      "example_ja": "限定販売の商品を買った。",
      "example_kana": "げんていはんばいのしょうひんをかった。",
      "example_romaji": "Gentei hanbai no shouhin o katta.",
@@ -83291,12 +83298,12 @@
    ],
    "register": "standar",
    "meaning": {
-    "id": "keras kepala, gigih, agung",
+    "id": "agung, keras kepala, gigih",
     "en": "great / grand / obstinate / stubborn",
     "senses": [
      {
       "condition": "Sifat keras kepala",
-      "meaning": "keras kepala",
+      "meaning": "Agung; keras kepala",
       "explanation": "強気 dalam bentuk arkais ini berarti agung atau keras kepala. Makna ini sudah jarang digunakan dalam bahasa Jepang modern.",
       "example": {
        "jp": "彼は強気な性格で知られている。",
@@ -83307,13 +83314,13 @@
      }
     ]
    },
-   "game_meaning": "Keras kepala",
+   "game_meaning": "Agung; keras kepala",
    "theme": "Umum",
    "explanation": "強気 dalam bentuk arkais ini berarti agung atau keras kepala. Makna ini sudah jarang digunakan dalam bahasa Jepang modern.",
    "contexts": [
     {
      "condition": "Sifat keras kepala",
-     "context_meaning": "keras kepala",
+     "context_meaning": "Agung; keras kepala",
      "example_ja": "彼は強気な性格で知られている。",
      "example_kana": "かれはごうぎなせいかくでしられている。",
      "example_romaji": "kare wa gougi na seikaku de shirarete iru.",
@@ -89925,12 +89932,12 @@
    ],
    "register": "standar",
    "meaning": {
-    "id": "memetik, menjentikkan, memantulkan",
+    "id": "menjentik, memetik, menjentikkan, memantulkan",
     "en": "to flip / to snap / to flick / to repel / to use (an abacus) / to calculate / to strum / to pluck the strings (of a guitar, etc.)",
     "senses": [
      {
       "condition": "Memetik senar gitar",
-      "meaning": "Memetik",
+      "meaning": "Menjentik; memetik",
       "explanation": "Kata kerja ini berarti menjentikkan atau memantulkan sesuatu dengan jari, seperti memetik senar gitar atau menghitung dengan sempoa. Juga bisa berarti menolak atau memantulkan benda.",
       "example": {
        "jp": "ギターの弦を弾く。",
@@ -89952,13 +89959,13 @@
      }
     ]
    },
-   "game_meaning": "Memetik",
+   "game_meaning": "Menjentik; memetik",
    "theme": "Umum",
    "explanation": "Kata kerja ini berarti menjentikkan atau memantulkan sesuatu dengan jari, seperti memetik senar gitar atau menghitung dengan sempoa. Juga bisa berarti menolak atau memantulkan benda.",
    "contexts": [
     {
      "condition": "Memetik senar gitar",
-     "context_meaning": "Memetik",
+     "context_meaning": "Menjentik; memetik",
      "example_ja": "ギターの弦を弾く。",
      "example_kana": "ぎたーのげんをはじく。",
      "example_romaji": "Gitaa no gen o hajiku.",
@@ -91122,12 +91129,12 @@
    ],
    "register": "formal",
    "meaning": {
-    "id": "pengiriman, penempatan, pekerja kontrak",
+    "id": "pengiriman, pengiriman pekerja, pekerja kontrak",
     "en": "dispatch / despatch / deployment / temporary employee (esp. from an agency) / temporary worker / agency temp",
     "senses": [
      {
       "condition": "Mengirim staf",
-      "meaning": "Penempatan",
+      "meaning": "Pengiriman pekerja",
       "explanation": "Kata benda ini berarti mengirim atau menempatkan seseorang untuk suatu tugas, misalnya staf ke cabang lain. Sebagai singkatan, juga merujuk pada pekerja kontrak dari agen penyalur.",
       "example": {
        "jp": "社員を海外に派遣する。",
@@ -91149,13 +91156,13 @@
      }
     ]
    },
-   "game_meaning": "Penempatan",
+   "game_meaning": "Pengiriman pekerja",
    "theme": "Profesi",
    "explanation": "Kata benda ini berarti mengirim atau menempatkan seseorang untuk suatu tugas, misalnya staf ke cabang lain. Sebagai singkatan, juga merujuk pada pekerja kontrak dari agen penyalur.",
    "contexts": [
     {
      "condition": "Mengirim staf",
-     "context_meaning": "Penempatan",
+     "context_meaning": "Pengiriman pekerja",
      "example_ja": "社員を海外に派遣する。",
      "example_kana": "しゃいんをかいがいにはけんする。",
      "example_romaji": "Shain o kaigai ni haken suru.",
@@ -91194,12 +91201,12 @@
    "misc": [],
    "register": "formal",
    "meaning": {
-    "id": "pembatalan, penghapusan, pemusnahan",
+    "id": "pembuangan dokumen, pembatalan, penghapusan, pemusnahan",
     "en": "tearing up and discarding (e.g. documents) / destruction / annulment / cancellation / abrogation / voiding / breaking (e.g. a treaty) / reversal (of an original ruling on appeal) / quashing",
     "senses": [
      {
       "condition": "Membatalkan perjanjian",
-      "meaning": "Pembatalan",
+      "meaning": "Pembuangan dokumen; pembatalan",
       "explanation": "Kata benda ini berarti membatalkan atau menghapus sesuatu secara resmi, seperti dokumen, perjanjian, atau putusan hukum. Bernuansa formal dan administratif.",
       "example": {
        "jp": "両国は条約を破棄した。",
@@ -91221,13 +91228,13 @@
      }
     ]
    },
-   "game_meaning": "Pembatalan",
+   "game_meaning": "Pembuangan dokumen; pembatalan",
    "theme": "Umum",
    "explanation": "Kata benda ini berarti membatalkan atau menghapus sesuatu secara resmi, seperti dokumen, perjanjian, atau putusan hukum. Bernuansa formal dan administratif.",
    "contexts": [
     {
      "condition": "Membatalkan perjanjian",
-     "context_meaning": "Pembatalan",
+     "context_meaning": "Pembuangan dokumen; pembatalan",
      "example_ja": "両国は条約を破棄した。",
      "example_kana": "りょうこくはじょうやくをはきした。",
      "example_romaji": "Ryoukoku wa jouyaku o haki shita.",
@@ -104226,7 +104233,7 @@
      }
     ]
    },
-   "game_meaning": "Sinar matahari",
+   "game_meaning": "Terkena sinar matahari",
    "theme": "Cuaca",
    "explanation": "Menunjukkan seberapa banyak sinar matahari yang masuk ke suatu tempat, misalnya kondisi rumah yang terang oleh matahari. Sering dipakai saat membicarakan kualitas hunian atau lokasi.",
    "contexts": [
@@ -105336,7 +105343,7 @@
     "senses": [
      {
       "condition": "Keadaan darurat",
-      "meaning": "Darurat",
+      "meaning": "Darurat; luar biasa",
       "explanation": "非常 memiliki dua makna utama: keadaan darurat, dan sesuatu yang luar biasa atau ekstrem. Dalam gabungan seperti 非常口 berarti pintu darurat, sedangkan 非常に berarti 'sangat'.",
       "example": {
        "jp": "非常のときはエレベーターを使わないでください。",
@@ -105358,13 +105365,13 @@
      }
     ]
    },
-   "game_meaning": "Darurat",
+   "game_meaning": "Darurat; luar biasa",
    "theme": "Umum",
    "explanation": "非常 memiliki dua makna utama: keadaan darurat, dan sesuatu yang luar biasa atau ekstrem. Dalam gabungan seperti 非常口 berarti pintu darurat, sedangkan 非常に berarti 'sangat'.",
    "contexts": [
     {
      "condition": "Keadaan darurat",
-     "context_meaning": "Darurat",
+     "context_meaning": "Darurat; luar biasa",
      "example_ja": "非常のときはエレベーターを使わないでください。",
      "example_kana": "ひじょうのときはエレベーターをつかわないでください。",
      "example_romaji": "hijou no toki wa erebeetaa o tsukawanaide kudasai.",
@@ -105679,7 +105686,7 @@
    "register": "standar",
    "meaning": {
     "id": "tempat teduh, bayangan",
-    "en": "shade / shadow / sunshine / sunlight",
+    "en": "shade / shadow",
     "senses": [
      {
       "condition": "Berteduh",
@@ -109089,12 +109096,12 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "lemah, buruk, minim, lusuh",
+    "id": "lemah, minim, buruk, lusuh",
     "en": "poor / meagre / meager / feeble / scanty / shabby / insubstantial",
     "senses": [
      {
       "condition": "Kondisi tubuh",
-      "meaning": "Lemah",
+      "meaning": "Lemah; minim",
       "explanation": "Kata sifat yang berarti lemah, buruk, atau minim. Bisa menggambarkan tubuh yang lemah maupun isi yang tidak memadai atau tampak lusuh.",
       "example": {
        "jp": "彼は体が貧弱だ。",
@@ -109116,13 +109123,13 @@
      }
     ]
    },
-   "game_meaning": "Lemah",
+   "game_meaning": "Lemah; minim",
    "theme": "Umum",
    "explanation": "Kata sifat yang berarti lemah, buruk, atau minim. Bisa menggambarkan tubuh yang lemah maupun isi yang tidak memadai atau tampak lusuh.",
    "contexts": [
     {
      "condition": "Kondisi tubuh",
-     "context_meaning": "Lemah",
+     "context_meaning": "Lemah; minim",
      "example_ja": "彼は体が貧弱だ。",
      "example_kana": "かれはからだがひんじゃくだ。",
      "example_romaji": "kare wa karada ga hinjaku da.",
@@ -111565,7 +111572,7 @@
    ],
    "register": "standar",
    "meaning": {
-    "id": "nekat, putus asa, mati-matian",
+    "id": "nekat, berjuang mati-matian, mati-matian",
     "en": "frantic / frenetic / desperate / inevitable death / brinkmate (inevitable checkmate)",
     "senses": [
      {
@@ -111592,7 +111599,7 @@
      }
     ]
    },
-   "game_meaning": "Putus asa",
+   "game_meaning": "Berjuang mati-matian",
    "theme": "Umum",
    "explanation": "必死 secara harfiah berarti kematian yang tak terhindarkan, tetapi dalam pemakaian sehari-hari berarti bersikap nekat atau berusaha mati-matian. Dalam konteks shogi, kata ini merujuk pada posisi skakmat yang tak terhindarkan.",
    "contexts": [
@@ -112023,7 +112030,7 @@
      }
     ]
    },
-   "game_meaning": "Lalu lintas",
+   "game_meaning": "Lalu lintas pejalan kaki",
    "theme": "Umum",
    "explanation": "人通り merujuk pada banyak-sedikitnya orang yang lewat di suatu jalan. Sering dipakai dalam frasa seperti 人通りが多い (ramai orang lewat) atau 人通りが少ない (sepi).",
    "contexts": [
@@ -115680,12 +115687,12 @@
    ],
    "register": "standar",
    "meaning": {
-    "id": "terbuka, mulai mekar, tersenyum lebar",
+    "id": "lepas jahitannya, merekah, mulai mekar, tersenyum lebar",
     "en": "to come apart at the seams / to be ripped / to be torn / to begin to open / to begin to bloom / to smile broadly / to break into a smile",
     "senses": [
      {
       "condition": "Jahitan terbuka",
-      "meaning": "terbuka",
+      "meaning": "Lepas jahitannya; merekah",
       "explanation": "綻びる secara harfiah berarti jahitan yang terbuka atau kain yang sobek. Secara kiasan, kata ini dipakai untuk bunga yang mulai mekar atau senyum yang melebar.",
       "example": {
        "jp": "ズボンの縫い目が綻びた。",
@@ -115718,13 +115725,13 @@
      }
     ]
    },
-   "game_meaning": "Terbuka",
+   "game_meaning": "Lepas jahitannya; merekah",
    "theme": "Umum",
    "explanation": "綻びる secara harfiah berarti jahitan yang terbuka atau kain yang sobek. Secara kiasan, kata ini dipakai untuk bunga yang mulai mekar atau senyum yang melebar.",
    "contexts": [
     {
      "condition": "Jahitan terbuka",
-     "context_meaning": "terbuka",
+     "context_meaning": "Lepas jahitannya; merekah",
      "example_ja": "ズボンの縫い目が綻びた。",
      "example_kana": "ズボンのぬいめがほころびた。",
      "example_romaji": "zubon no nuime ga hokorobita.",
@@ -117313,7 +117320,7 @@
      }
     ]
    },
-   "game_meaning": "Penghangat",
+   "game_meaning": "Menjaga kehangatan",
    "theme": "Umum",
    "explanation": "保温 berarti menjaga sesuatu tetap hangat atau mempertahankan panas. Kata ini sering dipakai untuk termos, makanan, atau bangunan.",
    "contexts": [
@@ -120126,7 +120133,7 @@
      },
      {
       "condition": "Bidang studi",
-      "meaning": "bidang",
+      "meaning": "Arah; bidang",
       "explanation": "方面 berarti arah atau daerah tertentu, dan juga bisa berarti bidang atau aspek, misalnya bidang studi. Kata ini sering dipakai dengan kata depan seperti この方面 (daerah ini).",
       "example": {
        "jp": "彼は経済の方面に詳しい。",
@@ -120137,7 +120144,7 @@
      }
     ]
    },
-   "game_meaning": "Bidang",
+   "game_meaning": "Arah; bidang",
    "theme": "Arah",
    "explanation": "方面 berarti arah atau daerah tertentu, dan juga bisa berarti bidang atau aspek, misalnya bidang studi. Kata ini sering dipakai dengan kata depan seperti この方面 (daerah ini).",
    "contexts": [
@@ -120151,7 +120158,7 @@
     },
     {
      "condition": "Bidang studi",
-     "context_meaning": "bidang",
+     "context_meaning": "Arah; bidang",
      "example_ja": "彼は経済の方面に詳しい。",
      "example_kana": "かれはけいざいのほうめんにくわしい。",
      "example_romaji": "Kare wa keizai no houmen ni kuwashii.",
@@ -120619,12 +120626,12 @@
    "misc": [],
    "register": "formal",
    "meaning": {
-    "id": "kebijakan, langkah, rencana",
+    "id": "rencana, kebijakan, langkah",
     "en": "plan / measure / means / scheme / policy",
     "senses": [
      {
       "condition": "Langkah kebijakan",
-      "meaning": "Kebijakan",
+      "meaning": "Rencana; kebijakan",
       "explanation": "方策 berarti rencana atau langkah yang diambil untuk mencapai tujuan tertentu. Umum dipakai dalam konteks kebijakan pemerintahan atau strategi bisnis.",
       "example": {
        "jp": "政府は新しい方策を打ち出した。",
@@ -120635,13 +120642,13 @@
      }
     ]
    },
-   "game_meaning": "Kebijakan",
+   "game_meaning": "Rencana; kebijakan",
    "theme": "Umum",
    "explanation": "方策 berarti rencana atau langkah yang diambil untuk mencapai tujuan tertentu. Umum dipakai dalam konteks kebijakan pemerintahan atau strategi bisnis.",
    "contexts": [
     {
      "condition": "Langkah kebijakan",
-     "context_meaning": "Kebijakan",
+     "context_meaning": "Rencana; kebijakan",
      "example_ja": "政府は新しい方策を打ち出した。",
      "example_kana": "せいふはあたらしいほうさくをうちだした。",
      "example_romaji": "Seifu wa atarashii housaku o uchidashita.",
@@ -120846,7 +120853,7 @@
      }
     ]
    },
-   "game_meaning": "Radioaktif",
+   "game_meaning": "Radioaktivitas",
    "theme": "Umum",
    "explanation": "放射能 secara ilmiah berarti radioaktivitas, tetapi dalam percakapan sehari-hari sering dipakai untuk merujuk pada radiasi atau bahan radioaktif itu sendiri.",
    "contexts": [
@@ -123645,7 +123652,7 @@
    "misc": [],
    "register": "formal",
    "meaning": {
-    "id": "tidak selalu, tidak bisa digeneralisasi",
+    "id": "secara umum, tidak bisa digeneralisasi",
     "en": "unconditionally / as a rule",
     "senses": [
      {
@@ -123661,7 +123668,7 @@
      },
      {
       "condition": "Menyatakan penolakan generalisasi",
-      "meaning": "tidak selalu",
+      "meaning": "Secara umum",
       "explanation": "「一概に」adalah kata keterangan yang berarti 'secara umum' atau 'tanpa terkecuali', tetapi dalam praktiknya hampir selalu dipakai dalam bentuk negatif seperti 一概に言えない (tidak bisa digeneralisasi).",
       "example": {
        "jp": "一概にそうとは限らない。",
@@ -123672,7 +123679,7 @@
      }
     ]
    },
-   "game_meaning": "Tidak selalu",
+   "game_meaning": "Secara umum",
    "theme": "Umum",
    "explanation": "「一概に」adalah kata keterangan yang berarti 'secara umum' atau 'tanpa terkecuali', tetapi dalam praktiknya hampir selalu dipakai dalam bentuk negatif seperti 一概に言えない (tidak bisa digeneralisasi).",
    "contexts": [
@@ -123686,7 +123693,7 @@
     },
     {
      "condition": "Menyatakan penolakan generalisasi",
-     "context_meaning": "tidak selalu",
+     "context_meaning": "Secara umum",
      "example_ja": "一概にそうとは限らない。",
      "example_kana": "いちがいにそうとはかぎらない。",
      "example_romaji": "ichigai ni sou to wa kagiranai.",
@@ -127798,7 +127805,7 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "keberangkatan, perjalanan pergi, menuju",
+    "id": "perjalanan pergi, menuju",
     "en": "the way there / outbound leg / outbound trip / departing leg / bound for ... / outbound ticket",
     "senses": [
      {
@@ -127825,7 +127832,7 @@
      }
     ]
    },
-   "game_meaning": "Keberangkatan",
+   "game_meaning": "Perjalanan pergi",
    "theme": "Umum",
    "explanation": "「行き」berarti perjalanan pergi atau keberangkatan, kebalikan dari perjalanan pulang. Sebagai akhiran, kata ini berarti menuju suatu tujuan, seperti dalam 東京行き.",
    "contexts": [
@@ -130524,7 +130531,7 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "mengantuk, tidur-tiduran, terkantuk-kantuk",
+    "id": "tertidur sebentar, tidur-tiduran, terkantuk-kantuk",
     "en": "nodding off (while sitting) / dozing",
     "senses": [
      {
@@ -130540,7 +130547,7 @@
      }
     ]
    },
-   "game_meaning": "Mengantuk",
+   "game_meaning": "Tertidur sebentar",
    "theme": "Umum",
    "explanation": "居眠り berarti tertidur sebentar sambil duduk, misalnya di kelas atau di kereta. Kata ini menekankan tidur singkat yang tidak disengaja.",
    "contexts": [
@@ -135405,7 +135412,7 @@
      {
       "condition": "Rasa sakit fisik",
       "meaning": "sakit",
-      "explanation": "Kata sifat yang berarti sakit atau nyeri secara fisik. Dalam ragam kolokial juga dipakai untuk hal yang memalukan atau merugikan.",
+      "explanation": "Kata sifat yang berarti sakit atau nyeri secara fisik. Dalam ragam kolokial juga dipakai untuk hal yang memalukan atau merugikan. Makna lain yang juga perlu diketahui: menyakitkan.",
       "example": {
        "jp": "頭が痛いです。",
        "jp_kana": "あたまがいたいです。",
@@ -135416,7 +135423,7 @@
      {
       "condition": "Memalukan (kolokial)",
       "meaning": "memalukan",
-      "explanation": "Kata sifat yang berarti sakit atau nyeri secara fisik. Dalam ragam kolokial juga dipakai untuk hal yang memalukan atau merugikan.",
+      "explanation": "Kata sifat yang berarti sakit atau nyeri secara fisik. Dalam ragam kolokial juga dipakai untuk hal yang memalukan atau merugikan. Makna lain yang juga perlu diketahui: menyakitkan.",
       "example": {
        "jp": "痛い失敗をした。",
        "jp_kana": "いたいしっぱいをした。",
@@ -135428,7 +135435,7 @@
    },
    "game_meaning": "Sakit",
    "theme": "Umum",
-   "explanation": "Kata sifat yang berarti sakit atau nyeri secara fisik. Dalam ragam kolokial juga dipakai untuk hal yang memalukan atau merugikan.",
+   "explanation": "Kata sifat yang berarti sakit atau nyeri secara fisik. Dalam ragam kolokial juga dipakai untuk hal yang memalukan atau merugikan. Makna lain yang juga perlu diketahui: menyakitkan.",
    "contexts": [
     {
      "condition": "Rasa sakit fisik",
@@ -142085,7 +142092,7 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "waktu, musim, periode",
+    "id": "waktu, periode",
     "en": "time / season / period / phase / stage",
     "senses": [
      {
@@ -142101,7 +142108,7 @@
      },
      {
       "condition": "Musim yang tepat untuk sesuatu",
-      "meaning": "musim",
+      "meaning": "Waktu; periode",
       "explanation": "時期 berarti waktu, musim, atau periode tertentu, terutama yang berkaitan dengan suatu peristiwa atau keadaan. Kata ini dipakai untuk menunjukkan tahap atau masa yang tepat untuk sesuatu.",
       "example": {
        "jp": "桜の時期になると観光客が増える。",
@@ -142112,7 +142119,7 @@
      }
     ]
    },
-   "game_meaning": "Musim",
+   "game_meaning": "Waktu; periode",
    "theme": "Umum",
    "explanation": "時期 berarti waktu, musim, atau periode tertentu, terutama yang berkaitan dengan suatu peristiwa atau keadaan. Kata ini dipakai untuk menunjukkan tahap atau masa yang tepat untuk sesuatu.",
    "contexts": [
@@ -142126,7 +142133,7 @@
     },
     {
      "condition": "Musim yang tepat untuk sesuatu",
-     "context_meaning": "musim",
+     "context_meaning": "Waktu; periode",
      "example_ja": "桜の時期になると観光客が増える。",
      "example_kana": "さくらのじきになるとかんこうきゃくがふえる。",
      "example_romaji": "Sakura no jiki ni naru to kankōkyaku ga fueru.",
@@ -158925,12 +158932,12 @@
    "misc": [],
    "register": "formal",
    "meaning": {
-    "id": "konferensi pers, wawancara, pertemuan resmi",
+    "id": "pertemuan, wawancara, pertemuan resmi",
     "en": "interview / audience / meeting / (viewing) party",
     "senses": [
      {
       "condition": "Konferensi pers",
-      "meaning": "konferensi pers",
+      "meaning": "Pertemuan; wawancara",
       "explanation": "Kata ini merujuk pada pertemuan resmi, terutama konferensi pers dengan wartawan atau audiensi resmi. Digunakan dalam konteks berita dan acara formal.",
       "example": {
        "jp": "首相が記者会見を行った。",
@@ -158952,13 +158959,13 @@
      }
     ]
    },
-   "game_meaning": "Konferensi pers",
+   "game_meaning": "Pertemuan; wawancara",
    "theme": "Umum",
    "explanation": "Kata ini merujuk pada pertemuan resmi, terutama konferensi pers dengan wartawan atau audiensi resmi. Digunakan dalam konteks berita dan acara formal.",
    "contexts": [
     {
      "condition": "Konferensi pers",
-     "context_meaning": "konferensi pers",
+     "context_meaning": "Pertemuan; wawancara",
      "example_ja": "首相が記者会見を行った。",
      "example_kana": "しゅしょうがきしゃかいけんをおこなった。",
      "example_romaji": "shushou ga kisha kaiken o okonatta.",
@@ -160141,7 +160148,7 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "hierarki, lapisan, tingkatan",
+    "id": "lapisan, tingkatan",
     "en": "class / level / stratum / layer / hierarchy",
     "senses": [
      {
@@ -160157,7 +160164,7 @@
      },
      {
       "condition": "Struktur data komputer",
-      "meaning": "hierarki",
+      "meaning": "Lapisan; tingkatan",
       "explanation": "階層 berarti lapisan atau tingkatan dalam suatu struktur, seperti kelas sosial, organisasi, atau sistem data. Menunjukkan susunan bertingkat.",
       "example": {
        "jp": "ファイルの階層を確認してください。",
@@ -160168,7 +160175,7 @@
      }
     ]
    },
-   "game_meaning": "Hierarki",
+   "game_meaning": "Lapisan; tingkatan",
    "theme": "Umum",
    "explanation": "階層 berarti lapisan atau tingkatan dalam suatu struktur, seperti kelas sosial, organisasi, atau sistem data. Menunjukkan susunan bertingkat.",
    "contexts": [
@@ -160182,7 +160189,7 @@
     },
     {
      "condition": "Struktur data komputer",
-     "context_meaning": "hierarki",
+     "context_meaning": "Lapisan; tingkatan",
      "example_ja": "ファイルの階層を確認してください。",
      "example_kana": "ファイルのかいそうをかくにんしてください。",
      "example_romaji": "fairu no kaisou o kakunin shite kudasai.",
@@ -161971,12 +161978,12 @@
    ],
    "register": "kasual",
    "meaning": {
-    "id": "utang, tagihan, gantungan",
+    "id": "kredit, tagihan, gantungan",
     "en": "credit / money owed on an account / bill / hanger / holder / rest / rack / peg / hook / stand / in the process of (doing) / midway through / half-(done) / on the verge of / just about to / hot noodles in broth / wholesale price as a proportion of the list price (in tenths)",
     "senses": [
      {
       "condition": "Utang di toko",
-      "meaning": "utang",
+      "meaning": "Kredit; tagihan",
       "explanation": "掛け memiliki banyak arti tergantung konteks: bisa berarti utang atau tagihan (biasanya disingkat dari 掛け売り), bisa berarti gantungan atau rak, dan sebagai akhiran bisa berarti 'sedang dalam proses'. Karena polisemi, artinya sangat bergantung pada situasi.",
       "example": {
        "jp": "この店は掛けで買える。",
@@ -162009,13 +162016,13 @@
      }
     ]
    },
-   "game_meaning": "Utang",
+   "game_meaning": "Kredit; tagihan",
    "theme": "Umum",
    "explanation": "掛け memiliki banyak arti tergantung konteks: bisa berarti utang atau tagihan (biasanya disingkat dari 掛け売り), bisa berarti gantungan atau rak, dan sebagai akhiran bisa berarti 'sedang dalam proses'. Karena polisemi, artinya sangat bergantung pada situasi.",
    "contexts": [
     {
      "condition": "Utang di toko",
-     "context_meaning": "utang",
+     "context_meaning": "Kredit; tagihan",
      "example_ja": "この店は掛けで買える。",
      "example_kana": "このみせはかけでかえる。",
      "example_romaji": "kono mise wa kake de kaeru.",
@@ -163958,12 +163965,12 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "kekurangan, merusak sedikit, menggores",
+    "id": "merusak sedikit, kekurangan, menggores",
     "en": "to chip / to nick / to break / to crack / to lack",
     "senses": [
      {
       "condition": "Kekurangan sesuatu yang penting",
-      "meaning": "kekurangan",
+      "meaning": "Merusak sedikit; kekurangan",
       "explanation": "欠く berarti merusak sedikit permukaan benda, tetapi lebih sering dipakai untuk menyatakan kekurangan atau ketiadaan sesuatu yang penting. Kata ini umum dalam ungkapan formal.",
       "example": {
        "jp": "水は欠くことのできないものだ。",
@@ -163985,13 +163992,13 @@
      }
     ]
    },
-   "game_meaning": "Kekurangan",
+   "game_meaning": "Merusak sedikit; kekurangan",
    "theme": "Umum",
    "explanation": "欠く berarti merusak sedikit permukaan benda, tetapi lebih sering dipakai untuk menyatakan kekurangan atau ketiadaan sesuatu yang penting. Kata ini umum dalam ungkapan formal.",
    "contexts": [
     {
      "condition": "Kekurangan sesuatu yang penting",
-     "context_meaning": "kekurangan",
+     "context_meaning": "Merusak sedikit; kekurangan",
      "example_ja": "水は欠くことのできないものだ。",
      "example_kana": "みずはかくことのできないものだ。",
      "example_romaji": "mizu wa kaku koto no dekinai mono da.",
@@ -167693,7 +167700,7 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "ajakan, rekrutmen, bujukan",
+    "id": "ajakan, bujukan",
     "en": "invitation / solicitation / canvassing / canvasing / inducement / persuasion / encouragement",
     "senses": [
      {
@@ -167720,7 +167727,7 @@
      }
     ]
    },
-   "game_meaning": "Rekrutmen",
+   "game_meaning": "Ajakan; bujukan",
    "theme": "Umum",
    "explanation": "勧誘 berarti mengajak atau membujuk orang untuk bergabung, membeli, atau ikut serta dalam sesuatu. Kata ini umum dalam konteks rekrutmen, penawaran asuransi, atau kegiatan organisasi.",
    "contexts": [
@@ -169699,7 +169706,7 @@
      }
     ]
    },
-   "game_meaning": "Haru",
+   "game_meaning": "Emosi mendalam",
    "theme": "Umum",
    "explanation": "感慨 berarti emosi atau perasaan mendalam yang muncul saat merenung atau tergerak. Kata ini sering dipakai dalam ungkapan 感慨深い (sangat menyentuh) ketika merenungkan sesuatu yang bermakna.",
    "contexts": [
@@ -176104,7 +176111,7 @@
      }
     ]
    },
-   "game_meaning": "Kerja lembur",
+   "game_meaning": "Kerja berlebihan",
    "theme": "Umum",
    "explanation": "過労 berarti bekerja terlalu keras atau kelelahan akibat kerja berlebihan. Kata ini sering muncul dalam konteks masalah sosial Jepang seperti 過労死 (kematian akibat kerja berlebihan).",
    "contexts": [
@@ -176140,7 +176147,7 @@
    ],
    "register": "standar",
    "meaning": {
-    "id": "nyaris, hampir saja, dengan susah payah",
+    "id": "dengan susah payah, hampir saja",
     "en": "barely / narrowly / only just / with difficulty",
     "senses": [
      {
@@ -176156,7 +176163,7 @@
      }
     ]
    },
-   "game_meaning": "Nyaris",
+   "game_meaning": "Dengan susah payah",
    "theme": "Umum",
    "explanation": "辛うじて berarti nyaris atau hanya dengan susah payah berhasil melakukan sesuatu. Kata ini menekankan bahwa hasilnya sangat tipis dan hampir tidak tercapai.",
    "contexts": [
@@ -176390,7 +176397,7 @@
      }
     ]
    },
-   "game_meaning": "Kartu",
+   "game_meaning": "Kartu karuta",
    "theme": "Benda",
    "explanation": "Kata benda untuk kartu permainan tradisional Jepang, terutama hyakunin isshu atau iroha karuta. Berasal dari kata Portugis 'carta'.",
    "contexts": [
@@ -182237,7 +182244,7 @@
      }
     ]
    },
-   "game_meaning": "Valuta",
+   "game_meaning": "Pertukaran uang; wesel",
    "theme": "Umum",
    "explanation": "Kata benda dalam bidang keuangan yang berarti pertukaran mata uang, terutama valuta asing, atau wesel. Sering muncul dalam istilah seperti 為替レート (kurs).",
    "contexts": [
@@ -182476,7 +182483,7 @@
      }
     ]
    },
-   "game_meaning": "Pergi",
+   "game_meaning": "Pergi-pulang rutin",
    "theme": "Umum",
    "explanation": "通う menggambarkan pergerakan berulang antara dua tempat, terutama pergi ke sekolah, tempat kerja, atau tempat yang sering dikunjungi. Kata ini juga bisa berarti sesuatu yang mengalir atau beredar, seperti darah atau listrik.",
    "contexts": [
@@ -183685,7 +183692,7 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "bulu, kulit berbulu, belulang",
+    "id": "kulit berbulu, belulang",
     "en": "fur / skin / pelt / kanji \"fur\" radical",
     "senses": [
      {
@@ -183712,7 +183719,7 @@
      }
     ]
    },
-   "game_meaning": "Bulu",
+   "game_meaning": "Kulit berbulu",
    "theme": "Umum",
    "explanation": "毛皮 berarti kulit hewan yang berbulu, sering dipakai untuk bahan pakaian atau mantel. Juga bisa merujuk pada radikal kanji 毛.",
    "contexts": [
@@ -186335,7 +186342,7 @@
    ],
    "register": "standar",
    "meaning": {
-    "id": "bentuk, format, formalitas",
+    "id": "bentuk, format",
     "en": "form (as opposed to substance) / format / form / style / manner / formality / mode / form (bilinear, quadratic, etc.)",
     "senses": [
      {
@@ -186351,7 +186358,7 @@
      },
      {
       "condition": "Formalitas",
-      "meaning": "formalitas",
+      "meaning": "Bentuk; format",
       "explanation": "形式 berarti bentuk atau format sesuatu, sering kali berlawanan dengan isi atau substansi. Kata ini juga berarti formalitas atau aturan yang harus diikuti.",
       "example": {
        "jp": "形式を重んじる。",
@@ -186362,7 +186369,7 @@
      }
     ]
    },
-   "game_meaning": "Formalitas",
+   "game_meaning": "Bentuk; format",
    "theme": "Umum",
    "explanation": "形式 berarti bentuk atau format sesuatu, sering kali berlawanan dengan isi atau substansi. Kata ini juga berarti formalitas atau aturan yang harus diikuti.",
    "contexts": [
@@ -186376,7 +186383,7 @@
     },
     {
      "condition": "Formalitas",
-     "context_meaning": "formalitas",
+     "context_meaning": "Bentuk; format",
      "example_ja": "形式を重んじる。",
      "example_kana": "けいしきをおもんじる。",
      "example_romaji": "keishiki o omonjiru.",
@@ -198392,7 +198399,7 @@
      }
     ]
    },
-   "game_meaning": "Sekitar",
+   "game_meaning": "Lingkungan sekitar",
    "theme": "Tempat",
    "explanation": "近所 merujuk pada lingkungan tempat tinggal di sekitar rumah seseorang. Kata ini sering dipakai dalam frasa seperti 近所の人 (tetangga) atau 近所に (di sekitar sini).",
    "contexts": [
@@ -207397,7 +207404,7 @@
      {
       "condition": "Menetapkan cita-cita",
       "meaning": "bercita-cita menjadi",
-      "explanation": "Kata kerja ini berarti menetapkan tujuan atau cita-cita yang ingin dicapai. Bersifat agak kuno dan lebih banyak muncul dalam bahasa tulis atau pidato.",
+      "explanation": "Kata kerja ini berarti menetapkan tujuan atau cita-cita yang ingin dicapai. Bersifat agak kuno dan lebih banyak muncul dalam bahasa tulis atau pidato. Makna lain yang juga perlu diketahui: memberi hadiah (tanda terima kasih), mengadakan upacara peringatan.",
       "example": {
        "jp": "彼は音楽家を志している。",
        "jp_kana": "かれはおんがくかをこころざしている。",
@@ -207408,7 +207415,7 @@
      {
       "condition": "Bertujuan melakukan sesuatu",
       "meaning": "bertujuan, bertekad",
-      "explanation": "Kata kerja ini berarti menetapkan tujuan atau cita-cita yang ingin dicapai. Bersifat agak kuno dan lebih banyak muncul dalam bahasa tulis atau pidato.",
+      "explanation": "Kata kerja ini berarti menetapkan tujuan atau cita-cita yang ingin dicapai. Bersifat agak kuno dan lebih banyak muncul dalam bahasa tulis atau pidato. Makna lain yang juga perlu diketahui: memberi hadiah (tanda terima kasih), mengadakan upacara peringatan.",
       "example": {
        "jp": "留学を志す若者が増えた。",
        "jp_kana": "りゅうがくをこころざすわかものがふえた。",
@@ -207420,7 +207427,7 @@
    },
    "game_meaning": "Bercita-cita",
    "theme": "Umum",
-   "explanation": "Kata kerja ini berarti menetapkan tujuan atau cita-cita yang ingin dicapai. Bersifat agak kuno dan lebih banyak muncul dalam bahasa tulis atau pidato.",
+   "explanation": "Kata kerja ini berarti menetapkan tujuan atau cita-cita yang ingin dicapai. Bersifat agak kuno dan lebih banyak muncul dalam bahasa tulis atau pidato. Makna lain yang juga perlu diketahui: memberi hadiah (tanda terima kasih), mengadakan upacara peringatan.",
    "contexts": [
     {
      "condition": "Menetapkan cita-cita",
@@ -207775,7 +207782,7 @@
      {
       "condition": "Menyatakan cinta",
       "meaning": "menyatakan cinta",
-      "explanation": "告白 berarti mengakui kesalahan atau kejahatan. Dalam percakapan sehari-hari, kata ini paling sering dipakai untuk menyatakan perasaan cinta kepada seseorang.",
+      "explanation": "告白 berarti mengakui kesalahan atau kejahatan. Dalam percakapan sehari-hari, kata ini paling sering dipakai untuk menyatakan perasaan cinta kepada seseorang. Makna lain yang juga perlu diketahui: pernyataan cinta, pengakuan iman.",
       "example": {
        "jp": "彼に告白しようと思っている。",
        "jp_kana": "かれにこくはくしようとおもっている。",
@@ -207786,7 +207793,7 @@
      {
       "condition": "Mengakui kesalahan",
       "meaning": "pengakuan kesalahan",
-      "explanation": "告白 berarti mengakui kesalahan atau kejahatan. Dalam percakapan sehari-hari, kata ini paling sering dipakai untuk menyatakan perasaan cinta kepada seseorang.",
+      "explanation": "告白 berarti mengakui kesalahan atau kejahatan. Dalam percakapan sehari-hari, kata ini paling sering dipakai untuk menyatakan perasaan cinta kepada seseorang. Makna lain yang juga perlu diketahui: pernyataan cinta, pengakuan iman.",
       "example": {
        "jp": "犯人は罪を告白した。",
        "jp_kana": "はんにんはつみをこくはくした。",
@@ -207798,7 +207805,7 @@
    },
    "game_meaning": "Mengaku",
    "theme": "Umum",
-   "explanation": "告白 berarti mengakui kesalahan atau kejahatan. Dalam percakapan sehari-hari, kata ini paling sering dipakai untuk menyatakan perasaan cinta kepada seseorang.",
+   "explanation": "告白 berarti mengakui kesalahan atau kejahatan. Dalam percakapan sehari-hari, kata ini paling sering dipakai untuk menyatakan perasaan cinta kepada seseorang. Makna lain yang juga perlu diketahui: pernyataan cinta, pengakuan iman.",
    "contexts": [
     {
      "condition": "Menyatakan cinta",
@@ -208657,12 +208664,12 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "detail, kecil, teliti",
+    "id": "kecil, terperinci, teliti",
     "en": "small / fine / minute / minor / trivial / sensitive / attentive / careful / frugal / stingy",
     "senses": [
      {
       "condition": "Menjelaskan sesuatu secara rinci",
-      "meaning": "detail",
+      "meaning": "Kecil; terperinci",
       "explanation": "「細かい」 secara dasar berarti 'halus' atau 'berukuran kecil'. Dalam konteks pekerjaan atau penjelasan, artinya 'detail' atau 'teliti'. Namun dalam konteks uang, kata ini bisa berarti 'pelit' atau 'hitungannya ketat'.",
       "example": {
        "jp": "もっと細かい説明が必要です。",
@@ -208695,13 +208702,13 @@
      }
     ]
    },
-   "game_meaning": "Detail",
+   "game_meaning": "Kecil; terperinci",
    "theme": "Umum",
    "explanation": "「細かい」 secara dasar berarti 'halus' atau 'berukuran kecil'. Dalam konteks pekerjaan atau penjelasan, artinya 'detail' atau 'teliti'. Namun dalam konteks uang, kata ini bisa berarti 'pelit' atau 'hitungannya ketat'.",
    "contexts": [
     {
      "condition": "Menjelaskan sesuatu secara rinci",
-     "context_meaning": "detail",
+     "context_meaning": "Kecil; terperinci",
      "example_ja": "もっと細かい説明が必要です。",
      "example_kana": "もっとこまかいせつめいがひつようです。",
      "example_romaji": "motto komakai setsumei ga hitsuyō desu.",
@@ -209030,7 +209037,7 @@
      {
       "condition": "Mengisi senjata",
       "meaning": "Mengisi peluru",
-      "explanation": "込める berarti memasukkan atau mengisi sesuatu, seperti peluru ke senjata atau pajak ke harga. Kata ini juga sering dipakai secara kiasan untuk mencurahkan perasaan, usaha, atau doa ke dalam sesuatu.",
+      "explanation": "込める berarti memasukkan atau mengisi sesuatu, seperti peluru ke senjata atau pajak ke harga. Kata ini juga sering dipakai secara kiasan untuk mencurahkan perasaan, usaha, atau doa ke dalam sesuatu. Makna lain yang juga perlu diketahui: menyelimuti.",
       "example": {
        "jp": "銃に弾を込める。",
        "jp_kana": "じゅうにたまをこめる。",
@@ -209041,7 +209048,7 @@
      {
       "condition": "Mencurahkan perasaan",
       "meaning": "Mencurahkan",
-      "explanation": "込める berarti memasukkan atau mengisi sesuatu, seperti peluru ke senjata atau pajak ke harga. Kata ini juga sering dipakai secara kiasan untuk mencurahkan perasaan, usaha, atau doa ke dalam sesuatu.",
+      "explanation": "込める berarti memasukkan atau mengisi sesuatu, seperti peluru ke senjata atau pajak ke harga. Kata ini juga sering dipakai secara kiasan untuk mencurahkan perasaan, usaha, atau doa ke dalam sesuatu. Makna lain yang juga perlu diketahui: menyelimuti.",
       "example": {
        "jp": "心を込めて手紙を書いた。",
        "jp_kana": "こころをこめててがみをかいた。",
@@ -209052,7 +209059,7 @@
      {
       "condition": "Termasuk dalam harga",
       "meaning": "Termasuk",
-      "explanation": "込める berarti memasukkan atau mengisi sesuatu, seperti peluru ke senjata atau pajak ke harga. Kata ini juga sering dipakai secara kiasan untuk mencurahkan perasaan, usaha, atau doa ke dalam sesuatu.",
+      "explanation": "込める berarti memasukkan atau mengisi sesuatu, seperti peluru ke senjata atau pajak ke harga. Kata ini juga sering dipakai secara kiasan untuk mencurahkan perasaan, usaha, atau doa ke dalam sesuatu. Makna lain yang juga perlu diketahui: menyelimuti.",
       "example": {
        "jp": "この値段には税金が込められている。",
        "jp_kana": "このねだんにはぜいきんがこめられている。",
@@ -209064,7 +209071,7 @@
    },
    "game_meaning": "Memasukkan",
    "theme": "Umum",
-   "explanation": "込める berarti memasukkan atau mengisi sesuatu, seperti peluru ke senjata atau pajak ke harga. Kata ini juga sering dipakai secara kiasan untuk mencurahkan perasaan, usaha, atau doa ke dalam sesuatu.",
+   "explanation": "込める berarti memasukkan atau mengisi sesuatu, seperti peluru ke senjata atau pajak ke harga. Kata ini juga sering dipakai secara kiasan untuk mencurahkan perasaan, usaha, atau doa ke dalam sesuatu. Makna lain yang juga perlu diketahui: menyelimuti.",
    "contexts": [
     {
      "condition": "Mengisi senjata",
@@ -209121,7 +209128,7 @@
      {
       "condition": "Mengurung diri di kamar",
       "meaning": "Mengurung diri",
-      "explanation": "こもる berarti mengurung diri di dalam ruangan atau tempat tertutup. Kata ini juga dipakai untuk ruangan yang dipenuhi bau, asap, atau perasaan, serta untuk suara yang terdengar tertahan.",
+      "explanation": "こもる berarti mengurung diri di dalam ruangan atau tempat tertutup. Kata ini juga dipakai untuk ruangan yang dipenuhi bau, asap, atau perasaan, serta untuk suara yang terdengar tertahan. Makna lain yang juga perlu diketahui: terkurung gas/bau.",
       "example": {
        "jp": "彼は一日中部屋にこもっていた。",
        "jp_kana": "かれはひにちじゅうへやにこもっていた。",
@@ -209132,7 +209139,7 @@
      {
       "condition": "Ruangan penuh asap",
       "meaning": "Dipenuhi",
-      "explanation": "こもる berarti mengurung diri di dalam ruangan atau tempat tertutup. Kata ini juga dipakai untuk ruangan yang dipenuhi bau, asap, atau perasaan, serta untuk suara yang terdengar tertahan.",
+      "explanation": "こもる berarti mengurung diri di dalam ruangan atau tempat tertutup. Kata ini juga dipakai untuk ruangan yang dipenuhi bau, asap, atau perasaan, serta untuk suara yang terdengar tertahan. Makna lain yang juga perlu diketahui: terkurung gas/bau.",
       "example": {
        "jp": "部屋に煙がこもっている。",
        "jp_kana": "へやにけむりがこもっている。",
@@ -209143,7 +209150,7 @@
      {
       "condition": "Suara tertahan",
       "meaning": "Terdengar tertahan",
-      "explanation": "こもる berarti mengurung diri di dalam ruangan atau tempat tertutup. Kata ini juga dipakai untuk ruangan yang dipenuhi bau, asap, atau perasaan, serta untuk suara yang terdengar tertahan.",
+      "explanation": "こもる berarti mengurung diri di dalam ruangan atau tempat tertutup. Kata ini juga dipakai untuk ruangan yang dipenuhi bau, asap, atau perasaan, serta untuk suara yang terdengar tertahan. Makna lain yang juga perlu diketahui: terkurung gas/bau.",
       "example": {
        "jp": "彼の声はこもって聞こえた。",
        "jp_kana": "かれのこえはこもってきこえた。",
@@ -209155,7 +209162,7 @@
    },
    "game_meaning": "Mengurung diri",
    "theme": "Umum",
-   "explanation": "こもる berarti mengurung diri di dalam ruangan atau tempat tertutup. Kata ini juga dipakai untuk ruangan yang dipenuhi bau, asap, atau perasaan, serta untuk suara yang terdengar tertahan.",
+   "explanation": "こもる berarti mengurung diri di dalam ruangan atau tempat tertutup. Kata ini juga dipakai untuk ruangan yang dipenuhi bau, asap, atau perasaan, serta untuk suara yang terdengar tertahan. Makna lain yang juga perlu diketahui: terkurung gas/bau.",
    "contexts": [
     {
      "condition": "Mengurung diri di kamar",
@@ -210364,7 +210371,7 @@
      }
     ]
    },
-   "game_meaning": "Tertukar",
+   "game_meaning": "Mencampuradukkan",
    "theme": "Umum",
    "explanation": "混同 berarti mengacaukan atau mencampuradukkan dua hal yang seharusnya dibedakan, atau menggabungkan dua hal menjadi satu. Kata ini sering dipakai dalam konteks kesalahan memahami, misalnya menganggap dua konsep berbeda sebagai hal yang sama.",
    "contexts": [
@@ -210714,7 +210721,7 @@
      }
     ]
    },
-   "game_meaning": "Campuran",
+   "game_meaning": "Ras campuran",
    "theme": "Umum",
    "explanation": "混血 secara harfiah berarti 'darah campuran', merujuk pada orang yang lahir dari orang tua berbeda ras atau kebangsaan. Kata ini ditandai sebagai sensitif dalam kamus, sehingga dalam percakapan modern lebih disukai istilah seperti ハーフ atau 混血児 dengan hati-hati.",
    "contexts": [
@@ -211373,8 +211380,8 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "beberapa waktu lalu, kemarin",
-    "en": "the other day / lately / recently / during this period / meanwhile / in the meantime",
+    "id": "beberapa waktu lalu",
+    "en": "the other day / lately / recently / during this period",
     "senses": [
      {
       "condition": "Membicarakan kejadian yang baru-baru ini terjadi",
@@ -211400,7 +211407,7 @@
      }
     ]
    },
-   "game_meaning": "Kemarin",
+   "game_meaning": "Beberapa waktu lalu",
    "theme": "Umum",
    "explanation": "「このあいだ」 digunakan untuk merujuk pada waktu yang belum lama berlalu, biasanya beberapa hari atau minggu yang lalu. Kata ini lebih spesifik daripada 「最近」 karena menunjuk satu kejadian tertentu di masa lampau yang dekat.",
    "contexts": [
@@ -214090,12 +214097,12 @@
    "misc": [],
    "register": "formal",
    "meaning": {
-    "id": "kartu keluarga, catatan sipil",
+    "id": "registrasi keluarga, catatan sipil",
     "en": "family register / census",
     "senses": [
      {
       "condition": "Dokumen resmi keluarga",
-      "meaning": "kartu keluarga",
+      "meaning": "Registrasi keluarga",
       "explanation": "Kata benda ini merujuk pada dokumen resmi yang mencatat data anggota keluarga di Jepang. Diperlukan untuk berbagai urusan administratif.",
       "example": {
        "jp": "戸籍を取り寄せる。",
@@ -214117,13 +214124,13 @@
      }
     ]
    },
-   "game_meaning": "Kartu keluarga",
+   "game_meaning": "Registrasi keluarga",
    "theme": "Umum",
    "explanation": "Kata benda ini merujuk pada dokumen resmi yang mencatat data anggota keluarga di Jepang. Diperlukan untuk berbagai urusan administratif.",
    "contexts": [
     {
      "condition": "Dokumen resmi keluarga",
-     "context_meaning": "kartu keluarga",
+     "context_meaning": "Registrasi keluarga",
      "example_ja": "戸籍を取り寄せる。",
      "example_kana": "こせきをとりよせる。",
      "example_romaji": "koseki o toriyoseru.",
@@ -215083,7 +215090,7 @@
    ],
    "register": "standar",
    "meaning": {
-    "id": "memperbaiki, menetapkan, mengunci",
+    "id": "menetapkan, membuat tetap, mengunci",
     "en": "fixing (in place) / being fixed (in place) / securing / anchoring / fastening down / fixing (e.g. salary, capital) / keeping the same / fixation (histology) / user name (on an online forum like 2ch where the majority of users post anonymously) / user of an online handle (instead of posting anonymously)",
     "senses": [
      {
@@ -215121,7 +215128,7 @@
      }
     ]
    },
-   "game_meaning": "Memperbaiki",
+   "game_meaning": "Menetapkan; membuat tetap",
    "theme": "Umum",
    "explanation": "固定 berarti membuat sesuatu tetap pada tempatnya atau tidak berubah. Dalam konteks ekonomi bisa berarti gaji atau modal yang tetap, dan dalam konteks biologi berarti fiksasi. Ada juga pemakaian slang internet untuk nama pengguna tetap di forum anonim.",
    "contexts": [
@@ -216268,7 +216275,7 @@
      {
       "condition": "Kiat melakukan sesuatu",
       "meaning": "kiat, trik",
-      "explanation": "Kata benda ini paling sering berarti kiat atau trik untuk melakukan sesuatu dengan baik. Dalam makna lain, kata ini juga berarti tulang atau abu kremasi.",
+      "explanation": "Kata benda ini paling sering berarti kiat atau trik untuk melakukan sesuatu dengan baik. Dalam makna lain, kata ini juga berarti tulang atau abu kremasi. Makna lain yang juga perlu diketahui: sisa kremasi.",
       "example": {
        "jp": "料理のこつを教えてください。",
        "jp_kana": "りょうりのこつをおしえてください。",
@@ -216279,7 +216286,7 @@
      {
       "condition": "Makna tulang",
       "meaning": "tulang",
-      "explanation": "Kata benda ini paling sering berarti kiat atau trik untuk melakukan sesuatu dengan baik. Dalam makna lain, kata ini juga berarti tulang atau abu kremasi.",
+      "explanation": "Kata benda ini paling sering berarti kiat atau trik untuk melakukan sesuatu dengan baik. Dalam makna lain, kata ini juga berarti tulang atau abu kremasi. Makna lain yang juga perlu diketahui: sisa kremasi.",
       "example": {
        "jp": "魚の骨を取る。",
        "jp_kana": "さかなのこつをとる。",
@@ -216291,7 +216298,7 @@
    },
    "game_meaning": "Kiat",
    "theme": "Umum",
-   "explanation": "Kata benda ini paling sering berarti kiat atau trik untuk melakukan sesuatu dengan baik. Dalam makna lain, kata ini juga berarti tulang atau abu kremasi.",
+   "explanation": "Kata benda ini paling sering berarti kiat atau trik untuk melakukan sesuatu dengan baik. Dalam makna lain, kata ini juga berarti tulang atau abu kremasi. Makna lain yang juga perlu diketahui: sisa kremasi.",
    "contexts": [
     {
      "condition": "Kiat melakukan sesuatu",
@@ -216491,7 +216498,7 @@
      }
     ]
    },
-   "game_meaning": "Bilangan raksasa",
+   "game_meaning": "10^32",
    "theme": "Umum",
    "explanation": "溝 adalah satuan angka yang berarti 10 pangkat 32, sangat jarang dipakai dalam kehidupan sehari-hari. Kata ini hanya muncul dalam konteks matematika atau teks klasik.",
    "contexts": [
@@ -216955,7 +216962,7 @@
      {
       "condition": "Penjualan",
       "meaning": "lancar",
-      "explanation": "好調 berarti berada dalam kondisi yang baik atau berjalan lancar. Kata ini dipakai untuk menggambarkan penjualan yang meningkat, kondisi kesehatan yang baik, atau performa yang memuaskan.",
+      "explanation": "好調 berarti berada dalam kondisi yang baik atau berjalan lancar. Kata ini dipakai untuk menggambarkan penjualan yang meningkat, kondisi kesehatan yang baik, atau performa yang memuaskan. Makna lain yang juga perlu diketahui: menjanjikan.",
       "example": {
        "jp": "新製品の売れ行きは好調だ。",
        "jp_kana": "しんせいひんのうれゆきはこうちょうだ。",
@@ -216966,7 +216973,7 @@
      {
       "condition": "Kondisi fisik",
       "meaning": "dalam kondisi baik",
-      "explanation": "好調 berarti berada dalam kondisi yang baik atau berjalan lancar. Kata ini dipakai untuk menggambarkan penjualan yang meningkat, kondisi kesehatan yang baik, atau performa yang memuaskan.",
+      "explanation": "好調 berarti berada dalam kondisi yang baik atau berjalan lancar. Kata ini dipakai untuk menggambarkan penjualan yang meningkat, kondisi kesehatan yang baik, atau performa yang memuaskan. Makna lain yang juga perlu diketahui: menjanjikan.",
       "example": {
        "jp": "彼は最近体調が好調だ。",
        "jp_kana": "かれはさいきんたいちょうがこうちょうだ。",
@@ -216978,7 +216985,7 @@
    },
    "game_meaning": "Lancar",
    "theme": "Umum",
-   "explanation": "好調 berarti berada dalam kondisi yang baik atau berjalan lancar. Kata ini dipakai untuk menggambarkan penjualan yang meningkat, kondisi kesehatan yang baik, atau performa yang memuaskan.",
+   "explanation": "好調 berarti berada dalam kondisi yang baik atau berjalan lancar. Kata ini dipakai untuk menggambarkan penjualan yang meningkat, kondisi kesehatan yang baik, atau performa yang memuaskan. Makna lain yang juga perlu diketahui: menjanjikan.",
    "contexts": [
     {
      "condition": "Penjualan",
@@ -217235,7 +217242,7 @@
      {
       "condition": "Kelas bahasa",
       "meaning": "membaca dan menelaah",
-      "explanation": "講読 berarti kegiatan membaca dan menelaah teks, biasanya teks bahasa asing atau klasik, sambil memahami dan menerjemahkannya. Kata ini sering dipakai dalam konteks perkuliahan atau kelas bahasa.",
+      "explanation": "講読 berarti kegiatan membaca dan menelaah teks, biasanya teks bahasa asing atau klasik, sambil memahami dan menerjemahkannya. Kata ini sering dipakai dalam konteks perkuliahan atau kelas bahasa. Makna lain yang juga perlu diketahui: membaca terjemahan.",
       "example": {
        "jp": "授業で英文学の講読を行う。",
        "jp_kana": "じゅぎょうでえいぶんがくのこうどくをおこなう。",
@@ -217246,7 +217253,7 @@
      {
       "condition": "Teks klasik",
       "meaning": "pembacaan teks",
-      "explanation": "講読 berarti kegiatan membaca dan menelaah teks, biasanya teks bahasa asing atau klasik, sambil memahami dan menerjemahkannya. Kata ini sering dipakai dalam konteks perkuliahan atau kelas bahasa.",
+      "explanation": "講読 berarti kegiatan membaca dan menelaah teks, biasanya teks bahasa asing atau klasik, sambil memahami dan menerjemahkannya. Kata ini sering dipakai dalam konteks perkuliahan atau kelas bahasa. Makna lain yang juga perlu diketahui: membaca terjemahan.",
       "example": {
        "jp": "漢文の講読は難しい。",
        "jp_kana": "かんぶんのこうどくはむずかしい。",
@@ -217258,7 +217265,7 @@
    },
    "game_meaning": "Membaca",
    "theme": "Umum",
-   "explanation": "講読 berarti kegiatan membaca dan menelaah teks, biasanya teks bahasa asing atau klasik, sambil memahami dan menerjemahkannya. Kata ini sering dipakai dalam konteks perkuliahan atau kelas bahasa.",
+   "explanation": "講読 berarti kegiatan membaca dan menelaah teks, biasanya teks bahasa asing atau klasik, sambil memahami dan menerjemahkannya. Kata ini sering dipakai dalam konteks perkuliahan atau kelas bahasa. Makna lain yang juga perlu diketahui: membaca terjemahan.",
    "contexts": [
     {
      "condition": "Kelas bahasa",
@@ -217619,12 +217626,12 @@
    "misc": [],
    "register": "formal",
    "meaning": {
-    "id": "penyerahan, penerbitan, pemberian",
+    "id": "penyerahan, penerbitan izin, pemberian",
     "en": "delivery / issuance / handing over / granting",
     "senses": [
      {
       "condition": "Dokumen resmi",
-      "meaning": "penerbitan",
+      "meaning": "Penyerahan; penerbitan izin",
       "explanation": "交付 berarti penyerahan atau penerbitan sesuatu oleh pihak berwenang, seperti izin, sertifikat, atau salinan dokumen. Kata ini menekankan tindakan resmi menyerahkan barang tersebut kepada penerima.",
       "example": {
        "jp": "運転免許証が交付された。",
@@ -217646,13 +217653,13 @@
      }
     ]
    },
-   "game_meaning": "Penerbitan",
+   "game_meaning": "Penyerahan; penerbitan izin",
    "theme": "Umum",
    "explanation": "交付 berarti penyerahan atau penerbitan sesuatu oleh pihak berwenang, seperti izin, sertifikat, atau salinan dokumen. Kata ini menekankan tindakan resmi menyerahkan barang tersebut kepada penerima.",
    "contexts": [
     {
      "condition": "Dokumen resmi",
-     "context_meaning": "penerbitan",
+     "context_meaning": "Penyerahan; penerbitan izin",
      "example_ja": "運転免許証が交付された。",
      "example_kana": "うんてんめんきょしょうがこうふされた。",
      "example_romaji": "unten menkyoshou ga koufu sareta.",
@@ -217859,7 +217866,7 @@
      }
     ]
    },
-   "game_meaning": "Semangat",
+   "game_meaning": "Kegembiraan; rangsangan",
    "theme": "Umum",
    "explanation": "興奮 berarti keadaan terangsang atau bergairah, baik karena kegembiraan maupun kegelisahan. Kata ini dipakai untuk menggambarkan perasaan yang meningkat, misalnya sebelum pertandingan atau saat menunggu sesuatu.",
    "contexts": [
@@ -218449,7 +218456,7 @@
      }
     ]
    },
-   "game_meaning": "Industri",
+   "game_meaning": "Pemajuan industri",
    "theme": "Umum",
    "explanation": "興業 berarti memajukan industri atau mendirikan perusahaan industri baru. Kata ini sering muncul dalam nama perusahaan atau organisasi.",
    "contexts": [
@@ -219775,7 +219782,7 @@
      }
     ]
    },
-   "game_meaning": "Publikasi",
+   "game_meaning": "Membuka ke publik",
    "theme": "Umum",
    "explanation": "公開 berarti tindakan membuka atau menyajikan sesuatu kepada publik, seperti film, informasi, atau bangunan. Kata ini juga dipakai sebagai kata kerja する untuk merilis atau mengumumkan sesuatu secara resmi.",
    "contexts": [
@@ -222641,7 +222648,7 @@
     "senses": [
      {
       "condition": "Hukum",
-      "meaning": "penahanan",
+      "meaning": "Penahanan; pembatasan",
       "explanation": "拘束 berarti mengikat atau membatasi kebebasan sesuatu. Dalam konteks hukum, kata ini berarti penahanan seseorang oleh pihak berwenang; dalam konteks umum, berarti pembatasan kebebasan atau ruang gerak.",
       "example": {
        "jp": "容疑者は四十八時間拘束された。",
@@ -222663,13 +222670,13 @@
      }
     ]
    },
-   "game_meaning": "Penahanan",
+   "game_meaning": "Penahanan; pembatasan",
    "theme": "Umum",
    "explanation": "拘束 berarti mengikat atau membatasi kebebasan sesuatu. Dalam konteks hukum, kata ini berarti penahanan seseorang oleh pihak berwenang; dalam konteks umum, berarti pembatasan kebebasan atau ruang gerak.",
    "contexts": [
     {
      "condition": "Hukum",
-     "context_meaning": "penahanan",
+     "context_meaning": "Penahanan; pembatasan",
      "example_ja": "容疑者は四十八時間拘束された。",
      "example_kana": "ようぎしゃはよんじゅうはちじかんこうそくされた。",
      "example_romaji": "yougisha wa yonjuuhachijikan kousoku sareta.",
@@ -224826,7 +224833,7 @@
      }
     ]
    },
-   "game_meaning": "Pucuk",
+   "game_meaning": "Puncak pohon",
    "theme": "Umum",
    "explanation": "Kata benda ini berarti bagian paling atas pohon atau ujung ranting. Sering muncul dalam puisi dan bahasa sastra.",
    "contexts": [
@@ -225090,7 +225097,7 @@
      }
     ]
    },
-   "game_meaning": "Ward",
+   "game_meaning": "Distrik",
    "theme": "Tempat",
    "explanation": "区 adalah pembagian wilayah administratif, seperti distrik kota di Tokyo atau zona pos. Kata ini juga dipakai untuk wilayah pemilihan dan pembagian area lainnya.",
    "contexts": [
@@ -230004,7 +230011,7 @@
    "misc": [],
    "register": "formal",
    "meaning": {
-    "id": "surplus, laba, untung",
+    "id": "surplus, laba",
     "en": "(being in) the black / surplus / black letter",
     "senses": [
      {
@@ -230031,7 +230038,7 @@
      }
     ]
    },
-   "game_meaning": "Untung",
+   "game_meaning": "Surplus",
    "theme": "Umum",
    "explanation": "黒字 berarti kondisi keuangan yang surplus atau laba, biasanya dalam pembukuan usaha. Kata ini juga bisa berarti huruf berwarna hitam, tetapi pemakaian utamanya adalah istilah keuangan.",
    "contexts": [
@@ -231341,7 +231348,7 @@
      {
       "condition": "Fisika: pembiasan cahaya",
       "meaning": "pembiasan",
-      "explanation": "屈折 secara harfiah berarti peristiwa membengkok atau berbelok, terutama pembiasan cahaya dalam fisika. Dalam bahasa kiasan, kata ini dipakai untuk menggambarkan sifat, perasaan, atau logika yang menyimpang dari yang wajar. Dalam linguistik, kata ini juga berarti infleksi (perubahan bentuk kata).",
+      "explanation": "屈折 secara harfiah berarti peristiwa membengkok atau berbelok, terutama pembiasan cahaya dalam fisika. Dalam bahasa kiasan, kata ini dipakai untuk menggambarkan sifat, perasaan, atau logika yang menyimpang dari yang wajar. Dalam linguistik, kata ini juga berarti infleksi (perubahan bentuk kata). Makna lain yang juga perlu diketahui: pembengkokan.",
       "example": {
        "jp": "光は水に入ると屈折する。",
        "jp_kana": "ひかりはみずにはいるとくっせつする。",
@@ -231352,7 +231359,7 @@
      {
       "condition": "Kiasan: sifat atau pemikiran yang menyimpang",
       "meaning": "penyimpangan, kelainan",
-      "explanation": "屈折 secara harfiah berarti peristiwa membengkok atau berbelok, terutama pembiasan cahaya dalam fisika. Dalam bahasa kiasan, kata ini dipakai untuk menggambarkan sifat, perasaan, atau logika yang menyimpang dari yang wajar. Dalam linguistik, kata ini juga berarti infleksi (perubahan bentuk kata).",
+      "explanation": "屈折 secara harfiah berarti peristiwa membengkok atau berbelok, terutama pembiasan cahaya dalam fisika. Dalam bahasa kiasan, kata ini dipakai untuk menggambarkan sifat, perasaan, atau logika yang menyimpang dari yang wajar. Dalam linguistik, kata ini juga berarti infleksi (perubahan bentuk kata). Makna lain yang juga perlu diketahui: pembengkokan.",
       "example": {
        "jp": "彼の屈折した性格が問題だ。",
        "jp_kana": "かれのくっせつしたせいかくがもんだいだ。",
@@ -231363,7 +231370,7 @@
      {
       "condition": "Linguistik: infleksi kata",
       "meaning": "infleksi, perubahan bentuk kata",
-      "explanation": "屈折 secara harfiah berarti peristiwa membengkok atau berbelok, terutama pembiasan cahaya dalam fisika. Dalam bahasa kiasan, kata ini dipakai untuk menggambarkan sifat, perasaan, atau logika yang menyimpang dari yang wajar. Dalam linguistik, kata ini juga berarti infleksi (perubahan bentuk kata).",
+      "explanation": "屈折 secara harfiah berarti peristiwa membengkok atau berbelok, terutama pembiasan cahaya dalam fisika. Dalam bahasa kiasan, kata ini dipakai untuk menggambarkan sifat, perasaan, atau logika yang menyimpang dari yang wajar. Dalam linguistik, kata ini juga berarti infleksi (perubahan bentuk kata). Makna lain yang juga perlu diketahui: pembengkokan.",
       "example": {
        "jp": "動詞の屈折について学ぶ。",
        "jp_kana": "どうしのくっせつについてまなぶ。",
@@ -231375,7 +231382,7 @@
    },
    "game_meaning": "Pembiasan",
    "theme": "Umum",
-   "explanation": "屈折 secara harfiah berarti peristiwa membengkok atau berbelok, terutama pembiasan cahaya dalam fisika. Dalam bahasa kiasan, kata ini dipakai untuk menggambarkan sifat, perasaan, atau logika yang menyimpang dari yang wajar. Dalam linguistik, kata ini juga berarti infleksi (perubahan bentuk kata).",
+   "explanation": "屈折 secara harfiah berarti peristiwa membengkok atau berbelok, terutama pembiasan cahaya dalam fisika. Dalam bahasa kiasan, kata ini dipakai untuk menggambarkan sifat, perasaan, atau logika yang menyimpang dari yang wajar. Dalam linguistik, kata ini juga berarti infleksi (perubahan bentuk kata). Makna lain yang juga perlu diketahui: pembengkokan.",
    "contexts": [
     {
      "condition": "Fisika: pembiasan cahaya",
@@ -240988,7 +240995,7 @@
      },
      {
       "condition": "Pemesanan tiket konser",
-      "meaning": "pemesanan",
+      "meaning": "Penjualan di muka",
       "explanation": "前売り berarti penjualan di muka, yaitu penjualan tiket atau barang sebelum hari acara. Kata ini sering dipakai untuk tiket konser, bioskop, atau pertandingan yang dijual lebih awal.",
       "example": {
        "jp": "コンサートの前売りが始まった。",
@@ -240999,7 +241006,7 @@
      }
     ]
    },
-   "game_meaning": "Pemesanan",
+   "game_meaning": "Penjualan di muka",
    "theme": "Umum",
    "explanation": "前売り berarti penjualan di muka, yaitu penjualan tiket atau barang sebelum hari acara. Kata ini sering dipakai untuk tiket konser, bioskop, atau pertandingan yang dijual lebih awal.",
    "contexts": [
@@ -241013,7 +241020,7 @@
     },
     {
      "condition": "Pemesanan tiket konser",
-     "context_meaning": "pemesanan",
+     "context_meaning": "Penjualan di muka",
      "example_ja": "コンサートの前売りが始まった。",
      "example_kana": "コンサートのまえうりがはじまった。",
      "example_romaji": "Konsaato no maeuri ga hajimatta.",
@@ -246477,7 +246484,7 @@
    ],
    "register": "standar",
    "meaning": {
-    "id": "justru, tepat, tak diragukan lagi",
+    "id": "tepat sekali, tepat, tak diragukan lagi",
     "en": "certainly / surely / undoubtedly / evidently / really / truly / just / precisely / exactly",
     "senses": [
      {
@@ -246504,7 +246511,7 @@
      }
     ]
    },
-   "game_meaning": "Justru",
+   "game_meaning": "Tepat sekali",
    "theme": "Umum",
    "explanation": "正しく (まさしく) berarti tepat sekali, justru, atau tak diragukan lagi. Dipakai untuk menegaskan bahwa sesuatu benar-benar sesuai dengan yang dibayangkan.",
    "contexts": [
@@ -274739,33 +274746,33 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "timah (logam Pb)",
+    "id": "timbal (logam Pb)",
     "en": "lead (Pb)",
     "senses": [
      {
       "condition": "Bahan logam",
-      "meaning": "Timah",
-      "explanation": "鉛 adalah logam timah (Pb), unsur logam berat berwarna abu-abu. Kata ini merujuk pada bahan logam tersebut.",
+      "meaning": "Timbal",
+      "explanation": "鉛 adalah logam timbal (Pb), unsur logam berat berwarna abu-abu. Kata ini merujuk pada bahan logam tersebut.",
       "example": {
        "jp": "鉛は重い金属です。",
        "jp_kana": "なまりはおもいきんぞくです。",
        "romaji": "namari wa omoi kinzoku desu.",
-       "id": "Timah adalah logam yang berat."
+       "id": "Timbal adalah logam yang berat."
       }
      }
     ]
    },
-   "game_meaning": "Timah",
+   "game_meaning": "Timbal",
    "theme": "Umum",
-   "explanation": "鉛 adalah logam timah (Pb), unsur logam berat berwarna abu-abu. Kata ini merujuk pada bahan logam tersebut.",
+   "explanation": "鉛 adalah logam timbal (Pb), unsur logam berat berwarna abu-abu. Kata ini merujuk pada bahan logam tersebut.",
    "contexts": [
     {
      "condition": "Bahan logam",
-     "context_meaning": "Timah",
+     "context_meaning": "Timbal",
      "example_ja": "鉛は重い金属です。",
      "example_kana": "なまりはおもいきんぞくです。",
      "example_romaji": "namari wa omoi kinzoku desu.",
-     "example_id": "Timah adalah logam yang berat."
+     "example_id": "Timbal adalah logam yang berat."
     }
    ],
    "tags": [],
@@ -282344,7 +282351,7 @@
      }
     ]
    },
-   "game_meaning": "Kelas",
+   "game_meaning": "Siswa tahun ke-",
    "theme": "Umum",
    "explanation": "年生 adalah akhiran yang digunakan setelah angka untuk menyatakan tingkat kelas, seperti 一年生 (siswa kelas satu). Kata ini tidak berdiri sendiri.",
    "contexts": [
@@ -282939,7 +282946,7 @@
      }
     ]
    },
-   "game_meaning": "Kecanduan",
+   "game_meaning": "Antusias",
    "theme": "Umum",
    "explanation": "熱中 berarti keadaan sangat antusias atau tenggelam dalam suatu kegiatan. Kata ini biasanya dipakai dalam pola 〜に熱中する, misalnya ゲームに熱中する (asyik bermain gim).",
    "contexts": [
@@ -283146,7 +283153,7 @@
      }
     ]
    },
-   "game_meaning": "Kalori",
+   "game_meaning": "Jumlah panas",
    "theme": "Umum",
    "explanation": "熱量 berarti jumlah panas atau nilai kalori dalam ilmu fisika dan gizi. Secara kiasan, kata ini menggambarkan besarnya semangat atau gairah seseorang.",
    "contexts": [
@@ -284344,7 +284351,7 @@
    ],
    "register": "kasual",
    "meaning": {
-    "id": "tidak bisa, lemah dalam, tidak suka",
+    "id": "tidak pandai, lemah dalam, tidak suka",
     "en": "poor (at) / weak (in) / not very good (at) / not one's cup of tea / not one's favorite / difficult opponent / person one finds hard to deal with",
     "senses": [
      {
@@ -284371,7 +284378,7 @@
      }
     ]
    },
-   "game_meaning": "Tidak bisa",
+   "game_meaning": "Tidak pandai",
    "theme": "Umum",
    "explanation": "苦手 berarti tidak pandai dalam sesuatu atau merasa tidak nyaman terhadapnya. Kata ini juga bisa berarti tidak suka atau sulit dihadapi, misalnya orang yang sulit didekati.",
    "contexts": [
@@ -285662,7 +285669,7 @@
      }
     ]
    },
-   "game_meaning": "Kerabat",
+   "game_meaning": "Kerabat sedarah",
    "theme": "Keluarga",
    "explanation": "「肉親」berarti kerabat yang terikat hubungan darah, seperti orang tua, anak, atau saudara kandung.",
    "contexts": [
@@ -286351,7 +286358,7 @@
     "senses": [
      {
       "condition": "Mengenali sesuatu secara indrawi atau mental",
-      "meaning": "pengenalan",
+      "meaning": "Pengenalan; kesadaran",
       "explanation": "認識 berarti proses mengenali atau menyadari sesuatu, baik secara indrawi maupun mental. Kata ini sering dipakai dalam konteks formal seperti teknologi, psikologi, atau diskusi sosial untuk menyatakan pemahaman bersama.",
       "example": {
        "jp": "顔認識の技術が進んでいる。",
@@ -286373,13 +286380,13 @@
      }
     ]
    },
-   "game_meaning": "Pengenalan",
+   "game_meaning": "Pengenalan; kesadaran",
    "theme": "Umum",
    "explanation": "認識 berarti proses mengenali atau menyadari sesuatu, baik secara indrawi maupun mental. Kata ini sering dipakai dalam konteks formal seperti teknologi, psikologi, atau diskusi sosial untuk menyatakan pemahaman bersama.",
    "contexts": [
     {
      "condition": "Mengenali sesuatu secara indrawi atau mental",
-     "context_meaning": "pengenalan",
+     "context_meaning": "Pengenalan; kesadaran",
      "example_ja": "顔認識の技術が進んでいる。",
      "example_kana": "かおにんしきのぎじゅつがすすんでいる。",
      "example_romaji": "kao ninshiki no gijutsu ga susunde iru.",
@@ -286693,12 +286700,12 @@
    ],
    "register": "standar",
    "meaning": {
-    "id": "membelalak, menatap tajam, mengawasi",
+    "id": "menatap tajam, mengawasi",
     "en": "to glare at / to scowl at / to glower at / to stare intensely at / to examine carefully / to estimate / to guess / to suspect / to judge / to keep an eye on someone (e.g. a suspicious or untrustworthy person) / to watch / to take account of / to take into consideration",
     "senses": [
      {
       "condition": "Marah",
-      "meaning": "membelalak",
+      "meaning": "Menatap tajam",
       "explanation": "睨む berarti menatap dengan tajam atau membelalak karena marah atau curiga. Selain itu, kata ini juga dipakai untuk mengawasi atau menaksir sesuatu dengan cermat.",
       "example": {
        "jp": "彼は私をじっと睨んだ。",
@@ -286720,13 +286727,13 @@
      }
     ]
    },
-   "game_meaning": "Membelalak",
+   "game_meaning": "Menatap tajam",
    "theme": "Umum",
    "explanation": "睨む berarti menatap dengan tajam atau membelalak karena marah atau curiga. Selain itu, kata ini juga dipakai untuk mengawasi atau menaksir sesuatu dengan cermat.",
    "contexts": [
     {
      "condition": "Marah",
-     "context_meaning": "membelalak",
+     "context_meaning": "Menatap tajam",
      "example_ja": "彼は私をじっと睨んだ。",
      "example_kana": "かれはわたしをじっとにらんだ。",
      "example_romaji": "Kare wa watashi o jitto niramda.",
@@ -286918,7 +286925,7 @@
      }
     ]
    },
-   "game_meaning": "Palsu",
+   "game_meaning": "Barang palsu",
    "theme": "Benda",
    "explanation": "「贋物」berarti barang tiruan atau palsu yang dibuat menyerupai aslinya, seperti produk imitasi.",
    "contexts": [
@@ -287368,7 +287375,7 @@
      }
     ]
    },
-   "game_meaning": "Mengemas",
+   "game_meaning": "Pengemasan",
    "theme": "Umum",
    "explanation": "「荷造り」berarti kegiatan mengemas atau menyiapkan barang bawaan, misalnya sebelum bepergian atau mengirim barang.",
    "contexts": [
@@ -288258,7 +288265,7 @@
      }
     ]
    },
-   "game_meaning": "Atap",
+   "game_meaning": "Tepi atap",
    "theme": "Umum",
    "explanation": "Bagian tepi atap yang menonjol keluar dari dinding bangunan. Juga dipakai dalam istilah arsitektur kuil.",
    "contexts": [
@@ -290299,7 +290306,7 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "ladang, peternakan, pertanian",
+    "id": "peternakan, pertanian",
     "en": "farm (agriculture)",
     "senses": [
      {
@@ -290315,7 +290322,7 @@
      }
     ]
    },
-   "game_meaning": "Ladang",
+   "game_meaning": "Peternakan",
    "theme": "Tempat",
    "explanation": "農場 berarti ladang atau peternakan, yaitu tempat untuk bertani atau beternak. Karena merujuk pada lokasi, kata ini masuk kategori Tempat.",
    "contexts": [
@@ -291043,7 +291050,7 @@
    "misc": [],
    "register": "formal",
    "meaning": {
-    "id": "diinginkan, sebaiknya, dianjurkan",
+    "id": "sebaiknya, diharapkan, dianjurkan",
     "en": "desirable / hoped for / preferable / advisable",
     "senses": [
      {
@@ -291059,7 +291066,7 @@
      }
     ]
    },
-   "game_meaning": "Diinginkan",
+   "game_meaning": "Sebaiknya; diharapkan",
    "theme": "Umum",
    "explanation": "望ましい berarti diinginkan atau sebaiknya dilakukan. Kata ini bernuansa formal dan sering digunakan dalam dokumen resmi atau nasihat.",
    "contexts": [
@@ -292837,7 +292844,7 @@
      }
     ]
    },
-   "game_meaning": "Menang hadiah",
+   "game_meaning": "Memenangkan hadiah",
    "theme": "Umum",
    "explanation": "「入賞」berarti meraih hadiah atau masuk peringkat dalam suatu lomba atau kontes.",
    "contexts": [
@@ -293439,7 +293446,7 @@
      }
     ]
    },
-   "game_meaning": "Takut",
+   "game_meaning": "Menjadi takut",
    "theme": "Umum",
    "explanation": "怯える berarti menjadi takut atau merasa ketakutan terhadap sesuatu. Kata ini menekankan keadaan emosi yang muncul karena ancaman atau bahaya, bukan sekadar rasa waspada.",
    "contexts": [
@@ -294353,7 +294360,7 @@
      }
     ]
    },
-   "game_meaning": "Menjilat",
+   "game_meaning": "Menyanjung",
    "theme": "Umum",
    "explanation": "煽てる berarti memuji seseorang secara berlebihan agar mau melakukan sesuatu, mirip dengan menjilat atau membujuk. Kata ini juga bisa berarti menghasut atau memancing orang untuk bertindak.",
    "contexts": [
@@ -295534,7 +295541,7 @@
      }
     ]
    },
-   "game_meaning": "Khikmat",
+   "game_meaning": "Khidmat",
    "theme": "Umum",
    "explanation": "Kata sifat ini menggambarkan suasana yang khidmat, megah, dan penuh wibawa, seperti upacara atau tempat suci. Nuansanya formal dan serius.",
    "contexts": [
@@ -297371,7 +297378,7 @@
      }
     ]
    },
-   "game_meaning": "Melakukan",
+   "game_meaning": "Melakukan kejahatan",
    "theme": "Umum",
    "explanation": "Kata kerja ini dipakai untuk melakukan kejahatan, kesalahan, atau pelanggaran aturan. Dalam konteks berat, kata ini juga berarti memperkosa.",
    "contexts": [
@@ -298509,7 +298516,7 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "pengecut, penakut",
+    "id": "penakut",
     "en": "cowardly / timid / easily frightened",
     "senses": [
      {
@@ -298525,7 +298532,7 @@
      }
     ]
    },
-   "game_meaning": "Pengecut",
+   "game_meaning": "Penakut",
    "theme": "Umum",
    "explanation": "Kata ini menggambarkan sifat penakut atau mudah takut. Bisa dipakai sebagai kata sifat maupun kata benda untuk menyebut orang yang pengecut.",
    "contexts": [
@@ -305363,7 +305370,7 @@
     "en": "to weave",
     "senses": [
      {
-      "condition": "MenTenun kain",
+      "condition": "Menenun kain",
       "meaning": "menenun",
       "explanation": "Kata kerja ini berarti menenun, yaitu membuat kain dengan menyilangkan benang. Digunakan dalam konteks kerajinan dan industri tekstil.",
       "example": {
@@ -305386,12 +305393,12 @@
      }
     ]
    },
-   "game_meaning": "MenTenun",
+   "game_meaning": "Menenun",
    "theme": "Umum",
    "explanation": "Kata kerja ini berarti menenun, yaitu membuat kain dengan menyilangkan benang. Digunakan dalam konteks kerajinan dan industri tekstil.",
    "contexts": [
     {
-     "condition": "MenTenun kain",
+     "condition": "Menenun kain",
      "context_meaning": "menenun",
      "example_ja": "祖母は毎日布を織る。",
      "example_kana": "そぼはまいにちぬのをおる。",
@@ -307542,7 +307549,7 @@
      }
     ]
    },
-   "game_meaning": "Menyerah kalah",
+   "game_meaning": "Merasa takjub; berterima kasih",
    "theme": "Umum",
    "explanation": "恐れ入る dipakai untuk menyatakan rasa takjub, hormat, atau minta maaf karena merasa kewalahan. Kata ini sering muncul dalam ungkapan 恐れ入ります (permisi/maaf) dan 恐れ入りました (saya menyerah kalah/saya kagum).",
    "contexts": [
@@ -309534,7 +309541,7 @@
    ],
    "register": "kasual",
    "meaning": {
-    "id": "keren, bergaya, kelas dua",
+    "id": "kedua, keren, bergaya, kelas dua",
     "en": "(the) second (party, rank, etc.) / B (grade) / the latter / stylish / chic / smart / witty / tasty / strange / quaint / queer / thank you / good job / see you / goodbye / goodnight",
     "senses": [
      {
@@ -309572,7 +309579,7 @@
      }
     ]
    },
-   "game_meaning": "Keren",
+   "game_meaning": "Kedua; keren",
    "theme": "Umum",
    "explanation": "乙 (おつ) dalam bahasa gaul berarti keren, bergaya, atau memiliki selera yang unik. Secara asli kata ini berarti 'kedua' atau 'kelas B', tetapi dalam percakapan modern sering dipakai sebagai pujian atau sapaan akrab.",
    "contexts": [
@@ -309629,7 +309636,7 @@
    ],
    "register": "formal",
    "meaning": {
-    "id": "suruhan, tugas, utusan",
+    "id": "urusan, pesuruh, tugas, utusan",
     "en": "errand / mission / going on an errand / messenger / bearer / errand boy / errand girl / familiar spirit",
     "senses": [
      {
@@ -309656,7 +309663,7 @@
      }
     ]
    },
-   "game_meaning": "Suruhan",
+   "game_meaning": "Urusan; pesuruh",
    "theme": "Umum",
    "explanation": "お使い berarti tugas berbelanja atau menjalankan keperluan, serta orang yang diutus untuk melakukannya. Kata ini sering dipakai untuk tugas sederhana yang diberikan kepada anak-anak atau bawahan.",
    "contexts": [
@@ -318378,7 +318385,7 @@
     "senses": [
      {
       "condition": "Olahraga",
-      "meaning": "Liga",
+      "meaning": "Liga; federasi",
       "explanation": "連盟 berarti liga atau federasi, biasanya organisasi yang menyatukan beberapa kelompok. Kata ini sering muncul dalam nama organisasi olahraga seperti 野球連盟 (liga bisbol) atau organisasi politik.",
       "example": {
        "jp": "プロ野球の連盟に加盟する。",
@@ -318400,13 +318407,13 @@
      }
     ]
    },
-   "game_meaning": "Liga",
+   "game_meaning": "Liga; federasi",
    "theme": "Umum",
    "explanation": "連盟 berarti liga atau federasi, biasanya organisasi yang menyatukan beberapa kelompok. Kata ini sering muncul dalam nama organisasi olahraga seperti 野球連盟 (liga bisbol) atau organisasi politik.",
    "contexts": [
     {
      "condition": "Olahraga",
-     "context_meaning": "Liga",
+     "context_meaning": "Liga; federasi",
      "example_ja": "プロ野球の連盟に加盟する。",
      "example_kana": "プロやきゅうのれんめいにかめいする。",
      "example_romaji": "puro yakyuu no renmei ni kamei suru.",
@@ -322965,7 +322972,7 @@
    "misc": [],
    "register": "formal",
    "meaning": {
-    "id": "pikun, penuaan, kelemahan karena usia",
+    "id": "kelemahan karena usia, penuaan",
     "en": "senility / senile decay / infirmity (through age)",
     "senses": [
      {
@@ -322981,7 +322988,7 @@
      },
      {
       "condition": "Kondisi fisik",
-      "meaning": "Pikun",
+      "meaning": "Kelemahan karena usia",
       "explanation": "老衰 berarti penuaan atau kelemahan fisik dan mental akibat usia lanjut. Kata ini sering dipakai dalam konteks medis, misalnya sebagai penyebab kematian karena usia tua.",
       "example": {
        "jp": "老衰で体力が落ちた。",
@@ -322992,7 +322999,7 @@
      }
     ]
    },
-   "game_meaning": "Pikun",
+   "game_meaning": "Kelemahan karena usia",
    "theme": "Umum",
    "explanation": "老衰 berarti penuaan atau kelemahan fisik dan mental akibat usia lanjut. Kata ini sering dipakai dalam konteks medis, misalnya sebagai penyebab kematian karena usia tua.",
    "contexts": [
@@ -323006,7 +323013,7 @@
     },
     {
      "condition": "Kondisi fisik",
-     "context_meaning": "Pikun",
+     "context_meaning": "Kelemahan karena usia",
      "example_ja": "老衰で体力が落ちた。",
      "example_kana": "ろうすいでたいりょくがおちた。",
      "example_romaji": "rousui de tairyoku ga ochita.",
@@ -323836,12 +323843,12 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "selesai, penyelesaian, akhir",
+    "id": "penyelesaian, akhir",
     "en": "finish / completion / the end",
     "senses": [
      {
       "condition": "Akhir rapat atau dokumen",
-      "meaning": "selesai",
+      "meaning": "Penyelesaian; akhir",
       "explanation": "了 berarti selesai atau penyelesaian, sering dipakai dalam konteks formal seperti rapat, dokumen, atau proses. Bentuk 了解 (pengertian/persetujuan) juga sangat umum.",
       "example": {
        "jp": "以上で会議は了とします。",
@@ -323852,13 +323859,13 @@
      }
     ]
    },
-   "game_meaning": "Selesai",
+   "game_meaning": "Penyelesaian; akhir",
    "theme": "Umum",
    "explanation": "了 berarti selesai atau penyelesaian, sering dipakai dalam konteks formal seperti rapat, dokumen, atau proses. Bentuk 了解 (pengertian/persetujuan) juga sangat umum.",
    "contexts": [
     {
      "condition": "Akhir rapat atau dokumen",
-     "context_meaning": "selesai",
+     "context_meaning": "Penyelesaian; akhir",
      "example_ja": "以上で会議は了とします。",
      "example_kana": "いじょうでかいぎはりょうとします。",
      "example_romaji": "ijou de kaigi wa ryou to shimasu.",
@@ -324092,7 +324099,7 @@
    "misc": [],
    "register": "formal",
    "meaning": {
-    "id": "wilayah, teritorial, daerah kekuasaan",
+    "id": "wilayah, daerah kekuasaan",
     "en": "territory / domain / dominion / possession",
     "senses": [
      {
@@ -324108,7 +324115,7 @@
      }
     ]
    },
-   "game_meaning": "Teritorial",
+   "game_meaning": "Wilayah",
    "theme": "Tempat",
    "explanation": "領土 berarti wilayah daratan yang menjadi bagian resmi suatu negara. Sering dipakai dalam konteks politik, hukum, dan sengketa internasional.",
    "contexts": [
@@ -324378,7 +324385,7 @@
      }
     ]
    },
-   "game_meaning": "Wilayah",
+   "game_meaning": "Wilayah; bidang",
    "theme": "Umum",
    "explanation": "領域 berarti wilayah atau daerah kekuasaan, serta bidang atau ranah dalam ilmu pengetahuan. Dalam matematika dipakai untuk 'domain'.",
    "contexts": [
@@ -324557,7 +324564,7 @@
      }
     ]
    },
-   "game_meaning": "Perairan",
+   "game_meaning": "Perairan teritorial",
    "theme": "Tempat",
    "explanation": "領海 adalah istilah hukum untuk laut yang berada di bawah kedaulatan suatu negara, biasanya hingga 12 mil laut dari garis pantai.",
    "contexts": [
@@ -324881,7 +324888,7 @@
      },
      {
       "condition": "Dua hal berdampingan",
-      "meaning": "kompatibel",
+      "meaning": "Keseimbangan keduanya",
       "explanation": "両立 berarti dua hal dapat berjalan bersama tanpa saling merugikan, seperti pekerjaan dan keluarga. Sering dipakai dalam kalimat 〜と〜を両立する.",
       "example": {
        "jp": "趣味と仕事は両立できる。",
@@ -324892,7 +324899,7 @@
      }
     ]
    },
-   "game_meaning": "Kompatibel",
+   "game_meaning": "Keseimbangan keduanya",
    "theme": "Umum",
    "explanation": "両立 berarti dua hal dapat berjalan bersama tanpa saling merugikan, seperti pekerjaan dan keluarga. Sering dipakai dalam kalimat 〜と〜を両立する.",
    "contexts": [
@@ -324906,7 +324913,7 @@
     },
     {
      "condition": "Dua hal berdampingan",
-     "context_meaning": "kompatibel",
+     "context_meaning": "Keseimbangan keduanya",
      "example_ja": "趣味と仕事は両立できる。",
      "example_kana": "しゅみとしごとはりょうりつできる。",
      "example_romaji": "shumi to shigoto wa ryouritsu dekiru.",
@@ -329362,12 +329369,12 @@
    ],
    "register": "standar",
    "meaning": {
-    "id": "pemutaran, regenerasi, daur ulang, kebangkitan",
+    "id": "regenerasi, pemutaran ulang, daur ulang, kebangkitan",
     "en": "restoration to life / coming to life again / resuscitation / regeneration / reformation / rehabilitation / recycling / reclamation / recovery / playback / regeneration (of video or sound) / views (of an online video) / regeneration (of lost or damaged tissue) / regrowth / rebirth / reincarnation / recall (memory) / retrieval",
     "senses": [
      {
       "condition": "Audio/video",
-      "meaning": "Pemutaran",
+      "meaning": "Regenerasi; pemutaran ulang",
       "explanation": "再生 memiliki banyak makna tergantung konteks: pemutaran ulang audio/video, daur ulang barang, regenerasi jaringan tubuh, atau kebangkitan kembali. Dalam dunia digital, kata ini juga berarti jumlah tayangan video.",
       "example": {
        "jp": "録音した音声を再生する。",
@@ -329400,13 +329407,13 @@
      }
     ]
    },
-   "game_meaning": "Pemutaran",
+   "game_meaning": "Regenerasi; pemutaran ulang",
    "theme": "Umum",
    "explanation": "再生 memiliki banyak makna tergantung konteks: pemutaran ulang audio/video, daur ulang barang, regenerasi jaringan tubuh, atau kebangkitan kembali. Dalam dunia digital, kata ini juga berarti jumlah tayangan video.",
    "contexts": [
     {
      "condition": "Audio/video",
-     "context_meaning": "Pemutaran",
+     "context_meaning": "Regenerasi; pemutaran ulang",
      "example_ja": "録音した音声を再生する。",
      "example_kana": "ろくおんしたおんせいをさいせいする。",
      "example_romaji": "rokuon shita onsei o saisei suru.",
@@ -330023,7 +330030,7 @@
      {
       "condition": "Ketenagakerjaan",
       "meaning": "Perekrutan",
-      "explanation": "採用 berarti merekrut atau menerima orang untuk bekerja, sekaligus bisa berarti mengadopsi metode atau ide. Kata ini dipakai baik dalam konteks ketenagakerjaan maupun pengambilan keputusan.",
+      "explanation": "採用 berarti merekrut atau menerima orang untuk bekerja, sekaligus bisa berarti mengadopsi metode atau ide. Kata ini dipakai baik dalam konteks ketenagakerjaan maupun pengambilan keputusan. Makna lain yang juga perlu diketahui: penggunaan.",
       "example": {
        "jp": "今年は新卒を十人採用する。",
        "jp_kana": "ことしはしんそつをじゅうにんさいようする。",
@@ -330034,7 +330041,7 @@
      {
       "condition": "Mengadopsi metode/ide",
       "meaning": "Pengadopsian",
-      "explanation": "採用 berarti merekrut atau menerima orang untuk bekerja, sekaligus bisa berarti mengadopsi metode atau ide. Kata ini dipakai baik dalam konteks ketenagakerjaan maupun pengambilan keputusan.",
+      "explanation": "採用 berarti merekrut atau menerima orang untuk bekerja, sekaligus bisa berarti mengadopsi metode atau ide. Kata ini dipakai baik dalam konteks ketenagakerjaan maupun pengambilan keputusan. Makna lain yang juga perlu diketahui: penggunaan.",
       "example": {
        "jp": "新しい技術を採用した。",
        "jp_kana": "あたらしいぎじゅつをさいようした。",
@@ -330046,7 +330053,7 @@
    },
    "game_meaning": "Perekrutan",
    "theme": "Umum",
-   "explanation": "採用 berarti merekrut atau menerima orang untuk bekerja, sekaligus bisa berarti mengadopsi metode atau ide. Kata ini dipakai baik dalam konteks ketenagakerjaan maupun pengambilan keputusan.",
+   "explanation": "採用 berarti merekrut atau menerima orang untuk bekerja, sekaligus bisa berarti mengadopsi metode atau ide. Kata ini dipakai baik dalam konteks ketenagakerjaan maupun pengambilan keputusan. Makna lain yang juga perlu diketahui: penggunaan.",
    "contexts": [
     {
      "condition": "Ketenagakerjaan",
@@ -330978,7 +330985,7 @@
     "senses": [
      {
       "condition": "Hewan",
-      "meaning": "Birahi",
+      "meaning": "Menjadi aktif; birahi",
       "explanation": "盛る (さかる) adalah kata agak usang yang berarti menjadi aktif, berkembang, atau makmur. Dalam konteks hewan, kata ini berarti birahi atau siap kawin.",
       "example": {
        "jp": "春になると猫がさかる。",
@@ -331000,13 +331007,13 @@
      }
     ]
    },
-   "game_meaning": "Birahi",
+   "game_meaning": "Menjadi aktif; birahi",
    "theme": "Umum",
    "explanation": "盛る (さかる) adalah kata agak usang yang berarti menjadi aktif, berkembang, atau makmur. Dalam konteks hewan, kata ini berarti birahi atau siap kawin.",
    "contexts": [
     {
      "condition": "Hewan",
-     "context_meaning": "Birahi",
+     "context_meaning": "Menjadi aktif; birahi",
      "example_ja": "春になると猫がさかる。",
      "example_kana": "はるになるとねこがさかる。",
      "example_romaji": "haru ni naru to neko ga sakaru.",
@@ -334647,7 +334654,7 @@
      }
     ]
    },
-   "game_meaning": "Dewan Perwakilan",
+   "game_meaning": "Dewan Penasihat Jepang",
    "theme": "Umum",
    "explanation": "参議院 adalah majelis tinggi dalam parlemen Jepang (Diet Nasional), setara dengan dewan perwakilan daerah. Istilah ini khusus dalam bidang politik.",
    "contexts": [
@@ -337759,71 +337766,71 @@
    ],
    "register": "standar",
    "meaning": {
-    "id": "menusuk, mengangkat, menyorot, menuang",
+    "id": "bersinar, menyisipkan, menusukkan, memasang (payung)",
     "en": "to shine / to be visible / to be tinged with / to rise (of water levels) / to flow in / to be felt (i.e. as an emotion) / to come over one / to hold up (an umbrella, etc.) / to put up / to raise / to extend one's arm straight ahead (in dance) / to insert / to put in / to wear (a sword) in one's belt / to wear at one's side / to carry under one's arm / to insert one's arm under an opponent's arm / to pole (a boat) / to pour / to add (liquid) / to serve (drinks) / to put on (lipstick, etc.) / to apply / to colour / to dye / to light (a fire) / to burn / to shut / to close / to lock / to fasten / to stop in the midst of / to leave undone",
     "senses": [
      {
-      "condition": "Mengangkat payung",
-      "meaning": "Mengangkat",
-      "explanation": "Kata kerja yang sangat polisemi. Bisa berarti menusuk, mengangkat (payung), menyorot (cahaya), menuang (air), atau memakai (lipstik). Maknanya ditentukan oleh objek yang menyertainya.",
+      "condition": "Saat cahaya matahari menyorot masuk",
+      "meaning": "Bersinar",
+      "explanation": "Verba yang memiliki banyak makna tergantung konteks, antara lain bersinar (tentang cahaya) dan menyisipkan atau menusukkan sesuatu. Juga dipakai untuk mengangkat payung atau menuangkan cairan.",
       "example": {
-       "jp": "傘を差して出かけます。",
-       "jp_kana": "かさをさしてでかけます。",
-       "romaji": "kasa o sashite dekakemasu.",
-       "id": "Saya keluar sambil mengangkat payung."
+       "jp": "日が差してきた。",
+       "jp_kana": "ひがさしてきた。",
+       "romaji": "Hi ga sashite kita.",
+       "id": "Matahari mulai bersinar."
       }
      },
      {
-      "condition": "Cahaya menyorot",
-      "meaning": "Menyorot",
-      "explanation": "Kata kerja yang sangat polisemi. Bisa berarti menusuk, mengangkat (payung), menyorot (cahaya), menuang (air), atau memakai (lipstik). Maknanya ditentukan oleh objek yang menyertainya.",
+      "condition": "Saat menyisipkan benda ke dalam celah",
+      "meaning": "Menyisipkan",
+      "explanation": "Verba yang memiliki banyak makna tergantung konteks, antara lain bersinar (tentang cahaya) dan menyisipkan atau menusukkan sesuatu. Juga dipakai untuk mengangkat payung atau menuangkan cairan.",
       "example": {
-       "jp": "朝日が差し込む。",
-       "jp_kana": "あさひがさしこむ。",
-       "romaji": "asahi ga sashikomu.",
-       "id": "Cahaya matahari pagi menyorot masuk."
+       "jp": "本の間にしおりを差す。",
+       "jp_kana": "ほんの あいだに しおりを さす。",
+       "romaji": "Hon no aida ni shiori o sasu.",
+       "id": "Menyisipkan pembatas buku di antara halaman buku."
       }
      },
      {
-      "condition": "Menuang minuman",
-      "meaning": "Menuang",
-      "explanation": "Kata kerja yang sangat polisemi. Bisa berarti menusuk, mengangkat (payung), menyorot (cahaya), menuang (air), atau memakai (lipstik). Maknanya ditentukan oleh objek yang menyertainya.",
+      "condition": "Saat mengangkat payung di tengah hujan",
+      "meaning": "Memasang (payung)",
+      "explanation": "Verba yang memiliki banyak makna tergantung konteks, antara lain bersinar (tentang cahaya) dan menyisipkan atau menusukkan sesuatu. Juga dipakai untuk mengangkat payung atau menuangkan cairan.",
       "example": {
-       "jp": "お茶を差します。",
-       "jp_kana": "おちゃをさします。",
-       "romaji": "ocha o sashimasu.",
-       "id": "Saya menuang teh."
+       "jp": "雨が降ってきたので傘を差す。",
+       "jp_kana": "あめが ふってきたので かさを さす。",
+       "romaji": "Ame ga futte kita node kasa o sasu.",
+       "id": "Karena hujan mulai turun, saya memasang payung."
       }
      }
     ]
    },
-   "game_meaning": "Menusuk",
+   "game_meaning": "Bersinar; menyisipkan",
    "theme": "Umum",
-   "explanation": "Kata kerja yang sangat polisemi. Bisa berarti menusuk, mengangkat (payung), menyorot (cahaya), menuang (air), atau memakai (lipstik). Maknanya ditentukan oleh objek yang menyertainya.",
+   "explanation": "Verba yang memiliki banyak makna tergantung konteks, antara lain bersinar (tentang cahaya) dan menyisipkan atau menusukkan sesuatu. Juga dipakai untuk mengangkat payung atau menuangkan cairan.",
    "contexts": [
     {
-     "condition": "Mengangkat payung",
-     "context_meaning": "Mengangkat",
-     "example_ja": "傘を差して出かけます。",
-     "example_kana": "かさをさしてでかけます。",
-     "example_romaji": "kasa o sashite dekakemasu.",
-     "example_id": "Saya keluar sambil mengangkat payung."
+     "condition": "Saat cahaya matahari menyorot masuk",
+     "context_meaning": "Bersinar",
+     "example_ja": "日が差してきた。",
+     "example_kana": "ひがさしてきた。",
+     "example_romaji": "Hi ga sashite kita.",
+     "example_id": "Matahari mulai bersinar."
     },
     {
-     "condition": "Cahaya menyorot",
-     "context_meaning": "Menyorot",
-     "example_ja": "朝日が差し込む。",
-     "example_kana": "あさひがさしこむ。",
-     "example_romaji": "asahi ga sashikomu.",
-     "example_id": "Cahaya matahari pagi menyorot masuk."
+     "condition": "Saat menyisipkan benda ke dalam celah",
+     "context_meaning": "Menyisipkan",
+     "example_ja": "本の間にしおりを差す。",
+     "example_kana": "ほんの あいだに しおりを さす。",
+     "example_romaji": "Hon no aida ni shiori o sasu.",
+     "example_id": "Menyisipkan pembatas buku di antara halaman buku."
     },
     {
-     "condition": "Menuang minuman",
-     "context_meaning": "Menuang",
-     "example_ja": "お茶を差します。",
-     "example_kana": "おちゃをさします。",
-     "example_romaji": "ocha o sashimasu.",
-     "example_id": "Saya menuang teh."
+     "condition": "Saat mengangkat payung di tengah hujan",
+     "context_meaning": "Memasang (payung)",
+     "example_ja": "雨が降ってきたので傘を差す。",
+     "example_kana": "あめが ふってきたので かさを さす。",
+     "example_romaji": "Ame ga futte kita node kasa o sasu.",
+     "example_id": "Karena hujan mulai turun, saya memasang payung."
     }
    ],
    "tags": [
@@ -337839,7 +337846,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Sangat polisemi; makna bergantung objek."
+   "nuance_note": "Cahaya menyorot; atau memasukkan benda ke celah."
   },
   {
    "id": "1306470",
@@ -339170,12 +339177,12 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "efek, fungsi, kerja",
+    "id": "aksi, kerja, fungsi",
     "en": "action / operation / process / agency / effect / function",
     "senses": [
      {
       "condition": "Efek obat",
-      "meaning": "efek",
+      "meaning": "Aksi; kerja",
       "explanation": "作用 berarti efek atau fungsi yang ditimbulkan oleh sesuatu, seperti obat atau gaya alam. Sering dipakai dalam konteks ilmiah dan teknis.",
       "example": {
        "jp": "この薬は強い作用がある。",
@@ -339197,13 +339204,13 @@
      }
     ]
    },
-   "game_meaning": "Efek",
+   "game_meaning": "Aksi; kerja",
    "theme": "Umum",
    "explanation": "作用 berarti efek atau fungsi yang ditimbulkan oleh sesuatu, seperti obat atau gaya alam. Sering dipakai dalam konteks ilmiah dan teknis.",
    "contexts": [
     {
      "condition": "Efek obat",
-     "context_meaning": "efek",
+     "context_meaning": "Aksi; kerja",
      "example_ja": "この薬は強い作用がある。",
      "example_kana": "このくすりはつよいさようがある。",
      "example_romaji": "kono kusuri wa tsuyoi sayou ga aru.",
@@ -339550,7 +339557,7 @@
      }
     ]
    },
-   "game_meaning": "Tinggi",
+   "game_meaning": "Punggung; tinggi",
    "theme": "Anggota Tubuh",
    "explanation": "背 memiliki beberapa makna, antara lain punggung dan tinggi badan. Dalam pemakaian sehari-hari, 背 sering merujuk pada tinggi badan seseorang, sedangkan untuk \"punggung\" biasanya dipakai bentuk 背中.",
    "contexts": [
@@ -346839,47 +346846,63 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "ekonomi, penghematan",
-    "en": "economy / thrift",
+    "id": "sabun",
+    "en": "soap",
     "senses": [
      {
-      "condition": "Tindakan berhemat",
-      "meaning": "penghematan",
-      "explanation": "せっけん (節倹) berarti ekonomi atau penghematan, yaitu tindakan berhemat dalam penggunaan uang atau sumber daya. Kata ini lebih formal dan sering muncul dalam konteks tertulis.",
+      "condition": "Saat menyebut sabun untuk mencuci tangan",
+      "meaning": "Sabun",
+      "explanation": "Kata benda yang berarti sabun, yaitu bahan pembersih yang dipakai untuk mencuci tangan, badan, atau benda. Dalam percakapan sehari-hari sering muncul dalam ungkapan seperti sabun mandi atau sabun cuci.",
       "example": {
-       "jp": "生活のせっけんを心がける。",
-       "jp_kana": "せいかつのせっけんをこころがける。",
-       "romaji": "seikatsu no sekken o kokorogakeru.",
-       "id": "Berusaha menghemat dalam kehidupan sehari-hari."
+       "jp": "手を洗う前にせっけんで泡立ててください。",
+       "jp_kana": "てを あらう まえに せっけんで あわだてて ください。",
+       "romaji": "Te o arau mae ni sekken de awadatete kudasai.",
+       "id": "Sebelum mencuci tangan, buat busa dengan sabun."
+      }
+     },
+     {
+      "condition": "Saat membeli sabun di toko",
+      "meaning": "Sabun",
+      "explanation": "Kata benda yang berarti sabun, yaitu bahan pembersih yang dipakai untuk mencuci tangan, badan, atau benda. Dalam percakapan sehari-hari sering muncul dalam ungkapan seperti sabun mandi atau sabun cuci.",
+      "example": {
+       "jp": "スーパーでせっけんを二つ買いました。",
+       "jp_kana": "スーパーで せっけんを ふたつ かいました。",
+       "romaji": "Sūpā de sekken o futatsu kaimashita.",
+       "id": "Saya membeli dua sabun di supermarket."
       }
      }
     ]
    },
-   "game_meaning": "Hemat",
+   "game_meaning": "Sabun",
    "theme": "Umum",
-   "explanation": "せっけん (節倹) berarti ekonomi atau penghematan, yaitu tindakan berhemat dalam penggunaan uang atau sumber daya. Kata ini lebih formal dan sering muncul dalam konteks tertulis.",
+   "explanation": "Kata benda yang berarti sabun, yaitu bahan pembersih yang dipakai untuk mencuci tangan, badan, atau benda. Dalam percakapan sehari-hari sering muncul dalam ungkapan seperti sabun mandi atau sabun cuci.",
    "contexts": [
     {
-     "condition": "Tindakan berhemat",
-     "context_meaning": "penghematan",
-     "example_ja": "生活のせっけんを心がける。",
-     "example_kana": "せいかつのせっけんをこころがける。",
-     "example_romaji": "seikatsu no sekken o kokorogakeru.",
-     "example_id": "Berusaha menghemat dalam kehidupan sehari-hari."
+     "condition": "Saat menyebut sabun untuk mencuci tangan",
+     "context_meaning": "Sabun",
+     "example_ja": "手を洗う前にせっけんで泡立ててください。",
+     "example_kana": "てを あらう まえに せっけんで あわだてて ください。",
+     "example_romaji": "Te o arau mae ni sekken de awadatete kudasai.",
+     "example_id": "Sebelum mencuci tangan, buat busa dengan sabun."
+    },
+    {
+     "condition": "Saat membeli sabun di toko",
+     "context_meaning": "Sabun",
+     "example_ja": "スーパーでせっけんを二つ買いました。",
+     "example_kana": "スーパーで せっけんを ふたつ かいました。",
+     "example_romaji": "Sūpā de sekken o futatsu kaimashita.",
+     "example_id": "Saya membeli dua sabun di supermarket."
     }
    ],
    "tags": [],
    "pos": [
-    "n",
-    "vs",
-    "vt",
-    "vi"
+    "n"
    ],
    "jmdict_id": "1386220",
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Berasal dari 節倹; sering dalam istilah 経済."
+   "nuance_note": null
   },
   {
    "id": "1385370",
@@ -347591,44 +347614,63 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "serangan, cara menyerang",
-    "en": "offense / offence / method of attack",
+    "id": "setidaknya, paling tidak, minimal",
+    "en": "at least / at most / (even) just",
     "senses": [
      {
-      "condition": "Strategi militer",
-      "meaning": "cara menyerang",
-      "explanation": "せめて (攻め手) berarti serangan atau cara menyerang. Kata ini jarang dipakai dalam percakapan sehari-hari dan lebih sering muncul dalam konteks militer atau permainan.",
+      "condition": "Saat meminta syarat minimal dalam suatu hal",
+      "meaning": "Setidaknya",
+      "explanation": "Adverbia yang menyatakan harapan atau permintaan akan batas minimal. Dipakai ketika pembicara menginginkan setidaknya hal tertentu terpenuhi meskipun tidak bisa lebih.",
       "example": {
-       "jp": "敵のせめてを防ぐ。",
-       "jp_kana": "てきのせめてをふせぐ。",
-       "romaji": "Teki no semete o fusegu.",
-       "id": "Menahan cara serangan musuh."
+       "jp": "せめて一日だけ休みたい。",
+       "jp_kana": "せめて いちにちだけ やすみたい。",
+       "romaji": "Semete ichinichi dake yasumitai.",
+       "id": "Setidaknya saya ingin libur satu hari saja."
+      }
+     },
+     {
+      "condition": "Saat mengharapkan jumlah minimal",
+      "meaning": "Paling tidak",
+      "explanation": "Adverbia yang menyatakan harapan atau permintaan akan batas minimal. Dipakai ketika pembicara menginginkan setidaknya hal tertentu terpenuhi meskipun tidak bisa lebih.",
+      "example": {
+       "jp": "せめて三人は来てほしい。",
+       "jp_kana": "せめて さんにんは きて ほしい。",
+       "romaji": "Semete sannin wa kite hoshii.",
+       "id": "Paling tidak saya ingin tiga orang datang."
       }
      }
     ]
    },
-   "game_meaning": "Serangan",
+   "game_meaning": "Setidaknya",
    "theme": "Umum",
-   "explanation": "せめて (攻め手) berarti serangan atau cara menyerang. Kata ini jarang dipakai dalam percakapan sehari-hari dan lebih sering muncul dalam konteks militer atau permainan.",
+   "explanation": "Adverbia yang menyatakan harapan atau permintaan akan batas minimal. Dipakai ketika pembicara menginginkan setidaknya hal tertentu terpenuhi meskipun tidak bisa lebih.",
    "contexts": [
     {
-     "condition": "Strategi militer",
-     "context_meaning": "cara menyerang",
-     "example_ja": "敵のせめてを防ぐ。",
-     "example_kana": "てきのせめてをふせぐ。",
-     "example_romaji": "Teki no semete o fusegu.",
-     "example_id": "Menahan cara serangan musuh."
+     "condition": "Saat meminta syarat minimal dalam suatu hal",
+     "context_meaning": "Setidaknya",
+     "example_ja": "せめて一日だけ休みたい。",
+     "example_kana": "せめて いちにちだけ やすみたい。",
+     "example_romaji": "Semete ichinichi dake yasumitai.",
+     "example_id": "Setidaknya saya ingin libur satu hari saja."
+    },
+    {
+     "condition": "Saat mengharapkan jumlah minimal",
+     "context_meaning": "Paling tidak",
+     "example_ja": "せめて三人は来てほしい。",
+     "example_kana": "せめて さんにんは きて ほしい。",
+     "example_romaji": "Semete sannin wa kite hoshii.",
+     "example_id": "Paling tidak saya ingin tiga orang datang."
     }
    ],
    "tags": [],
    "pos": [
-    "n"
+    "adv"
    ],
    "jmdict_id": "1675160",
    "package": "jlpt_n2",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Jarang dipakai; lebih umum 攻撃."
+   "nuance_note": "Menekankan batas minimal yang diharapkan."
   },
   {
    "id": "1387100",
@@ -351523,7 +351565,7 @@
      }
     ]
    },
-   "game_meaning": "Menyayat",
+   "game_meaning": "Menyedihkan",
    "theme": "Umum",
    "explanation": "切ない menggambarkan perasaan sesak di dada karena sedih, rindu, atau keadaan yang menyedihkan. Kata ini sering dipakai dalam lagu dan puisi untuk mengungkapkan emosi yang mendalam namun sulit dijelaskan.",
    "contexts": [
@@ -356453,11 +356495,13 @@
    "kanji": null,
    "hepburn": "shiinto",
    "kunrei": "siinto",
-   "misc": [],
+   "misc": [
+    "on-mim"
+   ],
    "register": "standar",
    "meaning": {
     "id": "sunyi senyap, hening",
-    "en": "cause of death",
+    "en": "silently (as the grave) / quietly (as in death)",
     "senses": [
      {
       "condition": "Suasana hening total",
@@ -356485,9 +356529,13 @@
      "example_id": "Ruang kelas menjadi sunyi senyap."
     }
    ],
-   "tags": [],
+   "tags": [
+    "on-mim"
+   ],
    "pos": [
-    "n"
+    "adv",
+    "adv-to",
+    "vs"
    ],
    "jmdict_id": "1310740",
    "package": "jlpt_n2",
@@ -357645,7 +357693,7 @@
      }
     ]
    },
-   "game_meaning": "Kotak",
+   "game_meaning": "Berbentuk persegi",
    "theme": "Umum",
    "explanation": "四角い adalah kata sifat yang menggambarkan benda berbentuk kotak atau persegi. Kata ini sering dipakai untuk mendeskripsikan wajah, meja, atau benda lain yang bersudut.",
    "contexts": [
@@ -359840,7 +359888,7 @@
      },
      {
       "condition": "Garis pada benda",
-      "meaning": "garis",
+      "meaning": "Belang",
       "explanation": "縞 berarti garis atau corak belang pada kain atau permukaan benda, biasanya terdiri dari dua warna atau lebih. Kata ini sering dipakai dalam kata majemuk seperti 縞模様 (corak belang).",
       "example": {
        "jp": "この布は縞が入っている。",
@@ -359851,7 +359899,7 @@
      }
     ]
    },
-   "game_meaning": "Garis",
+   "game_meaning": "Belang",
    "theme": "Umum",
    "explanation": "縞 berarti garis atau corak belang pada kain atau permukaan benda, biasanya terdiri dari dua warna atau lebih. Kata ini sering dipakai dalam kata majemuk seperti 縞模様 (corak belang).",
    "contexts": [
@@ -359865,7 +359913,7 @@
     },
     {
      "condition": "Garis pada benda",
-     "context_meaning": "garis",
+     "context_meaning": "Belang",
      "example_ja": "この布は縞が入っている。",
      "example_kana": "このぬのはしまがはいっている。",
      "example_romaji": "Kono nuno wa shima ga haitte iru.",
@@ -377969,7 +378017,7 @@
      }
     ]
    },
-   "game_meaning": "Anak",
+   "game_meaning": "Poli anak",
    "theme": "Umum",
    "explanation": "小児科 berarti bidang kedokteran yang menangani kesehatan anak-anak. Kata ini juga dipakai untuk menyebut klinik atau bagian rumah sakit anak.",
    "contexts": [
@@ -397756,7 +397804,7 @@
      }
     ]
    },
-   "game_meaning": "Menjupai",
+   "game_meaning": "Memainkan alat tiup",
    "theme": "Umum",
    "explanation": "吹奏 berarti meniup dan memainkan alat musik tiup seperti terompet atau seruling. Kata ini sering muncul dalam 吹奏楽 (musik tiup).",
    "contexts": [
@@ -401802,7 +401850,7 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "sandal, sandal rumah",
+    "id": "sandal rumah",
     "en": "slipper / slippers",
     "senses": [
      {
@@ -401818,7 +401866,7 @@
      },
      {
       "condition": "Meminta sandal tamu",
-      "meaning": "sandal",
+      "meaning": "Sandal rumah",
       "explanation": "スリッパ berarti sandal, biasanya sandal ringan yang dipakai di dalam rumah atau ruangan. Kata ini sering muncul dalam konteks kebiasaan melepas sepatu sebelum masuk rumah di Jepang.",
       "example": {
        "jp": "スリッパをどうぞ。",
@@ -401829,7 +401877,7 @@
      }
     ]
    },
-   "game_meaning": "Sandal",
+   "game_meaning": "Sandal rumah",
    "theme": "Benda",
    "explanation": "スリッパ berarti sandal, biasanya sandal ringan yang dipakai di dalam rumah atau ruangan. Kata ini sering muncul dalam konteks kebiasaan melepas sepatu sebelum masuk rumah di Jepang.",
    "contexts": [
@@ -401843,7 +401891,7 @@
     },
     {
      "condition": "Meminta sandal tamu",
-     "context_meaning": "sandal",
+     "context_meaning": "Sandal rumah",
      "example_ja": "スリッパをどうぞ。",
      "example_kana": "スリッパをどうぞ。",
      "example_romaji": "surippa o douzo.",
@@ -403658,7 +403706,7 @@
      }
     ]
    },
-   "game_meaning": "Blitz",
+   "game_meaning": "Lampu kilat",
    "theme": "Benda",
    "explanation": "Kata serapan yang merujuk pada lampu kilat kamera atau alat stroboskop. Sering dipakai dalam fotografi dan dunia hiburan.",
    "contexts": [
@@ -413122,7 +413170,7 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "desahan, keluhan",
+    "id": "desahan",
     "en": "sigh",
     "senses": [
      {
@@ -413138,7 +413186,7 @@
      }
     ]
    },
-   "game_meaning": "Keluhan",
+   "game_meaning": "Desahan",
    "theme": "Umum",
    "explanation": "溜息（ためいき）berarti napas panjang yang keluar karena lelah, sedih, atau kecewa. Kata ini sering dipakai dalam ungkapan 溜息をつく (menghela napas).",
    "contexts": [
@@ -418817,7 +418865,7 @@
      }
     ]
    },
-   "game_meaning": "Berdiri",
+   "game_meaning": "Dibangun",
    "theme": "Umum",
    "explanation": "建つ adalah kata kerja intransitif yang berarti sebuah bangunan berdiri atau dibangun. Subjeknya adalah bangunan, bukan orang.",
    "contexts": [
@@ -422691,12 +422739,12 @@
    ],
    "register": "standar",
    "meaning": {
-    "id": "kemacetan, stagnasi, penundaan",
+    "id": "stagnasi, penundaan",
     "en": "stagnation / standstill / remaining stationary / congestion / delay / accumulation / falling into arrears / tie-up / retention (of food in the stomach)",
     "senses": [
      {
       "condition": "Kemacetan lalu lintas",
-      "meaning": "Kemacetan",
+      "meaning": "Stagnasi",
       "explanation": "Kata ini berarti keadaan terhenti atau tidak bergerak, seperti lalu lintas yang macet atau ekonomi yang stagnan. Dalam bidang medis, merujuk pada tertahannya makanan di lambung. Maknanya meluas dari lalu lintas hingga kondisi ekonomi dan kesehatan.",
       "example": {
        "jp": "事故で道路が停滞している。",
@@ -422718,13 +422766,13 @@
      }
     ]
    },
-   "game_meaning": "Kemacetan",
+   "game_meaning": "Stagnasi",
    "theme": "Umum",
    "explanation": "Kata ini berarti keadaan terhenti atau tidak bergerak, seperti lalu lintas yang macet atau ekonomi yang stagnan. Dalam bidang medis, merujuk pada tertahannya makanan di lambung. Maknanya meluas dari lalu lintas hingga kondisi ekonomi dan kesehatan.",
    "contexts": [
     {
      "condition": "Kemacetan lalu lintas",
-     "context_meaning": "Kemacetan",
+     "context_meaning": "Stagnasi",
      "example_ja": "事故で道路が停滞している。",
      "example_kana": "じこでどうろがていたいしている。",
      "example_romaji": "jiko de dōro ga teitai shite iru.",
@@ -423495,7 +423543,7 @@
    "misc": [],
    "register": "formal",
    "meaning": {
-    "id": "bakat, kecocokan, kesesuaian",
+    "id": "kecocokan, kesesuaian",
     "en": "aptitude / aptness / suitability",
     "senses": [
      {
@@ -423511,7 +423559,7 @@
      },
      {
       "condition": "Bakat alami",
-      "meaning": "Bakat",
+      "meaning": "Kecocokan",
       "explanation": "適性 berarti kecocokan atau bakat seseorang terhadap suatu pekerjaan atau peran. Kata ini umum dipakai dalam konteks rekrutmen, seperti 適性検査 (tes bakat/kesesuaian).",
       "example": {
        "jp": "彼には教師としての適性がある。",
@@ -423522,7 +423570,7 @@
      }
     ]
    },
-   "game_meaning": "Bakat",
+   "game_meaning": "Kecocokan",
    "theme": "Umum",
    "explanation": "適性 berarti kecocokan atau bakat seseorang terhadap suatu pekerjaan atau peran. Kata ini umum dipakai dalam konteks rekrutmen, seperti 適性検査 (tes bakat/kesesuaian).",
    "contexts": [
@@ -423536,7 +423584,7 @@
     },
     {
      "condition": "Bakat alami",
-     "context_meaning": "Bakat",
+     "context_meaning": "Kecocokan",
      "example_ja": "彼には教師としての適性がある。",
      "example_kana": "かれにはきょうしとしてのてきせいがある。",
      "example_romaji": "kare ni wa kyoushi to shite no tekisei ga aru.",
@@ -423796,7 +423844,7 @@
      }
     ]
    },
-   "game_meaning": "Asal-asalan",
+   "game_meaning": "Sesuai; asal-asalan",
    "theme": "Umum",
    "explanation": "適当 secara harfiah berarti sesuai atau pantas. Namun dalam percakapan sehari-hari, kata ini sering bermakna negatif, yaitu asal-asalan atau tidak bertanggung jawab.",
    "contexts": [
@@ -423992,7 +424040,7 @@
      }
     ]
    },
-   "game_meaning": "Baja",
+   "game_meaning": "Besi dan baja",
    "theme": "Umum",
    "explanation": "鉄鋼 berarti besi dan baja, biasanya merujuk pada industri atau bahan logam secara keseluruhan. Kata ini sering muncul dalam konteks industri dan ekonomi.",
    "contexts": [
@@ -442601,7 +442649,7 @@
      {
       "condition": "Menanyakan ketersediaan waktu",
       "meaning": "kelonggaran waktu",
-      "explanation": "都合 berarti keadaan atau situasi yang memengaruhi sesuatu, sering dipakai untuk menanyakan ketersediaan waktu seseorang. Kata ini juga berarti kenyamanan atau penyesuaian diri terhadap keadaan.",
+      "explanation": "都合 berarti keadaan atau situasi yang memengaruhi sesuatu, sering dipakai untuk menanyakan ketersediaan waktu seseorang. Kata ini juga berarti kenyamanan atau penyesuaian diri terhadap keadaan. Makna lain yang juga perlu diketahui: Kesesuaian.",
       "example": {
        "jp": "明日のご都合はいかがですか。",
        "jp_kana": "あしたのごつごうはいかがですか。",
@@ -442612,7 +442660,7 @@
      {
       "condition": "Keadaan atau situasi",
       "meaning": "keadaan, situasi",
-      "explanation": "都合 berarti keadaan atau situasi yang memengaruhi sesuatu, sering dipakai untuk menanyakan ketersediaan waktu seseorang. Kata ini juga berarti kenyamanan atau penyesuaian diri terhadap keadaan.",
+      "explanation": "都合 berarti keadaan atau situasi yang memengaruhi sesuatu, sering dipakai untuk menanyakan ketersediaan waktu seseorang. Kata ini juga berarti kenyamanan atau penyesuaian diri terhadap keadaan. Makna lain yang juga perlu diketahui: Kesesuaian.",
       "example": {
        "jp": "都合により中止します。",
        "jp_kana": "つごうによりちゅうしします。",
@@ -442624,7 +442672,7 @@
    },
    "game_meaning": "Keadaan",
    "theme": "Umum",
-   "explanation": "都合 berarti keadaan atau situasi yang memengaruhi sesuatu, sering dipakai untuk menanyakan ketersediaan waktu seseorang. Kata ini juga berarti kenyamanan atau penyesuaian diri terhadap keadaan.",
+   "explanation": "都合 berarti keadaan atau situasi yang memengaruhi sesuatu, sering dipakai untuk menanyakan ketersediaan waktu seseorang. Kata ini juga berarti kenyamanan atau penyesuaian diri terhadap keadaan. Makna lain yang juga perlu diketahui: Kesesuaian.",
    "contexts": [
     {
      "condition": "Menanyakan ketersediaan waktu",
@@ -446140,7 +446188,7 @@
      {
       "condition": "Menyimpulkan pembicaraan",
       "meaning": "jadi, dengan kata lain",
-      "explanation": "つまり paling sering dipakai sebagai kata penghubung yang berarti 'jadi' atau 'dengan kata lain' untuk menyimpulkan. Makna aslinya 'tersumbat' atau 'penyumbatan' kini jarang dipakai.",
+      "explanation": "つまり paling sering dipakai sebagai kata penghubung yang berarti 'jadi' atau 'dengan kata lain' untuk menyimpulkan. Makna aslinya 'tersumbat' atau 'penyumbatan' kini jarang dipakai. Makna lain yang juga perlu diketahui: penyusutan.",
       "example": {
        "jp": "つまり、君は行かないということだね。",
        "jp_kana": "つまり、きみはいかないということだね。",
@@ -446152,7 +446200,7 @@
    },
    "game_meaning": "Jadi",
    "theme": "Umum",
-   "explanation": "つまり paling sering dipakai sebagai kata penghubung yang berarti 'jadi' atau 'dengan kata lain' untuk menyimpulkan. Makna aslinya 'tersumbat' atau 'penyumbatan' kini jarang dipakai.",
+   "explanation": "つまり paling sering dipakai sebagai kata penghubung yang berarti 'jadi' atau 'dengan kata lain' untuk menyimpulkan. Makna aslinya 'tersumbat' atau 'penyumbatan' kini jarang dipakai. Makna lain yang juga perlu diketahui: penyusutan.",
    "contexts": [
     {
      "condition": "Menyimpulkan pembicaraan",
@@ -446358,7 +446406,7 @@
      {
       "condition": "Mengisi wadah",
       "meaning": "mengisi, memadatkan",
-      "explanation": "詰める berarti mengisi atau memadatkan sesuatu ke dalam ruang, serta mempersingkat atau merapatkan. Juga dipakai dalam banyak ungkapan seperti 詰める (berjaga) dan menyudutkan lawan.",
+      "explanation": "詰める berarti mengisi atau memadatkan sesuatu ke dalam ruang, serta mempersingkat atau merapatkan. Juga dipakai dalam banyak ungkapan seperti 詰める (berjaga) dan menyudutkan lawan. Makna lain yang juga perlu diketahui: mengurangi, memusatkan.",
       "example": {
        "jp": "かばんに服を詰めた。",
        "jp_kana": "かばんにふくをつめた。",
@@ -446369,7 +446417,7 @@
      {
       "condition": "Mempersingkat",
       "meaning": "mempersingkat, merapatkan",
-      "explanation": "詰める berarti mengisi atau memadatkan sesuatu ke dalam ruang, serta mempersingkat atau merapatkan. Juga dipakai dalam banyak ungkapan seperti 詰める (berjaga) dan menyudutkan lawan.",
+      "explanation": "詰める berarti mengisi atau memadatkan sesuatu ke dalam ruang, serta mempersingkat atau merapatkan. Juga dipakai dalam banyak ungkapan seperti 詰める (berjaga) dan menyudutkan lawan. Makna lain yang juga perlu diketahui: mengurangi, memusatkan.",
       "example": {
        "jp": "会議の時間を詰めましょう。",
        "jp_kana": "かいぎのじかんをつめましょう。",
@@ -446381,7 +446429,7 @@
    },
    "game_meaning": "Mengisi",
    "theme": "Umum",
-   "explanation": "詰める berarti mengisi atau memadatkan sesuatu ke dalam ruang, serta mempersingkat atau merapatkan. Juga dipakai dalam banyak ungkapan seperti 詰める (berjaga) dan menyudutkan lawan.",
+   "explanation": "詰める berarti mengisi atau memadatkan sesuatu ke dalam ruang, serta mempersingkat atau merapatkan. Juga dipakai dalam banyak ungkapan seperti 詰める (berjaga) dan menyudutkan lawan. Makna lain yang juga perlu diketahui: mengurangi, memusatkan.",
    "contexts": [
     {
      "condition": "Mengisi wadah",
@@ -446497,7 +446545,7 @@
      {
       "condition": "Kejahatan hukum",
       "meaning": "kejahatan",
-      "explanation": "罪 berarti kejahatan atau dosa, baik dalam arti hukum maupun moral. Juga bisa berarti kesalahan atau rasa tanggung jawab atas suatu hal.",
+      "explanation": "罪 berarti kejahatan atau dosa, baik dalam arti hukum maupun moral. Juga bisa berarti kesalahan atau rasa tanggung jawab atas suatu hal. Makna lain yang juga perlu diketahui: hukuman.",
       "example": {
        "jp": "彼は罪を認めた。",
        "jp_kana": "かれはつみをみとめた。",
@@ -446508,7 +446556,7 @@
      {
       "condition": "Dosa moral",
       "meaning": "dosa",
-      "explanation": "罪 berarti kejahatan atau dosa, baik dalam arti hukum maupun moral. Juga bisa berarti kesalahan atau rasa tanggung jawab atas suatu hal.",
+      "explanation": "罪 berarti kejahatan atau dosa, baik dalam arti hukum maupun moral. Juga bisa berarti kesalahan atau rasa tanggung jawab atas suatu hal. Makna lain yang juga perlu diketahui: hukuman.",
       "example": {
        "jp": "うそをつくのは罪だと思う。",
        "jp_kana": "うそをつくのはつみだとおもう。",
@@ -446520,7 +446568,7 @@
    },
    "game_meaning": "Kejahatan",
    "theme": "Umum",
-   "explanation": "罪 berarti kejahatan atau dosa, baik dalam arti hukum maupun moral. Juga bisa berarti kesalahan atau rasa tanggung jawab atas suatu hal.",
+   "explanation": "罪 berarti kejahatan atau dosa, baik dalam arti hukum maupun moral. Juga bisa berarti kesalahan atau rasa tanggung jawab atas suatu hal. Makna lain yang juga perlu diketahui: hukuman.",
    "contexts": [
     {
      "condition": "Kejahatan hukum",
@@ -446639,7 +446687,7 @@
      {
       "condition": "Salju menumpuk",
       "meaning": "menumpuk",
-      "explanation": "積もる berarti menumpuk atau terakumulasi, sering dipakai untuk salju yang menumpuk. Juga dipakai kiasan untuk perasaan atau pengalaman yang menumpuk.",
+      "explanation": "積もる berarti menumpuk atau terakumulasi, sering dipakai untuk salju yang menumpuk. Juga dipakai kiasan untuk perasaan atau pengalaman yang menumpuk. Makna lain yang juga perlu diketahui: memperkirakan.",
       "example": {
        "jp": "昨夜から雪が積もっている。",
        "jp_kana": "ゆうべからゆきがつもっている。",
@@ -446650,7 +446698,7 @@
      {
       "condition": "Perasaan terakumulasi",
       "meaning": "terakumulasi",
-      "explanation": "積もる berarti menumpuk atau terakumulasi, sering dipakai untuk salju yang menumpuk. Juga dipakai kiasan untuk perasaan atau pengalaman yang menumpuk.",
+      "explanation": "積もる berarti menumpuk atau terakumulasi, sering dipakai untuk salju yang menumpuk. Juga dipakai kiasan untuk perasaan atau pengalaman yang menumpuk. Makna lain yang juga perlu diketahui: memperkirakan.",
       "example": {
        "jp": "長年の苦労が積もっている。",
        "jp_kana": "ながねんのくろうがつもっている。",
@@ -446662,7 +446710,7 @@
    },
    "game_meaning": "Menumpuk",
    "theme": "Umum",
-   "explanation": "積もる berarti menumpuk atau terakumulasi, sering dipakai untuk salju yang menumpuk. Juga dipakai kiasan untuk perasaan atau pengalaman yang menumpuk.",
+   "explanation": "積もる berarti menumpuk atau terakumulasi, sering dipakai untuk salju yang menumpuk. Juga dipakai kiasan untuk perasaan atau pengalaman yang menumpuk. Makna lain yang juga perlu diketahui: memperkirakan.",
    "contexts": [
     {
      "condition": "Salju menumpuk",
@@ -447071,7 +447119,7 @@
      {
       "condition": "Mengikat benda",
       "meaning": "mengikat, menyambung",
-      "explanation": "繋ぐ berarti menghubungkan atau mengikat dua hal agar bersambung, baik benda fisik maupun hubungan abstrak. Juga dipakai saat menyambungkan panggilan telepon.",
+      "explanation": "繋ぐ berarti menghubungkan atau mengikat dua hal agar bersambung, baik benda fisik maupun hubungan abstrak. Juga dipakai saat menyambungkan panggilan telepon. Makna lain yang juga perlu diketahui: mempertahankan.",
       "example": {
        "jp": "ひもで二つの箱を繋いだ。",
        "jp_kana": "ひもでふたつのばこをつないだ。",
@@ -447082,7 +447130,7 @@
      {
       "condition": "Menyambungkan telepon",
       "meaning": "menyambungkan (telepon)",
-      "explanation": "繋ぐ berarti menghubungkan atau mengikat dua hal agar bersambung, baik benda fisik maupun hubungan abstrak. Juga dipakai saat menyambungkan panggilan telepon.",
+      "explanation": "繋ぐ berarti menghubungkan atau mengikat dua hal agar bersambung, baik benda fisik maupun hubungan abstrak. Juga dipakai saat menyambungkan panggilan telepon. Makna lain yang juga perlu diketahui: mempertahankan.",
       "example": {
        "jp": "電話を担当者に繋いでください。",
        "jp_kana": "でんわをたんとうしゃにつないでください。",
@@ -447094,7 +447142,7 @@
    },
    "game_meaning": "Menghubungkan",
    "theme": "Umum",
-   "explanation": "繋ぐ berarti menghubungkan atau mengikat dua hal agar bersambung, baik benda fisik maupun hubungan abstrak. Juga dipakai saat menyambungkan panggilan telepon.",
+   "explanation": "繋ぐ berarti menghubungkan atau mengikat dua hal agar bersambung, baik benda fisik maupun hubungan abstrak. Juga dipakai saat menyambungkan panggilan telepon. Makna lain yang juga perlu diketahui: mempertahankan.",
    "contexts": [
     {
      "condition": "Mengikat benda",
@@ -447788,7 +447836,7 @@
      {
       "condition": "Pendamping",
       "meaning": "teman, pendamping",
-      "explanation": "連れ berarti teman atau orang yang ikut bersama kita. Sering dipakai dalam bentuk お連れ atau 連れの人 untuk merujuk pendamping seseorang.",
+      "explanation": "連れ berarti teman atau orang yang ikut bersama kita. Sering dipakai dalam bentuk お連れ atau 連れの人 untuk merujuk pendamping seseorang. Makna lain yang juga perlu diketahui: tokoh pendukung kedua.",
       "example": {
        "jp": "お連れの方と一緒にどうぞ。",
        "jp_kana": "おつれのかたといっしょにどうぞ。",
@@ -447800,7 +447848,7 @@
    },
    "game_meaning": "Teman",
    "theme": "Umum",
-   "explanation": "連れ berarti teman atau orang yang ikut bersama kita. Sering dipakai dalam bentuk お連れ atau 連れの人 untuk merujuk pendamping seseorang.",
+   "explanation": "連れ berarti teman atau orang yang ikut bersama kita. Sering dipakai dalam bentuk お連れ atau 連れの人 untuk merujuk pendamping seseorang. Makna lain yang juga perlu diketahui: tokoh pendukung kedua.",
    "contexts": [
     {
      "condition": "Pendamping",
@@ -449534,7 +449582,7 @@
      }
     ]
    },
-   "game_meaning": "Ke sekolah",
+   "game_meaning": "Pergi-pulang sekolah",
    "theme": "Umum",
    "explanation": "Kata ini berarti pergi dan pulang sekolah sebagai rutinitas. Sering dipakai dalam frasa 通学路 (jalur ke sekolah) atau 通学時間 (waktu berangkat sekolah).",
    "contexts": [
@@ -449575,7 +449623,7 @@
      {
       "condition": "Jalur menuju tempat",
       "meaning": "menuju, tersambung",
-      "explanation": "Kata kerja ini sangat luas maknanya: bisa berarti jalur yang menuju ke suatu tempat, sinyal atau telepon yang tersambung, serta makna atau perasaan yang tersampaikan. Juga dipakai untuk menyatakan keahlian atau pengalaman di bidang tertentu.",
+      "explanation": "Kata kerja ini sangat luas maknanya: bisa berarti jalur yang menuju ke suatu tempat, sinyal atau telepon yang tersambung, serta makna atau perasaan yang tersampaikan. Juga dipakai untuk menyatakan keahlian atau pengalaman di bidang tertentu. Makna lain yang juga perlu diketahui: mengalir, dipahami.",
       "example": {
        "jp": "この道は駅に通じている。",
        "jp_kana": "このみちはえきにつうじている。",
@@ -449586,7 +449634,7 @@
      {
       "condition": "Makna atau perasaan tersampaikan",
       "meaning": "dimengerti, tersampaikan",
-      "explanation": "Kata kerja ini sangat luas maknanya: bisa berarti jalur yang menuju ke suatu tempat, sinyal atau telepon yang tersambung, serta makna atau perasaan yang tersampaikan. Juga dipakai untuk menyatakan keahlian atau pengalaman di bidang tertentu.",
+      "explanation": "Kata kerja ini sangat luas maknanya: bisa berarti jalur yang menuju ke suatu tempat, sinyal atau telepon yang tersambung, serta makna atau perasaan yang tersampaikan. Juga dipakai untuk menyatakan keahlian atau pengalaman di bidang tertentu. Makna lain yang juga perlu diketahui: mengalir, dipahami.",
       "example": {
        "jp": "言葉が通じなくて困った。",
        "jp_kana": "ことばがつうじなくてこまった。",
@@ -449597,7 +449645,7 @@
      {
       "condition": "Ahli atau berpengalaman",
       "meaning": "menguasai, paham betul",
-      "explanation": "Kata kerja ini sangat luas maknanya: bisa berarti jalur yang menuju ke suatu tempat, sinyal atau telepon yang tersambung, serta makna atau perasaan yang tersampaikan. Juga dipakai untuk menyatakan keahlian atau pengalaman di bidang tertentu.",
+      "explanation": "Kata kerja ini sangat luas maknanya: bisa berarti jalur yang menuju ke suatu tempat, sinyal atau telepon yang tersambung, serta makna atau perasaan yang tersampaikan. Juga dipakai untuk menyatakan keahlian atau pengalaman di bidang tertentu. Makna lain yang juga perlu diketahui: mengalir, dipahami.",
       "example": {
        "jp": "彼は経済に通じている。",
        "jp_kana": "かれはけいざいにつうじている。",
@@ -449609,7 +449657,7 @@
    },
    "game_meaning": "Tersambung",
    "theme": "Umum",
-   "explanation": "Kata kerja ini sangat luas maknanya: bisa berarti jalur yang menuju ke suatu tempat, sinyal atau telepon yang tersambung, serta makna atau perasaan yang tersampaikan. Juga dipakai untuk menyatakan keahlian atau pengalaman di bidang tertentu.",
+   "explanation": "Kata kerja ini sangat luas maknanya: bisa berarti jalur yang menuju ke suatu tempat, sinyal atau telepon yang tersambung, serta makna atau perasaan yang tersampaikan. Juga dipakai untuk menyatakan keahlian atau pengalaman di bidang tertentu. Makna lain yang juga perlu diketahui: mengalir, dipahami.",
    "contexts": [
     {
      "condition": "Jalur menuju tempat",
@@ -450785,7 +450833,7 @@
      {
       "condition": "Lanjutan cerita",
       "meaning": "lanjutan",
-      "explanation": "続き berarti lanjutan atau kelanjutan dari sesuatu, seperti cerita, pekerjaan, atau acara. Sering dipakai dalam ungkapan 続きはまた今度 (lanjutannya lain kali).",
+      "explanation": "続き berarti lanjutan atau kelanjutan dari sesuatu, seperti cerita, pekerjaan, atau acara. Sering dipakai dalam ungkapan 続きはまた今度 (lanjutannya lain kali). Makna lain yang juga perlu diketahui: alur, rangkaian.",
       "example": {
        "jp": "ドラマの続きが気になる。",
        "jp_kana": "ドラマのつづきがきになる。",
@@ -450797,7 +450845,7 @@
    },
    "game_meaning": "Lanjutan",
    "theme": "Umum",
-   "explanation": "続き berarti lanjutan atau kelanjutan dari sesuatu, seperti cerita, pekerjaan, atau acara. Sering dipakai dalam ungkapan 続きはまた今度 (lanjutannya lain kali).",
+   "explanation": "続き berarti lanjutan atau kelanjutan dari sesuatu, seperti cerita, pekerjaan, atau acara. Sering dipakai dalam ungkapan 続きはまた今度 (lanjutannya lain kali). Makna lain yang juga perlu diketahui: alur, rangkaian.",
    "contexts": [
     {
      "condition": "Lanjutan cerita",
@@ -450976,7 +451024,7 @@
      {
       "condition": "Merampas benda",
       "meaning": "Merampas",
-      "explanation": "奪う berarti mengambil sesuatu dengan paksa dari orang lain, seperti merampas atau merebut. Kata ini juga dipakai secara kiasan untuk memikat perhatian atau merebut gelar juara.",
+      "explanation": "奪う berarti mengambil sesuatu dengan paksa dari orang lain, seperti merampas atau merebut. Kata ini juga dipakai secara kiasan untuk memikat perhatian atau merebut gelar juara. Makna lain yang juga perlu diketahui: mencetak (poin).",
       "example": {
        "jp": "強盗がお金を奪った。",
        "jp_kana": "ごうとうが おかねを うばった。",
@@ -450987,7 +451035,7 @@
      {
       "condition": "Merebut gelar",
       "meaning": "Merebut",
-      "explanation": "奪う berarti mengambil sesuatu dengan paksa dari orang lain, seperti merampas atau merebut. Kata ini juga dipakai secara kiasan untuk memikat perhatian atau merebut gelar juara.",
+      "explanation": "奪う berarti mengambil sesuatu dengan paksa dari orang lain, seperti merampas atau merebut. Kata ini juga dipakai secara kiasan untuk memikat perhatian atau merebut gelar juara. Makna lain yang juga perlu diketahui: mencetak (poin).",
       "example": {
        "jp": "彼は見事に優勝を奪った。",
        "jp_kana": "かれは みごとに ゆうしょうを うばった。",
@@ -450998,7 +451046,7 @@
      {
       "condition": "Memikat perhatian",
       "meaning": "Memikat",
-      "explanation": "奪う berarti mengambil sesuatu dengan paksa dari orang lain, seperti merampas atau merebut. Kata ini juga dipakai secara kiasan untuk memikat perhatian atau merebut gelar juara.",
+      "explanation": "奪う berarti mengambil sesuatu dengan paksa dari orang lain, seperti merampas atau merebut. Kata ini juga dipakai secara kiasan untuk memikat perhatian atau merebut gelar juara. Makna lain yang juga perlu diketahui: mencetak (poin).",
       "example": {
        "jp": "その景色は目を奪う美しさだ。",
        "jp_kana": "その けしきは めを うばう うつくしさだ。",
@@ -451010,7 +451058,7 @@
    },
    "game_meaning": "Merampas",
    "theme": "Umum",
-   "explanation": "奪う berarti mengambil sesuatu dengan paksa dari orang lain, seperti merampas atau merebut. Kata ini juga dipakai secara kiasan untuk memikat perhatian atau merebut gelar juara.",
+   "explanation": "奪う berarti mengambil sesuatu dengan paksa dari orang lain, seperti merampas atau merebut. Kata ini juga dipakai secara kiasan untuk memikat perhatian atau merebut gelar juara. Makna lain yang juga perlu diketahui: mencetak (poin).",
    "contexts": [
     {
      "condition": "Merampas benda",
@@ -452297,7 +452345,7 @@
      {
       "condition": "Memindahkan benda",
       "meaning": "Menggeser",
-      "explanation": "動かす berarti membuat sesuatu bergerak atau berpindah dari tempatnya. Kata ini juga dipakai secara kiasan untuk menggerakkan hati orang, mengubah keadaan, atau mengoperasikan mesin dan mengelola dana.",
+      "explanation": "動かす berarti membuat sesuatu bergerak atau berpindah dari tempatnya. Kata ini juga dipakai secara kiasan untuk menggerakkan hati orang, mengubah keadaan, atau mengoperasikan mesin dan mengelola dana. Makna lain yang juga perlu diketahui: menggugah.",
       "example": {
        "jp": "机を窓のそばに動かした。",
        "jp_kana": "つくえを まどの そばに うごかした。",
@@ -452308,7 +452356,7 @@
      {
       "condition": "Menggerakkan hati",
       "meaning": "Menyentuh hati",
-      "explanation": "動かす berarti membuat sesuatu bergerak atau berpindah dari tempatnya. Kata ini juga dipakai secara kiasan untuk menggerakkan hati orang, mengubah keadaan, atau mengoperasikan mesin dan mengelola dana.",
+      "explanation": "動かす berarti membuat sesuatu bergerak atau berpindah dari tempatnya. Kata ini juga dipakai secara kiasan untuk menggerakkan hati orang, mengubah keadaan, atau mengoperasikan mesin dan mengelola dana. Makna lain yang juga perlu diketahui: menggugah.",
       "example": {
        "jp": "その話は人々の心を動かした。",
        "jp_kana": "その はなしは ひとびとの こころを うごかした。",
@@ -452319,7 +452367,7 @@
      {
       "condition": "Mengoperasikan mesin",
       "meaning": "Mengoperasikan",
-      "explanation": "動かす berarti membuat sesuatu bergerak atau berpindah dari tempatnya. Kata ini juga dipakai secara kiasan untuk menggerakkan hati orang, mengubah keadaan, atau mengoperasikan mesin dan mengelola dana.",
+      "explanation": "動かす berarti membuat sesuatu bergerak atau berpindah dari tempatnya. Kata ini juga dipakai secara kiasan untuk menggerakkan hati orang, mengubah keadaan, atau mengoperasikan mesin dan mengelola dana. Makna lain yang juga perlu diketahui: menggugah.",
       "example": {
        "jp": "この機械はボタンで動かす。",
        "jp_kana": "この きかいは ボタンで うごかす。",
@@ -452331,7 +452379,7 @@
    },
    "game_meaning": "Menggerakkan",
    "theme": "Umum",
-   "explanation": "動かす berarti membuat sesuatu bergerak atau berpindah dari tempatnya. Kata ini juga dipakai secara kiasan untuk menggerakkan hati orang, mengubah keadaan, atau mengoperasikan mesin dan mengelola dana.",
+   "explanation": "動かす berarti membuat sesuatu bergerak atau berpindah dari tempatnya. Kata ini juga dipakai secara kiasan untuk menggerakkan hati orang, mengubah keadaan, atau mengoperasikan mesin dan mengelola dana. Makna lain yang juga perlu diketahui: menggugah.",
    "contexts": [
     {
      "condition": "Memindahkan benda",
@@ -454904,7 +454952,7 @@
      {
       "condition": "Suara manusia",
       "meaning": "Mengerang",
-      "explanation": "うなる berarti mengeluarkan suara rendah yang dalam, seperti erangan manusia, raungan binatang, atau dengung mesin. Kata ini juga bisa berarti berseru kagum (うなるほど) dalam percakapan.",
+      "explanation": "うなる berarti mengeluarkan suara rendah yang dalam, seperti erangan manusia, raungan binatang, atau dengung mesin. Kata ini juga bisa berarti berseru kagum (うなるほど) dalam percakapan. Makna lain yang juga perlu diketahui: mengaum.",
       "example": {
        "jp": "彼は痛みでうなった。",
        "jp_kana": "かれは いたみで うなった。",
@@ -454915,7 +454963,7 @@
      {
       "condition": "Suara binatang",
       "meaning": "Meraung",
-      "explanation": "うなる berarti mengeluarkan suara rendah yang dalam, seperti erangan manusia, raungan binatang, atau dengung mesin. Kata ini juga bisa berarti berseru kagum (うなるほど) dalam percakapan.",
+      "explanation": "うなる berarti mengeluarkan suara rendah yang dalam, seperti erangan manusia, raungan binatang, atau dengung mesin. Kata ini juga bisa berarti berseru kagum (うなるほど) dalam percakapan. Makna lain yang juga perlu diketahui: mengaum.",
       "example": {
        "jp": "犬が低くうなっている。",
        "jp_kana": "いぬが ひくく うなっている。",
@@ -454926,7 +454974,7 @@
      {
       "condition": "Suara mesin",
       "meaning": "Berdengung",
-      "explanation": "うなる berarti mengeluarkan suara rendah yang dalam, seperti erangan manusia, raungan binatang, atau dengung mesin. Kata ini juga bisa berarti berseru kagum (うなるほど) dalam percakapan.",
+      "explanation": "うなる berarti mengeluarkan suara rendah yang dalam, seperti erangan manusia, raungan binatang, atau dengung mesin. Kata ini juga bisa berarti berseru kagum (うなるほど) dalam percakapan. Makna lain yang juga perlu diketahui: mengaum.",
       "example": {
        "jp": "エンジンがうなりを上げた。",
        "jp_kana": "エンジンが うなりを あげた。",
@@ -454938,7 +454986,7 @@
    },
    "game_meaning": "Mengerang",
    "theme": "Umum",
-   "explanation": "うなる berarti mengeluarkan suara rendah yang dalam, seperti erangan manusia, raungan binatang, atau dengung mesin. Kata ini juga bisa berarti berseru kagum (うなるほど) dalam percakapan.",
+   "explanation": "うなる berarti mengeluarkan suara rendah yang dalam, seperti erangan manusia, raungan binatang, atau dengung mesin. Kata ini juga bisa berarti berseru kagum (うなるほど) dalam percakapan. Makna lain yang juga perlu diketahui: mengaum.",
    "contexts": [
     {
      "condition": "Suara manusia",
@@ -457373,7 +457421,7 @@
      {
       "condition": "Kehilangan benda",
       "meaning": "Kehilangan",
-      "explanation": "失う berarti kehilangan sesuatu yang tadinya dimiliki, baik benda, kesempatan, maupun orang yang dicintai. Kata ini terdengar agak serius dan sering dipakai dalam konteks kehilangan nyawa atau kepercayaan.",
+      "explanation": "失う berarti kehilangan sesuatu yang tadinya dimiliki, baik benda, kesempatan, maupun orang yang dicintai. Kata ini terdengar agak serius dan sering dipakai dalam konteks kehilangan nyawa atau kepercayaan. Makna lain yang juga perlu diketahui: mengakui (kalah).",
       "example": {
        "jp": "財布を失ってしまった。",
        "jp_kana": "さいふを うしなってしまった。",
@@ -457384,7 +457432,7 @@
      {
       "condition": "Kehilangan orang tercinta",
       "meaning": "Ditinggal selamanya",
-      "explanation": "失う berarti kehilangan sesuatu yang tadinya dimiliki, baik benda, kesempatan, maupun orang yang dicintai. Kata ini terdengar agak serius dan sering dipakai dalam konteks kehilangan nyawa atau kepercayaan.",
+      "explanation": "失う berarti kehilangan sesuatu yang tadinya dimiliki, baik benda, kesempatan, maupun orang yang dicintai. Kata ini terdengar agak serius dan sering dipakai dalam konteks kehilangan nyawa atau kepercayaan. Makna lain yang juga perlu diketahui: mengakui (kalah).",
       "example": {
        "jp": "彼は若いころに両親を失った。",
        "jp_kana": "かれは わかいころに りょうしんを うしなった。",
@@ -457395,7 +457443,7 @@
      {
       "condition": "Kehilangan kesempatan",
       "meaning": "Melewatkan",
-      "explanation": "失う berarti kehilangan sesuatu yang tadinya dimiliki, baik benda, kesempatan, maupun orang yang dicintai. Kata ini terdengar agak serius dan sering dipakai dalam konteks kehilangan nyawa atau kepercayaan.",
+      "explanation": "失う berarti kehilangan sesuatu yang tadinya dimiliki, baik benda, kesempatan, maupun orang yang dicintai. Kata ini terdengar agak serius dan sering dipakai dalam konteks kehilangan nyawa atau kepercayaan. Makna lain yang juga perlu diketahui: mengakui (kalah).",
       "example": {
        "jp": "チャンスを失うのは嫌だ。",
        "jp_kana": "チャンスを うしなうのは いやだ。",
@@ -457407,7 +457455,7 @@
    },
    "game_meaning": "Kehilangan",
    "theme": "Umum",
-   "explanation": "失う berarti kehilangan sesuatu yang tadinya dimiliki, baik benda, kesempatan, maupun orang yang dicintai. Kata ini terdengar agak serius dan sering dipakai dalam konteks kehilangan nyawa atau kepercayaan.",
+   "explanation": "失う berarti kehilangan sesuatu yang tadinya dimiliki, baik benda, kesempatan, maupun orang yang dicintai. Kata ini terdengar agak serius dan sering dipakai dalam konteks kehilangan nyawa atau kepercayaan. Makna lain yang juga perlu diketahui: mengakui (kalah).",
    "contexts": [
     {
      "condition": "Kehilangan benda",
@@ -459398,7 +459446,7 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "atas, bagian atas, permukaan",
+    "id": "atas, bagian luar, bagian atas, permukaan",
     "en": "upper / upward / outer / surface / top",
     "senses": [
      {
@@ -459425,7 +459473,7 @@
      }
     ]
    },
-   "game_meaning": "Atas",
+   "game_meaning": "Atas; bagian luar",
    "theme": "Umum",
    "explanation": "上 (うわ) berarti bagian atas atau permukaan sesuatu, dan sering dipakai sebagai awalan dalam kata majemuk seperti 上着 (pakaian luar) atau 上履き (sepatu dalam ruangan). Kata ini menekankan posisi di lapisan luar atau atas.",
    "contexts": [
@@ -460261,7 +460309,7 @@
    ],
    "register": "kasual",
    "meaning": {
-    "id": "mesin pengolah kata, word processor",
+    "id": "mesin pengolah kata, pengolah kata",
     "en": "word processor",
     "senses": [
      {
@@ -460277,7 +460325,7 @@
      }
     ]
    },
-   "game_meaning": "Word processor",
+   "game_meaning": "Pengolah kata",
    "theme": "Benda",
    "explanation": "ワープロ adalah singkatan dari 'word processor', yaitu mesin pengolah kata. Istilah ini kini jarang dipakai karena komputer sudah menggantikannya, tetapi masih muncul di teks lama.",
    "contexts": [
@@ -461310,7 +461358,7 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "merebus, memanaskan (air), menyiapkan (air panas)",
+    "id": "memanaskan, mendidihkan (air), memanaskan (air), menyiapkan (air panas)",
     "en": "to boil / to heat (a liquid) / to prepare (a bath, hot drink) / to excite / to rouse / to stir",
     "senses": [
      {
@@ -461337,7 +461385,7 @@
      }
     ]
    },
-   "game_meaning": "Merebus",
+   "game_meaning": "Memanaskan; Mendidihkan",
    "theme": "Umum",
    "explanation": "沸かす adalah kata kerja transitif yang berarti merebus atau memanaskan cairan, terutama air untuk mandi atau minuman. Juga bisa dipakai kiasan untuk membangkitkan suasana atau emosi.",
    "contexts": [
@@ -461521,7 +461569,7 @@
      {
       "condition": "Membagi benda menjadi bagian",
       "meaning": "Membagi",
-      "explanation": "分ける adalah kata kerja yang berarti membagi atau memisahkan sesuatu menjadi beberapa bagian. Selain itu, kata ini juga dipakai untuk membagikan sesuatu kepada orang lain atau mengelompokkan berdasarkan kategori.",
+      "explanation": "分ける adalah kata kerja yang berarti membagi atau memisahkan sesuatu menjadi beberapa bagian. Selain itu, kata ini juga dipakai untuk membagikan sesuatu kepada orang lain atau mengelompokkan berdasarkan kategori. Makna lain yang juga perlu diketahui: membedakan, mendamaikan.",
       "example": {
        "jp": "ケーキを半分に分けた。",
        "jp_kana": "けーきをはんぶんにわけた。",
@@ -461532,7 +461580,7 @@
      {
       "condition": "Membagikan kepada orang lain",
       "meaning": "Membagikan",
-      "explanation": "分ける adalah kata kerja yang berarti membagi atau memisahkan sesuatu menjadi beberapa bagian. Selain itu, kata ini juga dipakai untuk membagikan sesuatu kepada orang lain atau mengelompokkan berdasarkan kategori.",
+      "explanation": "分ける adalah kata kerja yang berarti membagi atau memisahkan sesuatu menjadi beberapa bagian. Selain itu, kata ini juga dipakai untuk membagikan sesuatu kepada orang lain atau mengelompokkan berdasarkan kategori. Makna lain yang juga perlu diketahui: membedakan, mendamaikan.",
       "example": {
        "jp": "子供たちにお菓子を分けた。",
        "jp_kana": "こどもたちにおかしをわけた。",
@@ -461543,7 +461591,7 @@
      {
       "condition": "Mengelompokkan berdasarkan jenis",
       "meaning": "Mengelompokkan",
-      "explanation": "分ける adalah kata kerja yang berarti membagi atau memisahkan sesuatu menjadi beberapa bagian. Selain itu, kata ini juga dipakai untuk membagikan sesuatu kepada orang lain atau mengelompokkan berdasarkan kategori.",
+      "explanation": "分ける adalah kata kerja yang berarti membagi atau memisahkan sesuatu menjadi beberapa bagian. Selain itu, kata ini juga dipakai untuk membagikan sesuatu kepada orang lain atau mengelompokkan berdasarkan kategori. Makna lain yang juga perlu diketahui: membedakan, mendamaikan.",
       "example": {
        "jp": "ごみを種類ごとに分けてください。",
        "jp_kana": "ごみをしゅるいごとにわけてください。",
@@ -461555,7 +461603,7 @@
    },
    "game_meaning": "Membagi",
    "theme": "Umum",
-   "explanation": "分ける adalah kata kerja yang berarti membagi atau memisahkan sesuatu menjadi beberapa bagian. Selain itu, kata ini juga dipakai untuk membagikan sesuatu kepada orang lain atau mengelompokkan berdasarkan kategori.",
+   "explanation": "分ける adalah kata kerja yang berarti membagi atau memisahkan sesuatu menjadi beberapa bagian. Selain itu, kata ini juga dipakai untuk membagikan sesuatu kepada orang lain atau mengelompokkan berdasarkan kategori. Makna lain yang juga perlu diketahui: membedakan, mendamaikan.",
    "contexts": [
     {
      "condition": "Membagi benda menjadi bagian",
@@ -462274,7 +462322,7 @@
      {
       "condition": "Tawa karena lucu atau senang",
       "meaning": "Tawa",
-      "explanation": "笑い berarti tawa atau suara tertawa, dan bisa juga merujuk pada senyuman. Dalam konteks tertentu, kata ini juga bisa berarti tawa yang mengejek.",
+      "explanation": "笑い berarti tawa atau suara tertawa, dan bisa juga merujuk pada senyuman. Dalam konteks tertentu, kata ini juga bisa berarti tawa yang mengejek. Makna lain yang juga perlu diketahui: cemoohan.",
       "example": {
        "jp": "部屋中に笑いが広がった。",
        "jp_kana": "へやじゅうにわらいがひろがった。",
@@ -462285,7 +462333,7 @@
      {
       "condition": "Tawa mengejek",
       "meaning": "Tawa ejekan",
-      "explanation": "笑い berarti tawa atau suara tertawa, dan bisa juga merujuk pada senyuman. Dalam konteks tertentu, kata ini juga bisa berarti tawa yang mengejek.",
+      "explanation": "笑い berarti tawa atau suara tertawa, dan bisa juga merujuk pada senyuman. Dalam konteks tertentu, kata ini juga bisa berarti tawa yang mengejek. Makna lain yang juga perlu diketahui: cemoohan.",
       "example": {
        "jp": "彼の失敗に笑いが起きた。",
        "jp_kana": "かれのしっぱいにわらいがおきた。",
@@ -462297,7 +462345,7 @@
    },
    "game_meaning": "Tawa",
    "theme": "Umum",
-   "explanation": "笑い berarti tawa atau suara tertawa, dan bisa juga merujuk pada senyuman. Dalam konteks tertentu, kata ini juga bisa berarti tawa yang mengejek.",
+   "explanation": "笑い berarti tawa atau suara tertawa, dan bisa juga merujuk pada senyuman. Dalam konteks tertentu, kata ini juga bisa berarti tawa yang mengejek. Makna lain yang juga perlu diketahui: cemoohan.",
    "contexts": [
     {
      "condition": "Tawa karena lucu atau senang",
@@ -464863,7 +464911,7 @@
    ],
    "register": "standar",
    "meaning": {
-    "id": "ternyata, seperti dugaan, bagaimanapun juga",
+    "id": "ternyata, bagaimanapun juga, seperti dugaan",
     "en": "as expected / sure enough / just as one thought / after all (is said and done) / in the end / as one would expect / in any case / too / also / as well / likewise / (not) either / still / as before / all the same / even so / nonetheless",
     "senses": [
      {
@@ -464890,7 +464938,7 @@
      }
     ]
    },
-   "game_meaning": "Ternyata",
+   "game_meaning": "Ternyata; bagaimanapun juga",
    "theme": "Umum",
    "explanation": "やはり menyatakan bahwa sesuatu terjadi sesuai dugaan atau harapan sebelumnya. Sering dipakai untuk menegaskan 'ternyata benar begitu' atau 'bagaimanapun juga'.",
    "contexts": [
@@ -465365,12 +465413,12 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "merepotkan, beban, kerepotan",
+    "id": "merepotkan, kerepotan, beban",
     "en": "trouble / burden / nuisance / bother / worry / care / dependence / support / kindness / obligation / staying (with a person)",
     "senses": [
      {
       "condition": "Sesuatu yang menyusahkan",
-      "meaning": "Merepotkan",
+      "meaning": "Merepotkan; kerepotan",
       "explanation": "厄介 sebagai kata sifat な berarti 'merepotkan' atau 'menyusahkan'. Sebagai kata benda, artinya 'beban' atau 'kerepotan', dan bisa juga berarti 'ketergantungan' pada seseorang.",
       "example": {
        "jp": "この問題はとても厄介だ。",
@@ -465392,13 +465440,13 @@
      }
     ]
    },
-   "game_meaning": "Merepotkan",
+   "game_meaning": "Merepotkan; kerepotan",
    "theme": "Umum",
    "explanation": "厄介 sebagai kata sifat な berarti 'merepotkan' atau 'menyusahkan'. Sebagai kata benda, artinya 'beban' atau 'kerepotan', dan bisa juga berarti 'ketergantungan' pada seseorang.",
    "contexts": [
     {
      "condition": "Sesuatu yang menyusahkan",
-     "context_meaning": "Merepotkan",
+     "context_meaning": "Merepotkan; kerepotan",
      "example_ja": "この問題はとても厄介だ。",
      "example_kana": "このもんだいはとてもやっかいだ。",
      "example_romaji": "Kono mondai wa totemo yakkai da.",
@@ -465643,7 +465691,7 @@
      {
       "condition": "Peran dalam pekerjaan atau organisasi",
       "meaning": "Peran, tugas",
-      "explanation": "役 berarti peran, tugas, atau jabatan yang diemban seseorang. Dalam dunia permainan seperti mahjong, kata ini merujuk pada kombinasi skor tertentu.",
+      "explanation": "役 berarti peran, tugas, atau jabatan yang diemban seseorang. Dalam dunia permainan seperti mahjong, kata ini merujuk pada kombinasi skor tertentu. Makna lain yang juga perlu diketahui: posisi.",
       "example": {
        "jp": "彼は重要な役を担っている。",
        "jp_kana": "かれはじゅうようなやくをになっている。",
@@ -465654,7 +465702,7 @@
      {
       "condition": "Peran dalam drama atau film",
       "meaning": "Peran (akting)",
-      "explanation": "役 berarti peran, tugas, atau jabatan yang diemban seseorang. Dalam dunia permainan seperti mahjong, kata ini merujuk pada kombinasi skor tertentu.",
+      "explanation": "役 berarti peran, tugas, atau jabatan yang diemban seseorang. Dalam dunia permainan seperti mahjong, kata ini merujuk pada kombinasi skor tertentu. Makna lain yang juga perlu diketahui: posisi.",
       "example": {
        "jp": "主役を演じる。",
        "jp_kana": "しゅやくをえんじる。",
@@ -465666,7 +465714,7 @@
    },
    "game_meaning": "Peran",
    "theme": "Umum",
-   "explanation": "役 berarti peran, tugas, atau jabatan yang diemban seseorang. Dalam dunia permainan seperti mahjong, kata ini merujuk pada kombinasi skor tertentu.",
+   "explanation": "役 berarti peran, tugas, atau jabatan yang diemban seseorang. Dalam dunia permainan seperti mahjong, kata ini merujuk pada kombinasi skor tertentu. Makna lain yang juga perlu diketahui: posisi.",
    "contexts": [
     {
      "condition": "Peran dalam pekerjaan atau organisasi",
@@ -466582,7 +466630,7 @@
      {
       "condition": "Mengundurkan diri dari pekerjaan",
       "meaning": "Berhenti kerja",
-      "explanation": "辞める berarti berhenti atau mengundurkan diri dari pekerjaan, jabatan, atau sekolah. Kata ini menekankan keputusan meninggalkan suatu posisi.",
+      "explanation": "辞める berarti berhenti atau mengundurkan diri dari pekerjaan, jabatan, atau sekolah. Kata ini menekankan keputusan meninggalkan suatu posisi. Makna lain yang juga perlu diketahui: pensiun.",
       "example": {
        "jp": "来月会社を辞めるつもりだ。",
        "jp_kana": "らいげつかいしゃをやめるつもりだ。",
@@ -466594,7 +466642,7 @@
    },
    "game_meaning": "Berhenti",
    "theme": "Umum",
-   "explanation": "辞める berarti berhenti atau mengundurkan diri dari pekerjaan, jabatan, atau sekolah. Kata ini menekankan keputusan meninggalkan suatu posisi.",
+   "explanation": "辞める berarti berhenti atau mengundurkan diri dari pekerjaan, jabatan, atau sekolah. Kata ini menekankan keputusan meninggalkan suatu posisi. Makna lain yang juga perlu diketahui: pensiun.",
    "contexts": [
     {
      "condition": "Mengundurkan diri dari pekerjaan",
@@ -469550,7 +469598,7 @@
      {
       "condition": "Pencegahan penyakit",
       "meaning": "pencegahan",
-      "explanation": "「予防」berarti tindakan mencegah agar penyakit atau masalah tidak terjadi. Kata ini sering dipakai dalam konteks kesehatan seperti 風邪の予防 (pencegahan masuk angin).",
+      "explanation": "「予防」berarti tindakan mencegah agar penyakit atau masalah tidak terjadi. Kata ini sering dipakai dalam konteks kesehatan seperti 風邪の予防 (pencegahan masuk angin). Makna lain yang juga perlu diketahui: kewaspadaan.",
       "example": {
        "jp": "風邪の予防に手を洗いましょう。",
        "jp_kana": "かぜのよぼうにてをあらいましょう。",
@@ -469561,7 +469609,7 @@
      {
       "condition": "Tindakan pencegahan",
       "meaning": "pencegahan",
-      "explanation": "「予防」berarti tindakan mencegah agar penyakit atau masalah tidak terjadi. Kata ini sering dipakai dalam konteks kesehatan seperti 風邪の予防 (pencegahan masuk angin).",
+      "explanation": "「予防」berarti tindakan mencegah agar penyakit atau masalah tidak terjadi. Kata ini sering dipakai dalam konteks kesehatan seperti 風邪の予防 (pencegahan masuk angin). Makna lain yang juga perlu diketahui: kewaspadaan.",
       "example": {
        "jp": "事故の予防はとても大切です。",
        "jp_kana": "じこのよぼうはとてもたいせつです。",
@@ -469573,7 +469621,7 @@
    },
    "game_meaning": "Pencegahan",
    "theme": "Umum",
-   "explanation": "「予防」berarti tindakan mencegah agar penyakit atau masalah tidak terjadi. Kata ini sering dipakai dalam konteks kesehatan seperti 風邪の予防 (pencegahan masuk angin).",
+   "explanation": "「予防」berarti tindakan mencegah agar penyakit atau masalah tidak terjadi. Kata ini sering dipakai dalam konteks kesehatan seperti 風邪の予防 (pencegahan masuk angin). Makna lain yang juga perlu diketahui: kewaspadaan.",
    "contexts": [
     {
      "condition": "Pencegahan penyakit",
@@ -482058,7 +482106,7 @@
      },
      {
       "condition": "Keterangan di formulir",
-      "meaning": "Terdaftar sekolah",
+      "meaning": "Sedang bersekolah; terdaftar di sekolah",
       "explanation": "在学 berarti keadaan sedang terdaftar atau masih bersekolah di suatu lembaga pendidikan. Kata ini sering muncul dalam formulir atau pengumuman resmi.",
       "example": {
        "jp": "在学証明書を発行する。",
@@ -482069,7 +482117,7 @@
      }
     ]
    },
-   "game_meaning": "Terdaftar sekolah",
+   "game_meaning": "Sedang bersekolah; terdaftar di sekolah",
    "theme": "Umum",
    "explanation": "在学 berarti keadaan sedang terdaftar atau masih bersekolah di suatu lembaga pendidikan. Kata ini sering muncul dalam formulir atau pengumuman resmi.",
    "contexts": [
@@ -482083,7 +482131,7 @@
     },
     {
      "condition": "Keterangan di formulir",
-     "context_meaning": "Terdaftar sekolah",
+     "context_meaning": "Sedang bersekolah; terdaftar di sekolah",
      "example_ja": "在学証明書を発行する。",
      "example_kana": "ざいがくしょうめいしょをはっこうする。",
      "example_romaji": "zaigaku shoumeisho o hakkou suru.",
@@ -482251,7 +482299,7 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "kayu, kayu bangunan, kayu gelondongan",
+    "id": "kayu bangunan, kayu gelondongan",
     "en": "wood (for building) / lumber / timber",
     "senses": [
      {
@@ -482278,7 +482326,7 @@
      }
     ]
    },
-   "game_meaning": "Kayu",
+   "game_meaning": "Kayu bangunan",
    "theme": "Benda",
    "explanation": "材木 adalah kayu yang digunakan sebagai bahan bangunan atau bahan baku. Kata ini menekankan kayu sebagai material, bukan pohon yang masih tumbuh.",
    "contexts": [
@@ -483472,7 +483520,7 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "pokoknya, dengan segala cara, harus",
+    "id": "dengan segala cara, harus",
     "en": "by all means / at all costs / absolutely",
     "senses": [
      {
@@ -483499,7 +483547,7 @@
      }
     ]
    },
-   "game_meaning": "Pokoknya",
+   "game_meaning": "Dengan segala cara",
    "theme": "Umum",
    "explanation": "ぜひとも berarti dengan segala cara atau pokoknya harus, menekankan permintaan atau keinginan yang kuat. Kata ini lebih tegas daripada ぜひ.",
    "contexts": [
@@ -487222,7 +487270,7 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "bagan, diagram, grafik",
+    "id": "bagan, grafik",
     "en": "chart / diagram / graph / figure",
     "senses": [
      {
@@ -487238,7 +487286,7 @@
      },
      {
       "condition": "Membaca buku pelajaran",
-      "meaning": "diagram",
+      "meaning": "Bagan; grafik",
       "explanation": "Kata benda yang merujuk pada penyajian data atau informasi secara visual, seperti bagan, diagram, atau grafik. Sering dipakai dalam konteks buku pelajaran, laporan, dan presentasi.",
       "example": {
        "jp": "この図表はデータを分かりやすく示している。",
@@ -487249,7 +487297,7 @@
      }
     ]
    },
-   "game_meaning": "Diagram",
+   "game_meaning": "Bagan; grafik",
    "theme": "Umum",
    "explanation": "Kata benda yang merujuk pada penyajian data atau informasi secara visual, seperti bagan, diagram, atau grafik. Sering dipakai dalam konteks buku pelajaran, laporan, dan presentasi.",
    "contexts": [
@@ -487263,7 +487311,7 @@
     },
     {
      "condition": "Membaca buku pelajaran",
-     "context_meaning": "diagram",
+     "context_meaning": "Bagan; grafik",
      "example_ja": "この図表はデータを分かりやすく示している。",
      "example_kana": "このずひょうはデータをわかりやすくしめしている。",
      "example_romaji": "Kono zuhyou wa deeta o wakariyasuku shimeshite iru.",

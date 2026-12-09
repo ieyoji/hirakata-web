@@ -8902,13 +8902,13 @@
     "senses": [
      {
       "condition": "Hinaan kuno",
-      "meaning": "Cewek (merendahkan)",
+      "meaning": "Perempuan jalang (merendahkan)",
       "explanation": "Istilah kuno yang merendahkan untuk menyebut perempuan. Kini sudah usang dan sangat kasar.",
       "example": {
        "jp": "尼っちょなんて呼ぶな。",
        "jp_kana": "あまっちょなんてよぶな。",
        "romaji": "Amatcho nante yobu na.",
-       "id": "Jangan panggil aku cewek begitu."
+       "id": "Jangan panggil aku perempuan jalang begitu."
       }
      }
     ]
@@ -8919,11 +8919,11 @@
    "contexts": [
     {
      "condition": "Hinaan kuno",
-     "context_meaning": "Cewek (merendahkan)",
+     "context_meaning": "Perempuan jalang (merendahkan)",
      "example_ja": "尼っちょなんて呼ぶな。",
      "example_kana": "あまっちょなんてよぶな。",
      "example_romaji": "Amatcho nante yobu na.",
-     "example_id": "Jangan panggil aku cewek begitu."
+     "example_id": "Jangan panggil aku perempuan jalang begitu."
     }
    ],
    "tags": [
@@ -10554,18 +10554,18 @@
      {
       "condition": "Nama hewan",
       "meaning": "Badger",
-      "explanation": "穴熊 secara harfiah berarti beruang yang tinggal di lubang, yaitu beruang madu (Eurasian badger). Dalam dunia shogi, kata ini juga merujuk pada formasi pertahanan yang disebut anaguma karena raja bersembunyi seperti beruang di dalam lubang.",
+      "explanation": "穴熊 secara harfiah berarti badger yang tinggal di lubang. Dalam dunia shogi, kata ini juga merujuk pada formasi pertahanan yang disebut anaguma karena raja bersembunyi seperti badger di dalam lubang.",
       "example": {
        "jp": "穴熊は森に住んでいる。",
        "jp_kana": "あなぐまはもりにすんでいる。",
        "romaji": "anaguma wa mori ni sunde iru.",
-       "id": "Beruang madu tinggal di hutan."
+       "id": "Badger tinggal di hutan."
       }
      },
      {
       "condition": "Strategi shogi",
       "meaning": "Formasi benteng anaguma",
-      "explanation": "穴熊 secara harfiah berarti beruang yang tinggal di lubang, yaitu beruang madu (Eurasian badger). Dalam dunia shogi, kata ini juga merujuk pada formasi pertahanan yang disebut anaguma karena raja bersembunyi seperti beruang di dalam lubang.",
+      "explanation": "穴熊 secara harfiah berarti badger yang tinggal di lubang. Dalam dunia shogi, kata ini juga merujuk pada formasi pertahanan yang disebut anaguma karena raja bersembunyi seperti badger di dalam lubang.",
       "example": {
        "jp": "穴熊で守りを固める。",
        "jp_kana": "あなぐまでまもりをかためる。",
@@ -10577,7 +10577,7 @@
    },
    "game_meaning": "Badger",
    "theme": "Hewan",
-   "explanation": "穴熊 secara harfiah berarti beruang yang tinggal di lubang, yaitu beruang madu (Eurasian badger). Dalam dunia shogi, kata ini juga merujuk pada formasi pertahanan yang disebut anaguma karena raja bersembunyi seperti beruang di dalam lubang.",
+   "explanation": "穴熊 secara harfiah berarti badger yang tinggal di lubang. Dalam dunia shogi, kata ini juga merujuk pada formasi pertahanan yang disebut anaguma karena raja bersembunyi seperti badger di dalam lubang.",
    "contexts": [
     {
      "condition": "Nama hewan",
@@ -10585,7 +10585,7 @@
      "example_ja": "穴熊は森に住んでいる。",
      "example_kana": "あなぐまはもりにすんでいる。",
      "example_romaji": "anaguma wa mori ni sunde iru.",
-     "example_id": "Beruang madu tinggal di hutan."
+     "example_id": "Badger tinggal di hutan."
     },
     {
      "condition": "Strategi shogi",
@@ -41548,7 +41548,7 @@
        "jp": "この部番で注文してください。",
        "jp_kana": "このぶばんでちゅうもんしてください。",
        "romaji": "kono buban de chuumon shite kudasai.",
-       "id": "Silakan pesan dengan nomor part ini."
+       "id": "Silakan pesan dengan nomor komponen ini."
       }
      }
     ]
@@ -41563,7 +41563,7 @@
      "example_ja": "この部番で注文してください。",
      "example_kana": "このぶばんでちゅうもんしてください。",
      "example_romaji": "kono buban de chuumon shite kudasai.",
-     "example_id": "Silakan pesan dengan nomor part ini."
+     "example_id": "Silakan pesan dengan nomor komponen ini."
     }
    ],
    "tags": [
@@ -63922,13 +63922,13 @@
     "senses": [
      {
       "condition": "Bercanda saat keadaan sebenarnya tidak baik",
-      "meaning": "Tidak apa-apa (ironi)",
+      "meaning": "Tidak baik-baik saja",
       "explanation": "Bentuk jocok yang menambahkan ない pada 大丈夫 (baik-baik saja), sehingga maknanya menjadi \"tidak baik-baik saja\". Dipakai sebagai lelucon dalam percakapan santai.",
       "example": {
        "jp": "大丈夫？いや、だいじょばない。",
        "jp_kana": "だいじょうぶ？いや、だいじょばない。",
        "romaji": "daijoubu? iya, daijobanai.",
-       "id": "Kamu baik-baik saja? Tidak, sebenarnya tidak."
+       "id": "Kamu baik-baik saja? Tidak, sebenarnya tidak baik-baik saja."
       }
      }
     ]
@@ -63939,11 +63939,11 @@
    "contexts": [
     {
      "condition": "Bercanda saat keadaan sebenarnya tidak baik",
-     "context_meaning": "Tidak apa-apa (ironi)",
+     "context_meaning": "Tidak baik-baik saja",
      "example_ja": "大丈夫？いや、だいじょばない。",
      "example_kana": "だいじょうぶ？いや、だいじょばない。",
      "example_romaji": "daijoubu? iya, daijobanai.",
-     "example_id": "Kamu baik-baik saja? Tidak, sebenarnya tidak."
+     "example_id": "Kamu baik-baik saja? Tidak, sebenarnya tidak baik-baik saja."
     }
    ],
    "tags": [
@@ -87986,18 +87986,18 @@
        "jp": "今朝エホ証が家に来た。",
        "jp_kana": "けさエホしょうがいえにきた。",
        "romaji": "kesa ehoshou ga ie ni kita.",
-       "id": "Tadi pagi Saksi Yehovah datang ke rumah."
+       "id": "Tadi pagi Saksi Yehuwa datang ke rumah."
       }
      },
      {
       "condition": "Percakapan santai tentang agama",
-      "meaning": "Umat Saksi Yehovah",
+      "meaning": "Umat Saksi Yehuwa",
       "explanation": "エホ証 adalah sebutan singkat dan agak santai untuk Saksi Yehuwa (Jehovah's Witnesses). Kata ini dipakai dalam percakapan sehari-hari, misalnya saat membahas orang yang datang berkunjung ke rumah.",
       "example": {
        "jp": "エホ証の友達がいる。",
        "jp_kana": "エホしょうのともだちがいる。",
        "romaji": "ehoshou no tomodachi ga iru.",
-       "id": "Aku punya teman Saksi Yehovah."
+       "id": "Aku punya teman Saksi Yehuwa."
       }
      }
     ]
@@ -88012,15 +88012,15 @@
      "example_ja": "今朝エホ証が家に来た。",
      "example_kana": "けさエホしょうがいえにきた。",
      "example_romaji": "kesa ehoshou ga ie ni kita.",
-     "example_id": "Tadi pagi Saksi Yehovah datang ke rumah."
+     "example_id": "Tadi pagi Saksi Yehuwa datang ke rumah."
     },
     {
      "condition": "Percakapan santai tentang agama",
-     "context_meaning": "Umat Saksi Yehovah",
+     "context_meaning": "Umat Saksi Yehuwa",
      "example_ja": "エホ証の友達がいる。",
      "example_kana": "エホしょうのともだちがいる。",
      "example_romaji": "ehoshou no tomodachi ga iru.",
-     "example_id": "Aku punya teman Saksi Yehovah."
+     "example_id": "Aku punya teman Saksi Yehuwa."
     }
    ],
    "tags": [
@@ -102229,19 +102229,19 @@
      {
       "condition": "Komputer",
       "meaning": "Perangkat lunak bebas",
-      "explanation": "フリーソフト adalah singkatan dari フリーソフトウェア yang berarti perangkat lunak gratis. Kata ini umum dipakai di dunia komputer untuk menyebut program yang bisa diunduh dan digunakan tanpa biaya.",
+      "explanation": "フリーソフト adalah singkatan dari フリーソフトウェア yang berarti perangkat lunak bebas, yaitu program yang dapat digunakan, diubah, dan disebarkan tanpa batasan. Kata ini umum dipakai di dunia komputer.",
       "example": {
        "jp": "このソフトはフリーソフトです。",
        "jp_kana": "このソフトはフリーソフトです。",
        "romaji": "Kono sofuto wa furiisofuto desu.",
-       "id": "Perangkat lunak ini adalah perangkat lunak gratis."
+       "id": "Perangkat lunak ini adalah perangkat lunak bebas."
       }
      }
     ]
    },
    "game_meaning": "Perangkat lunak bebas",
    "theme": "Umum",
-   "explanation": "フリーソフト adalah singkatan dari フリーソフトウェア yang berarti perangkat lunak gratis. Kata ini umum dipakai di dunia komputer untuk menyebut program yang bisa diunduh dan digunakan tanpa biaya.",
+   "explanation": "フリーソフト adalah singkatan dari フリーソフトウェア yang berarti perangkat lunak bebas, yaitu program yang dapat digunakan, diubah, dan disebarkan tanpa batasan. Kata ini umum dipakai di dunia komputer.",
    "contexts": [
     {
      "condition": "Komputer",
@@ -102249,7 +102249,7 @@
      "example_ja": "このソフトはフリーソフトです。",
      "example_kana": "このソフトはフリーソフトです。",
      "example_romaji": "Kono sofuto wa furiisofuto desu.",
-     "example_id": "Perangkat lunak ini adalah perangkat lunak gratis."
+     "example_id": "Perangkat lunak ini adalah perangkat lunak bebas."
     }
    ],
    "tags": [
@@ -103315,18 +103315,18 @@
        "jp": "この銃はフルオートだ。",
        "jp_kana": "このじゅうはフルオートだ。",
        "romaji": "kono juu wa furuooto da.",
-       "id": "Senapan ini full otomatis."
+       "id": "Senapan ini sepenuhnya otomatis."
       }
      },
      {
       "condition": "Membahas mesin yang serba otomatis",
-      "meaning": "sepenuhnya otomatis",
+      "meaning": "Sepenuhnya otomatis",
       "explanation": "Singkatan dari フルオートマチック (full otomatik). Merujuk pada sesuatu yang bekerja sepenuhnya otomatis, seperti senjata atau mesin.",
       "example": {
        "jp": "フルオートの洗濯機を買った。",
        "jp_kana": "フルオートのせんたくきをかった。",
        "romaji": "furuooto no sentakuki o katta.",
-       "id": "Aku membeli mesin cuci full otomatis."
+       "id": "Aku membeli mesin cuci sepenuhnya otomatis."
       }
      }
     ]
@@ -103341,15 +103341,15 @@
      "example_ja": "この銃はフルオートだ。",
      "example_kana": "このじゅうはフルオートだ。",
      "example_romaji": "kono juu wa furuooto da.",
-     "example_id": "Senapan ini full otomatis."
+     "example_id": "Senapan ini sepenuhnya otomatis."
     },
     {
      "condition": "Membahas mesin yang serba otomatis",
-     "context_meaning": "sepenuhnya otomatis",
+     "context_meaning": "Sepenuhnya otomatis",
      "example_ja": "フルオートの洗濯機を買った。",
      "example_kana": "フルオートのせんたくきをかった。",
      "example_romaji": "furuooto no sentakuki o katta.",
-     "example_id": "Aku membeli mesin cuci full otomatis."
+     "example_id": "Aku membeli mesin cuci sepenuhnya otomatis."
     }
    ],
    "tags": [
@@ -133313,13 +133313,13 @@
     "senses": [
      {
       "condition": "Tanaman obat",
-      "meaning": "hange (umbi pinellia)",
+      "meaning": "Umbi pinellia",
       "explanation": "半夏 merujuk pada tanaman obat hange (umbi pinellia), sekaligus nama hari ke-11 setelah titik balik matahari musim panas dalam kalender tradisional, yang menandai akhir masa tanam padi.",
       "example": {
        "jp": "半夏は漢方薬に使われる。",
        "jp_kana": "はんげはかんぽうやくにつかわれる。",
        "romaji": "hange wa kanpouyaku ni tsukawareru.",
-       "id": "Hange digunakan dalam obat herbal Tiongkok."
+       "id": "Umbi pinellia digunakan dalam obat herbal Tiongkok."
       }
      },
      {
@@ -133330,7 +133330,7 @@
        "jp": "半夏を過ぎると田植えが終わる。",
        "jp_kana": "はんげをすぎるとたうえがおわる。",
        "romaji": "hange o sugiru to taue ga owaru.",
-       "id": "Setelah melewati hari hange, masa tanam padi berakhir."
+       "id": "Setelah melewati hari ke-11 setelah titik balik matahari musim panas, masa tanam padi berakhir."
       }
      }
     ]
@@ -133341,11 +133341,11 @@
    "contexts": [
     {
      "condition": "Tanaman obat",
-     "context_meaning": "hange (umbi pinellia)",
+     "context_meaning": "Umbi pinellia",
      "example_ja": "半夏は漢方薬に使われる。",
      "example_kana": "はんげはかんぽうやくにつかわれる。",
      "example_romaji": "hange wa kanpouyaku ni tsukawareru.",
-     "example_id": "Hange digunakan dalam obat herbal Tiongkok."
+     "example_id": "Umbi pinellia digunakan dalam obat herbal Tiongkok."
     },
     {
      "condition": "Penanda musim",
@@ -133353,7 +133353,7 @@
      "example_ja": "半夏を過ぎると田植えが終わる。",
      "example_kana": "はんげをすぎるとたうえがおわる。",
      "example_romaji": "hange o sugiru to taue ga owaru.",
-     "example_id": "Setelah melewati hari hange, masa tanam padi berakhir."
+     "example_id": "Setelah melewati hari ke-11 setelah titik balik matahari musim panas, masa tanam padi berakhir."
     }
    ],
    "tags": [
@@ -161374,7 +161374,7 @@
        "jp": "昨夜、淫夢を見た。",
        "jp_kana": "ゆうべ、いんむをみた。",
        "romaji": "yuube, inmu o mita.",
-       "id": "Semalam aku mimpi basah."
+       "id": "Semalam aku bermimpi cabul."
       }
      },
      {
@@ -161400,7 +161400,7 @@
      "example_ja": "昨夜、淫夢を見た。",
      "example_kana": "ゆうべ、いんむをみた。",
      "example_romaji": "yuube, inmu o mita.",
-     "example_id": "Semalam aku mimpi basah."
+     "example_id": "Semalam aku bermimpi cabul."
     },
     {
      "condition": "Meme internet",
@@ -188905,7 +188905,7 @@
        "jp": "彼は仮面浪人として再受験を目指している。",
        "jp_kana": "かれはかめんろうにんとしてさいじゅけんをめざしている。",
        "romaji": "kare wa kamenrounin to shite saijuuken o mezashite iru.",
-       "id": "Dia sebagai mahasiswa abu-abu berusaha ikut ujian masuk lagi."
+       "id": "Dia sebagai mahasiswa yang mengincar kampus lain berusaha ikut ujian masuk lagi."
       }
      }
     ]
@@ -188920,7 +188920,7 @@
      "example_ja": "彼は仮面浪人として再受験を目指している。",
      "example_kana": "かれはかめんろうにんとしてさいじゅけんをめざしている。",
      "example_romaji": "kare wa kamenrounin to shite saijuuken o mezashite iru.",
-     "example_id": "Dia sebagai mahasiswa abu-abu berusaha ikut ujian masuk lagi."
+     "example_id": "Dia sebagai mahasiswa yang mengincar kampus lain berusaha ikut ujian masuk lagi."
     }
    ],
    "tags": [
@@ -193062,7 +193062,7 @@
     "senses": [
      {
       "condition": "Membahas pola makan bayi",
-      "meaning": "ASI formula eksklusif",
+      "meaning": "Susu formula eksklusif",
       "explanation": "Singkatan kolokial dari '完全ミルク' yang berarti memberi bayi susu formula sepenuhnya tanpa ASI. Dipakai di kalangan orang tua, terutama ibu, saat membahas pola pemberian makan bayi.",
       "example": {
        "jp": "うちの子は完ミで育った。",
@@ -193079,7 +193079,7 @@
    "contexts": [
     {
      "condition": "Membahas pola makan bayi",
-     "context_meaning": "ASI formula eksklusif",
+     "context_meaning": "Susu formula eksklusif",
      "example_ja": "うちの子は完ミで育った。",
      "example_kana": "うちのこはかんミでそだった。",
      "example_romaji": "uchi no ko wa kanmi de sodatta.",
@@ -197576,7 +197576,7 @@
     "senses": [
      {
       "condition": "Menyebut jenis permen",
-      "meaning": "Permen madu berongga",
+      "meaning": "Permen sarang lebah",
       "explanation": "軽目 (カルメ) adalah permen berongga seperti sarang lebah yang dibuat dari gula merah dipanaskan dan dicampur soda kue. Kata ini merupakan singkatan dan dipakai sebagai nama camilan.",
       "example": {
        "jp": "軽目はサクサクした食感の菓子だ。",
@@ -197593,7 +197593,7 @@
    "contexts": [
     {
      "condition": "Menyebut jenis permen",
-     "context_meaning": "Permen madu berongga",
+     "context_meaning": "Permen sarang lebah",
      "example_ja": "軽目はサクサクした食感の菓子だ。",
      "example_kana": "カルメはサクサクしたしょっかんのかしだ。",
      "example_romaji": "karume wa sakusaku shita shokkan no kashi da.",
@@ -203044,13 +203044,13 @@
     "senses": [
      {
       "condition": "Konteks hukum",
-      "meaning": "UU tentang iklan menyesatkan",
+      "meaning": "UU tentang premi dan representasi menyesatkan",
       "explanation": "Singkatan dari undang-undang Jepang yang melarang premi tidak wajar dan representasi iklan yang menyesatkan. Dipakai dalam konteks hukum dan bisnis.",
       "example": {
        "jp": "景表法に違反しないように表示する。",
        "jp_kana": "けいひょうほうにいはんしないようにひょうじする。",
        "romaji": "keihyouhou ni ihan shinai you ni hyouji suru.",
-       "id": "Menampilkan label agar tidak melanggar UU Perlindungan Konsumen."
+       "id": "Menampilkan label agar tidak melanggar UU Premi dan Representasi Menyesatkan."
       }
      }
     ]
@@ -203061,11 +203061,11 @@
    "contexts": [
     {
      "condition": "Konteks hukum",
-     "context_meaning": "UU tentang iklan menyesatkan",
+     "context_meaning": "UU tentang premi dan representasi menyesatkan",
      "example_ja": "景表法に違反しないように表示する。",
      "example_kana": "けいひょうほうにいはんしないようにひょうじする。",
      "example_romaji": "keihyouhou ni ihan shinai you ni hyouji suru.",
-     "example_id": "Menampilkan label agar tidak melanggar UU Perlindungan Konsumen."
+     "example_id": "Menampilkan label agar tidak melanggar UU Premi dan Representasi Menyesatkan."
     }
    ],
    "tags": [
@@ -203894,7 +203894,7 @@
        "jp": "経産省が支援策をまとめた。",
        "jp_kana": "けいさんしょうがしえんさくをまとめた。",
        "romaji": "keisanshou ga shiensaku o matometa.",
-       "id": "Kementerian Ekonomi dan Perdagangan merangkum langkah dukungan."
+       "id": "Kementerian Ekonomi, Perdagangan, dan Industri merangkum langkah dukungan."
       }
      }
     ]
@@ -203909,7 +203909,7 @@
      "example_ja": "経産省が支援策をまとめた。",
      "example_kana": "けいさんしょうがしえんさくをまとめた。",
      "example_romaji": "keisanshou ga shiensaku o matometa.",
-     "example_id": "Kementerian Ekonomi dan Perdagangan merangkum langkah dukungan."
+     "example_id": "Kementerian Ekonomi, Perdagangan, dan Industri merangkum langkah dukungan."
     }
    ],
    "tags": [
@@ -216873,13 +216873,13 @@
     "senses": [
      {
       "condition": "Hinaan di forum internet",
-      "meaning": "Wanita paruh baya tanpa anak",
+      "meaning": "Wanita paruh baya yang belum pernah melahirkan",
       "explanation": "子供部屋未使用おばさん adalah istilah slang internet yang merendahkan, secara harfiah berarti \"bibi yang kamar anaknya tidak terpakai\", merujuk pada wanita paruh baya yang belum pernah melahirkan. Kata ini bersifat menghina dan hanya muncul di dunia maya.",
       "example": {
        "jp": "そんな言葉で人を子供部屋未使用おばさんと呼ぶのはひどい。",
        "jp_kana": "そんなことばでひとをこどもべやみしようおばさんとよぶのはひどい。",
        "romaji": "sonna kotoba de hito o kodomobeyamishiyouobasan to yobu no wa hidoi.",
-       "id": "Memanggil orang dengan sebutan wanita tanpa anak seperti itu kejam."
+       "id": "Memanggil orang dengan sebutan wanita yang belum pernah melahirkan seperti itu kejam."
       }
      }
     ]
@@ -216890,11 +216890,11 @@
    "contexts": [
     {
      "condition": "Hinaan di forum internet",
-     "context_meaning": "Wanita paruh baya tanpa anak",
+     "context_meaning": "Wanita paruh baya yang belum pernah melahirkan",
      "example_ja": "そんな言葉で人を子供部屋未使用おばさんと呼ぶのはひどい。",
      "example_kana": "そんなことばでひとをこどもべやみしようおばさんとよぶのはひどい。",
      "example_romaji": "sonna kotoba de hito o kodomobeyamishiyouobasan to yobu no wa hidoi.",
-     "example_id": "Memanggil orang dengan sebutan wanita tanpa anak seperti itu kejam."
+     "example_id": "Memanggil orang dengan sebutan wanita yang belum pernah melahirkan seperti itu kejam."
     }
    ],
    "tags": [
@@ -218292,8 +218292,8 @@
     "senses": [
      {
       "condition": "Istilah slang dewasa",
-      "meaning": "rangsangan oral pada penis",
-      "explanation": "コキ adalah akhiran vulgar yang merujuk pada rangsangan oral atau manual pada penis. Kata ini dipakai sebagai sufiks dalam istilah slang dewasa dan bersifat kasar.",
+      "meaning": "rangsangan penis",
+      "explanation": "コキ adalah akhiran vulgar yang merujuk pada rangsangan pada penis, baik secara oral maupun manual. Kata ini dipakai sebagai sufiks dalam istilah slang dewasa dan bersifat kasar.",
       "example": {
        "jp": "その言葉は下品なスラングだ。",
        "jp_kana": "そのことばはげひんなスラングだ。",
@@ -218305,11 +218305,11 @@
    },
    "game_meaning": "Rangsangan penis",
    "theme": "Umum",
-   "explanation": "コキ adalah akhiran vulgar yang merujuk pada rangsangan oral atau manual pada penis. Kata ini dipakai sebagai sufiks dalam istilah slang dewasa dan bersifat kasar.",
+   "explanation": "コキ adalah akhiran vulgar yang merujuk pada rangsangan pada penis, baik secara oral maupun manual. Kata ini dipakai sebagai sufiks dalam istilah slang dewasa dan bersifat kasar.",
    "contexts": [
     {
      "condition": "Istilah slang dewasa",
-     "context_meaning": "rangsangan oral pada penis",
+     "context_meaning": "rangsangan penis",
      "example_ja": "その言葉は下品なスラングだ。",
      "example_kana": "そのことばはげひんなスラングだ。",
      "example_romaji": "sono kotoba wa gehin na surangu da.",
@@ -218580,13 +218580,13 @@
     "senses": [
      {
       "condition": "Berita pemerintahan",
-      "meaning": "Kementerian Perhubungan Jepang",
+      "meaning": "Kementerian Pertanahan, Infrastruktur, Transportasi, dan Pariwisata",
       "explanation": "Singkatan dari 国土交通省, yaitu kementerian Jepang yang menangani pertanahan, infrastruktur, transportasi, dan pariwisata. Dipakai dalam berita dan dokumen resmi.",
       "example": {
        "jp": "国交省が新しい方針を発表した。",
        "jp_kana": "こっこうしょうがあたらしいほうしんをはっぴょうした。",
        "romaji": "kokkoushou ga atarashii houshin o happyou shita.",
-       "id": "Kementerian Perhubungan mengumumkan kebijakan baru."
+       "id": "Kementerian Pertanahan, Infrastruktur, Transportasi, dan Pariwisata mengumumkan kebijakan baru."
       }
      }
     ]
@@ -218597,11 +218597,11 @@
    "contexts": [
     {
      "condition": "Berita pemerintahan",
-     "context_meaning": "Kementerian Perhubungan Jepang",
+     "context_meaning": "Kementerian Pertanahan, Infrastruktur, Transportasi, dan Pariwisata",
      "example_ja": "国交省が新しい方針を発表した。",
      "example_kana": "こっこうしょうがあたらしいほうしんをはっぴょうした。",
      "example_romaji": "kokkoushou ga atarashii houshin o happyou shita.",
-     "example_id": "Kementerian Perhubungan mengumumkan kebijakan baru."
+     "example_id": "Kementerian Pertanahan, Infrastruktur, Transportasi, dan Pariwisata mengumumkan kebijakan baru."
     }
    ],
    "tags": [
@@ -218639,7 +218639,7 @@
        "jp": "国交相が会見を開いた。",
        "jp_kana": "こっこうしょうがかいけんをひらいた。",
        "romaji": "Kokkoushou ga kaiken o hiraita.",
-       "id": "Menteri Perhubungan menggelar konferensi pers."
+       "id": "Menteri Pertanahan, Infrastruktur, Transportasi, dan Pariwisata menggelar konferensi pers."
       }
      }
     ]
@@ -218654,7 +218654,7 @@
      "example_ja": "国交相が会見を開いた。",
      "example_kana": "こっこうしょうがかいけんをひらいた。",
      "example_romaji": "Kokkoushou ga kaiken o hiraita.",
-     "example_id": "Menteri Perhubungan menggelar konferensi pers."
+     "example_id": "Menteri Pertanahan, Infrastruktur, Transportasi, dan Pariwisata menggelar konferensi pers."
     }
    ],
    "tags": [
@@ -231614,7 +231614,7 @@
        "jp": "厚労省が新しい方針を発表した。",
        "jp_kana": "こうろうしょうがあたらしいほうしんをはっぴょうした。",
        "romaji": "kouroushou ga atarashii houshin o happyou shita.",
-       "id": "Kementerian Kesehatan dan Tenaga Kerja mengumumkan kebijakan baru."
+       "id": "Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan mengumumkan kebijakan baru."
       }
      }
     ]
@@ -231629,7 +231629,7 @@
      "example_ja": "厚労省が新しい方針を発表した。",
      "example_kana": "こうろうしょうがあたらしいほうしんをはっぴょうした。",
      "example_romaji": "kouroushou ga atarashii houshin o happyou shita.",
-     "example_id": "Kementerian Kesehatan dan Tenaga Kerja mengumumkan kebijakan baru."
+     "example_id": "Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan mengumumkan kebijakan baru."
     }
    ],
    "tags": [
@@ -241762,7 +241762,7 @@
        "jp": "空自の戦闘機が飛び立った。",
        "jp_kana": "くうじのせんとうきがとびたった。",
        "romaji": "kuuji no sentouki ga tobitatta.",
-       "id": "Pesawat tempur AUDR lepas landas."
+       "id": "Pesawat tempur Angkatan Udara Bela Diri lepas landas."
       }
      }
     ]
@@ -241777,7 +241777,7 @@
      "example_ja": "空自の戦闘機が飛び立った。",
      "example_kana": "くうじのせんとうきがとびたった。",
      "example_romaji": "kuuji no sentouki ga tobitatta.",
-     "example_id": "Pesawat tempur AUDR lepas landas."
+     "example_id": "Pesawat tempur Angkatan Udara Bela Diri lepas landas."
     }
    ],
    "tags": [
@@ -266282,24 +266282,24 @@
     "senses": [
      {
       "condition": "Merujuk undang-undang acara perdata",
-      "meaning": "KUHAP Perdata",
+      "meaning": "Hukum Acara Perdata",
       "explanation": "Singkatan dari 民事訴訟法, yaitu undang-undang acara perdata Jepang. Dipakai dalam konteks hukum dan dokumen resmi.",
       "example": {
        "jp": "民訴法に基づいて訴える。",
        "jp_kana": "みんそほうにもとづいてうったえる。",
        "romaji": "Minsohou ni motozuite uttaeru.",
-       "id": "Menggugat berdasarkan KUHAP Perdata."
+       "id": "Menggugat berdasarkan Hukum Acara Perdata."
       }
      },
      {
       "condition": "Pembahasan hukum",
-      "meaning": "Undang-undang acara perdata",
+      "meaning": "Hukum Acara Perdata",
       "explanation": "Singkatan dari 民事訴訟法, yaitu undang-undang acara perdata Jepang. Dipakai dalam konteks hukum dan dokumen resmi.",
       "example": {
        "jp": "民訴法の条文を読む。",
        "jp_kana": "みんそほうのじょうぶんをよむ。",
        "romaji": "Minsohou no joubun o yomu.",
-       "id": "Membaca pasal-pasal undang-undang acara perdata."
+       "id": "Membaca pasal-pasal Hukum Acara Perdata."
       }
      }
     ]
@@ -266310,19 +266310,19 @@
    "contexts": [
     {
      "condition": "Merujuk undang-undang acara perdata",
-     "context_meaning": "KUHAP Perdata",
+     "context_meaning": "Hukum Acara Perdata",
      "example_ja": "民訴法に基づいて訴える。",
      "example_kana": "みんそほうにもとづいてうったえる。",
      "example_romaji": "Minsohou ni motozuite uttaeru.",
-     "example_id": "Menggugat berdasarkan KUHAP Perdata."
+     "example_id": "Menggugat berdasarkan Hukum Acara Perdata."
     },
     {
      "condition": "Pembahasan hukum",
-     "context_meaning": "Undang-undang acara perdata",
+     "context_meaning": "Hukum Acara Perdata",
      "example_ja": "民訴法の条文を読む。",
      "example_kana": "みんそほうのじょうぶんをよむ。",
      "example_romaji": "Minsohou no joubun o yomu.",
-     "example_id": "Membaca pasal-pasal undang-undang acara perdata."
+     "example_id": "Membaca pasal-pasal Hukum Acara Perdata."
     }
    ],
    "tags": [
@@ -279262,7 +279262,7 @@
        "jp": "ナチュメのほうが好きだな。",
        "jp_kana": "ナチュメのほうがすきだな。",
        "romaji": "nachume no hou ga suki da na.",
-       "id": "Aku lebih suka makeup natural."
+       "id": "Aku lebih suka riasan alami."
       }
      }
     ]
@@ -279277,7 +279277,7 @@
      "example_ja": "ナチュメのほうが好きだな。",
      "example_kana": "ナチュメのほうがすきだな。",
      "example_romaji": "nachume no hou ga suki da na.",
-     "example_id": "Aku lebih suka makeup natural."
+     "example_id": "Aku lebih suka riasan alami."
     }
    ],
    "tags": [
@@ -279309,13 +279309,13 @@
     "senses": [
      {
       "condition": "Membahas gaya riasan sehari-hari",
-      "meaning": "Makeup bergaya natural",
+      "meaning": "Riasan alami",
       "explanation": "ナチュメイク adalah singkatan kasual dari ナチュラルメイク, yaitu gaya makeup yang sengaja dibuat tampak alami dan tidak berlebihan. Kata ini sering dipakai di kalangan anak muda dan dunia kecantikan.",
       "example": {
        "jp": "今日はナチュメイクで出かける。",
        "jp_kana": "きょうはナチュメイクででかける。",
        "romaji": "kyou wa nachumeiku de dekakeru.",
-       "id": "Hari ini aku keluar dengan makeup natural."
+       "id": "Hari ini aku keluar dengan riasan alami."
       }
      }
     ]
@@ -279326,11 +279326,11 @@
    "contexts": [
     {
      "condition": "Membahas gaya riasan sehari-hari",
-     "context_meaning": "Makeup bergaya natural",
+     "context_meaning": "Riasan alami",
      "example_ja": "今日はナチュメイクで出かける。",
      "example_kana": "きょうはナチュメイクででかける。",
      "example_romaji": "kyou wa nachumeiku de dekakeru.",
-     "example_id": "Hari ini aku keluar dengan makeup natural."
+     "example_id": "Hari ini aku keluar dengan riasan alami."
     }
    ],
    "tags": [
@@ -279362,13 +279362,13 @@
     "senses": [
      {
       "condition": "Dunia kecantikan",
-      "meaning": "makeup tampilan natural",
+      "meaning": "Riasan alami",
       "explanation": "ナチュラルメイク merujuk pada riasan yang memberi kesan alami dan tidak berlebihan. Kata ini umum dipakai dalam dunia kecantikan.",
       "example": {
        "jp": "今日はナチュラルメイクだね。",
        "jp_kana": "きょうはナチュラルメイクだね。",
        "romaji": "kyou wa nachurarumeiku da ne.",
-       "id": "Hari ini makeup-mu tampil natural, ya."
+       "id": "Hari ini riasanmu alami, ya."
       }
      }
     ]
@@ -279379,11 +279379,11 @@
    "contexts": [
     {
      "condition": "Dunia kecantikan",
-     "context_meaning": "makeup tampilan natural",
+     "context_meaning": "Riasan alami",
      "example_ja": "今日はナチュラルメイクだね。",
      "example_kana": "きょうはナチュラルメイクだね。",
      "example_romaji": "kyou wa nachurarumeiku da ne.",
-     "example_id": "Hari ini makeup-mu tampil natural, ya."
+     "example_id": "Hari ini riasanmu alami, ya."
     }
    ],
    "tags": [
@@ -282001,13 +282001,13 @@
     "senses": [
      {
       "condition": "Bahan membuat kaldu",
-      "meaning": "katsu setengah kering",
+      "meaning": "Cakalang rebus setengah kering",
       "explanation": "Singkatan dari 生り節, yaitu ikan cakalang yang direbus lalu dikeringkan sebagian. Bahan ini menjadi dasar pembuatan kaldu Jepang.",
       "example": {
        "jp": "生りから出汁を取る。",
        "jp_kana": "なまりからだしをとる。",
        "romaji": "namari kara dashi o toru.",
-       "id": "Mengambil kaldu dari katsu."
+       "id": "Mengambil kaldu dari cakalang rebus setengah kering."
       }
      }
     ]
@@ -282018,11 +282018,11 @@
    "contexts": [
     {
      "condition": "Bahan membuat kaldu",
-     "context_meaning": "katsu setengah kering",
+     "context_meaning": "Cakalang rebus setengah kering",
      "example_ja": "生りから出汁を取る。",
      "example_kana": "なまりからだしをとる。",
      "example_romaji": "namari kara dashi o toru.",
-     "example_id": "Mengambil kaldu dari katsu."
+     "example_id": "Mengambil kaldu dari cakalang rebus setengah kering."
     }
    ],
    "tags": [
@@ -303767,13 +303767,13 @@
     "senses": [
      {
       "condition": "Perdebatan soal menyeruput mi",
-      "meaning": "Haram menyeruput mi",
+      "meaning": "Pelecehan menyeruput mi",
       "explanation": "ヌーハラ adalah singkatan dari ヌードル・ハラスメント, yaitu anggapan bahwa menyeruput mi bisa mengganggu orang asing. Istilah ini muncul di media dan diperdebatkan karena menyeruput mi justru hal wajar di Jepang.",
       "example": {
        "jp": "ヌーハラなんて気にせず音を立てて食べよう。",
        "jp_kana": "ヌーハラなんてきにせずおとをたててたべよう。",
        "romaji": "nuuhara nante ki ni sezu oto o tatete tabeyou.",
-       "id": "Tak usah peduli soal 'haram menyeruput', makan saja sambil bersuara."
+       "id": "Tak usah peduli soal 'pelecehan menyeruput mi', makan saja sambil bersuara."
       }
      }
     ]
@@ -303784,11 +303784,11 @@
    "contexts": [
     {
      "condition": "Perdebatan soal menyeruput mi",
-     "context_meaning": "Haram menyeruput mi",
+     "context_meaning": "Pelecehan menyeruput mi",
      "example_ja": "ヌーハラなんて気にせず音を立てて食べよう。",
      "example_kana": "ヌーハラなんてきにせずおとをたててたべよう。",
      "example_romaji": "nuuhara nante ki ni sezu oto o tatete tabeyou.",
-     "example_id": "Tak usah peduli soal 'haram menyeruput', makan saja sambil bersuara."
+     "example_id": "Tak usah peduli soal 'pelecehan menyeruput mi', makan saja sambil bersuara."
     }
    ],
    "tags": [
@@ -305044,7 +305044,7 @@
        "jp": "七十年代のニュートラは人気があった。",
        "jp_kana": "ななじゅうねんだいのニュートラはにんきがあった。",
        "romaji": "nanajuunendai no nyuutora wa ninki ga atta.",
-       "id": "Gaya new traditional populer pada era 1970-an."
+       "id": "Gaya tradisional baru populer pada era 1970-an."
       }
      }
     ]
@@ -305059,7 +305059,7 @@
      "example_ja": "七十年代のニュートラは人気があった。",
      "example_kana": "ななじゅうねんだいのニュートラはにんきがあった。",
      "example_romaji": "nanajuunendai no nyuutora wa ninki ga atta.",
-     "example_id": "Gaya new traditional populer pada era 1970-an."
+     "example_id": "Gaya tradisional baru populer pada era 1970-an."
     }
    ],
    "tags": [
@@ -305097,7 +305097,7 @@
        "jp": "ニュートラッドの服が流行した。",
        "jp_kana": "ニュートラッドのふくがりゅうこうした。",
        "romaji": "nyuutoraddo no fuku ga ryuukou shita.",
-       "id": "Pakaian bergaya new traditional sempat populer."
+       "id": "Pakaian bergaya tradisional baru sempat populer."
       }
      }
     ]
@@ -305112,7 +305112,7 @@
      "example_ja": "ニュートラッドの服が流行した。",
      "example_kana": "ニュートラッドのふくがりゅうこうした。",
      "example_romaji": "nyuutoraddo no fuku ga ryuukou shita.",
-     "example_id": "Pakaian bergaya new traditional sempat populer."
+     "example_id": "Pakaian bergaya tradisional baru sempat populer."
     }
    ],
    "tags": [
@@ -326132,7 +326132,7 @@
        "jp": "彼女はオヤジギャルみたいだね。",
        "jp_kana": "かのじょはおやじぎゃるみたいだね。",
        "romaji": "kanojo wa oyajigyaru mitai da ne.",
-       "id": "Dia seperti cewek tomboi ya."
+       "id": "Dia seperti cewek yang berperilaku seperti pria tua ya."
       }
      }
     ]
@@ -326147,7 +326147,7 @@
      "example_ja": "彼女はオヤジギャルみたいだね。",
      "example_kana": "かのじょはおやじぎゃるみたいだね。",
      "example_romaji": "kanojo wa oyajigyaru mitai da ne.",
-     "example_id": "Dia seperti cewek tomboi ya."
+     "example_id": "Dia seperti cewek yang berperilaku seperti pria tua ya."
     }
    ],
    "tags": [
@@ -347580,7 +347580,7 @@
        "jp": "「この」は連体の一つだ。",
        "jp_kana": "「この」 は れんたい の ひとつ だ。",
        "romaji": "\"Kono\" wa rentai no hitotsu da.",
-       "id": "\"Kono\" adalah salah satu kata sifat pronomina."
+       "id": "\"Kono\" adalah salah satu adjektiva prenomina."
       }
      }
     ]
@@ -347595,7 +347595,7 @@
      "example_ja": "「この」は連体の一つだ。",
      "example_kana": "「この」 は れんたい の ひとつ だ。",
      "example_romaji": "\"Kono\" wa rentai no hitotsu da.",
-     "example_id": "\"Kono\" adalah salah satu kata sifat pronomina."
+     "example_id": "\"Kono\" adalah salah satu adjektiva prenomina."
     }
    ],
    "tags": [
@@ -352312,7 +352312,7 @@
        "jp": "このグラフはリニアに伸びている。",
        "jp_kana": "このグラフはリニアにのびている。",
        "romaji": "Kono gurafu wa rinia ni nobite iru.",
-       "id": "Grafik ini naik secara linear."
+       "id": "Grafik ini naik secara linier."
       }
      },
      {
@@ -352338,7 +352338,7 @@
      "example_ja": "このグラフはリニアに伸びている。",
      "example_kana": "このグラフはリニアにのびている。",
      "example_romaji": "Kono gurafu wa rinia ni nobite iru.",
-     "example_id": "Grafik ini naik secara linear."
+     "example_id": "Grafik ini naik secara linier."
     },
     {
      "condition": "Kereta cepat",
@@ -353085,13 +353085,13 @@
      },
      {
       "condition": "Membicarakan strategi gim",
-      "meaning": "Riset ulang gim",
+      "meaning": "Mulai ulang gim berulang",
       "explanation": "Bentuk singkat dari リセットマラソン (risetto marason), yaitu mengulang atau memasang ulang gim berkali-kali demi mendapatkan item atau karakter yang diinginkan. Umum di kalangan pemain gim mobile.",
       "example": {
        "jp": "リセマラは時間がかかる。",
        "jp_kana": "リセマラはじかんがかかる。",
        "romaji": "risemara wa jikan ga kakaru.",
-       "id": "Riset ulang gim itu memakan waktu."
+       "id": "Mulai ulang gim berulang itu memakan waktu."
       }
      }
     ]
@@ -353110,11 +353110,11 @@
     },
     {
      "condition": "Membicarakan strategi gim",
-     "context_meaning": "Riset ulang gim",
+     "context_meaning": "Mulai ulang gim berulang",
      "example_ja": "リセマラは時間がかかる。",
      "example_kana": "リセマラはじかんがかかる。",
      "example_romaji": "risemara wa jikan ga kakaru.",
-     "example_id": "Riset ulang gim itu memakan waktu."
+     "example_id": "Mulai ulang gim berulang itu memakan waktu."
     }
    ],
    "tags": [
@@ -356533,19 +356533,19 @@
      {
       "condition": "Menyebut gadis kecil",
       "meaning": "Anak perempuan belia",
-      "explanation": "Singkatan dari 'Anak perempuan beliata', dipakai dalam budaya internet untuk menyebut anak perempuan belia atau ketertarikan seksual terhadap mereka. Istilah ini sangat sensitif dan sering berkonotasi negatif.",
+      "explanation": "Istilah slang yang merujuk pada anak perempuan belia atau ketertarikan seksual terhadap mereka. Istilah ini sangat sensitif dan sering berkonotasi negatif.",
       "example": {
        "jp": "ロリ系の服が人気だ。",
        "jp_kana": "ロリけいのふくがにんきだ。",
        "romaji": "rori-kei no fuku ga ninki da.",
-       "id": "Baju bergaya loli sedang populer."
+       "id": "Baju bergaya anak perempuan belia sedang populer."
       }
      }
     ]
    },
    "game_meaning": "Anak perempuan belia",
    "theme": "Umum",
-   "explanation": "Singkatan dari 'Anak perempuan beliata', dipakai dalam budaya internet untuk menyebut anak perempuan belia atau ketertarikan seksual terhadap mereka. Istilah ini sangat sensitif dan sering berkonotasi negatif.",
+   "explanation": "Istilah slang yang merujuk pada anak perempuan belia atau ketertarikan seksual terhadap mereka. Istilah ini sangat sensitif dan sering berkonotasi negatif.",
    "contexts": [
     {
      "condition": "Menyebut gadis kecil",
@@ -356553,7 +356553,7 @@
      "example_ja": "ロリ系の服が人気だ。",
      "example_kana": "ロリけいのふくがにんきだ。",
      "example_romaji": "rori-kei no fuku ga ninki da.",
-     "example_id": "Baju bergaya loli sedang populer."
+     "example_id": "Baju bergaya anak perempuan belia sedang populer."
     }
    ],
    "tags": [
@@ -370343,28 +370343,28 @@
     "senses": [
      {
       "condition": "Konteks penyiaran televisi",
-      "meaning": "Program bersponsor",
-      "explanation": "サスプロ adalah singkatan dari sustaining program, yaitu acara televisi atau radio yang dibiayai oleh sponsor tetap. Istilah ini teknis dalam dunia penyiaran.",
+      "meaning": "Program tanpa sponsor",
+      "explanation": "サスプロ adalah singkatan dari sustaining program, yaitu acara televisi atau radio yang disiarkan tanpa sponsor. Istilah ini teknis dalam dunia penyiaran.",
       "example": {
        "jp": "この番組はサスプロとして放送されている。",
        "jp_kana": "このばんぐみはサスプロとしてほうそうされている。",
        "romaji": "kono bangumi wa sasupuro to shite hōsō sarete iru.",
-       "id": "Acara ini disiarkan sebagai program bersponsor."
+       "id": "Acara ini disiarkan sebagai program tanpa sponsor."
       }
      }
     ]
    },
    "game_meaning": "Program tanpa sponsor",
    "theme": "Umum",
-   "explanation": "サスプロ adalah singkatan dari sustaining program, yaitu acara televisi atau radio yang dibiayai oleh sponsor tetap. Istilah ini teknis dalam dunia penyiaran.",
+   "explanation": "サスプロ adalah singkatan dari sustaining program, yaitu acara televisi atau radio yang disiarkan tanpa sponsor. Istilah ini teknis dalam dunia penyiaran.",
    "contexts": [
     {
      "condition": "Konteks penyiaran televisi",
-     "context_meaning": "Program bersponsor",
+     "context_meaning": "Program tanpa sponsor",
      "example_ja": "この番組はサスプロとして放送されている。",
      "example_kana": "このばんぐみはサスプロとしてほうそうされている。",
      "example_romaji": "kono bangumi wa sasupuro to shite hōsō sarete iru.",
-     "example_id": "Acara ini disiarkan sebagai program bersponsor."
+     "example_id": "Acara ini disiarkan sebagai program tanpa sponsor."
     }
    ],
    "tags": [
@@ -372733,7 +372733,7 @@
        "jp": "あいつは本当に性獣だな。",
        "jp_kana": "あいつはほんとうにせいじゅうだな。",
        "romaji": "aitsu wa hontou ni seijuu da na.",
-       "id": "Dia benar-benar hidung belang."
+       "id": "Dia benar-benar maniak seks."
       }
      }
     ]
@@ -372748,7 +372748,7 @@
      "example_ja": "あいつは本当に性獣だな。",
      "example_kana": "あいつはほんとうにせいじゅうだな。",
      "example_romaji": "aitsu wa hontou ni seijuu da na.",
-     "example_id": "Dia benar-benar hidung belang."
+     "example_id": "Dia benar-benar maniak seks."
     }
    ],
    "tags": [
@@ -387962,13 +387962,13 @@
     "senses": [
      {
       "condition": "Pemeriksaan medis",
-      "meaning": "Alat pemindai organ tubuh",
+      "meaning": "Kamera sintilasi",
       "explanation": "Singkatan dari 'scintillation camera', yaitu alat medis untuk memindai organ tubuh dengan mendeteksi radiasi. Hanya dipakai dalam konteks kedokteran nuklir.",
       "example": {
        "jp": "病院でシンチカメラの検査を受けた。",
        "jp_kana": "びょういんでシンチカメラのけんさをうけた。",
        "romaji": "byouin de shinchikamera no kensa o uketa.",
-       "id": "Saya menjalani pemeriksaan dengan kamera sintigrafi di rumah sakit."
+       "id": "Saya menjalani pemeriksaan dengan kamera sintilasi di rumah sakit."
       }
      }
     ]
@@ -387979,11 +387979,11 @@
    "contexts": [
     {
      "condition": "Pemeriksaan medis",
-     "context_meaning": "Alat pemindai organ tubuh",
+     "context_meaning": "Kamera sintilasi",
      "example_ja": "病院でシンチカメラの検査を受けた。",
      "example_kana": "びょういんでシンチカメラのけんさをうけた。",
      "example_romaji": "byouin de shinchikamera no kensa o uketa.",
-     "example_id": "Saya menjalani pemeriksaan dengan kamera sintigrafi di rumah sakit."
+     "example_id": "Saya menjalani pemeriksaan dengan kamera sintilasi di rumah sakit."
     }
    ],
    "tags": [
@@ -389799,13 +389799,13 @@
     "senses": [
      {
       "condition": "Botani",
-      "meaning": "Pakis tanduk rusa (Davallia mariesii)",
+      "meaning": "Pakis shinobu (Davallia mariesii)",
       "explanation": "Kata ini memiliki beberapa makna historis dan botani: sejenis pakis, warna lapisan pakaian dalam di bawah mantel, gaya rambut wanita zaman Edo, dan pola kain. Penggunaannya sangat terbatas pada konteks sejarah atau botani.",
       "example": {
        "jp": "岩の上に忍が生えている。",
        "jp_kana": "いわのうえにしのぶがはえている。",
        "romaji": "iwa no ue ni shinobu ga haeteiru.",
-       "id": "Di atas batu tumbuh pakis tanduk rusa."
+       "id": "Di atas batu tumbuh pakis shinobu."
       }
      },
      {
@@ -389827,11 +389827,11 @@
    "contexts": [
     {
      "condition": "Botani",
-     "context_meaning": "Pakis tanduk rusa (Davallia mariesii)",
+     "context_meaning": "Pakis shinobu (Davallia mariesii)",
      "example_ja": "岩の上に忍が生えている。",
      "example_kana": "いわのうえにしのぶがはえている。",
      "example_romaji": "iwa no ue ni shinobu ga haeteiru.",
-     "example_id": "Di atas batu tumbuh pakis tanduk rusa."
+     "example_id": "Di atas batu tumbuh pakis shinobu."
     },
     {
      "condition": "Sejarah pakaian",
@@ -398409,7 +398409,7 @@
        "jp": "当時の商相が会見を開いた。",
        "jp_kana": "とうじのしょうしょうがかいけんをひらいた。",
        "romaji": "Touji no shoushou ga kaiken o hiraita.",
-       "id": "Menteri Perdagangan saat itu menggelar konferensi pers."
+       "id": "Menteri Perdagangan dan Industri saat itu menggelar konferensi pers."
       }
      }
     ]
@@ -398424,7 +398424,7 @@
      "example_ja": "当時の商相が会見を開いた。",
      "example_kana": "とうじのしょうしょうがかいけんをひらいた。",
      "example_romaji": "Touji no shoushou ga kaiken o hiraita.",
-     "example_id": "Menteri Perdagangan saat itu menggelar konferensi pers."
+     "example_id": "Menteri Perdagangan dan Industri saat itu menggelar konferensi pers."
     }
    ],
    "tags": [
@@ -415885,13 +415885,13 @@
     "senses": [
      {
       "condition": "Gaya rambut",
-      "meaning": "Keriting permanen bertumpuk",
+      "meaning": "Permanen bertumpuk",
       "explanation": "Merujuk pada gaya rambut keriting permanen yang ditata bertumpuk (stacking). Istilah ini lebih sering muncul di salon rambut pada era lampau.",
       "example": {
        "jp": "母は若い頃スタックパーマをかけていた。",
        "jp_kana": "はははわかいころスタックパーマをかけていた。",
        "romaji": "haha wa wakai koro sutakkupaama o kakete ita.",
-       "id": "Ibu saya waktu muda pernah memasang sanggul keriting."
+       "id": "Ibu saya waktu muda pernah memasang permanen bertumpuk."
       }
      }
     ]
@@ -415902,11 +415902,11 @@
    "contexts": [
     {
      "condition": "Gaya rambut",
-     "context_meaning": "Keriting permanen bertumpuk",
+     "context_meaning": "Permanen bertumpuk",
      "example_ja": "母は若い頃スタックパーマをかけていた。",
      "example_kana": "はははわかいころスタックパーマをかけていた。",
      "example_romaji": "haha wa wakai koro sutakkupaama o kakete ita.",
-     "example_id": "Ibu saya waktu muda pernah memasang sanggul keriting."
+     "example_id": "Ibu saya waktu muda pernah memasang permanen bertumpuk."
     }
    ],
    "tags": [
@@ -424431,13 +424431,13 @@
     "senses": [
      {
       "condition": "Ilmu botani",
-      "meaning": "Tanaman tahunan",
+      "meaning": "Tanaman menahun",
       "explanation": "Istilah botani untuk tanaman yang hidup lebih dari dua tahun (perenial). Termasuk kosakata teknis yang jarang dipakai sehari-hari.",
       "example": {
        "jp": "この花は多年生の植物です。",
        "jp_kana": "この はなは たねんせいの しょくぶつです。",
        "romaji": "Kono hana wa tanensei no shokubutsu desu.",
-       "id": "Bunga ini adalah tanaman tahunan."
+       "id": "Bunga ini adalah tanaman menahun."
       }
      }
     ]
@@ -424448,11 +424448,11 @@
    "contexts": [
     {
      "condition": "Ilmu botani",
-     "context_meaning": "Tanaman tahunan",
+     "context_meaning": "Tanaman menahun",
      "example_ja": "この花は多年生の植物です。",
      "example_kana": "この はなは たねんせいの しょくぶつです。",
      "example_romaji": "Kono hana wa tanensei no shokubutsu desu.",
-     "example_id": "Bunga ini adalah tanaman tahunan."
+     "example_id": "Bunga ini adalah tanaman menahun."
     }
    ],
    "tags": [
@@ -433958,7 +433958,7 @@
        "jp": "昔はテレクラが流行った。",
        "jp_kana": "むかしはテレクラがはやった。",
        "romaji": "mukashi wa terekura ga hayatta.",
-       "id": "Dulu klub telepon sedang populer."
+       "id": "Dulu layanan kencan telepon sedang populer."
       }
      }
     ]
@@ -433973,7 +433973,7 @@
      "example_ja": "昔はテレクラが流行った。",
      "example_kana": "むかしはテレクラがはやった。",
      "example_romaji": "mukashi wa terekura ga hayatta.",
-     "example_id": "Dulu klub telepon sedang populer."
+     "example_id": "Dulu layanan kencan telepon sedang populer."
     }
    ],
    "tags": [
@@ -447304,20 +447304,20 @@
     "en": "tundra / sharp and sarcastic without ever acting lovestruck",
     "senses": [
      {
-      "condition": "Membahas tipe karakter anime",
-      "meaning": "Tsundere (galak di luar, malu-malu di dalam)",
-      "explanation": "Sebagai kata slang, ツンドラ merujuk pada tipe karakter yang bersikap galak dan sinis tetapi sebenarnya malu-malu dan tidak pernah mengakui rasa cintanya. Secara harfiah kata ini berarti 'tundra', tetapi dalam percakapan penggemar anime hampir selalu dipakai dalam makna slang tersebut.",
+      "condition": "Membahas tipe karakter",
+      "meaning": "Galak dan sinis",
+      "explanation": "Kata ini berarti 'tundra', yaitu dataran beku di daerah dingin. Dalam percakapan, kata ini juga dipakai untuk menyebut orang yang bersikap galak dan sinis.",
       "example": {
        "jp": "あの子は典型的なツンドラだね。",
        "jp_kana": "あのこはてんけいてきなツンドラだね。",
        "romaji": "Ano ko wa tenkeiteki na tsundora da ne.",
-       "id": "Anak itu tipe tsundere yang khas, ya."
+       "id": "Anak itu tipe galak dan sinis yang khas, ya."
       }
      },
      {
       "condition": "Makna harfiah geografis",
       "meaning": "Tundra (dataran beku)",
-      "explanation": "Sebagai kata slang, ツンドラ merujuk pada tipe karakter yang bersikap galak dan sinis tetapi sebenarnya malu-malu dan tidak pernah mengakui rasa cintanya. Secara harfiah kata ini berarti 'tundra', tetapi dalam percakapan penggemar anime hampir selalu dipakai dalam makna slang tersebut.",
+      "explanation": "Kata ini berarti 'tundra', yaitu dataran beku di daerah dingin. Dalam percakapan, kata ini juga dipakai untuk menyebut orang yang bersikap galak dan sinis.",
       "example": {
        "jp": "シベリアのツンドラ地帯はとても寒い。",
        "jp_kana": "シベリアのツンドラちたいはとてもさむい。",
@@ -447329,15 +447329,15 @@
    },
    "game_meaning": "Tundra; galak sinis",
    "theme": "Umum",
-   "explanation": "Sebagai kata slang, ツンドラ merujuk pada tipe karakter yang bersikap galak dan sinis tetapi sebenarnya malu-malu dan tidak pernah mengakui rasa cintanya. Secara harfiah kata ini berarti 'tundra', tetapi dalam percakapan penggemar anime hampir selalu dipakai dalam makna slang tersebut.",
+   "explanation": "Kata ini berarti 'tundra', yaitu dataran beku di daerah dingin. Dalam percakapan, kata ini juga dipakai untuk menyebut orang yang bersikap galak dan sinis.",
    "contexts": [
     {
-     "condition": "Membahas tipe karakter anime",
-     "context_meaning": "Tsundere (galak di luar, malu-malu di dalam)",
+     "condition": "Membahas tipe karakter",
+     "context_meaning": "Galak dan sinis",
      "example_ja": "あの子は典型的なツンドラだね。",
      "example_kana": "あのこはてんけいてきなツンドラだね。",
      "example_romaji": "Ano ko wa tenkeiteki na tsundora da ne.",
-     "example_id": "Anak itu tipe tsundere yang khas, ya."
+     "example_id": "Anak itu tipe galak dan sinis yang khas, ya."
     },
     {
      "condition": "Makna harfiah geografis",
@@ -447359,7 +447359,7 @@
    "package": "kasual_kasar",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Istilah slang anime; bukan 'tundra' geografis."
+   "nuance_note": "Makna utama 'tundra'; makna kiasan 'orang galak dan sinis'."
   },
   {
    "id": "2858871",
@@ -459347,13 +459347,13 @@
     "senses": [
      {
       "condition": "Taruhan pacuan kuda",
-      "meaning": "Taruhan kuplet nomor punggung kuda",
+      "meaning": "Taruhan quinella bracket",
       "explanation": "Istilah taruhan pacuan kuda yang merupakan singkatan dari 枠番連勝複式. Pemain menebak dua nomor punggung (枠) yang finis di posisi satu dan dua, tanpa memperhatikan urutan.",
       "example": {
        "jp": "今日のレースは枠連で勝負しよう。",
        "jp_kana": "きょうのレースはわくれんでしょうぶしよう。",
        "romaji": "kyou no reesu wa wakuren de shoubu shiyou.",
-       "id": "Ayo bertaruh kuplet nomor punggung di balapan hari ini."
+       "id": "Ayo bertaruh quinella bracket di balapan hari ini."
       }
      }
     ]
@@ -459364,11 +459364,11 @@
    "contexts": [
     {
      "condition": "Taruhan pacuan kuda",
-     "context_meaning": "Taruhan kuplet nomor punggung kuda",
+     "context_meaning": "Taruhan quinella bracket",
      "example_ja": "今日のレースは枠連で勝負しよう。",
      "example_kana": "きょうのレースはわくれんでしょうぶしよう。",
      "example_romaji": "kyou no reesu wa wakuren de shoubu shiyou.",
-     "example_id": "Ayo bertaruh kuplet nomor punggung di balapan hari ini."
+     "example_id": "Ayo bertaruh quinella bracket di balapan hari ini."
     }
    ],
    "tags": [

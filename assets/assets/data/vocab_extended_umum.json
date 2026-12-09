@@ -22162,30 +22162,30 @@
      {
       "condition": "Makanan sehat",
       "meaning": "Beras cokelat",
-      "explanation": "Kata benda untuk beras yang belum digiling sehingga masih memiliki lapisan kulit ari, dikenal sebagai beras merah. Sering dipakai dalam konteks makanan sehat.",
+      "explanation": "Kata benda untuk beras yang belum digiling sehingga masih memiliki lapisan kulit ari, dikenal sebagai beras cokelat. Sering dipakai dalam konteks makanan sehat.",
       "example": {
        "jp": "玄米は健康にいい。",
        "jp_kana": "げんまいはけんこうにいい。",
        "romaji": "Genmai wa kenkou ni ii.",
-       "id": "Beras merah baik untuk kesehatan."
+       "id": "Beras cokelat baik untuk kesehatan."
       }
      },
      {
       "condition": "Memasak",
       "meaning": "beras utuh",
-      "explanation": "Kata benda untuk beras yang belum digiling sehingga masih memiliki lapisan kulit ari, dikenal sebagai beras merah. Sering dipakai dalam konteks makanan sehat.",
+      "explanation": "Kata benda untuk beras yang belum digiling sehingga masih memiliki lapisan kulit ari, dikenal sebagai beras cokelat. Sering dipakai dalam konteks makanan sehat.",
       "example": {
        "jp": "玄米を炊く。",
        "jp_kana": "げんまいをたく。",
        "romaji": "Genmai o taku.",
-       "id": "Menanak beras merah."
+       "id": "Menanak beras cokelat."
       }
      }
     ]
    },
    "game_meaning": "Beras cokelat",
    "theme": "Makanan",
-   "explanation": "Kata benda untuk beras yang belum digiling sehingga masih memiliki lapisan kulit ari, dikenal sebagai beras merah. Sering dipakai dalam konteks makanan sehat.",
+   "explanation": "Kata benda untuk beras yang belum digiling sehingga masih memiliki lapisan kulit ari, dikenal sebagai beras cokelat. Sering dipakai dalam konteks makanan sehat.",
    "contexts": [
     {
      "condition": "Makanan sehat",
@@ -22193,7 +22193,7 @@
      "example_ja": "玄米は健康にいい。",
      "example_kana": "げんまいはけんこうにいい。",
      "example_romaji": "Genmai wa kenkou ni ii.",
-     "example_id": "Beras merah baik untuk kesehatan."
+     "example_id": "Beras cokelat baik untuk kesehatan."
     },
     {
      "condition": "Memasak",
@@ -22201,7 +22201,7 @@
      "example_ja": "玄米を炊く。",
      "example_kana": "げんまいをたく。",
      "example_romaji": "Genmai o taku.",
-     "example_id": "Menanak beras merah."
+     "example_id": "Menanak beras cokelat."
     }
    ],
    "tags": [],
@@ -235330,13 +235330,13 @@
     "senses": [
      {
       "condition": "Lokasi teduh di gunung",
-      "meaning": "Tempat teduh di kaki gunung",
+      "meaning": "Lereng teduh gunung",
       "explanation": "山陰 berarti tempat yang teduh karena berada di balik atau di bawah gunung. Kata ini menggambarkan lokasi yang terlindung dari sinar matahari oleh gunung.",
       "example": {
        "jp": "山陰の道は涼しい。",
        "jp_kana": "やまかげのみちはすずしい。",
        "romaji": "Yamakage no michi wa suzushii.",
-       "id": "Jalan di tempat teduh gunung itu sejuk."
+       "id": "Jalan di lereng teduh gunung itu sejuk."
       }
      }
     ]
@@ -235347,11 +235347,11 @@
    "contexts": [
     {
      "condition": "Lokasi teduh di gunung",
-     "context_meaning": "Tempat teduh di kaki gunung",
+     "context_meaning": "Lereng teduh gunung",
      "example_ja": "山陰の道は涼しい。",
      "example_kana": "やまかげのみちはすずしい。",
      "example_romaji": "Yamakage no michi wa suzushii.",
-     "example_id": "Jalan di tempat teduh gunung itu sejuk."
+     "example_id": "Jalan di lereng teduh gunung itu sejuk."
     }
    ],
    "tags": [],

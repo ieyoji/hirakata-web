@@ -4345,7 +4345,7 @@
      }
     ]
    },
-   "game_meaning": "Anak tertua",
+   "game_meaning": "Anak perempuan tertua",
    "theme": "Keluarga",
    "explanation": "長女 merujuk pada anak perempuan paling tua di antara saudara-saudaranya. Kata ini menekankan urutan kelahiran dalam keluarga.",
    "contexts": [
@@ -4394,7 +4394,7 @@
      }
     ]
    },
-   "game_meaning": "Anak tertua",
+   "game_meaning": "Anak laki-laki tertua",
    "theme": "Keluarga",
    "explanation": "長男 adalah anak laki-laki paling tua di antara saudara-saudaranya. Dalam keluarga yang hanya punya satu anak laki-laki, kata ini juga bisa merujuk padanya.",
    "contexts": [
@@ -8309,7 +8309,7 @@
      }
     ]
    },
-   "game_meaning": "Kakak ipar",
+   "game_meaning": "Kakak ipar laki-laki",
    "theme": "Keluarga",
    "explanation": "義兄 digunakan untuk menyebut kakak laki-laki dari pihak pasangan (kakak ipar) atau suami dari kakak perempuan. Kata ini juga bisa merujuk pada kakak tiri laki-laki yang tidak sedarah.",
    "contexts": [
@@ -8495,7 +8495,7 @@
      }
     ]
    },
-   "game_meaning": "Kakak ipar",
+   "game_meaning": "Kakak ipar perempuan",
    "theme": "Keluarga",
    "explanation": "義姉 merujuk pada kakak perempuan dari pihak pasangan atau istri dari kakak laki-laki. Selain itu, kata ini juga dapat berarti kakak tiri atau kakak angkat perempuan yang tidak memiliki hubungan darah.",
    "contexts": [
@@ -14956,53 +14956,76 @@
    "nuance_note": null
   },
   {
-   "id": "1574070",
+   "id": "1629070",
    "level": "common",
    "kana": "ヒョウ",
-   "kanji": null,
+   "kanji": "豹",
    "hepburn": "hyou",
    "kunrei": "hyou",
-   "misc": [],
+   "misc": [
+    "uk"
+   ],
    "register": "standar",
    "meaning": {
-    "id": "hujan es, butiran es",
-    "en": "hail (esp. hailballs 5 mm or greater)",
+    "id": "macan tutul, leopard",
+    "en": "leopard (Panthera pardus)",
     "senses": [
      {
-      "condition": "Cuaca",
-      "meaning": "hujan es",
-      "explanation": "ヒョウ dalam entri ini berarti hujan es atau butiran es berukuran 5 mm atau lebih. Kata ini umumnya ditulis dalam katakana untuk membedakannya dari 豹 (macan tutul).",
+      "condition": "Membahas hewan liar",
+      "meaning": "macan tutul",
+      "explanation": "豹 (ヒョウ) adalah nama hewan mamalia pemakan daging dari keluarga kucing besar yang memiliki bercak-bercak di tubuhnya. Kata ini dipakai dalam konteks ilmiah maupun percakapan umum saat membahas hewan.",
       "example": {
-       "jp": "午後からヒョウが降った。",
-       "jp_kana": "ごごからヒョウがふった。",
-       "romaji": "gogo kara hyou ga futta.",
-       "id": "Sejak siang turun hujan es."
+       "jp": "豹は木の上で休むことが多い。",
+       "jp_kana": "ひょうはきのうえでやすむことがおおい。",
+       "romaji": "hyō wa ki no ue de yasumu koto ga ōi.",
+       "id": "Macan tutul sering beristirahat di atas pohon."
+      }
+     },
+     {
+      "condition": "Menyebut pola bercak",
+      "meaning": "pola macan tutul",
+      "explanation": "豹 (ヒョウ) adalah nama hewan mamalia pemakan daging dari keluarga kucing besar yang memiliki bercak-bercak di tubuhnya. Kata ini dipakai dalam konteks ilmiah maupun percakapan umum saat membahas hewan.",
+      "example": {
+       "jp": "彼女のコートは豹柄です。",
+       "jp_kana": "かのじょのこーとはひょうがらです。",
+       "romaji": "kanojo no kōto wa hyōgara desu.",
+       "id": "Mantelnya bermotif macan tutul."
       }
      }
     ]
    },
-   "game_meaning": "Hujan es",
-   "theme": "Cuaca",
-   "explanation": "ヒョウ dalam entri ini berarti hujan es atau butiran es berukuran 5 mm atau lebih. Kata ini umumnya ditulis dalam katakana untuk membedakannya dari 豹 (macan tutul).",
+   "game_meaning": "Macan tutul",
+   "theme": "Hewan",
+   "explanation": "豹 (ヒョウ) adalah nama hewan mamalia pemakan daging dari keluarga kucing besar yang memiliki bercak-bercak di tubuhnya. Kata ini dipakai dalam konteks ilmiah maupun percakapan umum saat membahas hewan.",
    "contexts": [
     {
-     "condition": "Cuaca",
-     "context_meaning": "hujan es",
-     "example_ja": "午後からヒョウが降った。",
-     "example_kana": "ごごからヒョウがふった。",
-     "example_romaji": "gogo kara hyou ga futta.",
-     "example_id": "Sejak siang turun hujan es."
+     "condition": "Membahas hewan liar",
+     "context_meaning": "macan tutul",
+     "example_ja": "豹は木の上で休むことが多い。",
+     "example_kana": "ひょうはきのうえでやすむことがおおい。",
+     "example_romaji": "hyō wa ki no ue de yasumu koto ga ōi.",
+     "example_id": "Macan tutul sering beristirahat di atas pohon."
+    },
+    {
+     "condition": "Menyebut pola bercak",
+     "context_meaning": "pola macan tutul",
+     "example_ja": "彼女のコートは豹柄です。",
+     "example_kana": "かのじょのこーとはひょうがらです。",
+     "example_romaji": "kanojo no kōto wa hyōgara desu.",
+     "example_id": "Mantelnya bermotif macan tutul."
     }
    ],
-   "tags": [],
+   "tags": [
+    "uk"
+   ],
    "pos": [
     "n"
    ],
-   "jmdict_id": "1574070",
+   "jmdict_id": "1629070",
    "package": "themed",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Umumnya ditulis dalam katakana."
+   "nuance_note": null
   },
   {
    "id": "1158500",
@@ -19853,7 +19876,7 @@
      }
     ]
    },
-   "game_meaning": "Cerah",
+   "game_meaning": "Cerah sekali",
    "theme": "Cuaca",
    "explanation": "快晴 berarti cuaca sangat cerah dengan langit hampir tanpa awan. Kata ini sering dipakai dalam laporan cuaca.",
    "contexts": [
@@ -30849,7 +30872,7 @@
      }
     ]
    },
-   "game_meaning": "Keponakan",
+   "game_meaning": "Keponakan perempuan",
    "theme": "Keluarga",
    "explanation": "姪 berarti keponakan perempuan, yaitu anak perempuan dari saudara kandung. Kata ini netral dan umum dipakai.",
    "contexts": [
@@ -34579,82 +34602,76 @@
    "nuance_note": null
   },
   {
-   "id": "1529560",
+   "id": "1549860",
    "level": "common",
    "kana": "なし",
-   "kanji": null,
+   "kanji": "梨",
    "hepburn": "nashi",
    "kunrei": "nasi",
    "misc": [
-    "arch",
-    "col",
     "uk"
    ],
-   "register": "kasual",
+   "register": "standar",
    "meaning": {
-    "id": "tanpa, tidak ada, tidak bisa diterima",
-    "en": "without / unacceptable / not alright / unsatisfactory / nonexistent / not being (there)",
+    "id": "pir Asia, pir Jepang",
+    "en": "nashi (esp. Pyrus pyrifolia) / Japanese pear / Asian pear",
     "senses": [
      {
-      "condition": "Menyatakan tanpa sesuatu",
-      "meaning": "tanpa",
-      "explanation": "なし dalam pemakaian ini berarti 'tanpa' atau 'tidak ada', sering dipakai sebagai akhiran pada kata majemuk. Dalam percakapan lama juga bisa berarti 'tidak bisa diterima' atau 'tidak memuaskan'.",
+      "condition": "Menyebut jenis buah",
+      "meaning": "pir Asia",
+      "explanation": "梨 (なし) adalah nama buah pir Asia, terutama pir Jepang yang bertekstur renyah dan berair. Kata ini umum dipakai dalam percakapan sehari-hari maupun saat berbelanja buah.",
       "example": {
-       "jp": "砂糖なしのコーヒーをください。",
-       "jp_kana": "さとうなしのこーひーをください。",
-       "romaji": "satou nashi no koohii o kudasai.",
-       "id": "Tolong beri saya kopi tanpa gula."
+       "jp": "秋になると梨が美味しくなる。",
+       "jp_kana": "あきになるとなしがおいしくなる。",
+       "romaji": "aki ni naru to nashi ga oishiku naru.",
+       "id": "Saat musim gugur tiba, pir Asia menjadi enak."
       }
      },
      {
-      "condition": "Menyatakan tidak ada",
-      "meaning": "tidak ada",
-      "explanation": "なし dalam pemakaian ini berarti 'tanpa' atau 'tidak ada', sering dipakai sebagai akhiran pada kata majemuk. Dalam percakapan lama juga bisa berarti 'tidak bisa diterima' atau 'tidak memuaskan'.",
+      "condition": "Berbelanja buah",
+      "meaning": "pir Jepang",
+      "explanation": "梨 (なし) adalah nama buah pir Asia, terutama pir Jepang yang bertekstur renyah dan berair. Kata ini umum dipakai dalam percakapan sehari-hari maupun saat berbelanja buah.",
       "example": {
-       "jp": "返事なしでは先に進めない。",
-       "jp_kana": "へんじなしではさきにすすめない。",
-       "romaji": "henji nashi de wa saki ni susumenai.",
-       "id": "Tanpa jawaban, kita tidak bisa melanjutkan."
+       "jp": "スーパーで梨を二つ買いました。",
+       "jp_kana": "すーぱーでなしをふたつかいました。",
+       "romaji": "sūpā de nashi o futatsu kaimashita.",
+       "id": "Saya membeli dua buah pir Jepang di supermarket."
       }
      }
     ]
    },
-   "game_meaning": "Tanpa",
-   "theme": "Umum",
-   "explanation": "なし dalam pemakaian ini berarti 'tanpa' atau 'tidak ada', sering dipakai sebagai akhiran pada kata majemuk. Dalam percakapan lama juga bisa berarti 'tidak bisa diterima' atau 'tidak memuaskan'.",
+   "game_meaning": "Pir Asia",
+   "theme": "Buah",
+   "explanation": "梨 (なし) adalah nama buah pir Asia, terutama pir Jepang yang bertekstur renyah dan berair. Kata ini umum dipakai dalam percakapan sehari-hari maupun saat berbelanja buah.",
    "contexts": [
     {
-     "condition": "Menyatakan tanpa sesuatu",
-     "context_meaning": "tanpa",
-     "example_ja": "砂糖なしのコーヒーをください。",
-     "example_kana": "さとうなしのこーひーをください。",
-     "example_romaji": "satou nashi no koohii o kudasai.",
-     "example_id": "Tolong beri saya kopi tanpa gula."
+     "condition": "Menyebut jenis buah",
+     "context_meaning": "pir Asia",
+     "example_ja": "秋になると梨が美味しくなる。",
+     "example_kana": "あきになるとなしがおいしくなる。",
+     "example_romaji": "aki ni naru to nashi ga oishiku naru.",
+     "example_id": "Saat musim gugur tiba, pir Asia menjadi enak."
     },
     {
-     "condition": "Menyatakan tidak ada",
-     "context_meaning": "tidak ada",
-     "example_ja": "返事なしでは先に進めない。",
-     "example_kana": "へんじなしではさきにすすめない。",
-     "example_romaji": "henji nashi de wa saki ni susumenai.",
-     "example_id": "Tanpa jawaban, kita tidak bisa melanjutkan."
+     "condition": "Berbelanja buah",
+     "context_meaning": "pir Jepang",
+     "example_ja": "スーパーで梨を二つ買いました。",
+     "example_kana": "すーぱーでなしをふたつかいました。",
+     "example_romaji": "sūpā de nashi o futatsu kaimashita.",
+     "example_id": "Saya membeli dua buah pir Jepang di supermarket."
     }
    ],
    "tags": [
-    "uk",
-    "col",
-    "arch"
+    "uk"
    ],
    "pos": [
-    "n",
-    "n-suf",
-    "adj-ku"
+    "n"
    ],
-   "jmdict_id": "1529560",
+   "jmdict_id": "1549860",
    "package": "themed",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bentuk kolokial/arkais; sering muncul sebagai akhiran seperti 〜なし."
+   "nuance_note": null
   },
   {
    "id": "1191320",
@@ -38331,7 +38348,7 @@
      }
     ]
    },
-   "game_meaning": "Keponakan",
+   "game_meaning": "Keponakan laki-laki",
    "theme": "Keluarga",
    "explanation": "甥 berarti keponakan laki-laki, yaitu anak laki-laki dari saudara kandung. Kata ini netral dan umum dipakai.",
    "contexts": [
@@ -39052,7 +39069,7 @@
      }
     ]
    },
-   "game_meaning": "Kakak",
+   "game_meaning": "Kakak perempuan",
    "theme": "Keluarga",
    "explanation": "お姉さん adalah sebutan sopan untuk kakak perempuan. Kata ini juga sering dipakai untuk memanggil perempuan muda yang tidak dikenal dengan nada hormat atau ramah.",
    "contexts": [
@@ -39248,7 +39265,7 @@
      }
     ]
    },
-   "game_meaning": "Kakak",
+   "game_meaning": "Kakak laki-laki",
    "theme": "Keluarga",
    "explanation": "お兄さん adalah sebutan sopan untuk kakak laki-laki. Selain untuk kakak sendiri atau kakak orang lain, kata ini juga bisa dipakai untuk memanggil pemuda yang tidak dikenal dengan nada ramah.",
    "contexts": [
@@ -46480,7 +46497,7 @@
      }
     ]
    },
-   "game_meaning": "Cerah",
+   "game_meaning": "Langit cerah",
    "theme": "Cuaca",
    "explanation": "晴天 berarti cuaca cerah dengan sedikit atau tanpa awan. Kata ini lebih formal dan sering muncul dalam tulisan atau laporan cuaca.",
    "contexts": [
@@ -56751,7 +56768,7 @@
      }
     ]
    },
-   "game_meaning": "Elang",
+   "game_meaning": "Rajawali",
    "theme": "Hewan",
    "explanation": "Nama burung pemangsa besar bersayap lebar. Sering ditulis dalam kanji 鷲 atau hiragana わし.",
    "contexts": [

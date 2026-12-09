@@ -1194,7 +1194,7 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "perusahaan eksploitatif, perusahaan toxic",
+    "id": "perusahaan eksploitatif",
     "en": "business that exploits its employees (e.g. through unpaid overtime)",
     "senses": [
      {
@@ -1210,7 +1210,7 @@
      },
      {
       "condition": "Peringatan saat mencari kerja",
-      "meaning": "perusahaan toxic",
+      "meaning": "Perusahaan eksploitatif",
       "explanation": "ブラック企業 adalah istilah sosial yang merujuk pada perusahaan yang memperlakukan karyawannya dengan buruk, misalnya lembur tanpa bayaran, tekanan berlebihan, atau pelecehan. Kata ini sering muncul di berita dan percakapan sehari-hari tentang dunia kerja di Jepang.",
       "example": {
        "jp": "就活の時はブラック企業を避けたほうがいい。",
@@ -1221,7 +1221,7 @@
      }
     ]
    },
-   "game_meaning": "Perusahaan toxic",
+   "game_meaning": "Perusahaan eksploitatif",
    "theme": "Umum",
    "explanation": "ブラック企業 adalah istilah sosial yang merujuk pada perusahaan yang memperlakukan karyawannya dengan buruk, misalnya lembur tanpa bayaran, tekanan berlebihan, atau pelecehan. Kata ini sering muncul di berita dan percakapan sehari-hari tentang dunia kerja di Jepang.",
    "contexts": [
@@ -1235,7 +1235,7 @@
     },
     {
      "condition": "Peringatan saat mencari kerja",
-     "context_meaning": "perusahaan toxic",
+     "context_meaning": "Perusahaan eksploitatif",
      "example_ja": "就活の時はブラック企業を避けたほうがいい。",
      "example_kana": "しゅうかつのときはブラックきぎょうをさけたほうがいい。",
      "example_romaji": "shuukatsu no toki wa burakkukigyou o saketa hou ga ii.",
@@ -2664,7 +2664,7 @@
      }
     ]
    },
-   "game_meaning": "Santai",
+   "game_meaning": "Tidak apa-apa",
    "theme": "Umum",
    "explanation": "「どんまい」 adalah ungkapan penghiburan yang berarti \"jangan dipikirkan\" atau \"santai aja\". Biasanya diucapkan kepada seseorang yang baru melakukan kesalahan kecil atau gagal.",
    "contexts": [
@@ -5889,18 +5889,17 @@
    "hepburn": "kusso",
    "kunrei": "kusso",
    "misc": [
-    "uk",
     "vulg"
    ],
    "register": "kasar",
    "meaning": {
     "id": "sial!, anjir!",
-    "en": "kousso (African flowering plant, Hagenia abyssinica) / kosso / cusso / koso / brayera",
+    "en": "shit! / damn! / very / extremely / really",
     "senses": [
      {
       "condition": "Mengumpat karena kesal",
       "meaning": "Sial!",
-      "explanation": "「くっそ」 adalah variasi penekanan dari くそ (kotoran) yang dipakai sebagai umpatan saat kesal atau kecewa. Dalam percakapan sehari-hari sering muncul sebagai seruan emosi. Perlu dicatat, kata ini juga nama tanaman, tetapi dalam konteks umpatan maknanya adalah 'sial'.",
+      "explanation": "「くっそ」 adalah variasi penekanan dari くそ (kotoran) yang dipakai sebagai umpatan saat kesal atau kecewa. Dalam percakapan sehari-hari sering muncul sebagai seruan emosi.",
       "example": {
        "jp": "くっそ、負けた！",
        "jp_kana": "くっそ、まけた！",
@@ -5911,7 +5910,7 @@
      {
       "condition": "Mengungkapkan frustrasi",
       "meaning": "Anjir!",
-      "explanation": "「くっそ」 adalah variasi penekanan dari くそ (kotoran) yang dipakai sebagai umpatan saat kesal atau kecewa. Dalam percakapan sehari-hari sering muncul sebagai seruan emosi. Perlu dicatat, kata ini juga nama tanaman, tetapi dalam konteks umpatan maknanya adalah 'sial'.",
+      "explanation": "「くっそ」 adalah variasi penekanan dari くそ (kotoran) yang dipakai sebagai umpatan saat kesal atau kecewa. Dalam percakapan sehari-hari sering muncul sebagai seruan emosi.",
       "example": {
        "jp": "くっそ、間に合わなかった。",
        "jp_kana": "くっそ、まにあわなかった。",
@@ -5921,9 +5920,9 @@
      }
     ]
    },
-   "game_meaning": "Sial",
+   "game_meaning": "Sialan!",
    "theme": "Umum",
-   "explanation": "「くっそ」 adalah variasi penekanan dari くそ (kotoran) yang dipakai sebagai umpatan saat kesal atau kecewa. Dalam percakapan sehari-hari sering muncul sebagai seruan emosi. Perlu dicatat, kata ini juga nama tanaman, tetapi dalam konteks umpatan maknanya adalah 'sial'.",
+   "explanation": "「くっそ」 adalah variasi penekanan dari くそ (kotoran) yang dipakai sebagai umpatan saat kesal atau kecewa. Dalam percakapan sehari-hari sering muncul sebagai seruan emosi.",
    "contexts": [
     {
      "condition": "Mengumpat karena kesal",
@@ -5942,11 +5941,10 @@
      "example_id": "Anjir, nggak keburu."
     }
    ],
-   "tags": [
-    "uk"
-   ],
+   "tags": [],
    "pos": [
-    "n"
+    "int",
+    "pref"
    ],
    "jmdict_id": "2262290",
    "package": "phase1",
@@ -7828,7 +7826,7 @@
    "register": "kasual",
    "meaning": {
     "id": "ngantuk banget",
-    "en": "silk tree (Albizia julibrissin)",
+    "en": "sleepy (slang abbreviation of 眠い)",
     "senses": [
      {
       "condition": "Merasa mengantuk",
@@ -7858,7 +7856,7 @@
    ],
    "tags": [],
    "pos": [
-    "n"
+    "adj-i"
    ],
    "jmdict_id": "1284650",
    "package": "phase1",
@@ -10108,66 +10106,70 @@
    "kanji": null,
    "hepburn": "teka",
    "kunrei": "teka",
-   "misc": [],
+   "misc": [
+    "col"
+   ],
    "register": "kasual",
    "meaning": {
-    "id": "ngomong-ngomong, lagian",
-    "en": "subordinate / underling / henchman / minion",
+    "id": "maksudku, atau lebih tepatnya, atau mungkin",
+    "en": "or rather (say) / or better (say) / or perhaps I should say / or, how should I put it,... / I mean",
     "senses": [
      {
-      "condition": "Mengalihkan topik pembicaraan",
-      "meaning": "Ngomong-ngomong",
-      "explanation": "「てか」 dalam percakapan sehari-hari adalah singkatan dari というか yang berarti \"ngomong-ngomong\" atau \"lagian\". Namun sebagai kata benda, てか juga bisa berarti bawahan atau anak buah.",
+      "condition": "Saat mengoreksi ucapan sendiri yang kurang tepat",
+      "meaning": "Maksudku, bukan begitu",
+      "explanation": "Konjungsi kasual untuk mengoreksi atau memperjelas ucapan yang baru saja dikatakan. Sering dipakai saat pembicara ingin mengganti kata dengan ungkapan yang lebih tepat.",
       "example": {
-       "jp": "てか、明日の予定は？",
-       "jp_kana": "てか、あしたのよていは？",
-       "romaji": "Teka, ashita no yotei wa?",
-       "id": "Ngomong-ngomong, besok ada rencana apa?"
+       "jp": "明日は忙しい。てか、今日も忙しい。",
+       "jp_kana": "あしたは いそがしい。てか、きょうも いそがしい。",
+       "romaji": "Ashita wa isogashii. Teka, kyō mo isogashii.",
+       "id": "Besok sibuk. Maksudku, hari ini juga sibuk."
       }
      },
      {
-      "condition": "Menambahkan koreksi atau penegasan",
-      "meaning": "Lagian",
-      "explanation": "「てか」 dalam percakapan sehari-hari adalah singkatan dari というか yang berarti \"ngomong-ngomong\" atau \"lagian\". Namun sebagai kata benda, てか juga bisa berarti bawahan atau anak buah.",
+      "condition": "Saat mengganti kata dengan ungkapan yang lebih tepat dalam percakapan",
+      "meaning": "Atau lebih tepatnya",
+      "explanation": "Konjungsi kasual untuk mengoreksi atau memperjelas ucapan yang baru saja dikatakan. Sering dipakai saat pembicara ingin mengganti kata dengan ungkapan yang lebih tepat.",
       "example": {
-       "jp": "てか、それ違うよ。",
-       "jp_kana": "てか、それちがうよ。",
-       "romaji": "Teka, sore chigau yo.",
-       "id": "Lagian, itu salah lho."
+       "jp": "彼は友達。てか、親友だ。",
+       "jp_kana": "かれは ともだち。てか、しんゆうだ。",
+       "romaji": "Kare wa tomodachi. Teka, shin'yū da.",
+       "id": "Dia teman. Atau lebih tepatnya, sahabat."
       }
      }
     ]
    },
-   "game_meaning": "Ngomong-ngomong",
+   "game_meaning": "Maksudku",
    "theme": "Umum",
-   "explanation": "「てか」 dalam percakapan sehari-hari adalah singkatan dari というか yang berarti \"ngomong-ngomong\" atau \"lagian\". Namun sebagai kata benda, てか juga bisa berarti bawahan atau anak buah.",
+   "explanation": "Konjungsi kasual untuk mengoreksi atau memperjelas ucapan yang baru saja dikatakan. Sering dipakai saat pembicara ingin mengganti kata dengan ungkapan yang lebih tepat.",
    "contexts": [
     {
-     "condition": "Mengalihkan topik pembicaraan",
-     "context_meaning": "Ngomong-ngomong",
-     "example_ja": "てか、明日の予定は？",
-     "example_kana": "てか、あしたのよていは？",
-     "example_romaji": "Teka, ashita no yotei wa?",
-     "example_id": "Ngomong-ngomong, besok ada rencana apa?"
+     "condition": "Saat mengoreksi ucapan sendiri yang kurang tepat",
+     "context_meaning": "Maksudku, bukan begitu",
+     "example_ja": "明日は忙しい。てか、今日も忙しい。",
+     "example_kana": "あしたは いそがしい。てか、きょうも いそがしい。",
+     "example_romaji": "Ashita wa isogashii. Teka, kyō mo isogashii.",
+     "example_id": "Besok sibuk. Maksudku, hari ini juga sibuk."
     },
     {
-     "condition": "Menambahkan koreksi atau penegasan",
-     "context_meaning": "Lagian",
-     "example_ja": "てか、それ違うよ。",
-     "example_kana": "てか、それちがうよ。",
-     "example_romaji": "Teka, sore chigau yo.",
-     "example_id": "Lagian, itu salah lho."
+     "condition": "Saat mengganti kata dengan ungkapan yang lebih tepat dalam percakapan",
+     "context_meaning": "Atau lebih tepatnya",
+     "example_ja": "彼は友達。てか、親友だ。",
+     "example_kana": "かれは ともだち。てか、しんゆうだ。",
+     "example_romaji": "Kare wa tomodachi. Teka, shin'yū da.",
+     "example_id": "Dia teman. Atau lebih tepatnya, sahabat."
     }
    ],
-   "tags": [],
+   "tags": [
+    "col"
+   ],
    "pos": [
-    "n"
+    "conj"
    ],
    "jmdict_id": "1653500",
    "package": "phase1",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Dalam percakapan sering berarti 'ngomong-ngomong'"
+   "nuance_note": "Koreksi atau klarifikasi santai atas ucapan sebelumnya."
   },
   {
    "id": "themed_13b37cee3510",

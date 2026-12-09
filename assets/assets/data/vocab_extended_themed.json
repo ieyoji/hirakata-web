@@ -2362,12 +2362,12 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "merah tua, merah padam",
+    "id": "merah padam",
     "en": "red / crimson / vermilion",
     "senses": [
      {
       "condition": "Warna merah tua",
-      "meaning": "merah tua",
+      "meaning": "Merah padam",
       "explanation": "紅色 (べにいろ) berarti warna merah tua atau merah padam. Kata ini juga bisa merujuk pada warna merah yang dihasilkan dari pewarna tradisional beni.",
       "example": {
        "jp": "紅色の着物を着ている。",
@@ -2378,13 +2378,13 @@
      }
     ]
    },
-   "game_meaning": "Merah tua",
+   "game_meaning": "Merah padam",
    "theme": "Warna",
    "explanation": "紅色 (べにいろ) berarti warna merah tua atau merah padam. Kata ini juga bisa merujuk pada warna merah yang dihasilkan dari pewarna tradisional beni.",
    "contexts": [
     {
      "condition": "Warna merah tua",
-     "context_meaning": "merah tua",
+     "context_meaning": "Merah padam",
      "example_ja": "紅色の着物を着ている。",
      "example_kana": "べにいろのきものをきている。",
      "example_romaji": "beniiro no kimono o kite iru.",
@@ -2986,7 +2986,7 @@
      }
     ]
    },
-   "game_meaning": "Manajer",
+   "game_meaning": "Kepala departemen",
    "theme": "Profesi",
    "explanation": "部長 adalah kepala sebuah divisi atau departemen di perusahaan. Di lingkungan sekolah, kata ini juga berarti ketua klub atau tim olahraga.",
    "contexts": [
@@ -3021,14 +3021,16 @@
    "id": "1498880",
    "level": "common",
    "kana": "ぶどう",
-   "kanji": null,
+   "kanji": "葡萄",
    "hepburn": "budou",
    "kunrei": "budou",
-   "misc": [],
+   "misc": [
+    "uk"
+   ],
    "register": "standar",
    "meaning": {
     "id": "anggur",
-    "en": "martial arts / military arts / Bushido",
+    "en": "grape / grapevine",
     "senses": [
      {
       "condition": "Menyebut buah anggur",
@@ -3056,7 +3058,9 @@
      "example_id": "Saat musim gugur tiba, anggur menjadi enak."
     }
    ],
-   "tags": [],
+   "tags": [
+    "uk"
+   ],
    "pos": [
     "n"
    ],
@@ -10003,7 +10007,7 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "grapefruit, jeruk bali",
+    "id": "grapefruit",
     "en": "grapefruit",
     "senses": [
      {
@@ -10030,7 +10034,7 @@
      }
     ]
    },
-   "game_meaning": "Jeruk bali",
+   "game_meaning": "Grapefruit",
    "theme": "Buah",
    "explanation": "グレープフルーツ adalah nama buah jeruk besar berasa asam-manis yang biasa dimakan langsung atau dijadikan jus. Kata ini diserap dari bahasa Inggris dan ditulis dengan katakana.",
    "contexts": [
@@ -14764,7 +14768,7 @@
      }
     ]
    },
-   "game_meaning": "Teh houji",
+   "game_meaning": "Teh hijau panggang",
    "theme": "Minuman",
    "explanation": "Teh hijau yang daunnya dipanggang sehingga berwarna kecokelatan dan beraroma khas. Rasanya lebih ringan dan rendah kafein dibanding teh hijau biasa.",
    "contexts": [
@@ -14794,11 +14798,13 @@
    "kanji": null,
    "hepburn": "houki",
    "kunrei": "houki",
-   "misc": [],
+   "misc": [
+    "uk"
+   ],
    "register": "standar",
    "meaning": {
     "id": "sapu",
-    "en": "abandonment / renouncement / renunciation / resignation / abdication / surrender / relinquishing / waiving / giving up",
+    "en": "broom",
     "senses": [
      {
       "condition": "Membersihkan lantai",
@@ -14826,11 +14832,11 @@
      "example_id": "Saya membersihkan lantai dengan sapu."
     }
    ],
-   "tags": [],
+   "tags": [
+    "uk"
+   ],
    "pos": [
-    "n",
-    "vs",
-    "vt"
+    "n"
    ],
    "jmdict_id": "1516580",
    "package": "themed",
@@ -15281,11 +15287,14 @@
    "kanji": null,
    "hepburn": "ichigo",
    "kunrei": "itigo",
-   "misc": [],
+   "misc": [
+    "sl",
+    "uk"
+   ],
    "register": "standar",
    "meaning": {
     "id": "stroberi",
-    "en": "one's whole life / one's lifetime",
+    "en": "strawberry (esp. the garden strawberry, Fragaria x ananassa) / 15,000 yen",
     "senses": [
      {
       "condition": "Menyebut buah stroberi",
@@ -15313,7 +15322,10 @@
      "example_id": "Saat musim semi tiba, stroberi menjadi enak."
     }
    ],
-   "tags": [],
+   "tags": [
+    "uk",
+    "sl"
+   ],
    "pos": [
     "n"
    ],
@@ -16464,7 +16476,7 @@
      }
     ]
    },
-   "game_meaning": "Tentara",
+   "game_meaning": "Anggota Pasukan Bela Diri",
    "theme": "Profesi",
    "explanation": "自衛官 merujuk secara spesifik pada anggota Pasukan Bela Diri Jepang (自衛隊), bukan tentara negara lain. Istilah ini bersifat resmi dan sering muncul di berita atau dokumen pemerintahan.",
    "contexts": [
@@ -27894,7 +27906,7 @@
      }
     ]
    },
-   "game_meaning": "Pramugari",
+   "game_meaning": "Awak kabin",
    "theme": "Profesi",
    "explanation": "客室乗務員 adalah istilah resmi untuk awak kabin pesawat, mencakup pramugari dan pramugara. Dalam percakapan sehari-hari orang sering memakai キャビンアテンダント atau CA.",
    "contexts": [
@@ -32571,24 +32583,24 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "pohon mapel, daun merah musim gugur",
+    "id": "pohon maple, daun merah musim gugur",
     "en": "maple (tree) / red leaves (of autumn) / autumn colors / leaves changing color / layered colors in garments, resembling autumn colors / venison",
     "senses": [
      {
-      "condition": "Pohon dan daun mapel",
-      "meaning": "Pohon mapel atau daun mapel merah",
-      "explanation": "もみじ umumnya berarti pohon mapel atau daun mapel yang memerah di musim gugur. Dalam konteks kuliner lama, kata ini juga bisa berarti daging rusa, tetapi penggunaan sehari-hari hampir selalu tentang pohon/daun mapel.",
+      "condition": "Pohon dan daun maple",
+      "meaning": "Pohon maple atau daun maple merah",
+      "explanation": "もみじ umumnya berarti pohon maple atau daun maple yang memerah di musim gugur. Dalam konteks kuliner lama, kata ini juga bisa berarti daging rusa, tetapi penggunaan sehari-hari hampir selalu tentang pohon/daun maple.",
       "example": {
        "jp": "公園でもみじを見に行こう。",
        "jp_kana": "こうえんでもみじをみにいこう。",
        "romaji": "kouen de momiji o mi ni ikou.",
-       "id": "Ayo pergi melihat daun mapel di taman."
+       "id": "Ayo pergi melihat daun maple di taman."
       }
      },
      {
       "condition": "Kuliner tradisional (jarang)",
       "meaning": "Daging rusa",
-      "explanation": "もみじ umumnya berarti pohon mapel atau daun mapel yang memerah di musim gugur. Dalam konteks kuliner lama, kata ini juga bisa berarti daging rusa, tetapi penggunaan sehari-hari hampir selalu tentang pohon/daun mapel.",
+      "explanation": "もみじ umumnya berarti pohon maple atau daun maple yang memerah di musim gugur. Dalam konteks kuliner lama, kata ini juga bisa berarti daging rusa, tetapi penggunaan sehari-hari hampir selalu tentang pohon/daun maple.",
       "example": {
        "jp": "昔はもみじと言えば鹿の肉を指した。",
        "jp_kana": "むかしはもみじといえばしかのにくをさした。",
@@ -32598,17 +32610,17 @@
      }
     ]
    },
-   "game_meaning": "Mapel",
+   "game_meaning": "Maple",
    "theme": "Buah",
-   "explanation": "もみじ umumnya berarti pohon mapel atau daun mapel yang memerah di musim gugur. Dalam konteks kuliner lama, kata ini juga bisa berarti daging rusa, tetapi penggunaan sehari-hari hampir selalu tentang pohon/daun mapel.",
+   "explanation": "もみじ umumnya berarti pohon maple atau daun maple yang memerah di musim gugur. Dalam konteks kuliner lama, kata ini juga bisa berarti daging rusa, tetapi penggunaan sehari-hari hampir selalu tentang pohon/daun maple.",
    "contexts": [
     {
-     "condition": "Pohon dan daun mapel",
-     "context_meaning": "Pohon mapel atau daun mapel merah",
+     "condition": "Pohon dan daun maple",
+     "context_meaning": "Pohon maple atau daun maple merah",
      "example_ja": "公園でもみじを見に行こう。",
      "example_kana": "こうえんでもみじをみにいこう。",
      "example_romaji": "kouen de momiji o mi ni ikou.",
-     "example_id": "Ayo pergi melihat daun mapel di taman."
+     "example_id": "Ayo pergi melihat daun maple di taman."
     },
     {
      "condition": "Kuliner tradisional (jarang)",
@@ -35554,14 +35566,11 @@
    "kanji": "虹",
    "hepburn": "niji",
    "kunrei": "nizi",
-   "misc": [
-    "abbr",
-    "math"
-   ],
+   "misc": [],
    "register": "standar",
    "meaning": {
     "id": "pelangi",
-    "en": "second / secondary / quadratic (function, equation, etc.) / second-order / fictional (in relation to anime, manga, etc.) / drawn / two-dimensional",
+    "en": "rainbow",
     "senses": [
      {
       "condition": "Setelah hujan",
@@ -35589,14 +35598,9 @@
      "example_id": "Setelah hujan reda, muncul pelangi."
     }
    ],
-   "tags": [
-    "math",
-    "abbr"
-   ],
+   "tags": [],
    "pos": [
-    "adj-no",
-    "n",
-    "adj-f"
+    "n"
    ],
    "jmdict_id": "1461870",
    "package": "themed",
@@ -42489,14 +42493,16 @@
    "id": "1141430",
    "level": "common",
    "kana": "リス",
-   "kanji": null,
+   "kanji": "栗鼠",
    "hepburn": "risu",
    "kunrei": "risu",
-   "misc": [],
+   "misc": [
+    "uk"
+   ],
    "register": "standar",
    "meaning": {
     "id": "tupai",
-    "en": "fracture / lithograph",
+    "en": "squirrel (any mammal of family Sciuridae) / Japanese squirrel (Sciurus lis)",
     "senses": [
      {
       "condition": "Membicarakan hewan",
@@ -42524,7 +42530,9 @@
      "example_id": "Saya melihat tupai di taman."
     }
    ],
-   "tags": [],
+   "tags": [
+    "uk"
+   ],
    "pos": [
     "n"
    ],
@@ -44058,14 +44066,16 @@
    "id": "1055380",
    "level": "common",
    "kana": "サイ",
-   "kanji": null,
+   "kanji": "犀",
    "hepburn": "sai",
    "kunrei": "sai",
-   "misc": [],
+   "misc": [
+    "uk"
+   ],
    "register": "standar",
    "meaning": {
     "id": "badak",
-    "en": "psi (parapsychological phenomena)",
+    "en": "rhinoceros",
     "senses": [
      {
       "condition": "Hewan buas",
@@ -44093,7 +44103,9 @@
      "example_id": "Badak memiliki tanduk yang tajam."
     }
    ],
-   "tags": [],
+   "tags": [
+    "uk"
+   ],
    "pos": [
     "n"
    ],
@@ -49670,7 +49682,7 @@
      {
       "condition": "Soba sebagai hidangan mi",
       "meaning": "soba (mi)",
-      "explanation": "Merujuk pada soba, yaitu mi Jepang berbahan gandum soba. Kata ini juga bisa berarti tanaman gandum soba itu sendiri.",
+      "explanation": "Merujuk pada soba, yaitu mi Jepang berbahan gandum soba. Kata ini juga bisa berarti tanaman gandum soba itu sendiri. Makna lain yang juga perlu diketahui: mi gandum gaya Cina.",
       "example": {
        "jp": "昼は冷たいそばを食べた。",
        "jp_kana": "ひるはつめたいそばをたべた。",
@@ -49681,7 +49693,7 @@
      {
       "condition": "Soba sebagai tanaman",
       "meaning": "gandum soba",
-      "explanation": "Merujuk pada soba, yaitu mi Jepang berbahan gandum soba. Kata ini juga bisa berarti tanaman gandum soba itu sendiri.",
+      "explanation": "Merujuk pada soba, yaitu mi Jepang berbahan gandum soba. Kata ini juga bisa berarti tanaman gandum soba itu sendiri. Makna lain yang juga perlu diketahui: mi gandum gaya Cina.",
       "example": {
        "jp": "この地方ではそばを栽培している。",
        "jp_kana": "このちほうではそばをさいばいしている。",
@@ -49693,7 +49705,7 @@
    },
    "game_meaning": "Soba",
    "theme": "Makanan",
-   "explanation": "Merujuk pada soba, yaitu mi Jepang berbahan gandum soba. Kata ini juga bisa berarti tanaman gandum soba itu sendiri.",
+   "explanation": "Merujuk pada soba, yaitu mi Jepang berbahan gandum soba. Kata ini juga bisa berarti tanaman gandum soba itu sendiri. Makna lain yang juga perlu diketahui: mi gandum gaya Cina.",
    "contexts": [
     {
      "condition": "Soba sebagai hidangan mi",
@@ -50260,14 +50272,16 @@
    "id": "1400470",
    "level": "common",
    "kana": "すだち",
-   "kanji": null,
+   "kanji": "酸橘",
    "hepburn": "sudachi",
    "kunrei": "sudati",
-   "misc": [],
+   "misc": [
+    "uk"
+   ],
    "register": "standar",
    "meaning": {
     "id": "jeruk sudachi",
-    "en": "leaving the nest / going out into the world / becoming independent",
+    "en": "sudachi (species of Japanese citrus, Citrus sudachi)",
     "senses": [
      {
       "condition": "Memeras jeruk di atas makanan",
@@ -50295,7 +50309,9 @@
      "example_id": "Memeras jeruk sudachi di atas ikan bakar."
     }
    ],
-   "tags": [],
+   "tags": [
+    "uk"
+   ],
    "pos": [
     "n"
    ],
@@ -52134,12 +52150,13 @@
    "hepburn": "tako",
    "kunrei": "tako",
    "misc": [
+    "col",
     "uk"
    ],
    "register": "standar",
    "meaning": {
     "id": "gurita, kapalan",
-    "en": "callus / corn",
+    "en": "octopus / fool / idiot",
     "senses": [
      {
       "condition": "Membicarakan hewan laut",
@@ -52187,7 +52204,8 @@
     }
    ],
    "tags": [
-    "uk"
+    "uk",
+    "col"
    ],
    "pos": [
     "n"
@@ -54590,7 +54608,7 @@
      }
     ]
    },
-   "game_meaning": "Acar",
+   "game_meaning": "Sayuran acar Jepang",
    "theme": "Makanan",
    "explanation": "漬物 adalah sayuran yang diawetkan dengan garam, cuka, atau dedak. Biasanya disajikan sebagai lauk pendamping nasi dan sup miso.",
    "contexts": [
@@ -54824,12 +54842,12 @@
    ],
    "register": "standar",
    "meaning": {
-    "id": "ubun-ubun, pusaran rambut",
+    "id": "pusaran rambut",
     "en": "hair whorl",
     "senses": [
      {
       "condition": "Bagian kepala",
-      "meaning": "ubun-ubun",
+      "meaning": "Pusaran rambut",
       "explanation": "つむじ merujuk pada pusaran rambut di bagian atas kepala. Dalam bahasa Indonesia paling dekat dengan ubun-ubun.",
       "example": {
        "jp": "つむじが二つあります。",
@@ -54851,13 +54869,13 @@
      }
     ]
    },
-   "game_meaning": "Ubun-ubun",
+   "game_meaning": "Pusaran rambut",
    "theme": "Anggota Tubuh",
    "explanation": "つむじ merujuk pada pusaran rambut di bagian atas kepala. Dalam bahasa Indonesia paling dekat dengan ubun-ubun.",
    "contexts": [
     {
      "condition": "Bagian kepala",
-     "context_meaning": "ubun-ubun",
+     "context_meaning": "Pusaran rambut",
      "example_ja": "つむじが二つあります。",
      "example_kana": "つむじがふたつあります。",
      "example_romaji": "tsumuji ga futatsu arimasu.",
@@ -55949,14 +55967,16 @@
    "id": "1201830",
    "level": "common",
    "kana": "うなじ",
-   "kanji": null,
+   "kanji": "項",
    "hepburn": "unaji",
    "kunrei": "unazi",
-   "misc": [],
+   "misc": [
+    "uk"
+   ],
    "register": "standar",
    "meaning": {
     "id": "tengkuk, bagian belakang leher",
-    "en": "sea route",
+    "en": "nape (of the neck) / nucha",
     "senses": [
      {
       "condition": "Bagian tubuh",
@@ -55984,10 +56004,11 @@
      "example_id": "Rambut menyentuh tengkuknya."
     }
    ],
-   "tags": [],
+   "tags": [
+    "uk"
+   ],
    "pos": [
-    "n",
-    "adv"
+    "n"
    ],
    "jmdict_id": "1201830",
    "package": "themed",

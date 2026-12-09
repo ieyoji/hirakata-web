@@ -4234,7 +4234,7 @@
    "misc": [],
    "register": "standar",
    "meaning": {
-    "id": "Aroma, rasa, cita rasa",
+    "id": "cita rasa, rasa",
     "en": "flavor / flavour",
     "senses": [
      {
@@ -4250,7 +4250,7 @@
      }
     ]
    },
-   "game_meaning": "Aroma",
+   "game_meaning": "Cita rasa",
    "theme": "Umum",
    "explanation": "フレーバー adalah serapan dari kata Inggris \"flavor\" yang berarti cita rasa atau aroma yang khas pada makanan dan minuman, seperti rasa vanila atau stroberi.",
    "contexts": [
@@ -20891,7 +20891,7 @@
      }
     ]
    },
-   "game_meaning": "Besi",
+   "game_meaning": "Terbuat dari besi",
    "theme": "Umum",
    "explanation": "鉄製 berarti sesuatu yang terbuat dari besi. Kata ini biasanya dipakai sebagai kata sifat sebelum nomina, seperti 鉄製の扉.",
    "contexts": [

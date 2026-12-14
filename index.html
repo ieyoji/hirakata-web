@@ -48,7 +48,13 @@
     light/dark choice that differs from the OS), writing an inline
     style that overrides this sheet. -->
   <style>
-    html, body { background-color: #F8F7F4; }
+    html, body {
+      background-color: #F8F7F4;
+      touch-action: none;
+      overscroll-behavior: none;
+      user-select: none;
+      -webkit-user-select: none;
+    }
     @media (prefers-color-scheme: dark) {
       html, body { background-color: #141416; }
     }

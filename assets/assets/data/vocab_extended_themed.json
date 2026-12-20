@@ -6553,7 +6553,7 @@
    "package": "themed",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "五 (ご) adalah angka umum untuk berhitung dan menyebut jumlah, sedangkan 五つ (いつつ) adalah penghitung benda atau usia lima tahun."
   },
   {
    "id": "1268170",
@@ -8061,7 +8061,7 @@
    "package": "themed",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "「八」dibaca はち dan dipakai sebagai angka umum dalam berhitung, berbeda dari penghitung asli 「八つ」untuk benda atau usia."
   },
   {
    "id": "1476730",
@@ -11585,7 +11585,7 @@
    "package": "themed",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "一 adalah angka umum 'satu' untuk berhitung dan gabungan kata, berbeda dari 一つ yang merupakan penghitung benda atau 'satu hal'."
   },
   {
    "id": "1308300",
@@ -19954,7 +19954,7 @@
    "package": "themed",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bacaan く dipakai dalam gabungan kata tertentu."
+   "nuance_note": "九 dengan bacaan く hanya muncul dalam gabungan kata seperti 九月, tidak dipakai berdiri sendiri untuk berhitung."
   },
   {
    "id": "1592270",
@@ -21637,7 +21637,7 @@
    "package": "themed",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "九 dengan bacaan きゅう adalah angka sembilan umum, sedangkan bacaan く hanya dipakai dalam gabungan kata tertentu."
   },
   {
    "id": "2220410",
@@ -25785,7 +25785,7 @@
    "package": "themed",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "七 dengan bacaan なな adalah angka tujuh yang lebih umum sehari-hari, dipilih daripada しち yang dihindari karena mirip kata mati."
   },
   {
    "id": "2220400",
@@ -26913,7 +26913,7 @@
    "package": "themed",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "「二」dibaca に dan dipakai sebagai angka umum dalam berhitung, berbeda dari penghitung asli 「二つ」untuk dua benda."
   },
   {
    "id": "1464900",
@@ -32536,7 +32536,7 @@
    "package": "themed",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "「六」dibaca ろく dan dipakai sebagai angka umum dalam berhitung, berbeda dari penghitung asli 「六つ」untuk benda atau usia."
   },
   {
    "id": "1561330",
@@ -34180,7 +34180,7 @@
    "package": "themed",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "三 adalah angka netral 'tiga' untuk berhitung dan menyebut jumlah, berbeda dari 三つ yang menekankan jumlah benda atau usia tiga tahun."
   },
   {
    "id": "1301490",
@@ -36424,7 +36424,7 @@
    "package": "themed",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bacaan alternatif; sering dihindari karena mirip 死"
+   "nuance_note": "四 dengan bacaan し adalah bacaan alternatif angka empat yang sering dihindari karena terdengar seperti 死, sehingga よん lebih umum dipakai."
   },
   {
    "id": "1319210#しち",
@@ -36463,7 +36463,7 @@
    "package": "themed",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bacaan alternatif; sering dihindari karena mirip 死"
+   "nuance_note": "七 dengan bacaan しち adalah bacaan alternatif angka tujuh yang sering dihindari karena terdengar seperti 死, sehingga なな lebih umum."
   },
   {
    "id": "1319280",
@@ -43997,7 +43997,7 @@
    "package": "themed",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "四 dengan bacaan よん adalah angka empat yang paling umum sehari-hari, dipilih daripada し yang dihindari karena mirip kata mati."
   },
   {
    "id": "1767090",

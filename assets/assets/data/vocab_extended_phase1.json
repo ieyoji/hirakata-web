@@ -1248,7 +1248,7 @@
      }
     ]
    },
-   "game_meaning": "Cih",
+   "game_meaning": "Cih (kasar)",
    "theme": "Umum",
    "explanation": "「ちっ」 adalah bunyi decakan (menjulurkan lidah) yang menandakan kekesalan atau kekecewaan. Dalam konteks lain kata ini juga menirukan suara kicau burung. Sebagai ungkapan perasaan, nadanya kasual dan sedikit kasar.",
    "tags": [
@@ -4008,43 +4008,6 @@
    "nuance_note": "Sering bernada menyerah atau kesal."
   },
   {
-   "id": "themed_5e12a2a6184d",
-   "level": "common",
-   "kana": "ケイワイ",
-   "kanji": "KY",
-   "hepburn": "keiwai",
-   "kunrei": "keiwai",
-   "misc": [],
-   "register": "kasual",
-   "meaning": {
-    "id": "gak peka situasi",
-    "en": "can't read the room / socially oblivious",
-    "senses": [
-     {
-      "condition": "Menyebut orang yang tidak peka",
-      "meaning": "Gak peka situasi",
-      "explanation": "「KY」 adalah singkatan dari 空気読めない (kuuki yomenai) yang berarti tidak bisa membaca situasi. Kata ini dipakai untuk menyebut orang yang canggung atau tidak peka terhadap suasana.",
-      "example": {
-       "jp": "あいつ、マジでKYだな。",
-       "jp_kana": "あいつ、マジでケイワイだな。",
-       "romaji": "Aitsu, maji de keiwai da na.",
-       "id": "Dasar, orang itu beneran gak peka situasi."
-      }
-     }
-    ]
-   },
-   "game_meaning": "Gak peka",
-   "theme": "Umum",
-   "explanation": "「KY」 adalah singkatan dari 空気読めない (kuuki yomenai) yang berarti tidak bisa membaca situasi. Kata ini dipakai untuk menyebut orang yang canggung atau tidak peka terhadap suasana.",
-   "tags": [],
-   "pos": [],
-   "jmdict_id": "themed_5e12a2a6184d",
-   "package": "phase1",
-   "kind": "word",
-   "gate_source": null,
-   "nuance_note": "Singkatan dari Kuuki Yomenai (空気読めない)"
-  },
-  {
    "id": "themed_47c2e38b1028",
    "level": "common",
    "kana": "きえろ",
@@ -4993,7 +4956,7 @@
      }
     ]
    },
-   "game_meaning": "Males",
+   "game_meaning": "Males (kasar)",
    "theme": "Umum",
    "explanation": "「めんどくせー」 adalah versi santai dan sedikit kasar dari めんどくさい yang berarti \"ribet\" atau \"males\". Dipakai saat merasa enggan melakukan sesuatu karena merepotkan.",
    "tags": [],

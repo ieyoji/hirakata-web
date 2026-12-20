@@ -160,7 +160,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Menunjuk cara/keadaan yang jauh dari pembicara."
+   "nuance_note": "ああ adalah kata keterangan penunjuk cara atau keadaan 'seperti itu' yang jauh dari pembicara, bukan kata penunjuk sifat seperti あんな."
   },
   {
    "id": "1519340",
@@ -318,7 +318,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Juga dipakai kiasan untuk menerima kritik atau sorotan."
+   "nuance_note": "あびる adalah kata kerja 'menyiram diri/mandi' yang juga dipakai kiasan untuk menerima kritik atau serangan, berbeda dari ふろ yang kata benda."
   },
   {
    "id": "1218380",
@@ -701,7 +701,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bisa juga merujuk pada orang atau negara asing secara halus."
+   "nuance_note": "あちら menunjuk arah atau tempat jauh dari pembicara, sedangkan そちら menunjuk arah dekat lawan bicara; keduanya bisa merujuk orang secara halus, dan あちら juga bisa berarti negara asing."
   },
   {
    "id": "1212850",
@@ -4583,7 +4583,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Juga nama warna kuning kecokelatan seperti amber."
+   "nuance_note": "飴 (あめ) adalah permen keras atau gula-gula dan juga nama warna kuning kecokelatan, sedangkan お菓子 (おかし) adalah sebutan umum untuk segala camilan manis."
   },
   {
    "id": "1149830",
@@ -5311,7 +5311,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Menunjuk sifat/cara yang jauh dari pembicara."
+   "nuance_note": "あんな adalah kata penunjuk sifat 'begitu/semacam itu' yang menerangkan kata benda dan berpasangan dengan こんな dan そんな, berbeda dari ああ yang berupa keterangan cara."
   },
   {
    "id": "1154860",
@@ -5484,7 +5484,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Kata penunjuk untuk benda jauh dari pembicara."
+   "nuance_note": "あの selalu diikuti kata benda, sedangkan あれ berdiri sendiri sebagai kata ganti; keduanya menunjuk benda jauh dari pembicara dan pendengar."
   },
   {
    "id": "1154520",
@@ -7359,6 +7359,17 @@
        "romaji": "are kara juunen tatta.",
        "id": "Sudah sepuluh tahun sejak saat itu."
       }
+     },
+     {
+      "condition": "Kolokial (eufemisme)",
+      "meaning": "vital; haid",
+      "explanation": "Kata tunjuk yang merujuk pada benda atau orang yang jauh dari pembicara maupun lawan bicara. Dalam ragam kolokial juga bisa berarti 'vital' atau haid.",
+      "example": {
+       "jp": "あれが来たので、今日は休みます。",
+       "jp_kana": "あれがきたので、きょうはやすみます。",
+       "romaji": "are ga kita node, kyou wa yasumimasu.",
+       "id": "Karena haid datang, hari ini saya libur."
+      }
      }
     ]
    },
@@ -7378,7 +7389,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Kata tunjuk untuk sesuatu yang jauh dari pembicara dan lawan bicara."
+   "nuance_note": "あれ berdiri sendiri tanpa kata benda, berbeda dari あの yang selalu diikuti kata benda; keduanya menunjuk sesuatu yang jauh dari pembicara dan lawan bicara."
   },
   {
    "id": "1612650",
@@ -7541,7 +7552,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Ungkapan syukur sehari-hari; bentuk sopan: ありがとうございます."
+   "nuance_note": "ありがとう adalah ucapan terima kasih kasual, berbeda dari ごちそうさま yang khusus diucapkan setelah makan."
   },
   {
    "id": "1541000",
@@ -7703,7 +7714,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Dipakai untuk benda mati/tumbuhan; untuk orang/hewan pakai いる."
+   "nuance_note": "ある dipakai untuk benda mati atau tumbuhan, sedangkan いる khusus untuk makhluk hidup seperti orang dan hewan."
   },
   {
    "id": "1586840",
@@ -8783,7 +8794,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Makna 'bagian intim' adalah eufemisme kolokial."
+   "nuance_note": "あそこ menunjuk tempat jauh dari pembicara maupun pendengar, sedangkan そこ menunjuk tempat dekat lawan bicara atau yang baru disebut; dalam ragam kolokial あそこ juga bisa menjadi eufemisme bagian intim."
   },
   {
    "id": "1000360",
@@ -13407,7 +13418,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Sering dipakai sebagai singkatan dari 晩御飯."
+   "nuance_note": "晩 (ばん) merujuk waktu malam atau sore dan sering dipakai sebagai singkatan 晩御飯 serta satuan penghitung malam, sedangkan 夜 (よる) adalah sebutan umum untuk malam hari setelah matahari terbenam."
   },
   {
    "id": "2022640",
@@ -13699,7 +13710,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "晩御飯 (ばんごはん) adalah sebutan umum untuk hidangan makan malam, sedangkan 夕飯 (ゆうはん) lebih bernuansa santapan sore atau malam dalam percakapan sehari-hari."
   },
   {
    "id": "1482290",
@@ -14697,7 +14708,7 @@
      }
     ]
    },
-   "game_meaning": "Toilet",
+   "game_meaning": "Toilet (kasar)",
    "theme": "Tempat",
    "explanation": "便所 berarti toilet atau kamar kecil. Kata ini terdengar agak kasar atau kuno dibandingkan お手洗い, sehingga dalam situasi formal lebih baik memakai istilah lain.",
    "tags": [],
@@ -14802,7 +14813,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Juga berarti 'pengalaman pahit' sebagai pelajaran hidup"
+   "nuance_note": "「勉強」adalah kata benda untuk belajar atau menuntut ilmu secara umum, dan bisa pula berarti pelajaran berharga dari pengalaman, berbeda dari 「習う」yang menekankan belajar dari guru."
   },
   {
    "id": "1512610",
@@ -15705,7 +15716,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "びっくりする adalah kata kerja kasual onomatope untuk terkejut karena hal tak terduga atau takut, sedangkan 驚く lebih standar dan bisa bernuansa takjub positif maupun kaget negatif."
   },
   {
    "id": "1486170",
@@ -18563,7 +18574,7 @@
      }
     ]
    },
-   "game_meaning": "Anak laki-laki",
+   "game_meaning": "Anak laki-laki (merendahkan)",
    "theme": "Umum",
    "explanation": "坊や secara harfiah berarti anak laki-laki kecil atau putra. Dalam pemakaian sehari-hari, kata ini bisa terdengar akrab dan manis, tetapi juga sering dipakai secara merendahkan untuk menyebut pria dewasa yang dianggap belum berpengalaman atau kekanak-kanakan.",
    "tags": [
@@ -24420,7 +24431,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Juga berarti 'pelan/rendah' untuk suara."
+   "nuance_note": "「小さい」adalah kata sifat-i untuk ukuran kecil atau suara pelan, sedangkan 「小さな」hanya dipakai sebelum kata benda dengan nuansa lebih puitis."
   },
   {
    "id": "2136180",
@@ -24459,7 +24470,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Hanya dipakai sebelum kata benda; lebih puitis daripada 小さい."
+   "nuance_note": "「小さな」hanya dipakai langsung sebelum kata benda dan terasa lebih lembut atau puitis dibanding 「小さい」yang merupakan kata sifat-i biasa."
   },
   {
    "id": "1420580",
@@ -26943,7 +26954,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Selalu dipakai dengan kata kerja bentuk negatif."
+   "nuance_note": "ちっとも selalu dipakai dengan bentuk negatif untuk 'sama sekali tidak', berbeda dari すっかり yang menyatakan perubahan menyeluruh secara positif."
   },
   {
    "id": "1007620",
@@ -27900,7 +27911,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bisa berarti 'sulit' bila diikuti bentuk negatif."
+   "nuance_note": "ちょっと bernuansa kasual dan bisa berarti 'sulit' bila diikuti bentuk negatif, berbeda dari 少し yang standar untuk jumlah, derajat, atau waktu singkat dan 少ない yang menyatakan jumlah sedikit."
   },
   {
    "id": "1427590",
@@ -34495,7 +34506,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bentuk sopannya adalah どなた."
+   "nuance_note": "誰 adalah kata tanya 'siapa' dalam register standar, sedangkan bentuk sopannya adalah どなた."
   },
   {
    "id": "1416840",
@@ -35454,7 +35465,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bentuk sopan dari じゃあ; juga dipakai saat pamit."
+   "nuance_note": "では adalah bentuk sopan dari じゃ yang dipakai untuk 'kalau begitu' atau saat berpamitan dalam situasi formal."
   },
   {
    "id": "1339910",
@@ -35661,7 +35672,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "「出かける」menekankan berangkat dari rumah menuju suatu tempat untuk keperluan atau jalan-jalan, berbeda dari 「出る」yang maknanya lebih luas."
   },
   {
    "id": "1340600",
@@ -36077,7 +36088,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "できるだけ menyatakan usaha semaksimal kemampuan, sedangkan なるべく lebih bernuansa sedapat mungkin dan sering dipakai dalam permintaan atau saran yang lembut."
   },
   {
    "id": "1582410",
@@ -37658,7 +37669,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Banyak makna tergantung konteks kalimat"
+   "nuance_note": "「出る」bermakna luas tergantung konteks (keluar, muncul, ikut serta), sedangkan 「出かける」khusus berarti keluar rumah menuju suatu tempat."
   },
   {
    "id": "1083290",
@@ -37960,7 +37971,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Pintu gaya Barat, bukan pintu geser"
+   "nuance_note": "ドア adalah pintu gaya Barat yang berengsel, sedangkan 戸 (と) khusus merujuk pintu geser tradisional Jepang."
   },
   {
    "id": "1445570",
@@ -38064,7 +38075,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Dipakai untuk memilih di antara dua pilihan"
+   "nuance_note": "どちら dipakai untuk memilih di antara dua pilihan (dan bisa berarti 'di mana' secara sopan), sedangkan どれ untuk tiga pilihan atau lebih dan どの selalu diikuti kata benda."
   },
   {
    "id": "1445450",
@@ -39012,7 +39023,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bentuk sopan dari だれ"
+   "nuance_note": "どなた adalah bentuk hormat dari だれ untuk menanyakan 'siapa' kepada orang yang dihormati atau dalam situasi formal, berbeda dari 誰 yang standar."
   },
   {
    "id": "1562970",
@@ -39304,7 +39315,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Dipakai sebelum kata benda"
+   "nuance_note": "どの selalu diikuti kata benda seperti 'buku yang mana', berbeda dari どれ yang berdiri sendiri dan どちら yang khusus untuk dua pilihan."
   },
   {
    "id": "1088450",
@@ -39645,7 +39656,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Dipakai untuk pilihan tiga atau lebih."
+   "nuance_note": "どれ dipakai untuk tiga pilihan atau lebih dan berdiri sendiri, berbeda dari どの yang harus diikuti kata benda dan どちら yang untuk dua pilihan."
   },
   {
    "id": "jlpt_4ec7fe1166",
@@ -40162,7 +40173,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "どう adalah kata tanya standar 'bagaimana' untuk menanyakan cara atau pendapat, sedangkan いかが bentuk sopannya untuk menawarkan dengan halus."
   },
   {
    "id": "1451730",
@@ -41288,7 +41299,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Serba guna; makna tergantung situasi"
+   "nuance_note": "どうも adalah ungkapan serba guna yang bisa berarti terima kasih, halo, atau sepertinya, berbeda dari ありがとう yang khusus untuk terima kasih."
   },
   {
    "id": "1008990",
@@ -41813,7 +41824,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "「どうして」adalah kata tanya 'kenapa' yang paling umum dan bisa juga berarti 'bagaimana caranya', sedangkan 「なぜ」lebih formal dan serius."
   },
   {
    "id": "1466950",
@@ -42282,7 +42293,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Dipakai saat berkenalan atau menutup surat"
+   "nuance_note": "どうぞよろしく dipakai sebagai salam sopan saat berkenalan sekaligus penutup surat atau pesan, berbeda dari はじめまして yang hanya diucapkan saat pertama kali bertemu."
   },
   {
    "id": "1445240",
@@ -43079,7 +43090,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "「映画」adalah kata benda umum untuk film atau kegiatan menonton di bioskop, sedangkan 「フィルム」lebih merujuk pada film foto atau materi seluloid."
   },
   {
    "id": "1174420",
@@ -46312,7 +46323,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "「フィルム」adalah kata serapan yang merujuk pada film foto atau lapisan tipis, berbeda dari 「映画」yang berarti film sebagai tontonan."
   },
   {
    "id": "1109330",
@@ -47792,7 +47803,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Juga kiasan untuk hubungan erat atau perasaan kuat."
+   "nuance_note": "深い adalah kata sifat-i untuk kedalaman fisik maupun kiasan seperti hubungan erat, berbeda dari 以内 yang menandai batas waktu atau jarak."
   },
   {
    "id": "1491400",
@@ -50992,7 +51003,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Merujuk bak air panas, bukan sekadar kamar mandi"
+   "nuance_note": "ふろ merujuk bak air panas untuk berendam, berbeda dari あびる yang berarti kegiatan mandi."
   },
   {
    "id": "1603100",
@@ -51186,7 +51197,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Khusus untuk hujan, salju, atau berkah."
+   "nuance_note": "降る berarti 'turun' khusus untuk hujan, salju, atau abu dan bisa dipakai kiasan untuk keberuntungan atau musibah, berbeda dari 降りる yang berarti turun dari tempat tinggi atau kendaraan."
   },
   {
    "id": "1361330",
@@ -52524,7 +52535,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "「二つ」adalah penghitung Jepang asli untuk dua benda secara umum, sedangkan 「二」adalah angka umum untuk berhitung dan menyebut jumlah."
   },
   {
    "id": "1493240",
@@ -58030,7 +58041,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Area masuk rumah tempat melepas sepatu"
+   "nuance_note": "玄関 (げんかん) adalah area masuk di dalam rumah tempat melepas sepatu, sedangkan 入口 (いりぐち) menunjuk bagian tempat masuk bangunan atau jalan secara umum."
   },
   {
    "id": "1261310",
@@ -61339,7 +61350,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Ucapan setelah selesai makan; bisa juga bercanda soal pasangan mesra"
+   "nuance_note": "ごちそうさま adalah ucapan terima kasih setelah makan, berbeda dari ありがとう yang bersifat umum."
   },
   {
    "id": "1271510",
@@ -62444,7 +62455,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bentuk hormat (sonkeigo) dari 「見る」."
+   "nuance_note": "ごらんになる adalah bentuk hormat untuk meninggikan perbuatan melihat orang lain, sedangkan 拝見 adalah bentuk rendah hati untuk perbuatan melihat diri sendiri kepada atasan."
   },
   {
    "id": "1271320",
@@ -67046,7 +67057,7 @@
    ],
    "register": "formal",
    "meaning": {
-    "id": "melihat, menatap (bentuk hormat)",
+    "id": "melihat, menatap (bentuk rendah hati)",
     "en": "seeing / looking at",
     "senses": [
      {
@@ -67089,7 +67100,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bentuk rendah hati (kenjougo) untuk 'melihat'; dipakai kepada atasan."
+   "nuance_note": "拝見 adalah bentuk rendah hati untuk perbuatan melihat atau membaca milik diri sendiri di hadapan atasan, sedangkan ごらんになる meninggikan perbuatan melihat orang lain."
   },
   {
    "id": "1472030",
@@ -68047,7 +68058,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Diucapkan saat pertama kali bertemu seseorang."
+   "nuance_note": "はじめまして adalah sapaan sopan khusus saat pertama kali bertemu seseorang dan biasanya diikuti どうぞよろしくお願いします, sedangkan どうぞよろしく juga dipakai untuk menutup surat."
   },
   {
    "id": "1307520",
@@ -69390,7 +69401,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Khusus untuk bawahan seperti celana, rok, dan sepatu."
+   "nuance_note": "はく khusus untuk bawahan seperti celana, rok, dan sepatu, berbeda dari 着る untuk atasan seperti baju atau jaket dan 使う untuk alat atau metode."
   },
   {
    "id": "1919550",
@@ -74778,7 +74789,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "「働く」menekankan aktivitas bekerja itu sendiri dan juga dipakai untuk mesin atau obat yang berfungsi, berbeda dari 「勤める」yang butuh partikel に untuk tempat kerja."
   },
   {
    "id": "1600780",
@@ -77392,7 +77403,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Sebagai kata sifat berarti aneh; sebagai kata benda berarti perubahan."
+   "nuance_note": "変 sebagai kata sifat -na berarti aneh atau mencurigakan, sedangkan sebagai kata benda berarti perubahan, berbeda dari おかしい yang menekankan kesan lucu atau tidak wajar tergantung konteks."
   },
   {
    "id": "1511870",
@@ -77591,7 +77602,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Juga dipakai sebagai kata kerja 返事をする (menjawab)."
+   "nuance_note": "返事 adalah jawaban atau balasan terhadap panggilan, surat, atau pertanyaan dan bisa menjadi kata kerja 返事をする, sedangkan 答 lebih menekankan jawaban atas pertanyaan atau solusi masalah."
   },
   {
    "id": "1510890",
@@ -81468,7 +81479,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Makna sangat luas; konteks menentukan artinya."
+   "nuance_note": "引く adalah kata kerja dengan makna luas yang bergantung pada objeknya seperti menarik benda atau mengurangi angka, sedangkan おもしろい adalah kata sifat untuk hal yang menarik atau lucu."
   },
   {
    "id": "1419370",
@@ -85357,7 +85368,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "一つ adalah penghitung asli Jepang untuk satu benda umum atau 'satu hal', berbeda dari 一 yang merupakan angka umum untuk berhitung dan gabungan kata."
   },
   {
    "id": "1162130",
@@ -86224,7 +86235,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Sering dipakai sebagai partikel untuk menyatakan tingkat atau perkiraan."
+   "nuance_note": "ほど adalah partikel untuk perkiraan jumlah, tingkat, atau batas, sedangkan 周り adalah kata benda yang menunjuk area sekeliling atau orang-orang di sekitar."
   },
   {
    "id": "1310370",
@@ -89284,7 +89295,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Dalam slang juga berarti 'tidak beruntung'"
+   "nuance_note": "細い menggambarkan benda tipis, orang ramping, atau suara dan garis yang halus serta dalam slang berarti 'sial', berbeda dari 薄い yang dipakai untuk benda tipis, rasa encer, atau warna pucat."
   },
   {
    "id": "1514700",
@@ -94752,7 +94763,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "いい adalah kata sifat yang berarti bagus atau boleh, berbeda dari りっぱ yang menekankan kemegahan atau kelayakan pujian."
   },
   {
    "id": "1264080",
@@ -95588,7 +95599,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bentuk sopan dari どう; sering untuk menawarkan sesuatu."
+   "nuance_note": "いかが adalah bentuk sopan dari どう yang sering dipakai untuk menawarkan sesuatu atau menanyakan pendapat dengan halus."
   },
   {
    "id": "1466970",
@@ -98254,7 +98265,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Dipakai untuk batas waktu atau jarak."
+   "nuance_note": "以内 dipakai setelah kata waktu, jarak, atau jumlah untuk menyatakan batas 'dalam/kurang dari', berbeda dari 深い yang menggambarkan kedalaman."
   },
   {
    "id": "1442750",
@@ -99856,7 +99867,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bentuk hormat dari 行く・来る・いる."
+   "nuance_note": "いらっしゃる adalah sonkeigo yang menggantikan 行く, 来る, dan いる untuk tindakan orang yang dihormati, sedangkan おいでになる adalah ungkapan hormat serupa yang sering dipakai untuk tamu atau atasan."
   },
   {
    "id": "1587840",
@@ -100011,7 +100022,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "入口 (いりぐち) menunjuk bagian tempat masuk bangunan atau jalan secara umum, sedangkan 玄関 (げんかん) adalah area masuk di dalam rumah tempat melepas sepatu."
   },
   {
    "id": "1357600",
@@ -100405,7 +100416,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Hanya untuk makhluk hidup seperti orang dan hewan."
+   "nuance_note": "いる khusus untuk makhluk hidup seperti orang dan hewan, sedangkan ある dipakai untuk benda mati atau tumbuhan."
   },
   {
    "id": "1613280",
@@ -101956,7 +101967,7 @@
    ],
    "register": "formal",
    "meaning": {
-    "id": "menerima, mendapat, makan/minum (hormat)",
+    "id": "menerima, mendapat, makan/minum (bentuk rendah hati)",
     "en": "to receive / to get / to accept / to take / to buy / to eat / to drink / to be crowned with / to wear (on one's head) / to have (on top) / to have (as one's leader) / to live under (a ruler) / to install (a president) / to get someone to do something",
     "senses": [
      {
@@ -102000,7 +102011,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bentuk merendah dari もらう dan 食べる/飲む."
+   "nuance_note": "いただく adalah bentuk rendah hati dari もらう dan juga untuk makan atau minum sendiri secara sopan, berbeda dari もらう yang standar dan 受ける yang menekankan terkena atau mengikuti ujian."
   },
   {
    "id": "1432680",
@@ -102390,7 +102401,7 @@
    ],
    "register": "formal",
    "meaning": {
-    "id": "melakukan (bentuk hormat)",
+    "id": "melakukan (bentuk rendah hati)",
     "en": "to do",
     "senses": [
      {
@@ -102432,7 +102443,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bentuk merendah dari する, dipakai dalam situasi formal."
+   "nuance_note": "致す adalah bentuk rendah hati dari する untuk merendahkan diri sendiri dalam situasi formal, berbeda dari なさる yang justru hormat kepada perbuatan orang lain."
   },
   {
    "id": "1311850",
@@ -103371,7 +103382,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Kata bantu hitung untuk benda; juga bisa berarti usia lima tahun."
+   "nuance_note": "五つ (いつつ) adalah penghitung benda atau usia lima tahun, sedangkan 五 (ご) adalah angka umum untuk berhitung dan menyebut jumlah."
   },
   {
    "id": "1164510",
@@ -104858,7 +104869,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bisa berarti 'kalau begitu' atau 'sampai jumpa'."
+   "nuance_note": "じゃ adalah bentuk kasual dari では yang berarti 'kalau begitu' atau 'sampai jumpa' dalam percakapan sehari-hari."
   },
   {
    "id": "1064980",
@@ -106120,7 +106131,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Lebih formal daripada 車 (kuruma)."
+   "nuance_note": "自動車 (じどうしゃ) adalah istilah formal untuk mobil yang banyak muncul di dokumen dan berita, sedangkan 車 (くるま) adalah sebutan sehari-hari yang juga bisa berarti roda."
   },
   {
    "id": "1318390",
@@ -111902,7 +111913,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bisa untuk tubuh yang sehat atau benda yang kokoh."
+   "nuance_note": "丈夫 (じょうぶ) menekankan kekokohan benda atau kesehatan tubuh, sedangkan 強い (つよい) menyatakan kuat secara fisik atau mental dan bisa juga berarti pandai."
   },
   {
    "id": "1355540",
@@ -113851,7 +113862,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "準備 adalah persiapan umum untuk acara, perjalanan, atau keperluan sehari-hari, berbeda dari 支度 yang lebih pada persiapan diri dan 用意 yang pada menyiapkan barang agar siap pakai."
   },
   {
    "id": "1342380",
@@ -114616,7 +114627,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "十分 adalah kata sifat-na/keterangan yang menyatakan jumlah atau kadar sudah memadai, berbeda dari 中々 yang menekankan penilaian subjektif 'lumayan'."
   },
   {
    "id": "1336500",
@@ -126597,7 +126608,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "必ず menekankan kepastian tanpa pengecualian dan sering dipakai dalam janji atau instruksi, berbeda dari きっと yang menyatakan keyakinan dugaan."
   },
   {
    "id": "1487410",
@@ -127830,7 +127841,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "考える menekankan pemikiran mendalam, pertimbangan, atau perencanaan, sedangkan 思う lebih ringan dan sering dipakai untuk perasaan, anggapan, serta harapan."
   },
   {
    "id": "1212310",
@@ -139539,7 +139550,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "計画 adalah rencana terperinci yang disusun untuk mencapai tujuan, sedangkan 予定 adalah rencana atau jadwal yang sudah ditetapkan dan sering dipakai menanyakan agenda."
   },
   {
    "id": "1252330",
@@ -139578,7 +139589,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "警官 (けいかん) adalah sebutan formal untuk petugas polisi, sedangkan おまわりさん adalah sebutan akrab dan santai."
   },
   {
    "id": "1251270",
@@ -145127,7 +145138,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Banyak dipakai dalam idiom seperti 気をつける."
+   "nuance_note": "気 adalah kata benda luas untuk perasaan, suasana hati, atau perhatian yang maknanya bergantung pada kata kerja seperti 気をつける, sedangkan 気持ち lebih langsung menyebut perasaan atau sensasi batin saat tertentu."
   },
   {
    "id": "1378440",
@@ -148838,7 +148849,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "気持ちいい berarti 'enak/nyaman', bukan 'perasaan baik'."
+   "nuance_note": "気持ち lebih langsung menyebut perasaan atau sensasi batin seperti 気持ちいい, sedangkan 気 adalah kata benda serba guna yang maknanya bergeser sesuai kata kerja penyertanya."
   },
   {
    "id": "1423240",
@@ -151448,7 +151459,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Untuk pakaian dari bahu ke bawah (baju, jaket)"
+   "nuance_note": "着る dipakai untuk pakaian yang dikenakan dari bahu ke bawah seperti baju atau jaket, berbeda dari はく untuk bawahan dan sepatu serta 使う untuk alat atau metode."
   },
   {
    "id": "1222680",
@@ -152767,7 +152778,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "きっと menyatakan keyakinan pembicara yang tinggi dan sering dipakai bersama bentuk dugaan seperti 〜だろう, berbeda dari 必ず yang menegaskan kepastian mutlak."
   },
   {
    "id": "1296290",
@@ -155699,7 +155710,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bilangan sembilan dengan cara hitung Jepang kuno"
+   "nuance_note": "九つ adalah penghitung asli Jepang untuk sembilan benda atau usia, berbeda dari 九 yang angka umum untuk matematika atau gabungan kata."
   },
   {
    "id": "1360480",
@@ -159171,7 +159182,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Sapaan siang hari, tidak dipakai malam."
+   "nuance_note": "「こんにちは」adalah sapaan siang sampai sore dan tidak dipakai malam atau pagi, berbeda dari 「もしもし」yang khas untuk telepon."
   },
   {
    "id": "1582920",
@@ -159214,7 +159225,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Kata penunjuk yang selalu diikuti kata benda"
+   "nuance_note": "この selalu diikuti kata benda, sedangkan これ berdiri sendiri sebagai kata ganti; keduanya menunjuk sesuatu yang dekat dengan pembicara."
   },
   {
    "id": "1004690",
@@ -160639,7 +160650,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Kata tunjuk benda dekat pembicara."
+   "nuance_note": "これ berdiri sendiri sebagai kata ganti benda dekat pembicara, berbeda dari この yang selalu diikuti kata benda."
   },
   {
    "id": "1004790",
@@ -161786,7 +161797,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "答 adalah jawaban atau solusi atas pertanyaan dan masalah serta hasil perhitungan atau ujian, sedangkan 返事 lebih menekankan balasan atau respons terhadap panggilan atau surat."
   },
   {
    "id": "1449540",
@@ -164598,7 +164609,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "工業 merujuk khusus pada industri manufaktur dalam konteks ekonomi dan pembangunan, sedangkan 産業 mencakup bidang kegiatan ekonomi yang lebih luas seperti pertanian dan manufaktur."
   },
   {
    "id": "1282560",
@@ -170453,7 +170464,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bentuk sopan untuk meminta sesuatu atau meminta bantuan"
+   "nuance_note": "ください adalah ungkapan sopan untuk meminta sesuatu setelah kata benda atau meminta tindakan setelah bentuk -te, berbeda dari お願いします yang berupa permohonan bantuan secara umum."
   },
   {
    "id": "1184280",
@@ -170510,7 +170521,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bentuk hormat dari くれる; subjeknya orang yang lebih tinggi."
+   "nuance_note": "くださる adalah bentuk hormat dari くれる untuk pemberian dari orang yang lebih tinggi kepada pembicara, berbeda dari くれる yang standar dan 差し上げる yang rendah hati."
   },
   {
    "id": "1184320",
@@ -172878,7 +172889,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Arah pemberian menuju pembicara; berbeda dari あげる."
+   "nuance_note": "くれる dipakai standar saat seseorang memberi kepada pembicara atau kelompoknya, berbeda dari くださる yang hormat dan 差し上げる yang merendahkan pemberi."
   },
   {
    "id": "1514960",
@@ -173446,7 +173457,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Umumnya berarti mobil; bisa juga berarti roda"
+   "nuance_note": "車 (くるま) adalah sebutan sehari-hari untuk mobil dan bisa juga berarti roda, sedangkan 自動車 (じどうしゃ) adalah istilah formalnya."
   },
   {
    "id": "2831360",
@@ -179714,7 +179725,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Sebagai singkatan, sering merujuk kereta ekspres (急行列車)."
+   "nuance_note": "急行 adalah kereta ekspres yang tidak berhenti di semua stasiun, sedangkan 特急 adalah ekspres terbatas yang berhenti di lebih sedikit stasiun."
   },
   {
    "id": "1230080",
@@ -187275,7 +187286,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "周り adalah kata benda untuk area sekeliling, orang-orang di sekitar, atau ukuran lingkar, sedangkan ほど adalah partikel perkiraan tingkat atau batas."
   },
   {
    "id": "2800530",
@@ -190607,7 +190618,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bentuk hormat (sonkeigo) untuk makan atau minum orang lain."
+   "nuance_note": "召し上がる adalah bentuk hormat untuk menyatakan orang lain makan atau minum, sedangkan 食事 adalah kata benda santapan atau aktivitas makan yang juga bisa dipakai untuk diri sendiri."
   },
   {
    "id": "1535320",
@@ -193452,7 +193463,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bentuk sopan dari 「みんな」, dipakai menyapa banyak orang."
+   "nuance_note": "皆さん adalah bentuk sopan dari みんな, dipakai untuk menyapa sekelompok orang dengan hormat."
   },
   {
    "id": "1516250",
@@ -193659,7 +193670,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bentuk kasual dari 「皆さん」."
+   "nuance_note": "みんな adalah bentuk kasual dari 皆さん yang dipakai di antara teman atau keluarga untuk menyebut semua orang."
   },
   {
    "id": "1604670",
@@ -195728,7 +195739,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Penghitung untuk benda; juga berarti 'usia tiga tahun'."
+   "nuance_note": "三つ adalah penghitung benda umum yang juga berarti 'usia tiga tahun', berbeda dari 三 yang merupakan angka netral untuk berhitung dan menyebut jumlah."
   },
   {
    "id": "1259920",
@@ -198396,7 +198407,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "もらう adalah kata kerja standar untuk menerima sesuatu dari orang lain, berbeda dari いただく yang merendahkan diri dan 受ける yang lebih luas seperti terkena pengaruh."
   },
   {
    "id": "1605330",
@@ -200707,7 +200718,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bentuk kenjougo; juga dipakai untuk menyebut nama diri sendiri."
+   "nuance_note": "申す adalah kenjougo untuk merendahkan perbuatan sendiri saat berkata atau menyebut nama diri, sedangkan おっしゃる adalah sonkeigo untuk perkataan orang yang dihormati."
   },
   {
    "id": "2015610",
@@ -203434,7 +203445,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Penghitung untuk benda; juga berarti 'usia enam tahun'."
+   "nuance_note": "「六つ」adalah penghitung Jepang asli untuk enam benda atau usia enam tahun, sedangkan 「六」adalah angka umum untuk berhitung dan menyebut jumlah."
   },
   {
    "id": "1132190",
@@ -205935,7 +205946,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Dengan kata negatif berarti 'tidak mudah/tidak kunjung'."
+   "nuance_note": "中々 menyatakan penilaian 'cukup/lumayan' dan berubah jadi 'tidak kunjung' bila diikuti bentuk negatif, berbeda dari 十分 yang murni soal kecukupan."
   },
   {
    "id": "1426000",
@@ -207384,7 +207395,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Kata bilangan untuk benda atau usia."
+   "nuance_note": "七つ adalah penghitung asli Jepang untuk tujuh benda atau usia, berbeda dari 七 yang angka umum untuk matematika atau gabungan kata."
   },
   {
    "id": "1090860",
@@ -209356,7 +209367,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Belajar dari guru, bukan belajar sendiri."
+   "nuance_note": "「習う」adalah kata kerja untuk belajar dengan bimbingan guru atau kursus, bukan belajar sendiri seperti 「勉強」."
   },
   {
    "id": "1599680",
@@ -209802,7 +209813,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "なるべく sering dipakai dalam permintaan atau saran lembut ala kalau bisa, sedangkan できるだけ menekankan usaha semaksimal kemampuan."
   },
   {
    "id": "1375820",
@@ -210046,7 +210057,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bentuk hormat dari する; dipakai untuk perbuatan orang yang dihormati."
+   "nuance_note": "なさる adalah bentuk hormat untuk perbuatan orang yang dihormati, berbeda dari 致す yang merendahkan perbuatan sendiri dan dari 行う yang netral-formal untuk acara resmi."
   },
   {
    "id": "1529560",
@@ -210631,7 +210642,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Lebih formal daripada どうして."
+   "nuance_note": "「なぜ」berarti 'kenapa' dengan nada lebih formal dan serius dibanding 「どうして」yang lebih umum dipakai sehari-hari."
   },
   {
    "id": "1009410",
@@ -221295,7 +221306,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Juga dipakai untuk ujian yang gagal atau server yang mati"
+   "nuance_note": "落ちる berarti jatuh atau turun secara fisik dan juga dipakai untuk gagal ujian atau server mati, sedangkan 倒れる menekankan roboh atau tumbang dan bisa berarti jatuh sakit."
   },
   {
    "id": "1548590",
@@ -221924,7 +221935,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bisa positif (takjub) atau negatif (kaget)"
+   "nuance_note": "驚く adalah kata kerja standar untuk terkejut yang bisa positif seperti takjub atau negatif, sedangkan びっくりする lebih kasual dan sering untuk kaget tak terduga atau takut."
   },
   {
    "id": "1538440",
@@ -222172,7 +222183,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "お風呂 adalah bentuk sopan dari ふろ yang menunjuk bak mandi atau kegiatan mandi berendam khas Jepang."
   },
   {
    "id": "1472230",
@@ -222646,7 +222657,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bentuk hormat untuk 'datang', 'pergi', atau 'berada'."
+   "nuance_note": "おいでになる adalah ungkapan hormat untuk datang, pergi, atau berada yang sering ditujukan kepada tamu atau atasan, sedangkan いらっしゃる adalah sonkeigo sepadan yang menggantikan 行く, 来る, dan いる."
   },
   {
    "id": "1608720",
@@ -223646,7 +223657,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "お菓子 (おかし) adalah sebutan umum untuk segala camilan manis, sedangkan 飴 (あめ) lebih spesifik pada permen keras atau gula-gula."
   },
   {
    "id": "1190860",
@@ -223700,7 +223711,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bisa berarti lucu atau aneh tergantung konteks."
+   "nuance_note": "おかしい bisa berarti lucu sekaligus aneh atau tidak wajar tergantung konteks, sedangkan 変 lebih lugas menyatakan keanehan atau kecurigaan dan bisa juga berarti perubahan sebagai kata benda."
   },
   {
    "id": "1359800",
@@ -224239,7 +224250,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Lebih formal daripada する, sering untuk acara atau upacara"
+   "nuance_note": "行う adalah kata kerja formal untuk melaksanakan acara, upacara, atau penelitian, berbeda dari 致す dan なさる yang merupakan bentuk keigo dari する."
   },
   {
    "id": "1223680",
@@ -224970,7 +224981,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "贈り物 adalah kata benda Jepang untuk hadiah atau bingkisan yang diberikan sebagai penghargaan, sedangkan プレゼント adalah serapan sehari-hari yang juga bisa menjadi kata kerja プレゼントする."
   },
   {
    "id": "1402730",
@@ -225456,7 +225467,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Sebutan akrab untuk polisi."
+   "nuance_note": "おまわりさん adalah sebutan akrab dan santai untuk polisi, sedangkan 警官 (けいかん) adalah sebutan formalnya."
   },
   {
    "id": "1647360",
@@ -226518,7 +226529,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "おもしろい adalah kata sifat untuk hal yang menarik atau lucu, sedangkan 引く adalah kata kerja dengan makna luas yang bergantung pada objeknya."
   },
   {
    "id": "1335780",
@@ -226727,7 +226738,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Juga dipakai untuk menyatakan perasaan atau pendapat"
+   "nuance_note": "思う lebih sering menyatakan perasaan, anggapan, atau harapan, sedangkan 考える menekankan proses berpikir mendalam dan mempertimbangkan sesuatu."
   },
   {
    "id": "1309460",
@@ -227166,7 +227177,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Ungkapan sopan untuk meminta bantuan."
+   "nuance_note": "お願いします adalah ungkapan sopan untuk memohon bantuan atau permintaan secara umum dalam situasi formal maupun sehari-hari, berbeda dari ください yang menempel pada kata benda atau bentuk -te."
   },
   {
    "id": "1183720",
@@ -228152,7 +228163,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "「多い」adalah kata sifat-i untuk menyatakan jumlah benda yang banyak atau hal yang sering terjadi, berbeda dari 「たくさん」yang berfungsi sebagai kata keterangan jumlah."
   },
   {
    "id": "2853873",
@@ -228458,7 +228469,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "「大きい」adalah kata sifat-i yang bisa menerangkan benda, suara keras, atau hal penting, sedangkan 「大きな」hanya dipakai langsung sebelum kata benda dengan nuansa lebih formal."
   },
   {
    "id": "1412890",
@@ -228508,7 +228519,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Dipakai langsung sebelum kata benda."
+   "nuance_note": "「大きな」hanya diletakkan langsung di depan kata benda dan terasa lebih formal serta sastrawi dibanding 「大きい」yang merupakan kata sifat-i biasa."
   },
   {
    "id": "1414210",
@@ -229602,7 +229613,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "降りる berarti 'turun' dari tempat tinggi atau dari kendaraan seperti bus dan kereta dan bisa berarti mundur dari jabatan, berbeda dari 降る yang khusus untuk hujan atau salju."
   },
   {
    "id": "1245100",
@@ -231705,7 +231716,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bentuk hormat dari 言う untuk perkataan lawan bicara"
+   "nuance_note": "おっしゃる adalah sonkeigo untuk mengatakan perkataan orang yang dihormati, sedangkan 申す adalah kenjougo untuk merendahkan ucapan atau nama diri sendiri."
   },
   {
    "id": "1180470",
@@ -232038,7 +232049,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Sebutan sopan untuk toilet."
+   "nuance_note": "お手洗い adalah sebutan sopan untuk toilet yang sering dipakai di tempat umum dan situasi formal, berbeda dari トイレ yang merupakan kata serapan standar sehari-hari."
   },
   {
    "id": "1002110",
@@ -236588,7 +236599,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Juga dipakai sebagai kata kerja プレゼントする (memberi hadiah)."
+   "nuance_note": "プレゼント adalah kata serapan sehari-hari untuk kado yang juga bisa dipakai sebagai kata kerja プレゼントする, sedangkan 贈り物 lebih bernuansa bingkisan untuk merayakan atau menghargai."
   },
   {
    "id": "1116300",
@@ -238339,7 +238350,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Dalam percakapan sehari-hari lebih sering dipakai ゼロ."
+   "nuance_note": "零 (れい) adalah bentuk tertulis atau formal untuk angka nol, sedangkan ゼロ lebih sering dipakai lisan dan juga bermakna kiasan tidak ada sama sekali."
   },
   {
    "id": "1585230",
@@ -241033,7 +241044,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Juga berarti 'sah/legal' dalam konteks resmi."
+   "nuance_note": "りっぱ adalah kata sifat na untuk sesuatu yang megah atau patut dihormati, dan dalam konteks formal juga berarti 'sah/legal', berbeda dari いい yang lebih umum."
   },
   {
    "id": "1551840",
@@ -241678,7 +241689,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "理由 adalah kata benda umum untuk alasan atau sebab terjadinya sesuatu, sedangkan 訳 lebih sering muncul dalam pola seperti 訳がない dan 訳ではない untuk menyatakan kemustahilan atau penafian makna."
   },
   {
    "id": "1141620",
@@ -251737,7 +251748,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Makna 'mata pencaharian' bersifat arkais"
+   "nuance_note": "産業 mencakup bidang industri secara luas termasuk pertanian dan manufaktur, sedangkan 工業 lebih sempit merujuk pada industri manufaktur; makna lama 産業 sebagai mata pencaharian sudah arkais."
   },
   {
    "id": "1302440",
@@ -253426,7 +253437,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bentuk rendah hati (kenjōgo) dari 「あげる」."
+   "nuance_note": "差し上げる adalah bentuk rendah hati dari あげる untuk memberi kepada orang yang lebih tinggi, berbeda dari くださる yang dipakai untuk pemberian dari orang dihormati kepada pembicara."
   },
   {
    "id": "1291230",
@@ -265747,7 +265758,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bisa berarti kemeja berkerah atau kaus dalam."
+   "nuance_note": "「シャツ」bisa berarti kemeja berkerah maupun kaus atasan, sedangkan 「ワイシャツ」lebih khusus kemeja formal atau kerja."
   },
   {
    "id": "1061440",
@@ -274901,7 +274912,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "親切 adalah kata sifat -na dan kata benda yang menekankan kebaikan hati serta perhatian kepada orang lain, sedangkan 優しい lebih menggambarkan kelembutan dan kasih yang menenangkan."
   },
   {
    "id": "1364950",
@@ -277846,7 +277857,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Sering dipakai untuk persiapan makan atau bepergian"
+   "nuance_note": "支度 sering dipakai untuk persiapan makan atau bersiap bepergian, berbeda dari 準備 yang lebih umum dan 用意 yang menekankan barang siap pakai."
   },
   {
    "id": "1185940",
@@ -280718,7 +280729,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "食事 adalah kata benda untuk santapan, pola makan, atau aktivitas makan, sedangkan 召し上がる adalah kata kerja hormat khusus untuk perbuatan makan/minum orang lain."
   },
   {
    "id": "1357350",
@@ -290317,7 +290328,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bisa juga sopan untuk merujuk lawan bicara atau pihaknya."
+   "nuance_note": "そちら menunjuk arah dekat lawan bicara dan secara sopan bisa merujuk lawan bicara atau pihaknya, sedangkan あちら menunjuk arah jauh dan bisa merujuk orang atau negara asing secara halus."
   },
   {
    "id": "1160520",
@@ -290841,7 +290852,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Menunjuk tempat dekat lawan bicara atau yang baru disebut."
+   "nuance_note": "そこ menunjuk tempat dekat lawan bicara atau yang baru disebut, sedangkan あそこ menunjuk tempat jauh dari kedua pihak."
   },
   {
    "id": "1436050",
@@ -292138,7 +292149,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "そんな adalah kata penunjuk sifat 'seperti itu' yang dekat dengan lawan bicara dan bisa menjadi seruan 'tidak mungkin!', berbeda dari あんな yang menunjuk sifat jauh dari pembicara."
   },
   {
    "id": "2008740",
@@ -292188,7 +292199,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "そんなに adalah adverbia 'sebegitu' yang sering dipakai dalam kalimat negatif atau pertanyaan untuk menekankan kadar sifat, berbeda dari そんな yang langsung menerangkan kata benda."
   },
   {
    "id": "1006830",
@@ -292243,7 +292254,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Kata penunjuk yang selalu diikuti nomina."
+   "nuance_note": "その selalu diikuti kata benda, sedangkan それ berdiri sendiri sebagai kata ganti; keduanya menunjuk sesuatu yang dekat dengan lawan bicara atau yang baru disebut."
   },
   {
    "id": "1006900",
@@ -292985,7 +292996,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Menunjuk benda dekat lawan bicara atau hal yang baru disebut."
+   "nuance_note": "それ berdiri sendiri tanpa kata benda, berbeda dari その yang selalu diikuti kata benda; keduanya menunjuk benda dekat lawan bicara atau hal yang baru disebutkan."
   },
   {
    "id": "1007000",
@@ -293091,7 +293102,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Juga dipakai sebagai salam perpisahan singkat di akhir percakapan."
+   "nuance_note": "それでは adalah bentuk lengkap dan standar untuk menyimpulkan atau pamit, sedangkan じゃ adalah singkatan kasualnya dan では bentuk ringkas yang lebih formal."
   },
   {
    "id": "1406060",
@@ -293238,7 +293249,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Penghubung urutan; juga dipakai untuk menambah topik baru."
+   "nuance_note": "それから menyambung urutan peristiwa sekaligus menambah topik atau pertanyaan susulan, sedangkan そうして hanya menghubungkan dua peristiwa berurutan."
   },
   {
    "id": "2055520",
@@ -296481,7 +296492,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Konjungsi penghubung urutan peristiwa."
+   "nuance_note": "そうして hanya menghubungkan dua peristiwa secara berurutan, sedangkan それから juga dipakai untuk menambah topik atau pertanyaan susulan."
   },
   {
    "id": "1402340",
@@ -297928,7 +297939,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Juga berarti 'dekat' saat menyebut jarak."
+   "nuance_note": "すぐ bisa berarti 'segera' untuk waktu sekaligus 'dekat' untuk jarak dalam percakapan sehari-hari, berbeda dari すぐに yang hanya menekankan waktu."
   },
   {
    "id": "1430620",
@@ -297982,7 +297993,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bentuk lebih tegas dari すぐ untuk waktu."
+   "nuance_note": "すぐに adalah bentuk yang lebih tegas untuk 'segera/saat itu juga' dan hanya dipakai pada konteks waktu, berbeda dari すぐ yang juga berarti 'dekat' untuk jarak."
   },
   {
    "id": "1539080",
@@ -299746,7 +299757,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "すっかり menyatakan sesuatu terjadi sepenuhnya tanpa sisa, berbeda dari ちっとも dan ぜんぜん yang umumnya menyangkal dengan bentuk negatif."
   },
   {
    "id": "1006120",
@@ -299863,7 +299874,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bisa untuk jumlah, derajat, maupun waktu singkat."
+   "nuance_note": "少し adalah bentuk standar untuk jumlah, derajat, atau waktu singkat, berbeda dari ちょっと yang kasual serta 少ない yang menyatakan jumlah sedikit."
   },
   {
    "id": "1348900",
@@ -300104,7 +300115,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Dipakai untuk jumlah yang sedikit."
+   "nuance_note": "少ない adalah kata sifat untuk menyatakan jumlah yang sedikit, berbeda dari 少し yang menyatakan sedikit/agak/sebentar dan ちょっと yang kasual."
   },
   {
    "id": "1595610",
@@ -302155,7 +302166,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Kata kerja serbaguna; juga membentuk kata kerja dari nomina."
+   "nuance_note": "する adalah kata kerja serbaguna yang juga membentuk kata kerja dari kata benda dan dipakai dalam banyak pola tata bahasa, sedangkan やる adalah bentuk kasualnya yang bisa terasa kasar."
   },
   {
    "id": "1298670",
@@ -306366,7 +306377,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Sebagai adverbia berarti 'sangat'; sebagai adjektiva berarti 'berat/sulit'."
+   "nuance_note": "たいへん bisa berfungsi sebagai adverbia 'sangat' maupun kata sifat 'berat/sulit', berbeda dari とても yang murni kata keterangan penguat."
   },
   {
    "id": "1655340",
@@ -309899,7 +309910,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Dipakai untuk benda yang bisa dihitung maupun tidak."
+   "nuance_note": "「たくさん」dipakai sebagai kata keterangan untuk benda terhitung maupun tak terhitung dan bisa berarti 'cukup', sedangkan 「多い」adalah kata sifat-i."
   },
   {
    "id": "1076190",
@@ -312795,7 +312806,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Juga dipakai untuk sakit hingga harus berbaring."
+   "nuance_note": "倒れる menekankan roboh atau tumbang, baik benda maupun orang, dan juga dipakai untuk jatuh sakit atau bangkrut, sedangkan 落ちる lebih umum untuk jatuh atau turun secara fisik."
   },
   {
    "id": "1445770",
@@ -313084,7 +313095,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "足りる adalah kata kerja yang menyatakan jumlah atau kebutuhan sudah tercukupi, berbeda dari 十分 yang berupa kata sifat-na/keterangan kadar."
   },
   {
    "id": "1404750",
@@ -315429,7 +315440,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Berbeda dari 訪ねる yang juga dibaca tazuneru."
+   "nuance_note": "尋ねる adalah kata standar untuk bertanya atau mencari (berbeda dari 訪ねる untuk mengunjungi yang juga dibaca tazuneru), sedangkan うかがう adalah bentuk rendah hati untuk bertanya kepada orang yang dihormati."
   },
   {
    "id": "1518070",
@@ -322104,7 +322115,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Biasanya pintu geser gaya Jepang"
+   "nuance_note": "戸 (と) khusus merujuk pintu geser tradisional Jepang, sedangkan ドア adalah pintu gaya Barat yang berengsel."
   },
   {
    "id": "1621470",
@@ -323595,7 +323606,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "トイレ adalah kata serapan standar sehari-hari untuk toilet yang juga bisa merujuk tindakan pergi ke toilet, berbeda dari お手洗い yang lebih sopan dan formal."
   },
   {
    "id": "1267060",
@@ -324482,7 +324493,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Singkatan dari 特別急行; juga berarti sangat buru-buru."
+   "nuance_note": "特急 adalah ekspres terbatas yang berhenti di lebih sedikit stasiun daripada 急行, dan juga bisa berarti sangat tergesa-gesa."
   },
   {
    "id": "1349370",
@@ -329531,7 +329542,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "とても adalah kata keterangan penguat 'sangat' untuk kata sifat atau perasaan dan bisa berarti 'sama sekali' dalam kalimat negatif, berbeda dari たいへん yang juga bisa menjadi kata sifat 'berat/sulit'."
   },
   {
    "id": "1376140",
@@ -331724,7 +331735,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Sering menyiratkan hasil yang sudah lama ditunggu."
+   "nuance_note": "とうとう menekankan hasil yang sudah lama dinanti, berbeda dari やっと yang menyoroti perjuangan atau usaha keras sebelum akhirnya tercapai."
   },
   {
    "id": "2857308",
@@ -333930,7 +333941,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "使う berarti memakai alat, metode, atau bahasa (juga menghabiskan waktu/uang), berbeda dari 着る untuk pakaian atasan dan はく untuk bawahan atau sepatu."
   },
   {
    "id": "1495790",
@@ -337337,7 +337348,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Dipakai dengan partikel に untuk tempat kerja."
+   "nuance_note": "「勤める」berarti bekerja di suatu perusahaan atau lembaga dan diikuti partikel に untuk tempat kerja, berbeda dari 「働く」yang lebih umum soal aktivitas kerja."
   },
   {
    "id": "2872052",
@@ -338662,7 +338673,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "強い (つよい) menyatakan kuat secara fisik atau mental dan bisa juga berarti pandai, sedangkan 丈夫 (じょうぶ) menekankan kekokohan benda atau kesehatan tubuh."
   },
   {
    "id": "1236230",
@@ -339128,7 +339139,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Sebagai kata ganti berarti 'kami/rumah kami'."
+   "nuance_note": "うち berarti 'dalam/di antara' dan dalam percakapan kasual juga dipakai sebagai kata ganti 'kami/rumah kami', berbeda dari 以内 yang menandai batas angka."
   },
   {
    "id": "1588140",
@@ -340384,7 +340395,7 @@
    ],
    "register": "formal",
    "meaning": {
-    "id": "bertanya, berkunjung (bentuk hormat)",
+    "id": "bertanya, berkunjung (bentuk rendah hati)",
     "en": "to call on someone / to call at a place / to pay a visit / to wait on someone / to ask / to inquire / to hear / to be told / to implore (a god for an oracle) / to seek direction (from your superior) / to speak to (a large crowd at a theatre, etc.)",
     "senses": [
      {
@@ -340426,7 +340437,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bentuk merendah dari 聞く dan 訪ねる."
+   "nuance_note": "うかがう adalah bentuk merendah dari 聞く dan 訪ねる yang dipakai kepada atasan atau orang yang dihormati, sedangkan 尋ねる adalah kata standar untuk bertanya."
   },
   {
    "id": "1329580",
@@ -340738,7 +340749,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Dalam slang juga berarti 'lucu/keren'."
+   "nuance_note": "受ける berarti menerima atau terkena sesuatu seperti sinar atau cedera dan juga mengikuti ujian, berbeda dari もらう yang khusus pemberian dan いただく yang rendah hati."
   },
   {
    "id": "1349440",
@@ -343184,7 +343195,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Mengungkapkan perasaan senang pribadi."
+   "nuance_note": "うれしい adalah kata sifat untuk perasaan senang pribadi, sedangkan 喜ぶ adalah kata kerja untuk reaksi senang atau gembira seseorang terhadap kabar baik atau hadiah."
   },
   {
    "id": "1588590",
@@ -344088,7 +344099,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "薄い berarti tipis untuk benda dan juga encer untuk rasa, pucat untuk warna, atau kecil untuk kemungkinan, berbeda dari 細い yang lebih ke ramping, halus, atau slang 'sial'."
   },
   {
    "id": "1475500",
@@ -346406,7 +346417,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Berasal dari 'white shirt'; kini warna apa pun."
+   "nuance_note": "「ワイシャツ」khusus untuk kemeja formal atau kerja berwarna apa pun, berbeda dari 「シャツ」yang lebih luas termasuk kaus atasan."
   },
   {
    "id": "1324300",
@@ -346826,7 +346837,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "訳 sering dipakai dalam pola 訳がない (tidak mungkin) dan 訳ではない (bukan berarti), berbeda dari 理由 yang menjadi kata benda netral untuk alasan atau sebab."
   },
   {
    "id": "1503000",
@@ -351162,7 +351173,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Bentuk kasual dari する; bisa kasar dalam konteks tertentu."
+   "nuance_note": "やる adalah bentuk kasual dari する yang bisa terasa kasar dan juga berarti memberi kepada orang sederajat atau lebih rendah, sedangkan する bersifat standar dan serbaguna."
   },
   {
    "id": "1539020",
@@ -351305,7 +351316,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "優しい menonjolkan kelembutan dan suasana penuh kasih, sedangkan 親切 lebih menekankan sikap ramah dan perhatian konkret kepada orang lain."
   },
   {
    "id": "1537470",
@@ -352187,7 +352198,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "やっと menekankan tercapainya sesuatu setelah usaha atau penantian panjang, sedangkan とうとう lebih menonjolkan hasil yang sudah lama ditunggu."
   },
   {
    "id": "1583095",
@@ -352238,7 +352249,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Penghitung Jepang asli untuk delapan."
+   "nuance_note": "「八つ」adalah penghitung Jepang asli untuk delapan benda atau usia delapan tahun, sedangkan 「八」adalah angka umum untuk berhitung dan menyebut jumlah."
   },
   {
    "id": "1612950",
@@ -354954,7 +354965,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "喜ぶ adalah kata kerja yang menyebut reaksi senang seseorang, sedangkan うれしい adalah kata sifat untuk mengungkapkan perasaan senang pribadi."
   },
   {
    "id": "1224880",
@@ -355173,7 +355184,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "夜 (よる) adalah sebutan umum untuk malam hari setelah matahari terbenam, sedangkan 晩 (ばん) lebih spesifik merujuk sore atau malam dan sering dipakai sebagai singkatan 晩御飯."
   },
   {
    "id": "1168660",
@@ -355821,7 +355832,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "予定 adalah rencana atau jadwal yang sudah ditetapkan untuk agenda seseorang, sedangkan 計画 lebih menekankan rencana terperinci demi mencapai tujuan."
   },
   {
    "id": "1544870",
@@ -356082,7 +356093,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Penghitung Jepang asli untuk empat."
+   "nuance_note": "四つ adalah penghitung asli Jepang untuk empat benda atau usia, berbeda dari 四 yang merupakan angka umum untuk matematika atau gabungan kata."
   },
   {
    "id": "1372650",
@@ -356966,7 +356977,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "用意 menekankan menyiapkan makanan, barang, atau keperluan acara agar siap dipakai, berbeda dari 支度 yang lebih pada persiapan diri."
   },
   {
    "id": "1546670",
@@ -360540,7 +360551,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "夕飯 (ゆうはん) lebih bernuansa santapan sore atau malam dalam percakapan sehari-hari, sedangkan 晩御飯 (ばんごはん) adalah sebutan umum untuk hidangan makan malam."
   },
   {
    "id": "1542750",
@@ -363219,7 +363230,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Sebagai adverbia sering berarti 'mohon' atau 'pasti'."
+   "nuance_note": "ぜひ sebagai keterangan berarti 'dengan segala cara' untuk ajakan atau permintaan kuat, berbeda dari 必ず dan きっと yang soal kepastian."
   },
   {
    "id": "1610700",
@@ -363922,7 +363933,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": null
+   "nuance_note": "全部 berarti keseluruhan suatu hal dan bisa berfungsi sebagai kata benda maupun keterangan, berbeda dari 皆さん dan みんな yang menunjuk orang."
   },
   {
    "id": "1392910",
@@ -364717,7 +364728,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Umumnya dipakai dengan bentuk negatif."
+   "nuance_note": "ぜんぜん umumnya dipakai dengan bentuk negatif untuk 'sama sekali tidak', tetapi dalam bahasa kasual modern bisa menekankan 'benar-benar' dengan bentuk positif, berbeda dari ちっとも yang tetap negatif."
   },
   {
    "id": "1386940",
@@ -364865,7 +364876,7 @@
    "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Juga kiasan untuk \"tidak ada sama sekali\"."
+   "nuance_note": "ゼロ lebih sering dipakai lisan dan juga bermakna kiasan tidak ada sama sekali, sedangkan 零 (れい) adalah bentuk tertulis atau formal untuk angka nol."
   },
   {
    "id": "1374510",
@@ -366140,7 +366151,7 @@
    "package": "jlpt_n4",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Menekankan kadar yang lebih dari perkiraan."
+   "nuance_note": "ずいぶん adalah keterangan yang menekankan kadar melebihi perkiraan, berbeda dari 十分 yang menyatakan kecukupan tanpa nuansa terkejut."
   },
   {
    "id": "1372790",

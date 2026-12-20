@@ -41,24 +41,6 @@
    "game_meaning": "Oh gitu",
    "theme": "Umum",
    "explanation": "「あーね」 adalah ungkapan kasual yang berarti \"oh, begitu ya\" atau \"oh gitu toh\". Dipakai saat mendengar penjelasan atau cerita dan ingin menunjukkan bahwa kamu paham atau setuju dengan santai.",
-   "contexts": [
-    {
-     "condition": "Mendengar penjelasan teman",
-     "context_meaning": "Oh, begitu ya",
-     "example_ja": "あーね、そういうことか。",
-     "example_kana": "あーね、そういうことか。",
-     "example_romaji": "aane, sou iu koto ka.",
-     "example_id": "Oh gitu, jadi begitu maksudnya."
-    },
-    {
-     "condition": "Menanggapi cerita di chat",
-     "context_meaning": "Oh gitu toh",
-     "example_ja": "あーね、了解した。",
-     "example_kana": "あーね、りょうかいした。",
-     "example_romaji": "aane, ryoukai shita.",
-     "example_id": "Oh gitu, oke siap."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_5ae5ce751a8e",
@@ -109,24 +91,6 @@
    "game_meaning": "Goblok",
    "theme": "Umum",
    "explanation": "「アホか」 berasal dari アホ (bodoh) ditambah partikel か yang menegaskan. Di wilayah Kansai kata ini sering dipakai bercanda, tetapi di Tokyo terasa kasar dan menghina.",
-   "contexts": [
-    {
-     "condition": "Mengumpat dengan kasar",
-     "context_meaning": "Goblok lu ya?",
-     "example_ja": "アホか、そんなこともわからんのか。",
-     "example_kana": "アホか、そんなこともわからんのか。",
-     "example_romaji": "Ahoka, sonna koto mo wakaran no ka.",
-     "example_id": "Goblok lu ya, hal kayak gitu aja gak ngerti."
-    },
-    {
-     "condition": "Bercanda akrab di Kansai",
-     "context_meaning": "Bodoh ah (bercanda)",
-     "example_ja": "アホか、お前。ははは。",
-     "example_kana": "アホか、おまえ。ははは。",
-     "example_romaji": "Ahoka, omae. Hahaha.",
-     "example_id": "Dasar bodoh. Hahaha."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_624639b8590b",
@@ -177,24 +141,6 @@
    "game_meaning": "Mustahil",
    "theme": "Umum",
    "explanation": "ありえない secara harfiah berarti 'tidak mungkin ada', tetapi dalam percakapan sehari-hari sering dipakai sebagai seruan untuk menyatakan rasa tidak percaya, kaget, atau menganggap sesuatu keterlaluan.",
-   "contexts": [
-    {
-     "condition": "Menyatakan sesuatu yang tidak masuk akal",
-     "context_meaning": "tidak masuk akal",
-     "example_ja": "そんな話、ありえないよ。",
-     "example_kana": "そんなはなし、ありえないよ。",
-     "example_romaji": "sonna hanashi, arienai yo.",
-     "example_id": "Cerita seperti itu tidak masuk akal."
-    },
-    {
-     "condition": "Seruan kaget atau kecewa",
-     "context_meaning": "keterlaluan, mustahil",
-     "example_ja": "ありえない！また遅刻したの？",
-     "example_kana": "ありえない！またちこくしたの？",
-     "example_romaji": "arienai! mata chikoku shita no?",
-     "example_id": "Keterlaluan! Kamu telat lagi?"
-    }
-   ],
    "tags": [
     "uk"
    ],
@@ -247,24 +193,6 @@
    "game_meaning": "Pulang pagi",
    "theme": "Umum",
    "explanation": "「朝帰り」 berarti pulang ke rumah pada pagi hari setelah menghabiskan malam di luar, misalnya setelah begadang, pesta, atau kerja lembur. Kata ini bisa dipakai sebagai kata benda maupun kata kerja dengan 「する」.",
-   "contexts": [
-    {
-     "condition": "Pulang setelah begadang semalaman",
-     "context_meaning": "Pulang pagi",
-     "example_ja": "昨日は友達と朝帰りした。",
-     "example_kana": "きのうはともだちとあさがえりした。",
-     "example_romaji": "kinou wa tomodachi to asagaeri shita.",
-     "example_id": "Kemarin aku pulang pagi bareng teman."
-    },
-    {
-     "condition": "Membicarakan kebiasaan keluar malam",
-     "context_meaning": "Sering pulang pagi",
-     "example_ja": "朝帰りは体に悪いよ。",
-     "example_kana": "あさがえりはからだにわるいよ。",
-     "example_romaji": "asagaeri wa karada ni warui yo.",
-     "example_id": "Pulang pagi itu nggak baik buat badan, lho."
-    }
-   ],
    "tags": [],
    "pos": [
     "n",
@@ -317,24 +245,6 @@
    "game_meaning": "Beban",
    "theme": "Umum",
    "explanation": "「足手まとい」 berarti sesuatu atau seseorang yang menjadi beban atau penghambat, sehingga merepotkan orang lain. Kata ini sering dipakai untuk menggambarkan orang yang tidak bisa diandalkan dan malah memperlambat.",
-   "contexts": [
-    {
-     "condition": "Merasa jadi beban bagi orang lain",
-     "context_meaning": "Jadi beban",
-     "example_ja": "足手まといになってごめん。",
-     "example_kana": "あしでまといになってごめん。",
-     "example_romaji": "ashidematoi ni natte gomen.",
-     "example_id": "Maaf ya aku jadi beban."
-    },
-    {
-     "condition": "Menggambarkan seseorang yang merepotkan",
-     "context_meaning": "Penghambat",
-     "example_ja": "彼はチームの足手まといだ。",
-     "example_kana": "かれはチームのあしでまといだ。",
-     "example_romaji": "kare wa chiimu no ashidematoi da.",
-     "example_id": "Dia jadi penghambat tim."
-    }
-   ],
    "tags": [],
    "pos": [
     "adj-na",
@@ -388,24 +298,6 @@
    "game_meaning": "Otak geser",
    "theme": "Umum",
    "explanation": "Umpatan kasar yang menuduh lawan bicara berpikiran tidak normal atau bertingkah gila. Dipakai saat marah atau mengejek ucapan dan perbuatan seseorang yang dianggap aneh.",
-   "contexts": [
-    {
-     "condition": "Mengejek ucapan lawan yang dianggap gila",
-     "context_meaning": "Otak lu geser ya?!",
-     "example_ja": "頭おかしいんじゃねーの、そんなことするなんて。",
-     "example_kana": "あたまおかしいんじゃねえの、そんなことするなんて。",
-     "example_romaji": "atama okashii n ja nee no, sonna koto suru nante.",
-     "example_id": "Otak lu geser ya, sampai melakukan hal begitu."
-    },
-    {
-     "condition": "Marah karena perbuatan lawan tidak masuk akal",
-     "context_meaning": "Lu gila ya",
-     "example_ja": "お前、頭おかしいんじゃねーの。",
-     "example_kana": "おまえ、あたまおかしいんじゃねえの。",
-     "example_romaji": "omae, atama okashii n ja nee no.",
-     "example_id": "Lu, gila ya."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_103cf5a06dd1",
@@ -456,24 +348,6 @@
    "game_meaning": "Gak waras",
    "theme": "Umum",
    "explanation": "Ungkapan kasar yang berarti pikiran seseorang sudah kacau atau tidak waras lagi. Dipakai untuk mengejek atau menyindir orang yang bertingkah aneh dan sulit dimengerti.",
-   "contexts": [
-    {
-     "condition": "Menyindir orang yang bertingkah aneh",
-     "context_meaning": "Otaknya udah gak waras",
-     "example_ja": "あいつ、頭湧いてるんじゃないか。",
-     "example_kana": "あいつ、あたまわいてるんじゃないか。",
-     "example_romaji": "aitsu, atama waiteru n ja nai ka.",
-     "example_id": "Orang itu, otaknya udah gak waras kali ya."
-    },
-    {
-     "condition": "Mengejek keputusan yang dianggap gila",
-     "context_meaning": "Gila",
-     "example_ja": "そんな無茶なこと言うなんて頭湧いてるよ。",
-     "example_kana": "そんなむちゃなこというなんてあたまわいてるよ。",
-     "example_romaji": "sonna mucha na koto iu nante atama waiteru yo.",
-     "example_id": "Sampai bilang hal yang tidak masuk akal begitu, gila ya."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_4c2b7cc044ad",
@@ -524,24 +398,6 @@
    "game_meaning": "Bego",
    "theme": "Umum",
    "explanation": "「頭悪っ」 adalah bentuk singkat dan kasar dari 「頭が悪い」 yang berarti \"bego\" atau \"otaknya kurang\". Ungkapan ini dipakai untuk menghina kecerdasan seseorang dan terdengar kasar serta blak-blakan.",
-   "contexts": [
-    {
-     "condition": "Menghina kecerdasan seseorang",
-     "context_meaning": "Bego banget",
-     "example_ja": "頭悪っ、そんなことも分からないの？",
-     "example_kana": "あたまわるっ、そんなこともわからないの？",
-     "example_romaji": "atamawaru, sonna koto mo wakaranai no?",
-     "example_id": "Bego banget, hal begitu saja nggak ngerti?"
-    },
-    {
-     "condition": "Mengomentari keputusan bodoh",
-     "context_meaning": "Otaknya jongkok",
-     "example_ja": "頭悪っ、なんでそんなことしたの。",
-     "example_kana": "あたまわるっ、なんでそんなことしたの。",
-     "example_romaji": "atamawaru, nande sonna koto shita no.",
-     "example_id": "Otaknya jongkok, kenapa kamu lakukan itu."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_d2b5f394cf22",
@@ -590,24 +446,6 @@
    "game_meaning": "Error",
    "theme": "Umum",
    "explanation": "「バグった」 berasal dari kata Inggris \"bug\" yang berarti kerusakan pada program komputer. Dalam percakapan santai, kata ini juga dipakai kiasan untuk otak yang tiba-tiba ngeblank atau tidak berfungsi.",
-   "contexts": [
-    {
-     "condition": "Program komputer mengalami error",
-     "context_meaning": "Error, nge-bug",
-     "example_ja": "このゲーム、バグったみたいだ。",
-     "example_kana": "このゲーム、バグったみたいだ。",
-     "example_romaji": "Kono geemu, bagutta mitai da.",
-     "example_id": "Game ini kayaknya error."
-    },
-    {
-     "condition": "Otak tiba-tiba ngeblank",
-     "context_meaning": "Otak ngeblank",
-     "example_ja": "緊張してバグった。",
-     "example_kana": "きんちょうしてバグった。",
-     "example_romaji": "Kinchou shite bagutta.",
-     "example_id": "Aku gugup sampai otak ngeblank."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_545a934e65e5",
@@ -658,24 +496,6 @@
    "game_meaning": "Bego ya",
    "theme": "Umum",
    "explanation": "ばかじゃねーの adalah versi kasar dari ばかじゃないの, yang berarti 'kamu bego ya?' atau 'bodoh ya?'. Kata ini dipakai untuk mengejek atau merendahkan orang lain dan termasuk bahasa kasar.",
-   "contexts": [
-    {
-     "condition": "Mengejek seseorang",
-     "context_meaning": "bego ya",
-     "example_ja": "そんなことも分からないの？ばかじゃねーの。",
-     "example_kana": "そんなこともわからないの？ばかじゃねーの。",
-     "example_romaji": "sonna koto mo wakaranai no? baka ja nee no.",
-     "example_id": "Hal seperti itu saja tidak paham? Bego ya."
-    },
-    {
-     "condition": "Menyatakan keheranan bercampur jengkel",
-     "context_meaning": "bodoh ya",
-     "example_ja": "ばかじゃねーの、何やってるんだよ。",
-     "example_kana": "ばかじゃねーの、なにやってるんだよ。",
-     "example_romaji": "baka ja nee no, nani yatteru n da yo.",
-     "example_id": "Bodoh ya, kamu sedang apa sih."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_ad2a3f252fa6",
@@ -737,32 +557,6 @@
    "game_meaning": "Hanya",
    "theme": "Umum",
    "explanation": "Partikel ばかり memiliki beberapa makna tergantung konteks. Bisa berarti 'hanya/saja' seperti だけ, bisa berarti 'sekitar/perkiraan' jumlah, dan bisa berarti 'baru saja' setelah kata kerja bentuk た. Karena banyak makna, penting memperhatikan kata yang mengikutinya.",
-   "contexts": [
-    {
-     "condition": "Membatasi pilihan (hanya)",
-     "context_meaning": "hanya, cuma",
-     "example_ja": "肉ばかりたべています。",
-     "example_kana": "にくばかりたべています。",
-     "example_romaji": "Niku bakari tabete imasu.",
-     "example_id": "Saya hanya makan daging terus."
-    },
-    {
-     "condition": "Perkiraan jumlah (sekitar)",
-     "context_meaning": "sekitar, kira-kira",
-     "example_ja": "十分ばかりまってください。",
-     "example_kana": "じゅっぷんばかりまってください。",
-     "example_romaji": "Juppun bakari matte kudasai.",
-     "example_id": "Tolong tunggu sekitar sepuluh menit."
-    },
-    {
-     "condition": "Baru saja selesai",
-     "context_meaning": "baru saja",
-     "example_ja": "ごはんをたべたばかりです。",
-     "example_kana": "ごはんをたべたばかりです。",
-     "example_romaji": "Gohan o tabeta bakari desu.",
-     "example_id": "Saya baru saja makan nasi."
-    }
-   ],
    "tags": [
     "uk"
    ],
@@ -815,24 +609,6 @@
    "game_meaning": "Viral",
    "theme": "Umum",
    "explanation": "「バズ」 berasal dari kata Inggris \"buzz\" dan dalam bahasa Jepang modern berarti konten yang viral atau ramai dibicarakan di media sosial. Sering dipakai dalam bentuk 「バズる」 sebagai kata kerja.",
-   "contexts": [
-    {
-     "condition": "Konten viral di media sosial",
-     "context_meaning": "Viral",
-     "example_ja": "この動画、バズってるね。",
-     "example_kana": "このどうが、バズってるね。",
-     "example_romaji": "kono douga, bazutteru ne.",
-     "example_id": "Video ini lagi viral, ya."
-    },
-    {
-     "condition": "Membicarakan sesuatu yang ramai dibicarakan",
-     "context_meaning": "Sedang ramai",
-     "example_ja": "あの店は今バズっている。",
-     "example_kana": "あのみせはいまバズっている。",
-     "example_romaji": "ano mise wa ima bazutte iru.",
-     "example_id": "Toko itu sekarang lagi viral."
-    }
-   ],
    "tags": [],
    "pos": [
     "n"
@@ -883,24 +659,6 @@
    "game_meaning": "Penakut",
    "theme": "Umum",
    "explanation": "「びびり」 berasal dari kata kerja びびる (gugup, kehilangan nyali) dan merujuk pada orang yang mudah takut. Dalam konteks teknis kata ini juga berarti getaran yang tidak diinginkan pada mesin perkakas. Dalam percakapan sehari-hari maknanya adalah 'penakut'.",
-   "contexts": [
-    {
-     "condition": "Menyebut orang yang mudah takut",
-     "context_meaning": "Penakut",
-     "example_ja": "彼はびびりだから、すぐ逃げる。",
-     "example_kana": "かれはびびりだから、すぐにげる。",
-     "example_romaji": "Kare wa bibiri da kara, sugu nigeru.",
-     "example_id": "Dia penakut, jadi langsung kabur."
-    },
-    {
-     "condition": "Istilah teknis getaran mesin",
-     "context_meaning": "Getaran (mesin)",
-     "example_ja": "工具のびびりを抑える。",
-     "example_kana": "こうぐのびびりをおさえる。",
-     "example_romaji": "Kōgu no bibiri o osaeru.",
-     "example_id": "Menekan getaran pada alat."
-    }
-   ],
    "tags": [],
    "pos": [
     "n"
@@ -951,24 +709,6 @@
    "game_meaning": "Cewek cantik",
    "theme": "Umum",
    "explanation": "美女 adalah kata benda yang berarti wanita cantik. Kata ini bisa dipakai dalam konteks netral maupun pujian, dan sering muncul dalam percakapan sehari-hari maupun media.",
-   "contexts": [
-    {
-     "condition": "Memuji penampilan seseorang",
-     "context_meaning": "wanita cantik",
-     "example_ja": "あの人は本当に美女だね。",
-     "example_kana": "あのひとはほんとうにびじょだね。",
-     "example_romaji": "ano hito wa hontou ni bijo da ne.",
-     "example_id": "Orang itu benar-benar wanita cantik ya."
-    },
-    {
-     "condition": "Menggambarkan seseorang dalam cerita",
-     "context_meaning": "cewek cantik",
-     "example_ja": "映画に出てくる美女が印象的だった。",
-     "example_kana": "えいがにでてくるびじょがいんしょうてきだった。",
-     "example_romaji": "eiga ni dete kuru bijo ga inshouteki datta.",
-     "example_id": "Cewek cantik yang muncul di film itu berkesan."
-    }
-   ],
    "tags": [],
    "pos": [
     "n"
@@ -1019,24 +759,6 @@
    "game_meaning": "Agak aneh",
    "theme": "Umum",
    "explanation": "微妙じゃね adalah ungkapan santai yang berarti 'agak aneh, ya?' atau 'kurang oke, ya?'. Kata ini dipakai untuk menyatakan keraguan atau ketidaksetujuan secara halus tanpa menolak secara langsung.",
-   "contexts": [
-    {
-     "condition": "Menyatakan keraguan halus",
-     "context_meaning": "agak aneh",
-     "example_ja": "このデザイン、微妙じゃね？",
-     "example_kana": "このデザイン、びみょうじゃね？",
-     "example_romaji": "kono dezain, bimyou ja ne?",
-     "example_id": "Desain ini agak aneh, ya?"
-    },
-    {
-     "condition": "Menilai sesuatu kurang memuaskan",
-     "context_meaning": "kurang oke",
-     "example_ja": "味は微妙じゃね。",
-     "example_kana": "あじはびみょうじゃね。",
-     "example_romaji": "aji wa bimyou ja ne.",
-     "example_id": "Rasanya kurang oke, ya."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_e18f8e6086ba",
@@ -1087,24 +809,6 @@
    "game_meaning": "Babak belur",
    "theme": "Umum",
    "explanation": "「ボコボコにする」 berarti memukuli seseorang sampai babak belur, atau secara kiasan mengalahkan lawan dengan telak. Ungkapan ini terdengar kasar dan sering dipakai dalam konteks pertarungan atau persaingan.",
-   "contexts": [
-    {
-     "condition": "Memukuli seseorang sampai babak belur",
-     "context_meaning": "Bikin babak belur",
-     "example_ja": "あいつをボコボコにする。",
-     "example_kana": "あいつをボコボコにする。",
-     "example_romaji": "aitsu o bokoboko ni suru.",
-     "example_id": "Aku akan bikin dia babak belur."
-    },
-    {
-     "condition": "Mengalahkan lawan dengan telak",
-     "context_meaning": "Menghajar habis-habisan",
-     "example_ja": "試合で相手をボコボコにした。",
-     "example_kana": "しあいであいてをボコボコにした。",
-     "example_romaji": "shiai de aite o bokoboko ni shita.",
-     "example_id": "Di pertandingan aku menghajar lawan habis-habisan."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_15686f1fafa9",
@@ -1155,24 +859,6 @@
    "game_meaning": "Bunuh",
    "theme": "Umum",
    "explanation": "「ぶっ殺す」 adalah bentuk penekanan kasar dari 殺す (membunuh). Awalan ぶっ- menambah kesan brutal dan agresif. Kata ini sering muncul dalam ancaman atau adegan kekerasan di manga dan film.",
-   "contexts": [
-    {
-     "condition": "Mengancam dengan keras",
-     "context_meaning": "Akan kubunuh!",
-     "example_ja": "てめえ、ぶっ殺すぞ！",
-     "example_kana": "てめえ、ぶっころすぞ！",
-     "example_romaji": "Temē, bukkorosu zo!",
-     "example_id": "Dasar kau, akan kubunuh!"
-    },
-    {
-     "condition": "Menggambarkan kekerasan",
-     "context_meaning": "Menghabisi",
-     "example_ja": "犯人はぶっ殺された。",
-     "example_kana": "はんにんはぶっころされた。",
-     "example_romaji": "Hannin wa bukkorosareta.",
-     "example_id": "Pelakunya dihabisi."
-    }
-   ],
    "tags": [],
    "pos": [
     "v5s",
@@ -1224,24 +910,6 @@
    "game_meaning": "Perusahaan eksploitatif",
    "theme": "Umum",
    "explanation": "ブラック企業 adalah istilah sosial yang merujuk pada perusahaan yang memperlakukan karyawannya dengan buruk, misalnya lembur tanpa bayaran, tekanan berlebihan, atau pelecehan. Kata ini sering muncul di berita dan percakapan sehari-hari tentang dunia kerja di Jepang.",
-   "contexts": [
-    {
-     "condition": "Membicarakan perusahaan yang mengeksploitasi karyawan",
-     "context_meaning": "perusahaan eksploitatif",
-     "example_ja": "あの会社は完全にブラック企業だ。",
-     "example_kana": "あのかいしゃはかんぜんにブラックきぎょうだ。",
-     "example_romaji": "ano kaisha wa kanzen ni burakkukigyou da.",
-     "example_id": "Perusahaan itu benar-benar perusahaan eksploitatif."
-    },
-    {
-     "condition": "Peringatan saat mencari kerja",
-     "context_meaning": "Perusahaan eksploitatif",
-     "example_ja": "就活の時はブラック企業を避けたほうがいい。",
-     "example_kana": "しゅうかつのときはブラックきぎょうをさけたほうがいい。",
-     "example_romaji": "shuukatsu no toki wa burakkukigyou o saketa hou ga ii.",
-     "example_id": "Saat mencari kerja, sebaiknya hindari perusahaan toxic."
-    }
-   ],
    "tags": [],
    "pos": [
     "n"
@@ -1295,24 +963,6 @@
    "game_meaning": "Jelek",
    "theme": "Umum",
    "explanation": "「ブサイク」 berarti buruk rupa dan dipakai untuk menghina penampilan seseorang. Kata ini juga bisa berarti hasil kerja yang kasar atau tidak rapi. Karena menyakitkan, penggunaannya cenderung kasar dan tidak sopan.",
-   "contexts": [
-    {
-     "condition": "Menghina wajah seseorang",
-     "context_meaning": "Buruk rupa",
-     "example_ja": "ブサイクなんて言わないで。",
-     "example_kana": "ぶさいくなんていわないで。",
-     "example_romaji": "Busaiku nante iwanai de.",
-     "example_id": "Jangan bilang buruk rupa."
-    },
-    {
-     "condition": "Hasil kerja yang kasar",
-     "context_meaning": "Tidak rapi",
-     "example_ja": "この作品はブサイクだ。",
-     "example_kana": "このさくひんはぶさいくだ。",
-     "example_romaji": "Kono sakuhin wa busaiku da.",
-     "example_id": "Karya ini tidak rapi."
-    }
-   ],
    "tags": [
     "uk"
    ],
@@ -1379,32 +1029,6 @@
    "game_meaning": "Hajar",
    "theme": "Umum",
    "explanation": "「ぶっ飛ばす」 secara harfiah berarti memukul hingga terlempar. Dalam percakapan kasar sering dipakai sebagai ancaman 'menghajar'. Kata ini juga bisa berarti melampiaskan (misalnya kesedihan) atau melaju dengan kecepatan tinggi.",
-   "contexts": [
-    {
-     "condition": "Mengancam akan memukul",
-     "context_meaning": "Akan kuhajar!",
-     "example_ja": "そんなこと言ったらぶっ飛ばすぞ。",
-     "example_kana": "そんなこといったらぶっとばすぞ。",
-     "example_romaji": "Sonna koto ittara buttobasu zo.",
-     "example_id": "Kalau kau bilang begitu, akan kuhajar!"
-    },
-    {
-     "condition": "Melampiaskan kesedihan",
-     "context_meaning": "Melampiaskan",
-     "example_ja": "酒で憂さをぶっ飛ばす。",
-     "example_kana": "さけでうさをぶっとばす。",
-     "example_romaji": "Sake de usa o buttobasu.",
-     "example_id": "Melampiaskan kesedihan dengan minuman keras."
-    },
-    {
-     "condition": "Melaju dengan sangat cepat",
-     "context_meaning": "Melaju kencang",
-     "example_ja": "車が高速道路をぶっ飛ばす。",
-     "example_kana": "くるまがこうそくどうろをぶっとばす。",
-     "example_romaji": "Kuruma ga kōsokudōro o buttobasu.",
-     "example_id": "Mobil itu melaju kencang di jalan tol."
-    }
-   ],
    "tags": [],
    "pos": [
     "v5s",
@@ -1456,24 +1080,6 @@
    "game_meaning": "Genit",
    "theme": "Umum",
    "explanation": "チャラい adalah kata sifat yang menggambarkan orang yang penampilannya mencolok atau perilakunya genit dan tidak serius, terutama dalam hal asmara. Kata ini sering dipakai untuk pria yang suka merayu banyak orang tanpa niat serius.",
-   "contexts": [
-    {
-     "condition": "Menggambarkan pria yang genit",
-     "context_meaning": "genit",
-     "example_ja": "あの人はチャラいから気をつけて。",
-     "example_kana": "あのひとはチャラいからきをつけて。",
-     "example_romaji": "ano hito wa charai kara ki o tsukete.",
-     "example_id": "Orang itu genit, hati-hati ya."
-    },
-    {
-     "condition": "Menggambarkan penampilan yang mencolok",
-     "context_meaning": "mencolok, tidak serius",
-     "example_ja": "チャラい服装で面接に行くのはやめよう。",
-     "example_kana": "チャラいふくそうでめんせつにいくのはやめよう。",
-     "example_romaji": "charai fukusou de mensetsu ni iku no wa yameyou.",
-     "example_id": "Jangan pergi wawancara dengan pakaian yang mencolok."
-    }
-   ],
    "tags": [],
    "pos": [
     "adj-i"
@@ -1524,24 +1130,6 @@
    "game_meaning": "Cowok playboy",
    "theme": "Umum",
    "explanation": "チャラ男 adalah kata benda untuk pria yang bersikap genit, dangkal, dan tidak serius, terutama dalam hubungan asmara. Kata ini sering dipakai dengan nada mengejek atau sebagai peringatan.",
-   "contexts": [
-    {
-     "condition": "Membicarakan tipe pria",
-     "context_meaning": "cowok playboy",
-     "example_ja": "彼は典型的なチャラ男だ。",
-     "example_kana": "かれはてんけいてきなチャラおだ。",
-     "example_romaji": "kare wa tenkeiteki na charao da.",
-     "example_id": "Dia cowok playboy yang tipikal."
-    },
-    {
-     "condition": "Memberi peringatan pada teman",
-     "context_meaning": "cowok genit",
-     "example_ja": "チャラ男に騙されないでね。",
-     "example_kana": "チャラおにだまされないでね。",
-     "example_romaji": "charao ni damasarenai de ne.",
-     "example_id": "Jangan sampai tertipu cowok genit ya."
-    }
-   ],
    "tags": [],
    "pos": [
     "n"
@@ -1607,32 +1195,6 @@
    "game_meaning": "Cebol",
    "theme": "Umum",
    "explanation": "「チビ」 dipakai untuk mengejek orang yang bertubuh pendek atau anak kecil. Kata ini juga bisa merujuk versi mini dari karakter anime/manga. Karena menyakitkan, kata ini ditandai sebagai kata sensitif dan sebaiknya dihindari.",
-   "contexts": [
-    {
-     "condition": "Mengejek orang pendek",
-     "context_meaning": "Si cebol",
-     "example_ja": "チビだからって馬鹿にするな。",
-     "example_kana": "ちびだからってばかにするな。",
-     "example_romaji": "Chibi da kara tte baka ni suru na.",
-     "example_id": "Jangan remehkan aku hanya karena cebol."
-    },
-    {
-     "condition": "Menyebut anak kecil",
-     "context_meaning": "Bocah kecil",
-     "example_ja": "チビたちが公園で遊んでいる。",
-     "example_kana": "ちびたちがこうえんであそんでいる。",
-     "example_romaji": "Chibi-tachi ga kōen de asonde iru.",
-     "example_id": "Bocah-bocah kecil sedang bermain di taman."
-    },
-    {
-     "condition": "Versi mini karakter anime",
-     "context_meaning": "Versi mini (karakter)",
-     "example_ja": "このキャラのチビ版が人気だ。",
-     "example_kana": "このキャラのちびばんがにんきだ。",
-     "example_romaji": "Kono kyara no chibi-ban ga ninki da.",
-     "example_id": "Versi mini karakter ini sedang populer."
-    }
-   ],
    "tags": [
     "uk",
     "sens"
@@ -1689,24 +1251,6 @@
    "game_meaning": "Cih",
    "theme": "Umum",
    "explanation": "「ちっ」 adalah bunyi decakan (menjulurkan lidah) yang menandakan kekesalan atau kekecewaan. Dalam konteks lain kata ini juga menirukan suara kicau burung. Sebagai ungkapan perasaan, nadanya kasual dan sedikit kasar.",
-   "contexts": [
-    {
-     "condition": "Mengungkapkan kekesalan",
-     "context_meaning": "Cih!",
-     "example_ja": "ちっ、また失敗した。",
-     "example_kana": "ちっ、またしっぱいした。",
-     "example_romaji": "Chi', mata shippai shita.",
-     "example_id": "Cih, gagal lagi."
-    },
-    {
-     "condition": "Menirukan suara burung",
-     "context_meaning": "Kicau (burung)",
-     "example_ja": "小鳥がちっと鳴いた。",
-     "example_kana": "ことりがちっとないた。",
-     "example_romaji": "Kotori ga chi' to naita.",
-     "example_id": "Burung kecil berkicau 'cih'."
-    }
-   ],
    "tags": [
     "on-mim"
    ],
@@ -1748,16 +1292,6 @@
    "game_meaning": "Tunggu dulu",
    "theme": "Umum",
    "explanation": "「ちょ待てよ」 adalah gabungan dari ちょっと (sebentar) dan 待てよ (tunggu dulu) yang diucapkan dengan santai. Dipakai untuk menghentikan lawan bicara atau meminta waktu sebentar.",
-   "contexts": [
-    {
-     "condition": "Menghentikan lawan bicara",
-     "context_meaning": "Eh tunggu dulu",
-     "example_ja": "ちょ待てよ、話が違うぞ。",
-     "example_kana": "ちょまてよ、はなしがちがうぞ。",
-     "example_romaji": "Chomate yo, hanashi ga chigau zo.",
-     "example_id": "Eh tunggu dulu, ini beda dari yang dibicarakan."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_e4c08863ec9f",
@@ -1808,24 +1342,6 @@
    "game_meaning": "Jangan sok",
    "theme": "Umum",
    "explanation": "調子こくな adalah bentuk larangan kasar dari 調子に乗る (menjadi sombong/berlagak). Dipakai untuk menegur orang yang terlalu besar kepala atau lupa diri, biasanya dengan nada kesal atau menantang.",
-   "contexts": [
-    {
-     "condition": "Menegur orang yang sombong",
-     "context_meaning": "Jangan sok, jangan belagu",
-     "example_ja": "調子こくなよ、まだ新人だろ。",
-     "example_kana": "ちょうしこくなよ、まだしんじんだろ。",
-     "example_romaji": "choushikokuna yo, mada shinjin daro.",
-     "example_id": "Jangan sok, kamu masih orang baru kan."
-    },
-    {
-     "condition": "Menantang lawan yang berlagak",
-     "context_meaning": "Jangan belagu lu!",
-     "example_ja": "調子こくなって言ってんだろ！",
-     "example_kana": "ちょうしこくなっていってんだろ！",
-     "example_romaji": "choushikokuna tte itten daro!",
-     "example_id": "Gue udah bilang jangan belagu lu!"
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_241f95d116c4",
@@ -1876,24 +1392,6 @@
    "game_meaning": "Jangan ngelunjak",
    "theme": "Umum",
    "explanation": "「調子に乗るな」 adalah bentuk larangan dari 調子に乗る, yaitu menjadi terlalu percaya diri atau terbawa suasana. Ungkapan ini dipakai untuk menegur orang yang mulai bertingkah melebihi batas. Nadanya kasar dan menegur.",
-   "contexts": [
-    {
-     "condition": "Menegur orang yang terlalu percaya diri",
-     "context_meaning": "Jangan besar kepala!",
-     "example_ja": "少し褒めただけで調子に乗るな。",
-     "example_kana": "すこしほめただけでちょうしにのるな。",
-     "example_romaji": "Sukoshi hometa dake de chōshi ni noru na.",
-     "example_id": "Jangan besar kepala hanya karena dipuji sedikit."
-    },
-    {
-     "condition": "Mengingatkan agar tidak melewati batas",
-     "context_meaning": "Jangan ngelunjak!",
-     "example_ja": "調子に乗るなよ、新人。",
-     "example_kana": "ちょうしにのるなよ、しんじん。",
-     "example_romaji": "Chōshi ni noru na yo, shinjin.",
-     "example_id": "Jangan ngelunjak, anak baru."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_725c01900c21",
@@ -1944,24 +1442,6 @@
    "game_meaning": "Jangan ngelunjak",
    "theme": "Umum",
    "explanation": "「調子乗んな」 adalah bentuk kasual dan lebih kasar dari 調子に乗るな. Kontraksi んな berasal dari るな (bentuk larangan). Dipakai untuk membentak orang yang dianggap terlalu berani atau melewati batas.",
-   "contexts": [
-    {
-     "condition": "Membentak orang yang melewati batas",
-     "context_meaning": "Jangan ngelunjak!",
-     "example_ja": "調子乗んな、この野郎！",
-     "example_kana": "ちょうしのんな、このやろう！",
-     "example_romaji": "Chōshi non na, kono yarō!",
-     "example_id": "Jangan ngelunjak, dasar bajingan!"
-    },
-    {
-     "condition": "Menegur teman dengan kasar",
-     "context_meaning": "Jangan besar kepala!",
-     "example_ja": "ちょっと勝ったくらいで調子乗んなよ。",
-     "example_kana": "ちょっとかったくらいでちょうしのんなよ。",
-     "example_romaji": "Chotto katta kurai de chōshi non na yo.",
-     "example_id": "Jangan besar kepala cuma karena menang sedikit."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_ee327bb43fd6",
@@ -2010,24 +1490,6 @@
    "game_meaning": "Kebalik jam",
    "theme": "Umum",
    "explanation": "「昼夜逆転」 secara harfiah berarti siang dan malam terbalik. Kata ini menggambarkan kondisi di mana seseorang tidur di siang hari dan terjaga di malam hari, sering karena kebiasaan begadang atau kerja shift.",
-   "contexts": [
-    {
-     "condition": "Pola tidur terbalik",
-     "context_meaning": "Kebalik jam tidur",
-     "example_ja": "最近、昼夜逆転の生活をしている。",
-     "example_kana": "さいきん、ちゅうやぎゃくてんのせいかつをしている。",
-     "example_romaji": "saikin, chuuyagyakuten no seikatsu o shite iru.",
-     "example_id": "Belakangan ini pola tidurku kebalik, siang tidur malam melek."
-    },
-    {
-     "condition": "Menyarankan memperbaiki pola tidur",
-     "context_meaning": "Kebalik jam tidur",
-     "example_ja": "昼夜逆転を直したほうがいいよ。",
-     "example_kana": "ちゅうやぎゃくてんをなおしたほうがいいよ。",
-     "example_romaji": "chuuyagyakuten o naoshita hou ga ii yo.",
-     "example_id": "Sebaiknya kamu perbaiki jam tidur yang kebalik itu."
-    }
-   ],
    "tags": [],
    "pos": [
     "n",
@@ -2081,24 +1543,6 @@
    "game_meaning": "Diam",
    "theme": "Umum",
    "explanation": "だまれ adalah bentuk perintah kasar dari kata kerja 黙る (diam), yang berarti 'diam!' atau 'tutup mulut!'. Kata ini dipakai saat marah atau menghentikan seseorang dengan kasar.",
-   "contexts": [
-    {
-     "condition": "Menyuruh seseorang diam dengan kasar",
-     "context_meaning": "diam",
-     "example_ja": "うるさい、だまれ！",
-     "example_kana": "うるさい、だまれ！",
-     "example_romaji": "urusai, damare!",
-     "example_id": "Berisik, diam!"
-    },
-    {
-     "condition": "Menghentikan omongan orang",
-     "context_meaning": "tutup mulut",
-     "example_ja": "言い訳はいいから、だまれ。",
-     "example_kana": "いいわけはいいから、だまれ。",
-     "example_romaji": "iiwake wa ii kara, damare.",
-     "example_id": "Alasanmu tidak perlu, tutup mulut."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_3cdbc98535c4",
@@ -2149,24 +1593,6 @@
    "game_meaning": "Diem lu",
    "theme": "Umum",
    "explanation": "黙りやがれ adalah perintah kasar untuk menyuruh orang diam, dibentuk dari 黙る (diam) plus akhiran やがれ yang merendahkan. Dipakai saat sangat marah atau kesal pada omongan orang lain.",
-   "contexts": [
-    {
-     "condition": "Menyuruh orang diam karena kesal",
-     "context_meaning": "Diem lu!",
-     "example_ja": "黙りやがれ、うるさいんだよ！",
-     "example_kana": "だまりやがれ、うるさいんだよ！",
-     "example_romaji": "damariyagare, urusain da yo!",
-     "example_id": "Diem lu, berisik banget!"
-    },
-    {
-     "condition": "Menghentikan omongan yang menyebalkan",
-     "context_meaning": "Tutup mulutmu!",
-     "example_ja": "これ以上しゃべるなら黙りやがれ。",
-     "example_kana": "これいじょうしゃべるならだまりやがれ。",
-     "example_romaji": "kore ijou shaberu nara damariyagare.",
-     "example_id": "Kalau ngomong terus, tutup mulutmu!"
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_df8abfca4eb3",
@@ -2217,24 +1643,6 @@
    "game_meaning": "Ngomong sama siapa",
    "theme": "Umum",
    "explanation": "「誰に向かって口聞いてんだ」 secara harfiah berarti 'kepada siapa kau bicara begitu?'. Ungkapan ini dipakai untuk menegur orang yang bicara kurang ajar atau tidak tahu tempat. Nadanya kasar dan mengancam.",
-   "contexts": [
-    {
-     "condition": "Menegur orang yang bicara kurang ajar",
-     "context_meaning": "Lu ngomong sama siapa hah?!",
-     "example_ja": "誰に向かって口聞いてんだ、お前！",
-     "example_kana": "だれにむかってくちきいてんだ、おまえ！",
-     "example_romaji": "Dare ni mukatte kuchi kiiten da, omae!",
-     "example_id": "Lu ngomong sama siapa hah, dasar kau!"
-    },
-    {
-     "condition": "Memarahi bawahan yang lancang",
-     "context_meaning": "Berani-beraninya kau!",
-     "example_ja": "誰に向かって口聞いてんだ、新人！",
-     "example_kana": "だれにむかってくちきいてんだ、しんじん！",
-     "example_romaji": "Dare ni mukatte kuchi kiiten da, shinjin!",
-     "example_id": "Lu ngomong sama siapa hah, anak baru!"
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_439379c411b2",
@@ -2296,32 +1704,6 @@
    "game_meaning": "Di",
    "theme": "Umum",
    "explanation": "Partikel で menempel pada kata benda untuk menunjukkan tempat terjadinya aksi, alat yang dipakai, atau bahan. Dalam bentuk sambung kalimat, で juga berfungsi sebagai penghubung yang berarti 'lalu' atau 'karena itu'.",
-   "contexts": [
-    {
-     "condition": "Menunjukkan tempat aksi berlangsung",
-     "context_meaning": "di",
-     "example_ja": "図書館で勉強します。",
-     "example_kana": "としょかんでべんきょうします。",
-     "example_romaji": "toshokan de benkyou shimasu.",
-     "example_id": "Saya belajar di perpustakaan."
-    },
-    {
-     "condition": "Menunjukkan alat atau cara",
-     "context_meaning": "dengan",
-     "example_ja": "ペンで名前を書いてください。",
-     "example_kana": "ぺんでなまえをかいてください。",
-     "example_romaji": "pen de namae o kaite kudasai.",
-     "example_id": "Tolong tulis nama dengan pena."
-    },
-    {
-     "condition": "Menghubungkan kalimat (bentuk sambung)",
-     "context_meaning": "lalu, karena itu",
-     "example_ja": "雨が降って、それで行きませんでした。",
-     "example_kana": "あめがふって、それでいきませんでした。",
-     "example_romaji": "ame ga futte, sore de ikimasen deshita.",
-     "example_id": "Hujan turun, karena itu saya tidak pergi."
-    }
-   ],
    "tags": [
     "col"
    ],
@@ -2377,24 +1759,6 @@
    "game_meaning": "Mesum",
    "theme": "Umum",
    "explanation": "「ど変態」 adalah 変態 (orang cabul/mesum) yang diberi awalan penekanan ど-. Kata ini menghina seseorang yang dianggap sangat mesum atau menyimpang. Nadanya kasar dan merendahkan.",
-   "contexts": [
-    {
-     "condition": "Menghina orang yang mesum",
-     "context_meaning": "Mesum tingkat dewa",
-     "example_ja": "あいつはど変態だな。",
-     "example_kana": "あいつはどへんたいだな。",
-     "example_romaji": "Aitsu wa dohentai da na.",
-     "example_id": "Orang itu mesum tingkat dewa ya."
-    },
-    {
-     "condition": "Bercanda kasar antarteman",
-     "context_meaning": "Cabul parah",
-     "example_ja": "ど変態め、近づくな！",
-     "example_kana": "どへんたいめ、ちかづくな！",
-     "example_romaji": "Dohentai me, chikazuku na!",
-     "example_id": "Dasar cabul parah, jangan mendekat!"
-    }
-   ],
    "tags": [],
    "pos": [
     "n",
@@ -2448,24 +1812,6 @@
    "game_meaning": "Minggir",
    "theme": "Umum",
    "explanation": "「どけ」 adalah bentuk perintah kasar dari 退く (どく, menyingkir). Dipakai saat kesal atau mendesak orang lain agar segera menyingkir dari jalan. Nadanya kasar sehingga tidak dipakai kepada atasan atau orang yang dihormati.",
-   "contexts": [
-    {
-     "condition": "Menyuruh orang menyingkir dengan kasar",
-     "context_meaning": "Minggir!",
-     "example_ja": "どけ！邪魔だ！",
-     "example_kana": "どけ！じゃまだ！",
-     "example_romaji": "Doke! Jamada!",
-     "example_id": "Minggir! Kau menghalangi!"
-    },
-    {
-     "condition": "Situasi mendesak di jalan",
-     "context_meaning": "Geser, lewat!",
-     "example_ja": "そこ、どけよ！急いでるんだ！",
-     "example_kana": "そこ、どけよ！いそいでるんだ！",
-     "example_romaji": "Soko, doke yo! Isoiderun da!",
-     "example_id": "Hei, minggir! Aku sedang buru-buru!"
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_0a5fe24722bd",
@@ -2514,24 +1860,6 @@
    "game_meaning": "Pelit",
    "theme": "Umum",
    "explanation": "どけち adalah bentuk penekanan dari けち (pelit) dengan awalan ど yang memperkuat makna. Bisa dipakai sebagai kata benda untuk menyebut orang yang sangat pelit, atau sebagai kata sifat untuk menggambarkan sifat kikir.",
-   "contexts": [
-    {
-     "condition": "Menyebut orang yang sangat pelit",
-     "context_meaning": "Si pelit",
-     "example_ja": "あいつはどけちで有名だ。",
-     "example_kana": "あいつはどけちでゆうめいだ。",
-     "example_romaji": "aitsu wa dokechi de yuumei da.",
-     "example_id": "Dia terkenal si pelit."
-    },
-    {
-     "condition": "Menggambarkan sifat kikir",
-     "context_meaning": "Pelit banget",
-     "example_ja": "そんなどけちなこと言うなよ。",
-     "example_kana": "そんなどけちなこというなよ。",
-     "example_romaji": "sonna dokechi na koto iu na yo.",
-     "example_id": "Jangan pelit banget ngomongnya."
-    }
-   ],
    "tags": [],
    "pos": [
     "n",
@@ -2597,32 +1925,6 @@
    "game_meaning": "Ilfeel",
    "theme": "Umum",
    "explanation": "「ドン引き」 menggambarkan reaksi mundur atau kaget karena ucapan atau perilaku seseorang yang membuat ilfeel atau jijik. Dalam konteks perfilman, kata ini juga berarti teknik kamera mundur untuk mengambil gambar lebih luas.",
-   "contexts": [
-    {
-     "condition": "Ilfeel karena perilaku seseorang",
-     "context_meaning": "Ilfeel parah",
-     "example_ja": "彼の話を聞いてドン引きした。",
-     "example_kana": "かれのはなしをきいてドンびきした。",
-     "example_romaji": "kare no hanashi o kiite donbiki shita.",
-     "example_id": "Aku ilfeel parah dengar ceritanya."
-    },
-    {
-     "condition": "Kaget sampai tak bisa berkata apa-apa",
-     "context_meaning": "Kaget sampai diam",
-     "example_ja": "その態度にはドン引きだよ。",
-     "example_kana": "そのたいどにはドンびきだよ。",
-     "example_romaji": "sono taido ni wa donbiki da yo.",
-     "example_id": "Sikapnya itu bikin aku kaget sampai nggak bisa ngomong."
-    },
-    {
-     "condition": "Teknik kamera mundur (perfilman)",
-     "context_meaning": "Kamera mundur",
-     "example_ja": "カメラをドン引きして撮る。",
-     "example_kana": "カメラをドンびきしてとる。",
-     "example_romaji": "kamera o donbiki shite toru.",
-     "example_id": "Merekam dengan menarik kamera mundur."
-    }
-   ],
    "tags": [
     "film",
     "tv"
@@ -2667,16 +1969,6 @@
    "game_meaning": "Tidak apa-apa",
    "theme": "Umum",
    "explanation": "「どんまい」 adalah ungkapan penghiburan yang berarti \"jangan dipikirkan\" atau \"santai aja\". Biasanya diucapkan kepada seseorang yang baru melakukan kesalahan kecil atau gagal.",
-   "contexts": [
-    {
-     "condition": "Menghibur teman yang gagal",
-     "context_meaning": "Santai aja",
-     "example_ja": "ミスしてもどんまいだよ。",
-     "example_kana": "ミスしてもどんまいだよ。",
-     "example_romaji": "Misu shite mo donmai da yo.",
-     "example_id": "Walaupun salah, santai aja kok."
-    }
-   ],
    "tags": [],
    "pos": [
     "int"
@@ -2740,32 +2032,6 @@
    "game_meaning": "Bodo amat",
    "theme": "Umum",
    "explanation": "どうでもいい secara harfiah berarti 'bagaimanapun juga baik', tetapi dalam pemakaian sehari-hari berarti 'tidak peduli' atau 'bodo amat'. Nadanya bisa sekadar acuh tak acuh, tapi juga bisa terdengar ketus atau meremehkan.",
-   "contexts": [
-    {
-     "condition": "Menyatakan tidak peduli",
-     "context_meaning": "Bodo amat",
-     "example_ja": "結果なんてどうでもいい。",
-     "example_kana": "けっかんてどうでもいい。",
-     "example_romaji": "kekka nante doudemoii.",
-     "example_id": "Soal hasil, bodo amat."
-    },
-    {
-     "condition": "Menanggapi pilihan dengan acuh",
-     "context_meaning": "Terserah",
-     "example_ja": "どっちでもどうでもいいよ。",
-     "example_kana": "どっちでもどうでもいいよ。",
-     "example_romaji": "dotchi demo doudemoii yo.",
-     "example_id": "Mana aja terserah."
-    },
-    {
-     "condition": "Meremehkan hal sepele",
-     "context_meaning": "Gak penting",
-     "example_ja": "そんなのどうでもいいことだ。",
-     "example_kana": "そんなのどうでもいいことだ。",
-     "example_romaji": "sonna no doudemoii koto da.",
-     "example_id": "Itu hal yang gak penting."
-    }
-   ],
    "tags": [
     "uk"
    ],
@@ -2819,25 +2085,6 @@
    "game_meaning": "Buka",
    "theme": "Umum",
    "explanation": "Kata ini berarti sedang buka atau beroperasi, biasanya muncul di papan tanda toko dan restoran untuk memberi tahu pembeli bahwa mereka menerima pelanggan. Bentuknya berupa kata benda yang berfungsi sebagai keterangan keadaan.",
-   "contexts": [
-    {
-     "condition": "Papan tanda di depan toko",
-     "context_meaning": "Buka (toko/restoran)",
-     "example_ja": "店の入り口に「営業中」の札がかかっている。",
-     "example_kana": "みせのいりぐちに「えいぎょうちゅう」のふだがかかっている。",
-     "example_romaji": "mise no iriguchi ni \"eigyouchuu\" no fuda ga kakatte iru.",
-     "example_id": "Di pintu masuk toko terpasang papan bertuliskan \"Buka\"."
-    },
-    {
-     "condition": "Memberi tahu jam operasional",
-     "context_ja": "",
-     "context_meaning": "Sedang beroperasi",
-     "example_ja": "このレストランは今も営業中です。",
-     "example_kana": "このレストランはいますぎょうちゅうです。",
-     "example_romaji": "kono resutoran wa ima eigyouchuu desu.",
-     "example_id": "Restoran ini sekarang sedang buka."
-    }
-   ],
    "tags": [],
    "pos": [
     "adj-no"
@@ -2888,24 +2135,6 @@
    "game_meaning": "Nge-like",
    "theme": "Umum",
    "explanation": "「ファボる」 berasal dari kata \"favorite\" dan berarti menekan tombol favorit atau like pada unggahan di media sosial. Kata ini populer di kalangan pengguna Twitter dan media sosial lainnya di Jepang.",
-   "contexts": [
-    {
-     "condition": "Menekan tombol like di media sosial",
-     "context_meaning": "Nge-like",
-     "example_ja": "このツイートをファボった。",
-     "example_kana": "このツイートをファボった。",
-     "example_romaji": "kono tsuuito o fabotta.",
-     "example_id": "Aku sudah nge-like tweet ini."
-    },
-    {
-     "condition": "Meminta teman untuk like",
-     "context_meaning": "Like, ya",
-     "example_ja": "よかったらファボってね。",
-     "example_kana": "よかったらファボってね。",
-     "example_romaji": "yokattara fabotte ne.",
-     "example_id": "Kalau suka, like, ya."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_fb3ca2e3c966",
@@ -2956,24 +2185,6 @@
    "game_meaning": "FamilyMart",
    "theme": "Tempat",
    "explanation": "「ファミマ」 adalah singkatan umum dari FamilyMart, jaringan minimarket besar di Jepang. Orang Jepang sering memakai sebutan ini dalam percakapan sehari-hari karena lebih singkat dan akrab.",
-   "contexts": [
-    {
-     "condition": "Menyebut toko minimarket",
-     "context_meaning": "FamilyMart",
-     "example_ja": "ファミマでおにぎりを買った。",
-     "example_kana": "ファミマでおにぎりをかった。",
-     "example_romaji": "famima de onigiri o katta.",
-     "example_id": "Aku beli onigiri di FamilyMart."
-    },
-    {
-     "condition": "Mengajak bertemu di minimarket",
-     "context_meaning": "FamilyMart",
-     "example_ja": "ファミマの前で待ち合わせしよう。",
-     "example_kana": "ファミマのまえでまちあわせしよう。",
-     "example_romaji": "famima no mae de machiawase shiyou.",
-     "example_id": "Kita janjian ketemu di depan FamilyMart, yuk."
-    }
-   ],
    "tags": [
     "company"
    ],
@@ -3028,24 +2239,6 @@
    "game_meaning": "Kurang ajar",
    "theme": "Umum",
    "explanation": "「ふざけるな」 adalah bentuk larangan (〜な) dari kata kerja ふざける (bercanda, bermain-main). Dipakai untuk menegur dengan keras orang yang dianggap tidak serius atau melewati batas. Nadanya kasar dan menantang.",
-   "contexts": [
-    {
-     "condition": "Menegur orang yang bercanda keterlaluan",
-     "context_meaning": "Jangan main-main!",
-     "example_ja": "ふざけるな！今は冗談を言う時じゃない。",
-     "example_kana": "ふざけるな！いまはじょうだんをいうときじゃない。",
-     "example_romaji": "Fuzakeruna! Ima wa jōdan o iu toki ja nai.",
-     "example_id": "Jangan main-main! Sekarang bukan waktunya bercanda."
-    },
-    {
-     "condition": "Marah karena sikap kurang ajar",
-     "context_meaning": "Kurang ajar!",
-     "example_ja": "お前、ふざけるなよ！",
-     "example_kana": "おまえ、ふざけるなよ！",
-     "example_romaji": "Omae, fuzakeruna yo!",
-     "example_id": "Hei kau, jangan kurang ajar!"
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_3df8d1ec7ea1",
@@ -3094,24 +2287,6 @@
    "game_meaning": "Penanda subjek",
    "theme": "Umum",
    "explanation": "Partikel が menandai subjek atau pelaku dari suatu tindakan atau keadaan. Dalam kalimat majemuk, が juga berfungsi sebagai konjungsi yang berarti 'tetapi' atau 'namun'.",
-   "contexts": [
-    {
-     "condition": "Menandai subjek kalimat",
-     "context_meaning": "yang (sebagai subjek)",
-     "example_ja": "猫がいます。",
-     "example_kana": "ねこがいます。",
-     "example_romaji": "Neko ga imasu.",
-     "example_id": "Ada kucing."
-    },
-    {
-     "condition": "Sebagai konjungsi pertentangan",
-     "context_meaning": "tetapi",
-     "example_ja": "安いですが、おいしいです。",
-     "example_kana": "やすいですが、おいしいです。",
-     "example_romaji": "Yasui desu ga, oishii desu.",
-     "example_id": "Murah, tetapi enak."
-    }
-   ],
    "tags": [],
    "pos": [
     "prt",
@@ -3165,24 +2340,6 @@
    "game_meaning": "Melotot",
    "theme": "Umum",
    "explanation": "ガン飛ばす berarti menatap seseorang dengan tajam dan menantang, biasanya untuk memancing keributan. Kata ガン adalah bunyi tembakan, menggambarkan tatapan yang 'menembak' lawan.",
-   "contexts": [
-    {
-     "condition": "Menatap tajam untuk menantang",
-     "context_meaning": "Melotot menantang",
-     "example_ja": "知らない男にガン飛ばされた。",
-     "example_kana": "しらないおとこにがんとばされた。",
-     "example_romaji": "shiranai otoko ni gantobasareta.",
-     "example_id": "Gue dilototin sama cowok yang gak dikenal."
-    },
-    {
-     "condition": "Memicu perkelahian lewat tatapan",
-     "context_meaning": "Ngajak ribut lewat tatapan",
-     "example_ja": "そんなにガン飛ばすなよ。",
-     "example_kana": "そんなにがんとばすなよ。",
-     "example_romaji": "sonna ni gantobasu na yo.",
-     "example_id": "Jangan ngajak ribut lewat tatapan gitu."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_0bfdcb83e133",
@@ -3231,24 +2388,6 @@
    "game_meaning": "Super",
    "theme": "Umum",
    "explanation": "激 adalah prefiks yang dipakai untuk menambahkan makna 'sangat' atau 'ekstrem' pada kata setelahnya, seperti 激安 (murah banget) atau 激痛 (sakit sekali). Kata ini tidak berdiri sendiri dan selalu menempel pada kata lain.",
-   "contexts": [
-    {
-     "condition": "Menekankan harga yang sangat murah",
-     "context_meaning": "sangat (murah)",
-     "example_ja": "この店は激安で有名だ。",
-     "example_kana": "このみせはげきやすでゆうめいだ。",
-     "example_romaji": "kono mise wa geKIyasu de yuumei da.",
-     "example_id": "Toko ini terkenal karena harganya murah banget."
-    },
-    {
-     "condition": "Menekankan rasa sakit yang hebat",
-     "context_meaning": "ekstrem (sakit)",
-     "example_ja": "朝から激痛で動けない。",
-     "example_kana": "あさからげきつうでうごけない。",
-     "example_romaji": "asa kara gekitsuu de ugokenai.",
-     "example_id": "Dari pagi sakitnya luar biasa sampai tidak bisa bergerak."
-    }
-   ],
    "tags": [],
    "pos": [
     "pref"
@@ -3302,24 +2441,6 @@
    "game_meaning": "Brengsek",
    "theme": "Umum",
    "explanation": "「げす」 adalah kata arkais yang berarti orang bermoral rendah atau brengsek. Pada masa lalu kata ini juga dipakai untuk menyebut orang dari kelas sosial rendah seperti petani. Kini penggunaannya jarang dan bernada merendahkan.",
-   "contexts": [
-    {
-     "condition": "Menyebut orang bermoral rendah",
-     "context_meaning": "Manusia rendah",
-     "example_ja": "げすな真似はやめろ。",
-     "example_kana": "げすなまねはやめろ。",
-     "example_romaji": "Gesu na mane wa yamero.",
-     "example_id": "Berhenti melakukan perbuatan rendah."
-    },
-    {
-     "condition": "Menyebut orang dari kelas rendah (arkaik)",
-     "context_meaning": "Rakyat jelata",
-     "example_ja": "昔はげすと呼ばれる身分もあった。",
-     "example_kana": "むかしはげすとよばれるみぶんもあった。",
-     "example_romaji": "Mukashi wa gesu to yobareru mibun mo atta.",
-     "example_id": "Dahulu ada juga kelas sosial yang disebut 'gesu'."
-    }
-   ],
    "tags": [
     "arch"
    ],
@@ -3373,24 +2494,6 @@
    "game_meaning": "Lima menit",
    "theme": "Umum",
    "explanation": "五分 (ごふん) berarti lima menit, satuan waktu. Kata ini dibentuk dari 五 (lima) dan 分 (menit). Dalam konteks lain, 五分 juga bisa berarti 'setengah' atau 'lima bagian', tetapi sebagai penunjuk waktu dibaca ごふん.",
-   "contexts": [
-    {
-     "condition": "Menyebut durasi waktu",
-     "context_meaning": "Lima menit",
-     "example_ja": "五分後に出発します。",
-     "example_kana": "ごふんごにしゅっぱつします。",
-     "example_romaji": "Gofun go ni shuppatsu shimasu.",
-     "example_id": "Kami akan berangkat lima menit lagi."
-    },
-    {
-     "condition": "Menyebut waktu tertentu",
-     "context_meaning": "Lewat lima menit",
-     "example_ja": "三時五分です。",
-     "example_kana": "さんじごふんです。",
-     "example_romaji": "Sanji gofun desu.",
-     "example_id": "Sekarang pukul tiga lewat lima menit."
-    }
-   ],
    "tags": [],
    "pos": [
     "n"
@@ -3443,24 +2546,6 @@
    "game_meaning": "Lima juta",
    "theme": "Umum",
    "explanation": "五百万 (ごひゃくまん) berarti lima juta (5.000.000), dibentuk dari 五百 (lima ratus) dan 万 (sepuluh ribu). Kata ini ditandai sebagai bentuk arkais (arch), sehingga kini lebih jarang muncul dalam percakapan sehari-hari. Dalam teks lama, kata ini juga bisa bermakna kiasan 'banyak sekali'.",
-   "contexts": [
-    {
-     "condition": "Menyebut jumlah angka",
-     "context_meaning": "Lima juta",
-     "example_ja": "賞金は五百万円だった。",
-     "example_kana": "しょうきんはごひゃくまんえんだった。",
-     "example_romaji": "Shoukin wa gohyakuman en datta.",
-     "example_id": "Hadiah uangnya lima juta yen."
-    },
-    {
-     "condition": "Kiasan jumlah sangat banyak",
-     "context_meaning": "Banyak sekali",
-     "example_ja": "五百万の民が集まった。",
-     "example_kana": "ごひゃくまんのたみがあつまった。",
-     "example_romaji": "Gohyakuman no tami ga atsumatta.",
-     "example_id": "Rakyat yang tak terhitung banyaknya berkumpul."
-    }
-   ],
    "tags": [
     "arch"
    ],
@@ -3514,24 +2599,6 @@
    "game_meaning": "Jam setengah enam",
    "theme": "Umum",
    "explanation": "Menyatakan waktu pukul 5 lewat 30 menit, atau dalam bahasa Indonesia 'jam setengah enam'. Dibentuk dari 五時 (jam lima) dan 半 (setengah). Perhatikan perbedaan cara pandang: bahasa Jepang menyebut 'jam lima + setengah', bukan 'setengah menuju enam'.",
-   "contexts": [
-    {
-     "condition": "Menyebut waktu kegiatan",
-     "context_meaning": "jam setengah enam",
-     "example_ja": "五時半におきます。",
-     "example_kana": "ごじはんにおきます。",
-     "example_romaji": "Gojihan ni okimasu.",
-     "example_id": "Saya bangun jam setengah enam."
-    },
-    {
-     "condition": "Menanyakan waktu",
-     "context_meaning": "jam setengah enam",
-     "example_ja": "いま五時半です。",
-     "example_kana": "いまごじはんです。",
-     "example_romaji": "Ima gojihan desu.",
-     "example_id": "Sekarang jam setengah enam."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_011c4ec25baf",
@@ -3580,24 +2647,6 @@
    "game_meaning": "Jam lima lewat sepuluh",
    "theme": "Umum",
    "explanation": "Menyatakan waktu pukul 5 lewat 10 menit. Dibentuk dari 五時 (jam lima) dan 十分 (sepuluh menit). Perhatikan bunyi じゅっぷん untuk 'sepuluh menit'.",
-   "contexts": [
-    {
-     "condition": "Menyebut waktu kegiatan",
-     "context_meaning": "jam lima lewat sepuluh menit",
-     "example_ja": "五時十分にでます。",
-     "example_kana": "ごじじゅっぷんにでます。",
-     "example_romaji": "Goji juppun ni demasu.",
-     "example_id": "Saya berangkat jam lima lewat sepuluh menit."
-    },
-    {
-     "condition": "Menanyakan waktu",
-     "context_meaning": "jam lima lewat sepuluh menit",
-     "example_ja": "いま五時十分です。",
-     "example_kana": "いまごじじゅっぷんです。",
-     "example_romaji": "Ima goji juppun desu.",
-     "example_id": "Sekarang jam lima lewat sepuluh menit."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_a94cd0ec1e21",
@@ -3646,24 +2695,6 @@
    "game_meaning": "Jam lima lewat lima belas",
    "theme": "Umum",
    "explanation": "Menyatakan waktu pukul 5 lewat 15 menit. Dibentuk dari 五時 (jam lima) dan 十五分 (lima belas menit). Perhatikan bunyi ふん setelah 五.",
-   "contexts": [
-    {
-     "condition": "Menyebut waktu kegiatan",
-     "context_meaning": "jam lima lewat lima belas menit",
-     "example_ja": "五時十五分にあいましょう。",
-     "example_kana": "ごじじゅうごふんにあいましょう。",
-     "example_romaji": "Goji juugofun ni aimashou.",
-     "example_id": "Ayo bertemu jam lima lewat lima belas menit."
-    },
-    {
-     "condition": "Menanyakan waktu",
-     "context_meaning": "jam lima lewat lima belas menit",
-     "example_ja": "いま五時十五分です。",
-     "example_kana": "いまごじじゅうごふんです。",
-     "example_romaji": "Ima goji juugofun desu.",
-     "example_id": "Sekarang jam lima lewat lima belas menit."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_8656b81cbcd7",
@@ -3712,24 +2743,6 @@
    "game_meaning": "Jam lima lewat tiga puluh",
    "theme": "Umum",
    "explanation": "Menyatakan waktu pukul 5 lewat 30 menit. Dibentuk dari 五時 (jam lima) dan 三十分 (tiga puluh menit). Sama artinya dengan 五時半 (jam setengah enam).",
-   "contexts": [
-    {
-     "condition": "Menyebut waktu kegiatan",
-     "context_meaning": "jam lima lewat tiga puluh menit",
-     "example_ja": "五時三十分にかえります。",
-     "example_kana": "ごじさんじゅっぷんにかえります。",
-     "example_romaji": "Goji sanjuppun ni kaerimasu.",
-     "example_id": "Saya pulang jam lima lewat tiga puluh menit."
-    },
-    {
-     "condition": "Menanyakan waktu",
-     "context_meaning": "jam lima lewat tiga puluh menit",
-     "example_ja": "いま五時三十分です。",
-     "example_kana": "いまごじさんじゅっぷんです。",
-     "example_romaji": "Ima goji sanjuppun desu.",
-     "example_id": "Sekarang jam lima lewat tiga puluh menit."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_14098f49a083",
@@ -3778,24 +2791,6 @@
    "game_meaning": "Lima ratus ribu",
    "theme": "Umum",
    "explanation": "Angka 500.000 dalam bahasa Jepang. Dibentuk dari 五十 (lima puluh) dan 万 (sepuluh ribu), sehingga 50 × 10.000 = 500.000. Umum dipakai untuk harga, gaji, atau tabungan.",
-   "contexts": [
-    {
-     "condition": "Menyebut harga",
-     "context_meaning": "lima ratus ribu",
-     "example_ja": "このカメラは五十万です。",
-     "example_kana": "このかめらはごじゅうまんです。",
-     "example_romaji": "Kono kamera wa gojuuman desu.",
-     "example_id": "Kamera ini lima ratus ribu."
-    },
-    {
-     "condition": "Menyebut tabungan",
-     "context_meaning": "lima ratus ribu",
-     "example_ja": "五十万えんためました。",
-     "example_kana": "ごじゅうまんえんためました。",
-     "example_romaji": "Gojuuman en tamemashita.",
-     "example_id": "Saya menabung lima ratus ribu yen."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_44192460f3bb",
@@ -3844,24 +2839,6 @@
    "game_meaning": "Penanda topik",
    "theme": "Umum",
    "explanation": "Partikel は menandai topik kalimat, yaitu hal yang sedang dibicarakan. Kata setelah は adalah penjelasan atau komentar tentang topik tersebut. Selain menandai topik, は juga bisa menyatakan kontras dengan hal lain.",
-   "contexts": [
-    {
-     "condition": "Menandai topik pembicaraan",
-     "context_meaning": "adapun (topik)",
-     "example_ja": "私は学生です。",
-     "example_kana": "わたしはがくせいです。",
-     "example_romaji": "Watashi wa gakusei desu.",
-     "example_id": "Saya adalah pelajar."
-    },
-    {
-     "condition": "Menyatakan kontras",
-     "context_meaning": "kalau (sebagai perbandingan)",
-     "example_ja": "肉は食べますが、魚は食べません。",
-     "example_kana": "にくはたべますが、さかなはたべません。",
-     "example_romaji": "Niku wa tabemasu ga, sakana wa tabemasen.",
-     "example_id": "Daging saya makan, tapi ikan tidak."
-    }
-   ],
    "tags": [],
    "pos": [
     "prt"
@@ -3901,16 +2878,6 @@
    "game_meaning": "Delapan ratus ribu",
    "theme": "Umum",
    "explanation": "八十万 (はちじゅうまん) adalah bilangan delapan ratus ribu (800.000). Kata ini dibentuk dari 八十 (delapan puluh) ditambah 万 (sepuluh ribu), sehingga 80 × 10.000. Dipakai dalam konteks hitungan jumlah, harga, atau statistik.",
-   "contexts": [
-    {
-     "condition": "Menyebut jumlah angka",
-     "context_meaning": "Delapan ratus ribu",
-     "example_ja": "人口は八十万人です。",
-     "example_kana": "じんこうははちじゅうまんにんです。",
-     "example_romaji": "Jinkou wa hachijuuman nin desu.",
-     "example_id": "Populasinya delapan ratus ribu orang."
-    }
-   ],
    "tags": [],
    "pos": [
     "num"
@@ -3961,24 +2928,6 @@
    "game_meaning": "Delapan puluh ribu",
    "theme": "Umum",
    "explanation": "八万 (はちまん) adalah bilangan delapan puluh ribu (80.000). Dalam bahasa Jepang, angka besar disusun dengan satuan 万 (man = sepuluh ribu), sehingga 八万 berarti 8 × 10.000. Selain sebagai angka, kata ini kadang dipakai secara kiasan untuk menyatakan jumlah yang sangat banyak.",
-   "contexts": [
-    {
-     "condition": "Menyebut jumlah angka",
-     "context_meaning": "Delapan puluh ribu",
-     "example_ja": "この車は八万円です。",
-     "example_kana": "このくるまははちまんえんです。",
-     "example_romaji": "Kono kuruma wa hachiman en desu.",
-     "example_id": "Mobil ini harganya delapan puluh ribu yen."
-    },
-    {
-     "condition": "Kiasan jumlah sangat banyak",
-     "context_meaning": "Banyak sekali",
-     "example_ja": "八万の敵が押し寄せた。",
-     "example_kana": "はちまんのてきがおしよせた。",
-     "example_romaji": "Hachiman no teki ga oshiyoseta.",
-     "example_id": "Musuh yang tak terhitung banyaknya menyerbu."
-    }
-   ],
    "tags": [],
    "pos": [
     "n"
@@ -4029,24 +2978,6 @@
    "game_meaning": "Mual",
    "theme": "Umum",
    "explanation": "吐き気がする secara harfiah berarti 'muncul rasa mau muntah', dipakai untuk kondisi fisik mual. Dalam konteks kiasan, bisa juga menggambarkan rasa jijik atau muak terhadap sesuatu.",
-   "contexts": [
-    {
-     "condition": "Kondisi fisik mual",
-     "context_meaning": "Mual",
-     "example_ja": "船に乗って吐き気がする。",
-     "example_kana": "ふねにのってはきけがする。",
-     "example_romaji": "fune ni notte hakike ga suru.",
-     "example_id": "Naik kapal jadi mual."
-    },
-    {
-     "condition": "Rasa jijik kiasan",
-     "context_meaning": "Bikin mual (jijik)",
-     "example_ja": "あの話を聞くと吐き気がする。",
-     "example_kana": "あのはなしをきくとはきけがする。",
-     "example_romaji": "ano hanashi o kiku to hakike ga suru.",
-     "example_id": "Dengar cerita itu bikin mual."
-    }
-   ],
    "tags": [],
    "pos": [
     "exp",
@@ -4087,16 +3018,6 @@
    "game_meaning": "Delapan juta",
    "theme": "Umum",
    "explanation": "八百万 (はっぴゃくまん) adalah bilangan delapan juta (8.000.000). Kata ini dibentuk dari 八百 (delapan ratus) dan 万 (sepuluh ribu). Perhatikan bahwa 八百万 juga muncul dalam istilah mitologi 八百万の神 (yaoyorozu no kami) yang dibaca berbeda, tetapi sebagai angka biasa dibaca はっぴゃくまん.",
-   "contexts": [
-    {
-     "condition": "Menyebut jumlah angka",
-     "context_meaning": "Delapan juta",
-     "example_ja": "その都市の人口は八百万だ。",
-     "example_kana": "そのとしのじんこうははっぴゃくまんだ。",
-     "example_romaji": "Sono toshi no jinkou wa happyakuman da.",
-     "example_id": "Populasi kota itu delapan juta."
-    }
-   ],
    "tags": [],
    "pos": [
     "num"
@@ -4147,24 +3068,6 @@
    "game_meaning": "Penanda arah",
    "theme": "Umum",
    "explanation": "Partikel へ menandai arah atau tujuan dari suatu gerakan, biasanya diikuti kata kerja yang menyatakan perpindahan. Dibaca 'e', bukan 'he', ketika berfungsi sebagai partikel.",
-   "contexts": [
-    {
-     "condition": "Menandai arah gerakan",
-     "context_meaning": "ke arah",
-     "example_ja": "学校へ行きます。",
-     "example_kana": "がっこうへいきます。",
-     "example_romaji": "Gakkō e ikimasu.",
-     "example_id": "Pergi ke sekolah."
-    },
-    {
-     "condition": "Menandai tujuan surat/pesan",
-     "context_meaning": "kepada",
-     "example_ja": "母へ手紙を書きます。",
-     "example_kana": "ははへてがみをかきます。",
-     "example_romaji": "Haha e tegami o kakimasu.",
-     "example_id": "Menulis surat kepada ibu."
-    }
-   ],
    "tags": [],
    "pos": [
     "prt"
@@ -4217,24 +3120,6 @@
    "game_meaning": "Minggir",
    "theme": "Umum",
    "explanation": "引っ込め adalah bentuk perintah kasar dari 引っ込む (menarik diri/masuk ke dalam). Dipakai untuk menyuruh orang menyingkir atau mundur dengan nada membentak.",
-   "contexts": [
-    {
-     "condition": "Menyuruh menyingkir",
-     "context_meaning": "Minggir!",
-     "example_ja": "邪魔だ、引っ込め！",
-     "example_kana": "じゃまだ、ひっこめ！",
-     "example_romaji": "jama da, hikkome!",
-     "example_id": "Ganggu, minggir!"
-    },
-    {
-     "condition": "Menyuruh mundur dari pertarungan",
-     "context_meaning": "Mundur sana!",
-     "example_ja": "お前は引っ込め、俺がやる。",
-     "example_kana": "おまえはひっこめ、おれがやる。",
-     "example_romaji": "omae wa hikkome, ore ga yaru.",
-     "example_id": "Kamu mundur sana, gue yang urus."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_e34dd58ed231",
@@ -4272,16 +3157,6 @@
    "game_meaning": "Jomblo",
    "theme": "Umum",
    "explanation": "「非リア」 adalah singkatan dari 非リア充 yang berarti orang yang tidak sukses secara sosial, sering dianggap jomblo atau kurang bergaul. Kata ini merupakan kebalikan dari リア充 yang berarti orang dengan hidup sosial yang memuaskan.",
-   "contexts": [
-    {
-     "condition": "Menyebut diri sebagai orang yang kurang bergaul",
-     "context_meaning": "Jomblo, kurang beruntung",
-     "example_ja": "俺は非リアだから、休日は家にいる。",
-     "example_kana": "おれはひりあだから、きゅうじつは いえにいる。",
-     "example_romaji": "Ore wa hiria da kara, kyuujitsu wa ie ni iru.",
-     "example_id": "Aku jomblo, jadi hari libur di rumah aja."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_080cbb79ef91",
@@ -4330,24 +3205,6 @@
    "game_meaning": "Perusahaan sehat",
    "theme": "Umum",
    "explanation": "ホワイト企業 adalah istilah yang menggambarkan perusahaan yang memperlakukan karyawannya dengan baik, seperti gaji layak, jam kerja wajar, dan keseimbangan kerja-hidup yang sehat. Kata ini sering dipakai sebagai pembanding positif terhadap ブラック企業.",
-   "contexts": [
-    {
-     "condition": "Memuji perusahaan yang memperlakukan karyawan dengan baik",
-     "context_meaning": "perusahaan ramah karyawan",
-     "example_ja": "彼の会社はホワイト企業で有名だ。",
-     "example_kana": "かれのかいしゃはホワイトきぎょうでゆうめいだ。",
-     "example_romaji": "kare no kaisha wa howaitokigyou de yuumei da.",
-     "example_id": "Perusahaannya terkenal sebagai perusahaan ramah karyawan."
-    },
-    {
-     "condition": "Membandingkan kondisi kerja",
-     "context_meaning": "perusahaan sehat",
-     "example_ja": "残業が少ないホワイト企業に転職したい。",
-     "example_kana": "ざんぎょうがすくないホワイトきぎょうにてんしょくしたい。",
-     "example_romaji": "zangyou ga sukunai howaitokigyou ni tenshoku shitai.",
-     "example_id": "Aku ingin pindah kerja ke perusahaan sehat yang lemburnya sedikit."
-    }
-   ],
    "tags": [],
    "pos": [
     "n"
@@ -4398,24 +3255,6 @@
    "game_meaning": "Satu juta",
    "theme": "Umum",
    "explanation": "百万 adalah bilangan yang berarti satu juta (1.000.000). Kata ini juga bisa dipakai secara kiasan untuk menyatakan jumlah yang sangat banyak.",
-   "contexts": [
-    {
-     "condition": "Menyatakan jumlah angka",
-     "context_meaning": "satu juta",
-     "example_ja": "百万円を貯めました。",
-     "example_kana": "ひゃくまんえんをためました。",
-     "example_romaji": "Hyakuman en o tamemashita.",
-     "example_id": "Saya menabung satu juta yen."
-    },
-    {
-     "condition": "Kiasan jumlah banyak",
-     "context_meaning": "sangat banyak",
-     "example_ja": "百万回言ったでしょう。",
-     "example_kana": "ひゃくまんかいいったでしょう。",
-     "example_romaji": "Hyakuman kai itta deshō.",
-     "example_id": "Sudah kubilang sampai jutaan kali, kan."
-    }
-   ],
    "tags": [],
    "pos": [
     "num",
@@ -4469,24 +3308,6 @@
    "game_meaning": "Jangan belagu",
    "theme": "Umum",
    "explanation": "イキんな berasal dari kata slang イキる (berlagak jago/beringas) ditambah な sebagai larangan kasar. Dipakai untuk menegur orang yang sok berani atau sok jago.",
-   "contexts": [
-    {
-     "condition": "Menegur orang yang sok jago",
-     "context_meaning": "Jangan belagu lu!",
-     "example_ja": "イキんなよ、まだ何もしてないだろ。",
-     "example_kana": "いきんなよ、まだなにもしてないだろ。",
-     "example_romaji": "ikin na yo, mada nanimo shitenai daro.",
-     "example_id": "Jangan belagu lu, belum ngapa-ngapain juga."
-    },
-    {
-     "condition": "Menenangkan teman yang mau berkelahi",
-     "context_meaning": "Jangan sok jago",
-     "example_ja": "イキんなって、落ち着けよ。",
-     "example_kana": "いきんなって、おちつけよ。",
-     "example_romaji": "ikin na tte, ochitsuke yo.",
-     "example_id": "Jangan sok jago deh, tenang aja."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_48d584c44ec6",
@@ -4537,24 +3358,6 @@
    "game_meaning": "Gak jelas",
    "theme": "Umum",
    "explanation": "Ungkapan kasar yang dipakai saat seseorang sama sekali tidak mengerti atau merasa ucapan lawan bicara tidak masuk akal. Nadanya kesal dan menyerang, biasanya diucapkan dalam pertengkaran atau saat emosi.",
-   "contexts": [
-    {
-     "condition": "Kesal karena ucapan lawan tidak masuk akal",
-     "context_meaning": "Gak jelas banget sih!",
-     "example_ja": "そんなこと言われても意味わかんねーよ。",
-     "example_kana": "そんなこといわれてもいみわかんねーよ。",
-     "example_romaji": "sonna koto iwarete mo imi wakannee yo.",
-     "example_id": "Dibilang begitu pun, gak jelas banget sih!"
-    },
-    {
-     "condition": "Tidak mengerti penjelasan yang berbelit",
-     "context_meaning": "Gak ngerti maksudnya",
-     "example_ja": "お前の説明、意味わかんねー。",
-     "example_kana": "おまえのせつめい、いみわかんねー。",
-     "example_romaji": "omae no setsumei, imi wakannee.",
-     "example_id": "Penjelasan lu gak jelas banget sih."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_709db007a8dd",
@@ -4603,24 +3406,6 @@
    "game_meaning": "Satu menit",
    "theme": "Umum",
    "explanation": "一分 (いっぷん) berarti satu menit, satuan waktu. Kata ini dibentuk dari 一 (satu) dan 分 (menit). Perhatikan bahwa 分 memiliki banyak cara baca dan makna lain (misalnya 'bagian' atau 'porsi'), tetapi dalam konteks waktu dibaca ぷん.",
-   "contexts": [
-    {
-     "condition": "Menyebut durasi waktu",
-     "context_meaning": "Satu menit",
-     "example_ja": "一分だけ待ってください。",
-     "example_kana": "いっぷんだけまってください。",
-     "example_romaji": "Ippun dake matte kudasai.",
-     "example_id": "Tolong tunggu satu menit saja."
-    },
-    {
-     "condition": "Menyebut waktu tertentu",
-     "context_meaning": "Lewat satu menit",
-     "example_ja": "今、一時一分です。",
-     "example_kana": "いま、いちじいっぷんです。",
-     "example_romaji": "Ima, ichiji ippun desu.",
-     "example_id": "Sekarang pukul satu lewat satu menit."
-    }
-   ],
    "tags": [],
    "pos": [
     "n"
@@ -4660,16 +3445,6 @@
    "game_meaning": "Sepuluh juta",
    "theme": "Umum",
    "explanation": "一千万 (いっせんまん) berarti sepuluh juta (10.000.000). Kata ini dibentuk dari 一千 (seribu) dan 万 (sepuluh ribu), sehingga 1.000 × 10.000. Dipakai dalam konteks jumlah besar seperti uang, populasi, atau statistik.",
-   "contexts": [
-    {
-     "condition": "Menyebut jumlah angka",
-     "context_meaning": "Sepuluh juta",
-     "example_ja": "一千万円を稼いだ。",
-     "example_kana": "いっせんまんえんをかせいだ。",
-     "example_romaji": "Issenman en o kaseida.",
-     "example_id": "Dia menghasilkan sepuluh juta yen."
-    }
-   ],
    "tags": [],
    "pos": [
     "num"
@@ -4720,24 +3495,6 @@
    "game_meaning": "Pelanggan nyebelin",
    "theme": "Umum",
    "explanation": "痛客 adalah istilah slang untuk pelanggan yang perilakunya menyebalkan, memalukan, atau menuntut berlebihan. Kata ini banyak dipakai oleh pekerja di bidang layanan, seperti staf toko atau restoran, saat mengeluh tentang pelanggan.",
-   "contexts": [
-    {
-     "condition": "Mengeluh tentang pelanggan yang bertingkah berlebihan",
-     "context_meaning": "pelanggan menyebalkan",
-     "example_ja": "今日は痛客ばかりで疲れた。",
-     "example_kana": "きょうはいたきゃくばかりでつかれた。",
-     "example_romaji": "kyou wa itakyaku bakari de tsukareta.",
-     "example_id": "Hari ini pelanggannya menyebalkan semua, aku capek."
-    },
-    {
-     "condition": "Membicarakan pelanggan yang memalukan",
-     "context_meaning": "pelanggan bermasalah",
-     "example_ja": "店員に怒鳴るなんて痛客すぎる。",
-     "example_kana": "てんいんにどなるなんていたきゃくすぎる。",
-     "example_romaji": "ten'in ni donaru nante itakyaku sugiru.",
-     "example_id": "Membentak pegawai toko itu keterlaluan, pelanggan bermasalah banget."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_9a47fdcb6842",
@@ -4777,16 +3534,6 @@
    "game_meaning": "Dah",
    "theme": "Umum",
    "explanation": "「じゃあね」 adalah ungkapan perpisahan yang akrab dan santai, sering dipakai di antara teman. Kata ini merupakan gabungan dari じゃあ (kalau begitu) dan ね (partikel penegas).",
-   "contexts": [
-    {
-     "condition": "Pamit kepada teman",
-     "context_meaning": "Dah, sampai nanti",
-     "example_ja": "もう行くね。じゃあね。",
-     "example_kana": "もういくね。じゃあね。",
-     "example_romaji": "Mou iku ne. Jaa ne.",
-     "example_id": "Aku pergi dulu ya. Dah, sampai nanti."
-    }
-   ],
    "tags": [
     "fam"
    ],
@@ -4841,24 +3588,6 @@
    "game_meaning": "Ganggu",
    "theme": "Umum",
    "explanation": "「じゃまだ」 berasal dari kata 邪魔 (じゃま, gangguan) ditambah だ. Dipakai untuk mengomeli orang yang dianggap menghalangi atau mengganggu. Bentuk ini kasar dan biasanya diucapkan dengan nada kesal.",
-   "contexts": [
-    {
-     "condition": "Mengomeli orang yang menghalangi",
-     "context_meaning": "Kau ini ngalangin aja!",
-     "example_ja": "じゃまだ、あっち行け！",
-     "example_kana": "じゃまだ、あっちいけ！",
-     "example_romaji": "Jamada, atchi ike!",
-     "example_id": "Kau ngalangin aja, sana pergi!"
-    },
-    {
-     "condition": "Merasa terganggu saat sibuk",
-     "context_meaning": "Ganggu banget!",
-     "example_ja": "今忙しいんだ、じゃまだ！",
-     "example_kana": "いまいそがしいんだ、じゃまだ！",
-     "example_romaji": "Ima isogashii n da, jamada!",
-     "example_id": "Aku sedang sibuk, jangan ganggu!"
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_afbdfa736dc0",
@@ -4907,24 +3636,6 @@
    "game_meaning": "Gaya jirai",
    "theme": "Umum",
    "explanation": "地雷系 adalah istilah untuk gaya fashion yang terlihat manis dan imut, tetapi diasosiasikan dengan kepribadian yang labil atau berisiko. Kata ini berasal dari 地雷 (ranjau) dan sering dipakai untuk menggambarkan tren fashion anak muda Jepang.",
-   "contexts": [
-    {
-     "condition": "Membicarakan gaya fashion",
-     "context_meaning": "gaya fashion manis tapi berisiko",
-     "example_ja": "最近は地雷系のファッションが流行っている。",
-     "example_kana": "さいきんはじらいけいのファッションがはやっている。",
-     "example_romaji": "saikin wa jiraikei no fasshon ga hayatte iru.",
-     "example_id": "Belakangan ini fashion gaya jirai sedang tren."
-    },
-    {
-     "condition": "Menggambarkan tipe orang",
-     "context_meaning": "tipe manis tapi labil",
-     "example_ja": "あの子は地雷系っぽい雰囲気がある。",
-     "example_kana": "あのこはじらいけいっぽいふんいきがある。",
-     "example_romaji": "ano ko wa jiraikei ppoi fun'iki ga aru.",
-     "example_id": "Anak itu punya aura tipe manis tapi labil."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_d31de1e9106b",
@@ -4973,24 +3684,6 @@
    "game_meaning": "Tutup",
    "theme": "Umum",
    "explanation": "Secara harfiah berarti sedang dalam persiapan, tetapi di papan toko dan restoran kata ini dipakai untuk menandakan bahwa tempat tersebut belum buka. Pembeli memahami bahwa mereka belum menerima pelanggan saat itu.",
-   "contexts": [
-    {
-     "condition": "Papan tanda toko yang belum buka",
-     "context_meaning": "Tutup / sedang persiapan",
-     "example_ja": "ドアに「準備中」の札が下がっている。",
-     "example_kana": "ドアに「じゅんびちゅう」のふだがさがっている。",
-     "example_romaji": "doa ni \"junbichuu\" no fuda ga sagatte iru.",
-     "example_id": "Di pintu tergantung papan bertuliskan \"Sedang persiapan\"."
-    },
-    {
-     "condition": "Menjelaskan keadaan toko",
-     "context_meaning": "Sedang persiapan",
-     "example_ja": "まだ準備中なので、もう少し待ってください。",
-     "example_kana": "まだじゅんびちゅうなので、もうすこし待ってください。",
-     "example_romaji": "mada junbichuu na node, mou sukoshi matte kudasai.",
-     "example_id": "Masih dalam persiapan, jadi mohon tunggu sebentar lagi."
-    }
-   ],
    "tags": [],
    "pos": [
     "n"
@@ -5043,24 +3736,6 @@
    "game_meaning": "Penanda tanya",
    "theme": "Umum",
    "explanation": "Partikel か diletakkan di akhir kalimat untuk membentuk pertanyaan. Selain itu, か juga berfungsi sebagai konjungsi yang berarti 'atau' ketika menghubungkan dua pilihan.",
-   "contexts": [
-    {
-     "condition": "Membentuk kalimat tanya",
-     "context_meaning": "apakah",
-     "example_ja": "学生ですか。",
-     "example_kana": "がくせいですか。",
-     "example_romaji": "Gakusei desu ka.",
-     "example_id": "Apakah kamu pelajar?"
-    },
-    {
-     "condition": "Menghubungkan pilihan",
-     "context_meaning": "atau",
-     "example_ja": "コーヒーかお茶を飲みます。",
-     "example_kana": "こーひーかおちゃをのみます。",
-     "example_romaji": "Kōhī ka ocha o nomimasu.",
-     "example_id": "Minum kopi atau teh."
-    }
-   ],
    "tags": [
     "arch"
    ],
@@ -5118,24 +3793,6 @@
    "game_meaning": "Hoki gacha",
    "theme": "Umum",
    "explanation": "「神引き」 adalah istilah dalam dunia gim, terutama gacha, yang berarti berhasil mendapatkan karakter atau item langka dengan keberuntungan luar biasa. 「神」 berarti dewa dan 「引き」 berarti menarik undian.",
-   "contexts": [
-    {
-     "condition": "Mendapat karakter langka dari gacha",
-     "context_meaning": "Hoki banget pas gacha",
-     "example_ja": "一回で神引きした！",
-     "example_kana": "いっかいでかみびきした！",
-     "example_romaji": "ikkai de kamibiki shita!",
-     "example_id": "Sekali gacha langsung hoki banget!"
-    },
-    {
-     "condition": "Membanggakan hasil undian",
-     "context_meaning": "Hasil gacha super hoki",
-     "example_ja": "彼の神引きはすごい。",
-     "example_kana": "かれのかみびきはすごい。",
-     "example_romaji": "kare no kamibiki wa sugoi.",
-     "example_id": "Hoki gacha dia luar biasa."
-    }
-   ],
    "tags": [
     "vidg"
    ],
@@ -5190,24 +3847,6 @@
    "game_meaning": "Bukan urusanmu",
    "theme": "Umum",
    "explanation": "関係ねーだろ adalah versi kasual dan kasar dari 関係ないだろう, berarti 'bukan urusanmu kan'. Dipakai untuk menolak campur tangan orang lain dengan nada ketus.",
-   "contexts": [
-    {
-     "condition": "Menolak campur tangan orang",
-     "context_meaning": "Bukan urusan lu!",
-     "example_ja": "関係ねーだろ、黙ってろ。",
-     "example_kana": "かんけいねーだろ、だまってろ。",
-     "example_romaji": "kankei nee daro, damattero.",
-     "example_id": "Bukan urusan lu, diem aja."
-    },
-    {
-     "condition": "Menghentikan orang yang ikut campur",
-     "context_meaning": "Gak ada hubungannya sama lu",
-     "example_ja": "これは俺の問題だ、関係ねーだろ。",
-     "example_kana": "これはおれのもんだいだ、かんけいねーだろ。",
-     "example_romaji": "kore wa ore no mondai da, kankei nee daro.",
-     "example_id": "Ini masalah gue, gak ada hubungannya sama lu."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_77eb8afa430f",
@@ -5258,24 +3897,6 @@
    "game_meaning": "Karaoke",
    "theme": "Umum",
    "explanation": "「カラオケ」 berarti karaoke, yaitu kegiatan menyanyi mengikuti musik pengiring tanpa suara vokal. Kata ini juga bisa merujuk pada tempat karaoke atau mesin karaoke itu sendiri.",
-   "contexts": [
-    {
-     "condition": "Kegiatan menyanyi bersama",
-     "context_meaning": "Karaoke",
-     "example_ja": "週末にカラオケに行こう。",
-     "example_kana": "しゅうまつにカラオケにいこう。",
-     "example_romaji": "shuumatsu ni karaoke ni ikou.",
-     "example_id": "Akhir pekan kita pergi karaoke, yuk."
-    },
-    {
-     "condition": "Menyebut mesin atau tempat karaoke",
-     "context_meaning": "Tempat karaoke",
-     "example_ja": "この店はカラオケがある。",
-     "example_kana": "このみせはカラオケがある。",
-     "example_romaji": "kono mise wa karaoke ga aru.",
-     "example_id": "Toko ini ada karaokenya."
-    }
-   ],
    "tags": [
     "uk"
    ],
@@ -5330,24 +3951,6 @@
    "game_meaning": "Bajingan",
    "theme": "Umum",
    "explanation": "カス野郎 adalah hinaan kasar yang menggabungkan カス (ampas/sampah) dengan 野郎 (orang, merendahkan). Dipakai untuk menghina seseorang sebagai orang yang tidak berguna.",
-   "contexts": [
-    {
-     "condition": "Menghina orang tak berguna",
-     "context_meaning": "Bajingan gak guna!",
-     "example_ja": "カス野郎、何しやがった！",
-     "example_kana": "かすやろう、なにしやがった！",
-     "example_romaji": "kasu yarou, nani shiyagatta!",
-     "example_id": "Bajingan gak guna, ngapain aja lu!"
-    },
-    {
-     "condition": "Mengumpat karena kesal",
-     "context_meaning": "Sampah!",
-     "example_ja": "あのカス野郎がまた来た。",
-     "example_kana": "あのかすやろうがまたきた。",
-     "example_romaji": "ano kasu yarou ga mata kita.",
-     "example_id": "Si sampah itu datang lagi."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_4949065dfddd",
@@ -5396,24 +3999,6 @@
    "game_meaning": "Terserah",
    "theme": "Umum",
    "explanation": "勝手にして secara harfiah berarti 'lakukan sesukamu', dari 勝手 (sesuka sendiri). Dipakai saat menyerah menghadapi orang lain, sering dengan nada kesal atau ogah-ogahan.",
-   "contexts": [
-    {
-     "condition": "Menyerah menghadapi orang keras kepala",
-     "context_meaning": "Terserah lu dah!",
-     "example_ja": "もう知らない、勝手にして。",
-     "example_kana": "もうしらない、かってにして。",
-     "example_romaji": "mou shiranai, katte ni shite.",
-     "example_id": "Gue udah gak mau tahu, terserah lu dah."
-    },
-    {
-     "condition": "Membiarkan orang memutuskan sendiri",
-     "context_meaning": "Lakukan sesukamu",
-     "example_ja": "行きたいなら勝手にして。",
-     "example_kana": "いきたいならかってにして。",
-     "example_romaji": "ikitai nara katte ni shite.",
-     "example_id": "Kalau mau pergi, lakukan sesukamu."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_2037c6a96761",
@@ -5451,16 +4036,6 @@
    "game_meaning": "Gak peka",
    "theme": "Umum",
    "explanation": "「KY」 adalah singkatan dari 空気読めない (kuuki yomenai) yang berarti tidak bisa membaca situasi. Kata ini dipakai untuk menyebut orang yang canggung atau tidak peka terhadap suasana.",
-   "contexts": [
-    {
-     "condition": "Menyebut orang yang tidak peka",
-     "context_meaning": "Gak peka situasi",
-     "example_ja": "あいつ、マジでKYだな。",
-     "example_kana": "あいつ、マジでケイワイだな。",
-     "example_romaji": "Aitsu, maji de keiwai da na.",
-     "example_id": "Dasar, orang itu beneran gak peka situasi."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_5e12a2a6184d",
@@ -5511,24 +4086,6 @@
    "game_meaning": "Enyah",
    "theme": "Umum",
    "explanation": "きえろ adalah bentuk perintah kasar dari kata kerja 消える (menghilang), yang berarti 'enyah!' atau 'pergi sana!'. Kata ini sangat kasar dan dipakai saat mengusir seseorang dengan marah.",
-   "contexts": [
-    {
-     "condition": "Mengusir seseorang dengan marah",
-     "context_meaning": "enyah",
-     "example_ja": "ここからきえろ！",
-     "example_kana": "ここからきえろ！",
-     "example_romaji": "koko kara kiero!",
-     "example_id": "Enyah dari sini!"
-    },
-    {
-     "condition": "Menyuruh seseorang pergi",
-     "context_meaning": "pergi sana",
-     "example_ja": "もういい、きえろ。",
-     "example_kana": "もういい、きえろ。",
-     "example_romaji": "mou ii, kiero.",
-     "example_id": "Sudah cukup, pergi sana."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_47c2e38b1028",
@@ -5579,24 +4136,6 @@
    "game_meaning": "Enyah",
    "theme": "Umum",
    "explanation": "消え失せろ adalah bentuk perintah kasar dari 消え失せる (lenyap/hilang). Dipakai untuk mengusir seseorang dengan sangat kasar, setara dengan 'fuck off' dalam bahasa Inggris.",
-   "contexts": [
-    {
-     "condition": "Mengusir seseorang dengan marah",
-     "context_meaning": "Enyah!",
-     "example_ja": "消え失せろ、二度と来るな！",
-     "example_kana": "きえうせろ、にどとくるな！",
-     "example_romaji": "kieusero, nidoto kuru na!",
-     "example_id": "Enyah, jangan pernah datang lagi!"
-    },
-    {
-     "condition": "Menyuruh pergi dari hadapan",
-     "context_meaning": "Hilang dari hadapanku!",
-     "example_ja": "今すぐ消え失せろ！",
-     "example_kana": "いますぐきえうせろ！",
-     "example_romaji": "ima sugu kieusero!",
-     "example_id": "Sekarang juga hilang dari hadapanku!"
-    }
-   ],
    "tags": [],
    "pos": [
     "int"
@@ -5649,24 +4188,6 @@
    "game_meaning": "Kubunuh",
    "theme": "Umum",
    "explanation": "「殺すぞ」 adalah ancaman langsung yang berarti 'akan kubunuh'. Partikel ぞ di akhir memberi tekanan dan kesan mengancam. Ungkapan ini sangat kasar dan biasanya hanya muncul dalam situasi konflik.",
-   "contexts": [
-    {
-     "condition": "Mengancam lawan",
-     "context_meaning": "Akan kubunuh kau!",
-     "example_ja": "もう一回言ったら殺すぞ。",
-     "example_kana": "もういっかいといったらころすぞ。",
-     "example_romaji": "Mō ikkai ittara korosu zo.",
-     "example_id": "Kalau kau bilang sekali lagi, akan kubunuh."
-    },
-    {
-     "condition": "Marah besar",
-     "context_meaning": "Kubunuh lu!",
-     "example_ja": "ふざけんな、殺すぞ！",
-     "example_kana": "ふざけんな、ころすぞ！",
-     "example_romaji": "Fuzaken na, korosu zo!",
-     "example_id": "Jangan main-main, kubunuh lu!"
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_94e40030f141",
@@ -5717,24 +4238,6 @@
    "game_meaning": "Pengecut",
    "theme": "Umum",
    "explanation": "「腰抜け」 secara harfiah berarti 'pinggang yang lepas', kiasan untuk orang yang tidak punya nyali. Kata ini dipakai untuk menghina orang yang pengecut atau mudah menyerah. Nadanya merendahkan.",
-   "contexts": [
-    {
-     "condition": "Menghina orang yang takut",
-     "context_meaning": "Pengecut",
-     "example_ja": "腰抜けめ、逃げるのか！",
-     "example_kana": "こしぬけめ、にげるのか！",
-     "example_romaji": "Koshinuke me, nigeru no ka!",
-     "example_id": "Dasar pengecut, kau mau kabur?!"
-    },
-    {
-     "condition": "Menyebut orang tanpa pendirian",
-     "context_meaning": "Pecundang",
-     "example_ja": "そんな腰抜けにはなりたくない。",
-     "example_kana": "そんなこしぬけにはなりたくない。",
-     "example_romaji": "Sonna koshinuke ni wa naritakunai.",
-     "example_id": "Aku tidak mau jadi pecundang seperti itu."
-    }
-   ],
    "tags": [],
    "pos": [
     "n"
@@ -5787,24 +4290,6 @@
    "game_meaning": "Tutup mulut",
    "theme": "Umum",
    "explanation": "くちを閉じろ adalah perintah kasar yang secara harfiah berarti 'tutup mulutmu'. Kata ini dipakai untuk menyuruh seseorang berhenti bicara dengan nada keras dan menyinggung.",
-   "contexts": [
-    {
-     "condition": "Menyuruh seseorang berhenti bicara",
-     "context_meaning": "tutup mulutmu",
-     "example_ja": "これ以上話すな、くちを閉じろ。",
-     "example_kana": "これいじょうはなすな、くちをとじろ。",
-     "example_romaji": "kore ijou hanasu na, kuchi o tojiro.",
-     "example_id": "Jangan bicara lagi, tutup mulutmu."
-    },
-    {
-     "condition": "Membungkam seseorang dengan kasar",
-     "context_meaning": "tutup mulut",
-     "example_ja": "黙ってくちを閉じろ。",
-     "example_kana": "だまってくちをとじろ。",
-     "example_romaji": "damatte kuchi o tojiro.",
-     "example_id": "Diam dan tutup mulutmu."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_948d1a7be385",
@@ -5855,24 +4340,6 @@
    "game_meaning": "Sialan",
    "theme": "Umum",
    "explanation": "くそが adalah umpatan kasar yang diucapkan saat marah atau frustrasi, mirip dengan 'sialan' atau 'brengsek' dalam bahasa Indonesia. Kata ini termasuk bahasa kasar dan sebaiknya tidak dipakai dalam situasi formal.",
-   "contexts": [
-    {
-     "condition": "Marah karena sesuatu gagal",
-     "context_meaning": "sialan",
-     "example_ja": "くそが、また負けた！",
-     "example_kana": "くそが、またまけた！",
-     "example_romaji": "kusoga, mata maketa!",
-     "example_id": "Sialan, kalah lagi!"
-    },
-    {
-     "condition": "Frustrasi terhadap seseorang",
-     "context_meaning": "brengsek",
-     "example_ja": "くそが、ふざけるなよ！",
-     "example_kana": "くそが、ふざけるなよ！",
-     "example_romaji": "kusoga, fuzakeru na yo!",
-     "example_id": "Brengsek, jangan main-main!"
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_77b0d7eae1ee",
@@ -5923,24 +4390,6 @@
    "game_meaning": "Sialan!",
    "theme": "Umum",
    "explanation": "「くっそ」 adalah variasi penekanan dari くそ (kotoran) yang dipakai sebagai umpatan saat kesal atau kecewa. Dalam percakapan sehari-hari sering muncul sebagai seruan emosi.",
-   "contexts": [
-    {
-     "condition": "Mengumpat karena kesal",
-     "context_meaning": "Sial!",
-     "example_ja": "くっそ、負けた！",
-     "example_kana": "くっそ、まけた！",
-     "example_romaji": "Kusso, maketa!",
-     "example_id": "Sial, gue kalah!"
-    },
-    {
-     "condition": "Mengungkapkan frustrasi",
-     "context_meaning": "Anjir!",
-     "example_ja": "くっそ、間に合わなかった。",
-     "example_kana": "くっそ、まにあわなかった。",
-     "example_romaji": "Kusso, maniawanakatta.",
-     "example_id": "Anjir, nggak keburu."
-    }
-   ],
    "tags": [],
    "pos": [
     "int",
@@ -5994,24 +4443,6 @@
    "game_meaning": "Mampus",
    "theme": "Umum",
    "explanation": "くたばりやがれ berasal dari くたばる (mati/koit) ditambah akhiran kasar やがれ. Ini kutukan berat yang mengharapkan orang lain mati, dipakai saat sangat marah.",
-   "contexts": [
-    {
-     "condition": "Mengutuk seseorang dengan marah",
-     "context_meaning": "Mampus aja lu!",
-     "example_ja": "くたばりやがれ、この野郎！",
-     "example_kana": "くたばりやがれ、このやろう！",
-     "example_romaji": "kutabariyagare, kono yarou!",
-     "example_id": "Mampus aja lu, bajingan!"
-    },
-    {
-     "condition": "Melampiaskan kebencian",
-     "context_meaning": "Mati kau!",
-     "example_ja": "そんな奴はくたばりやがれ。",
-     "example_kana": "そんなやつはくたばりやがれ。",
-     "example_romaji": "sonna yatsu wa kutabariyagare.",
-     "example_id": "Orang kayak gitu mah mati kau."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_1c2813336520",
@@ -6049,16 +4480,6 @@
    "game_meaning": "Peka",
    "theme": "Umum",
    "explanation": "「空気読む」 secara harfiah berarti \"membaca udara\", tetapi dalam budaya Jepang berarti mampu memahami suasana hati atau situasi di sekitarnya. Sering dipakai dalam bentuk negatif 空気読めない untuk menyebut orang yang tidak peka.",
-   "contexts": [
-    {
-     "condition": "Memahami suasana dengan baik",
-     "context_meaning": "Peka sama situasi",
-     "example_ja": "彼は空気読むのが上手だ。",
-     "example_kana": "かれはくうきよむのがじょうずだ。",
-     "example_romaji": "Kare wa kuuki yomu no ga jouzu da.",
-     "example_id": "Dia pandai membaca situasi."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_200b898549d9",
@@ -6109,24 +4530,6 @@
    "game_meaning": "Brengsek",
    "theme": "Umum",
    "explanation": "クズ野郎 adalah hinaan kasar dari クズ (sampah) plus 野郎 (orang, merendahkan). Dipakai untuk menyebut orang yang dianggap tak bermoral atau tak berguna.",
-   "contexts": [
-    {
-     "condition": "Menghina orang tak bermoral",
-     "context_meaning": "Brengsek!",
-     "example_ja": "クズ野郎、よくもやったな！",
-     "example_kana": "くずやろう、よくもやったな！",
-     "example_romaji": "kuzu yarou, yoku mo yatta na!",
-     "example_id": "Brengsek, berani-beraninya lu!"
-    },
-    {
-     "condition": "Menyebut orang sebagai sampah",
-     "context_meaning": "Sampah!",
-     "example_ja": "あんなクズ野郎とは付き合うな。",
-     "example_kana": "あんなくずやろうとはつきあうな。",
-     "example_romaji": "anna kuzu yarou to wa tsukiau na.",
-     "example_id": "Jangan bergaul sama sampah kayak gitu."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_9e22ca3b9c45",
@@ -6175,24 +4578,6 @@
    "game_meaning": "Gemes",
    "theme": "Umum",
    "explanation": "「きゅんです」 berasal dari kata 「きゅん」 yang menggambarkan sensasi hati berdebar atau menghangat karena sesuatu yang manis dan menggemaskan. Ungkapan ini populer di media sosial untuk mengekspresikan rasa gemas atau deg-degan.",
-   "contexts": [
-    {
-     "condition": "Melihat sesuatu yang menggemaskan",
-     "context_meaning": "Bikin gemes",
-     "example_ja": "この写真、きゅんです。",
-     "example_kana": "このしゃしん、きゅんです。",
-     "example_romaji": "kono shashin, kyundesu.",
-     "example_id": "Foto ini bikin gemes banget."
-    },
-    {
-     "condition": "Hati berdebar karena pasangan",
-     "context_meaning": "Bikin deg-degan",
-     "example_ja": "彼の笑顔はきゅんです。",
-     "example_kana": "かれのえがおはきゅんです。",
-     "example_romaji": "kare no egao wa kyundesu.",
-     "example_id": "Senyumnya bikin deg-degan."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_7a487f0fe538",
@@ -6241,24 +4626,6 @@
    "game_meaning": "Sembilan juta",
    "theme": "Umum",
    "explanation": "Angka 9.000.000 dalam bahasa Jepang. Dibentuk dari 九百 (sembilan ratus) dan 万 (sepuluh ribu), sehingga 900 × 10.000 = 9.000.000. Dipakai untuk harga besar, gaji, atau biaya.",
-   "contexts": [
-    {
-     "condition": "Menyebut harga besar",
-     "context_meaning": "sembilan juta",
-     "example_ja": "このいえは九百万です。",
-     "example_kana": "このいえはきゅうひゃくまんです。",
-     "example_romaji": "Kono ie wa kyuuhyakuman desu.",
-     "example_id": "Rumah ini sembilan juta."
-    },
-    {
-     "condition": "Menyebut biaya",
-     "context_meaning": "sembilan juta",
-     "example_ja": "九百万えんかかりました。",
-     "example_kana": "きゅうひゃくまんえんかかりました。",
-     "example_romaji": "Kyuuhyakuman en kakarimashita.",
-     "example_id": "Biayanya sembilan juta yen."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_92ee4d1ff291",
@@ -6307,24 +4674,6 @@
    "game_meaning": "Sembilan ratus ribu",
    "theme": "Umum",
    "explanation": "Angka 900.000 dalam bahasa Jepang. Dibentuk dari 九十 (sembilan puluh) dan 万 (sepuluh ribu), sehingga 90 × 10.000 = 900.000. Dipakai untuk harga, gaji, atau biaya.",
-   "contexts": [
-    {
-     "condition": "Menyebut harga",
-     "context_meaning": "sembilan ratus ribu",
-     "example_ja": "このとけいは九十万です。",
-     "example_kana": "このとけいはきゅうじゅうまんです。",
-     "example_romaji": "Kono tokei wa kyuujuuman desu.",
-     "example_id": "Jam tangan ini sembilan ratus ribu."
-    },
-    {
-     "condition": "Menyebut biaya",
-     "context_meaning": "sembilan ratus ribu",
-     "example_ja": "九十万えんかかりました。",
-     "example_kana": "きゅうじゅうまんえんかかりました。",
-     "example_romaji": "Kyuujuuman en kakarimashita.",
-     "example_id": "Biayanya sembilan ratus ribu yen."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_ff30808ee248",
@@ -6373,24 +4722,6 @@
    "game_meaning": "Sembilan puluh ribu",
    "theme": "Umum",
    "explanation": "Angka 90.000 dalam bahasa Jepang. Dibentuk dari 九 (sembilan) dan 万 (sepuluh ribu), sehingga 9 × 10.000 = 90.000. Dipakai untuk harga, uang, atau jumlah.",
-   "contexts": [
-    {
-     "condition": "Menyebut harga",
-     "context_meaning": "sembilan puluh ribu",
-     "example_ja": "このいすは九万です。",
-     "example_kana": "このいすはきゅうまんです。",
-     "example_romaji": "Kono isu wa kyuuman desu.",
-     "example_id": "Kursi ini sembilan puluh ribu."
-    },
-    {
-     "condition": "Menyebut jumlah uang",
-     "context_meaning": "sembilan puluh ribu",
-     "example_ja": "九万えんかかりました。",
-     "example_kana": "きゅうまんえんかかりました。",
-     "example_romaji": "Kyuuman en kakarimashita.",
-     "example_id": "Biayanya sembilan puluh ribu yen."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_2bb5ea1f342d",
@@ -6441,24 +4772,6 @@
    "game_meaning": "Sampai",
    "theme": "Umum",
    "explanation": "Partikel まで menandai batas akhir dari suatu rentang, baik waktu maupun tempat. Selain itu, まで juga bisa berarti 'bahkan' untuk menekankan suatu hal yang ekstrem.",
-   "contexts": [
-    {
-     "condition": "Menandai batas waktu",
-     "context_meaning": "sampai",
-     "example_ja": "五時まで働きます。",
-     "example_kana": "ごじまではたらきます。",
-     "example_romaji": "Go-ji made hatarakimasu.",
-     "example_id": "Bekerja sampai jam lima."
-    },
-    {
-     "condition": "Menandai batas tempat",
-     "context_meaning": "sampai ke",
-     "example_ja": "駅まで歩きます。",
-     "example_kana": "えきまであるきます。",
-     "example_romaji": "Eki made arukimasu.",
-     "example_id": "Berjalan sampai ke stasiun."
-    }
-   ],
    "tags": [
     "uk"
    ],
@@ -6511,24 +4824,6 @@
    "game_meaning": "Beneran",
    "theme": "Umum",
    "explanation": "「まじで」 adalah bentuk kasual dari 真面目（まじめ）で yang dipakai untuk menegaskan sesuatu atau menyatakan rasa tidak percaya. Bisa berarti \"beneran?\" saat bertanya, atau \"seriusan\" saat menegaskan.",
-   "contexts": [
-    {
-     "condition": "Menyatakan tidak percaya atau minta konfirmasi",
-     "context_meaning": "Beneran?",
-     "example_ja": "まじで？それはすごいね。",
-     "example_kana": "まじで？それはすごいね。",
-     "example_romaji": "Majide? Sore wa sugoi ne.",
-     "example_id": "Beneran? Itu keren banget."
-    },
-    {
-     "condition": "Menegaskan sesuatu dengan serius",
-     "context_meaning": "Seriusan",
-     "example_ja": "まじで頑張ったから合格できた。",
-     "example_kana": "まじでがんばったからごうかくできた。",
-     "example_romaji": "Majide ganbatta kara goukaku dekita.",
-     "example_id": "Aku beneran berusaha keras makanya bisa lulus."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_157f39141343",
@@ -6577,24 +4872,6 @@
    "game_meaning": "Seriusan?!",
    "theme": "Umum",
    "explanation": "「マジかよ」 adalah ungkapan kasual yang berarti \"seriusan?!\" atau \"masa sih?!\". Dipakai saat mendengar sesuatu yang mengejutkan atau sulit dipercaya, dan terdengar cukup blak-blakan.",
-   "contexts": [
-    {
-     "condition": "Mendengar kabar mengejutkan",
-     "context_meaning": "Seriusan?!",
-     "example_ja": "マジかよ、それは知らなかった。",
-     "example_kana": "マジかよ、それはしらなかった。",
-     "example_romaji": "maji ka yo, sore wa shiranakatta.",
-     "example_id": "Seriusan?! Aku nggak tahu itu."
-    },
-    {
-     "condition": "Tidak percaya pada suatu hal",
-     "context_meaning": "Masa sih?!",
-     "example_ja": "マジかよ、信じられない。",
-     "example_kana": "マジかよ、しんじられない。",
-     "example_romaji": "maji ka yo, shinjirarenai.",
-     "example_id": "Masa sih?! Nggak percaya."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_448ee200c1eb",
@@ -6632,16 +4909,6 @@
    "game_meaning": "Sampai jumpa",
    "theme": "Umum",
    "explanation": "「またね」 adalah ungkapan perpisahan santai yang berarti \"sampai ketemu lagi ya\". Kata ini menyiratkan bahwa pembicara berharap bisa bertemu lagi dengan lawan bicara.",
-   "contexts": [
-    {
-     "condition": "Berpisah dengan teman",
-     "context_meaning": "Sampai ketemu lagi ya",
-     "example_ja": "じゃあ、またね。",
-     "example_kana": "じゃあ、またね。",
-     "example_romaji": "Jaa, mata ne.",
-     "example_id": "Ya sudah, sampai ketemu lagi ya."
-    }
-   ],
    "tags": [],
    "pos": [
     "int"
@@ -6692,24 +4959,6 @@
    "game_meaning": "Pamer",
    "theme": "Umum",
    "explanation": "マウント取る adalah slang yang berarti sengaja menunjukkan bahwa diri sendiri lebih unggul dari orang lain, misalnya dengan menyombongkan pencapaian atau membandingkan diri. Sering dipakai dalam konteks percakapan tentang perilaku di media sosial atau pertemanan.",
-   "contexts": [
-    {
-     "condition": "Seseorang menyombongkan diri untuk merendahkan orang lain",
-     "context_meaning": "pamer dan merasa lebih unggul",
-     "example_ja": "彼はいつもマウント取るから嫌われる。",
-     "example_kana": "かれはいつもマウントとるからきらわれる。",
-     "example_romaji": "kare wa itsumo maunto toru kara kirawareru.",
-     "example_id": "Dia selalu pamer dan merasa lebih unggul, makanya dibenci."
-    },
-    {
-     "condition": "Di media sosial",
-     "context_meaning": "pamer",
-     "example_ja": "SNSでマウント取るのはやめたほうがいい。",
-     "example_kana": "エスエヌエスでマウントとるのはやめたほうがいい。",
-     "example_romaji": "esuenuesu de maunto toru no wa yameta hou ga ii.",
-     "example_id": "Sebaiknya berhenti pamer di media sosial."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_f926fbf057c0",
@@ -6747,16 +4996,6 @@
    "game_meaning": "Males",
    "theme": "Umum",
    "explanation": "「めんどくせー」 adalah versi santai dan sedikit kasar dari めんどくさい yang berarti \"ribet\" atau \"males\". Dipakai saat merasa enggan melakukan sesuatu karena merepotkan.",
-   "contexts": [
-    {
-     "condition": "Merasa enggan melakukan sesuatu",
-     "context_meaning": "Males banget",
-     "example_ja": "宿題、めんどくせーな。",
-     "example_kana": "しゅくだい、めんどくせーな。",
-     "example_romaji": "Shukudai, mendokusee na.",
-     "example_id": "PR, males banget rasanya."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_1a9c616de52d",
@@ -6805,24 +5044,6 @@
    "game_meaning": "Mengganggu",
    "theme": "Umum",
    "explanation": "目障り berarti 'mengganggu mata/pemandangan', dipakai untuk sesuatu yang keberadaannya mengganggu secara visual. Bisa merujuk pada benda yang berantakan maupun orang yang kehadirannya menyebalkan.",
-   "contexts": [
-    {
-     "condition": "Benda yang mengganggu pandangan",
-     "context_meaning": "Mengganggu pemandangan",
-     "example_ja": "その看板は目障りだ。",
-     "example_kana": "そのかんばんはめざわりだ。",
-     "example_romaji": "sono kanban wa mezawari da.",
-     "example_id": "Papan reklame itu mengganggu pemandangan."
-    },
-    {
-     "condition": "Kehadiran orang yang menyebalkan",
-     "context_meaning": "Menyebalkan dilihat",
-     "example_ja": "彼の顔を見るだけで目障りだ。",
-     "example_kana": "かれのかおをみるだけでめざわりだ。",
-     "example_romaji": "kare no kao o miru dake de mezawari da.",
-     "example_id": "Cuma lihat mukanya aja udah menyebalkan."
-    }
-   ],
    "tags": [],
    "pos": [
     "n",
@@ -6876,24 +5097,6 @@
    "game_meaning": "Mister Donut",
    "theme": "Tempat",
    "explanation": "「ミスド」 adalah singkatan umum dari Mister Donut, jaringan toko donat terkenal di Jepang. Sebutan ini sering dipakai dalam percakapan sehari-hari karena lebih singkat dan akrab.",
-   "contexts": [
-    {
-     "condition": "Menyebut toko donat",
-     "context_meaning": "Mister Donut",
-     "example_ja": "ミスドでドーナツを買った。",
-     "example_kana": "ミスドでドーナツをかった。",
-     "example_romaji": "misudo de doonatsu o katta.",
-     "example_id": "Aku beli donat di Mister Donut."
-    },
-    {
-     "condition": "Mengajak teman ke toko donat",
-     "context_meaning": "Mister Donut",
-     "example_ja": "ミスドに行かない？",
-     "example_kana": "ミスドにいかない？",
-     "example_romaji": "misudo ni ikanai?",
-     "example_id": "Mau ke Mister Donut nggak?"
-    }
-   ],
    "tags": [
     "company"
    ],
@@ -6935,16 +5138,6 @@
    "game_meaning": "Salah",
    "theme": "Umum",
    "explanation": "「ミスった」 berasal dari kata Inggris \"miss\" yang dibentuk menjadi kata kerja Jepang. Dipakai untuk mengakui telah melakukan kesalahan atau keliru dalam suatu hal.",
-   "contexts": [
-    {
-     "condition": "Mengakui kesalahan kecil",
-     "context_meaning": "Salah, aku keliru",
-     "example_ja": "ミスった、計算間違えた。",
-     "example_kana": "ミスった、けいさんまちがえた。",
-     "example_romaji": "Misutta, keisan machigaeta.",
-     "example_id": "Salah, aku keliru hitung."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_0b4e6c573dc6",
@@ -6993,24 +5186,6 @@
    "game_meaning": "Gratisan",
    "theme": "Umum",
    "explanation": "「無課金」 berarti tidak membayar untuk item virtual atau fitur premium dalam gim atau layanan daring. Kata ini juga merujuk pada pemain yang bermain tanpa mengeluarkan uang, atau pemain F2P (free-to-play).",
-   "contexts": [
-    {
-     "condition": "Bermain gim tanpa membayar",
-     "context_meaning": "Pemain gratisan",
-     "example_ja": "私は無課金でこのゲームを楽しんでいる。",
-     "example_kana": "わたしはむかきんでこのゲームをたのしんでいる。",
-     "example_romaji": "watashi wa mukakin de kono geemu o tanoshinde iru.",
-     "example_id": "Aku menikmati gim ini sebagai pemain gratisan."
-    },
-    {
-     "condition": "Membanggakan bermain tanpa bayar",
-     "context_meaning": "Tanpa bayar sepeser pun",
-     "example_ja": "無課金でここまで来た。",
-     "example_kana": "むかきんでここまできた。",
-     "example_romaji": "mukakin de koko made kita.",
-     "example_id": "Aku sampai sejauh ini tanpa bayar sepeser pun."
-    }
-   ],
    "tags": [],
    "pos": [
     "n"
@@ -7061,24 +5236,6 @@
    "game_meaning": "Kesel",
    "theme": "Umum",
    "explanation": "「むかつく」 secara umum berarti merasa kesal atau jengkel terhadap sesuatu. Namun dalam konteks fisik, kata ini juga bisa berarti merasa mual atau ingin muntah.",
-   "contexts": [
-    {
-     "condition": "Merasa kesal pada seseorang",
-     "context_meaning": "Kesel, bikin emosi",
-     "example_ja": "あの人の態度にむかつく。",
-     "example_kana": "あのひとのたいどにむかつく。",
-     "example_romaji": "Ano hito no taido ni mukatsuku.",
-     "example_id": "Sikap orang itu bikin aku kesel."
-    },
-    {
-     "condition": "Merasa mual secara fisik",
-     "context_meaning": "Mual",
-     "example_ja": "車に酔ってむかついてきた。",
-     "example_kana": "くるまに よってむかついてきた。",
-     "example_romaji": "Kuruma ni yotte mukatsuite kita.",
-     "example_id": "Aku mabuk perjalanan dan jadi mual."
-    }
-   ],
    "tags": [],
    "pos": [
     "v5k",
@@ -7119,16 +5276,6 @@
    "game_meaning": "Gak mungkin",
    "theme": "Umum",
    "explanation": "「むりぽ」 adalah slang internet yang berasal dari 無理 (tidak mungkin) ditambah akhiran ぽ yang memberi kesan lucu. Kata ini dipakai untuk menyatakan sesuatu benar-benar mustahil dilakukan.",
-   "contexts": [
-    {
-     "condition": "Menyatakan sesuatu mustahil",
-     "context_meaning": "Gak mungkin banget",
-     "example_ja": "こんな量、むりぽ。",
-     "example_kana": "こんなりょう、むりぽ。",
-     "example_romaji": "Konna ryou, muripo.",
-     "example_id": "Sebanyak ini, gak mungkin banget."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_4c2b538823d7",
@@ -7179,24 +5326,6 @@
    "game_meaning": "Muak",
    "theme": "Umum",
    "explanation": "虫唾が走る adalah idiom yang secara harfiah berarti 'cacing ludah berlari', menggambarkan rasa muak atau jijik yang hebat terhadap sesuatu. Dipakai dalam konteks formal maupun santai.",
-   "contexts": [
-    {
-     "condition": "Merasa jijik pada sesuatu",
-     "context_meaning": "Merasa muak",
-     "example_ja": "その話を聞いて虫唾が走った。",
-     "example_kana": "そのはなしをきいてむしずがはしった。",
-     "example_romaji": "sono hanashi o kiite mushizu ga hashitta.",
-     "example_id": "Dengar cerita itu gue merasa muak."
-    },
-    {
-     "condition": "Merasa ngeri dan jijik",
-     "context_meaning": "Merinding jijik",
-     "example_ja": "あの光景には虫唾が走る。",
-     "example_kana": "あのこうけいにはむしずがはしる。",
-     "example_romaji": "ano koukei ni wa mushizu ga hashiru.",
-     "example_id": "Pemandangan itu bikin merinding jijik."
-    }
-   ],
    "tags": [
     "id"
    ],
@@ -7252,24 +5381,6 @@
    "game_meaning": "Kutonjok",
    "theme": "Umum",
    "explanation": "「殴るぞ」 adalah ancaman langsung dari kata kerja 殴る (meninjau/memukul). Partikel ぞ di akhir memberi tekanan mengancam. Ungkapan ini kasar dan dipakai saat marah besar.",
-   "contexts": [
-    {
-     "condition": "Mengancam akan meninjau",
-     "context_meaning": "Akan kutonjok kau!",
-     "example_ja": "これ以上言うなら殴るぞ。",
-     "example_kana": "これいじょういうならなぐるぞ。",
-     "example_romaji": "Kore ijō iu nara naguru zo.",
-     "example_id": "Kalau kau bicara lebih dari ini, akan kutonjok."
-    },
-    {
-     "condition": "Marah karena diejek",
-     "context_meaning": "Kutonjok lu!",
-     "example_ja": "笑うな、殴るぞ！",
-     "example_kana": "わらうな、なぐるぞ！",
-     "example_romaji": "Warau na, naguru zo!",
-     "example_id": "Jangan ketawa, kutonjok lu!"
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_76fe51de8464",
@@ -7320,24 +5431,6 @@
    "game_meaning": "Jangan remehin",
    "theme": "Umum",
    "explanation": "「なめんな」 adalah bentuk larangan kasual dari 舐める yang di sini berarti meremehkan. Dipakai untuk menyuruh orang berhenti menyepelekan. Nadanya kasar dan menantang.",
-   "contexts": [
-    {
-     "condition": "Menyuruh berhenti meremehkan",
-     "context_meaning": "Jangan remehin gue!",
-     "example_ja": "なめんなよ、俺だって本気だ。",
-     "example_kana": "なめんなよ、おれだってほんきだ。",
-     "example_romaji": "Namen na yo, ore datte honki da.",
-     "example_id": "Jangan remehin gue, gue juga serius."
-    },
-    {
-     "condition": "Peringatan kepada lawan",
-     "context_meaning": "Jangan sepelekan!",
-     "example_ja": "相手をなめんな。",
-     "example_kana": "あいてをなめんな。",
-     "example_romaji": "Aite o namen na.",
-     "example_id": "Jangan sepelekan lawanmu."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_77edc1ea4ada",
@@ -7388,24 +5481,6 @@
    "game_meaning": "Ngeremehin",
    "theme": "Umum",
    "explanation": "「なめてんのか」 adalah bentuk kasual dari 舐めているのか (menyepelekan/meremehkan). Dipakai sebagai tantangan saat merasa diremehkan atau dianggap remeh. Sangat kasar dan sering muncul dalam pertengkaran.",
-   "contexts": [
-    {
-     "condition": "Merasa diremehkan",
-     "context_meaning": "Kau meremehkanku ya?!",
-     "example_ja": "なめてんのか、お前？",
-     "example_kana": "なめてんのか、おまえ？",
-     "example_romaji": "Nameten no ka, omae?",
-     "example_id": "Kau ngeremehin gue ya, hah?"
-    },
-    {
-     "condition": "Menantang lawan bicara",
-     "context_meaning": "Jangan sepelekan gue!",
-     "example_ja": "俺をなめてんのか？",
-     "example_kana": "おれをなめてんのか？",
-     "example_romaji": "Ore o nameten no ka?",
-     "example_id": "Kau ngeremehin gue ya?"
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_b665ba4bb32d",
@@ -7454,24 +5529,6 @@
    "game_meaning": "Tujuh juta",
    "theme": "Umum",
    "explanation": "Angka 7.000.000 dalam bahasa Jepang. Dibentuk dari 七百 (tujuh ratus) dan 万 (sepuluh ribu), sehingga 700 × 10.000 = 7.000.000. Dipakai untuk harga besar, gaji, atau biaya.",
-   "contexts": [
-    {
-     "condition": "Menyebut harga besar",
-     "context_meaning": "tujuh juta",
-     "example_ja": "このいえは七百万です。",
-     "example_kana": "このいえはななひゃくまんです。",
-     "example_romaji": "Kono ie wa nanahyakuman desu.",
-     "example_id": "Rumah ini tujuh juta."
-    },
-    {
-     "condition": "Menyebut jumlah uang",
-     "context_meaning": "tujuh juta",
-     "example_ja": "七百万えんもっています。",
-     "example_kana": "ななひゃくまんえんもっています。",
-     "example_romaji": "Nanahyakuman en motte imasu.",
-     "example_id": "Saya membawa tujuh juta yen."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_568bac4fc76b",
@@ -7520,24 +5577,6 @@
    "game_meaning": "Tujuh ratus ribu",
    "theme": "Umum",
    "explanation": "Angka 700.000 dalam bahasa Jepang. Dibentuk dari 七十 (tujuh puluh) dan 万 (sepuluh ribu), sehingga 70 × 10.000 = 700.000. Umum dipakai untuk harga, gaji, atau biaya.",
-   "contexts": [
-    {
-     "condition": "Menyebut harga",
-     "context_meaning": "tujuh ratus ribu",
-     "example_ja": "このくるまは七十万です。",
-     "example_kana": "このくるまはななじゅうまんです。",
-     "example_romaji": "Kono kuruma wa nanajuuman desu.",
-     "example_id": "Mobil ini tujuh ratus ribu."
-    },
-    {
-     "condition": "Menyebut jumlah uang",
-     "context_meaning": "tujuh ratus ribu",
-     "example_ja": "七十万えんもっています。",
-     "example_kana": "ななじゅうまんえんもっています。",
-     "example_romaji": "Nanajuuman en motte imasu.",
-     "example_id": "Saya membawa tujuh ratus ribu yen."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_3f46813c0699",
@@ -7586,24 +5625,6 @@
    "game_meaning": "Tujuh puluh ribu",
    "theme": "Umum",
    "explanation": "Angka 70.000 dalam bahasa Jepang. Dibentuk dari 七 (tujuh) dan 万 (sepuluh ribu), sehingga 7 × 10.000 = 70.000. Umum dipakai untuk harga dan jumlah uang.",
-   "contexts": [
-    {
-     "condition": "Menyebut harga",
-     "context_meaning": "tujuh puluh ribu",
-     "example_ja": "このパソコンは七万です。",
-     "example_kana": "このぱそこんはななまんです。",
-     "example_romaji": "Kono pasokon wa nanaman desu.",
-     "example_id": "Komputer ini tujuh puluh ribu."
-    },
-    {
-     "condition": "Menyebut jumlah uang",
-     "context_meaning": "tujuh puluh ribu",
-     "example_ja": "七万えんもっています。",
-     "example_kana": "ななまんえんもっています。",
-     "example_romaji": "Nanaman en motte imasu.",
-     "example_id": "Saya membawa tujuh puluh ribu yen."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_b500b0cdf0e6",
@@ -7654,24 +5675,6 @@
    "game_meaning": "Siapa lu",
    "theme": "Umum",
    "explanation": "「何様だよ」 secara harfiah berarti 'kau ini tuan siapa?'. Ungkapan ini dipakai untuk menantang orang yang bertingkah sok penting atau sok berkuasa. Nadanya kasar dan mengejek.",
-   "contexts": [
-    {
-     "condition": "Menantang orang sok penting",
-     "context_meaning": "Emang lu siapa?!",
-     "example_ja": "何様だよ、お前！",
-     "example_kana": "なにさまだよ、おまえ！",
-     "example_romaji": "Nani-sama da yo, omae!",
-     "example_id": "Emang lu siapa, hah?!"
-    },
-    {
-     "condition": "Menyindir sikap sok berkuasa",
-     "context_meaning": "Sok penting banget!",
-     "example_ja": "何様だよ、偉そうに。",
-     "example_kana": "なにさまだよ、えらそうに。",
-     "example_romaji": "Nani-sama da yo, erasō ni.",
-     "example_id": "Sok penting banget, gayanya kayak bos."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_80690b99c65f",
@@ -7709,16 +5712,6 @@
    "game_meaning": "Oh gitu",
    "theme": "Umum",
    "explanation": "「なるほどね」 adalah ungkapan untuk menyatakan bahwa pembicara mengerti atau setuju setelah mendengar penjelasan. Partikel ね menambah kesan akrab dan mengajak lawan bicara menyetujui.",
-   "contexts": [
-    {
-     "condition": "Mengerti setelah mendengar penjelasan",
-     "context_meaning": "Oh gitu ya",
-     "example_ja": "なるほどね、そういうことか。",
-     "example_kana": "なるほどね、そういうことか。",
-     "example_romaji": "Naruhodo ne, sou iu koto ka.",
-     "example_id": "Oh gitu ya, jadi begitu maksudnya."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_273d45cfcdd6",
@@ -7778,32 +5771,6 @@
    "game_meaning": "Kan?",
    "theme": "Umum",
    "explanation": "Partikel ね diletakkan di akhir kalimat untuk meminta konfirmasi atau persetujuan, mirip 'kan?' dalam bahasa Indonesia. Selain itu, ね juga bisa dipakai sebagai seruan pembuka untuk menarik perhatian, seperti 'hei' atau 'dengar'.",
-   "contexts": [
-    {
-     "condition": "Meminta persetujuan lawan bicara",
-     "context_meaning": "kan?",
-     "example_ja": "今日は暑いですね。",
-     "example_kana": "きょうはあついですね。",
-     "example_romaji": "kyou wa atsui desu ne.",
-     "example_id": "Hari ini panas ya, kan?"
-    },
-    {
-     "condition": "Menarik perhatian sebelum bicara",
-     "context_meaning": "hei, dengar",
-     "example_ja": "ねえ、ちょっと聞いてもいい？",
-     "example_kana": "ねえ、ちょっときいてもいい？",
-     "example_romaji": "nee, chotto kiite mo ii?",
-     "example_id": "Hei, boleh aku tanya sebentar?"
-    },
-    {
-     "condition": "Menyatakan keraguan atau dugaan",
-     "context_meaning": "entah, sepertinya",
-     "example_ja": "彼は来るかね。",
-     "example_kana": "かれはくるかね。",
-     "example_romaji": "kare wa kuru ka ne.",
-     "example_id": "Entah dia akan datang atau tidak."
-    }
-   ],
    "tags": [],
    "pos": [
     "prt",
@@ -7844,16 +5811,6 @@
    "game_meaning": "Ngantuk",
    "theme": "Umum",
    "explanation": "Dalam percakapan santai, 「ねむ」 adalah singkatan dari 眠い yang berarti \"ngantuk\". Meskipun secara kamus ねむ juga nama pohon sutra, dalam konteks sehari-hari artinya adalah rasa kantuk.",
-   "contexts": [
-    {
-     "condition": "Merasa mengantuk",
-     "context_meaning": "Ngantuk banget",
-     "example_ja": "ねむ、もう寝る。",
-     "example_kana": "ねむ、もうねる。",
-     "example_romaji": "Nemu, mou neru.",
-     "example_id": "Ngantuk banget, aku tidur dulu."
-    }
-   ],
    "tags": [],
    "pos": [
     "adj-i"
@@ -7919,32 +5876,6 @@
    "game_meaning": "Penanda tempat",
    "theme": "Umum",
    "explanation": "Partikel に menandai tujuan, tempat keberadaan, atau waktu terjadinya suatu tindakan. Selain itu, に juga menandai penerima suatu tindakan atau hasil dari suatu perubahan.",
-   "contexts": [
-    {
-     "condition": "Menandai tempat keberadaan",
-     "context_meaning": "di",
-     "example_ja": "部屋にいます。",
-     "example_kana": "へやにいます。",
-     "example_romaji": "Heya ni imasu.",
-     "example_id": "Ada di kamar."
-    },
-    {
-     "condition": "Menandai waktu",
-     "context_meaning": "pada",
-     "example_ja": "七時に起きます。",
-     "example_kana": "しちじにおきます。",
-     "example_romaji": "Shichi-ji ni okimasu.",
-     "example_id": "Bangun pada jam tujuh."
-    },
-    {
-     "condition": "Menandai tujuan gerakan",
-     "context_meaning": "ke",
-     "example_ja": "日本に行きます。",
-     "example_kana": "にほんにいきます。",
-     "example_romaji": "Nihon ni ikimasu.",
-     "example_id": "Pergi ke Jepang."
-    }
-   ],
    "tags": [
     "hon",
     "form",
@@ -8000,24 +5931,6 @@
    "game_meaning": "Tidur lagi",
    "theme": "Umum",
    "explanation": "「二度寝」 berarti tidur lagi setelah sempat bangun, biasanya di pagi hari. Kata ini sering dipakai untuk menggambarkan kebiasaan tidur tambahan yang membuat bangun jadi lebih siang.",
-   "contexts": [
-    {
-     "condition": "Tidur lagi setelah bangun pagi",
-     "context_meaning": "Tidur lagi",
-     "example_ja": "今朝は二度寝してしまった。",
-     "example_kana": "けさはにどねしてしまった。",
-     "example_romaji": "kesa wa nidone shite shimatta.",
-     "example_id": "Tadi pagi aku malah tidur lagi."
-    },
-    {
-     "condition": "Membicarakan kebiasaan tidur tambahan",
-     "context_meaning": "Suka tidur lagi",
-     "example_ja": "二度寝は気持ちいいけど危険だ。",
-     "example_kana": "にどねはきもちいいけどきけんだ。",
-     "example_romaji": "nidone wa kimochi ii kedo kiken da.",
-     "example_id": "Tidur lagi itu enak tapi berbahaya."
-    }
-   ],
    "tags": [],
    "pos": [
     "n",
@@ -8070,24 +5983,6 @@
    "game_meaning": "Dua juta",
    "theme": "Umum",
    "explanation": "Angka 2.000.000 dalam bahasa Jepang. Dibentuk dari 二百 (dua ratus) dan 万 (sepuluh ribu), sehingga 200 × 10.000 = 2.000.000. Sering dipakai untuk harga besar, gaji, atau tabungan.",
-   "contexts": [
-    {
-     "condition": "Menyebut harga besar",
-     "context_meaning": "dua juta",
-     "example_ja": "このくるまは二百万です。",
-     "example_kana": "このくるまはにひゃくまんです。",
-     "example_romaji": "Kono kuruma wa nihyakuman desu.",
-     "example_id": "Mobil ini dua juta."
-    },
-    {
-     "condition": "Menyebut tabungan",
-     "context_meaning": "dua juta",
-     "example_ja": "二百万えんためました。",
-     "example_kana": "にひゃくまんえんためました。",
-     "example_romaji": "Nihyakuman en tamemashita.",
-     "example_id": "Saya menabung dua juta yen."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_ac80522bdb69",
@@ -8127,16 +6022,6 @@
    "game_meaning": "Pengangguran",
    "theme": "Profesi",
    "explanation": "「ニート」 adalah singkatan dari NEET (Not in Education, Employment, or Training), yaitu sebutan untuk orang muda yang tidak sekolah, tidak bekerja, dan tidak mengikuti pelatihan. Istilah ini sering dipakai dalam konteks sosial di Jepang.",
-   "contexts": [
-    {
-     "condition": "Menyebut status sosial seseorang",
-     "context_meaning": "Pengangguran",
-     "example_ja": "彼は大学を辞めてニートになった。",
-     "example_kana": "かれはだいがくをやめてニートになった。",
-     "example_romaji": "Kare wa daigaku o yamete niito ni natta.",
-     "example_id": "Dia berhenti kuliah dan jadi pengangguran."
-    }
-   ],
    "tags": [
     "uk"
    ],
@@ -8189,24 +6074,6 @@
    "game_meaning": "Dua ratus ribu",
    "theme": "Umum",
    "explanation": "Angka 200.000 dalam bahasa Jepang. Dibentuk dari 二十 (dua puluh) dan 万 (sepuluh ribu), sehingga 20 × 10.000 = 200.000. Sering dipakai untuk harga barang mahal atau gaji.",
-   "contexts": [
-    {
-     "condition": "Menyebut harga barang mahal",
-     "context_meaning": "dua ratus ribu",
-     "example_ja": "このかばんは二十万です。",
-     "example_kana": "このかばんはにじゅうまんです。",
-     "example_romaji": "Kono kaban wa nijuuman desu.",
-     "example_id": "Tas ini dua ratus ribu."
-    },
-    {
-     "condition": "Menyebut jumlah uang",
-     "context_meaning": "dua ratus ribu",
-     "example_ja": "二十万えんかりました。",
-     "example_kana": "にじゅうまんえんかりました。",
-     "example_romaji": "Nijuuman en karimashita.",
-     "example_id": "Saya meminjam dua ratus ribu yen."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_730ccc077ac0",
@@ -8257,24 +6124,6 @@
    "game_meaning": "Sampah masyarakat",
    "theme": "Umum",
    "explanation": "「人間のクズ」 secara harfiah berarti 'sampah manusia'. Ungkapan ini adalah penghinaan keras terhadap orang yang dianggap tidak berguna atau bermoral buruk. Nadanya sangat merendahkan.",
-   "contexts": [
-    {
-     "condition": "Menghina orang yang bermoral buruk",
-     "context_meaning": "Sampah masyarakat",
-     "example_ja": "あんな奴は人間のクズだ。",
-     "example_kana": "あんなやつはにんげんのクズだ。",
-     "example_romaji": "Anna yatsu wa ningen no kuzu da.",
-     "example_id": "Orang seperti itu sampah masyarakat."
-    },
-    {
-     "condition": "Mengungkapkan kemarahan",
-     "context_meaning": "Dasar nggak berguna!",
-     "example_ja": "人間のクズめ！",
-     "example_kana": "にんげんのクズめ！",
-     "example_romaji": "Ningen no kuzu me!",
-     "example_id": "Dasar sampah masyarakat!"
-    }
-   ],
    "tags": [],
    "pos": [
     "exp",
@@ -8328,24 +6177,6 @@
    "game_meaning": "Penanda milik",
    "theme": "Umum",
    "explanation": "Partikel の menghubungkan dua kata benda, umumnya menyatakan kepemilikan atau asal. の juga dapat menominalisasi kata kerja dan sifat, serta menggantikan kata benda yang sudah disebut sebelumnya.",
-   "contexts": [
-    {
-     "condition": "Menyatakan kepemilikan",
-     "context_meaning": "milik",
-     "example_ja": "これは私の本です。",
-     "example_kana": "これはわたしのほんです。",
-     "example_romaji": "Kore wa watashi no hon desu.",
-     "example_id": "Ini adalah buku saya."
-    },
-    {
-     "condition": "Menghubungkan dua kata benda",
-     "context_meaning": "dari/berupa",
-     "example_ja": "日本語の先生です。",
-     "example_kana": "にほんごのせんせいです。",
-     "example_romaji": "Nihongo no sensei desu.",
-     "example_id": "Guru bahasa Jepang."
-    }
-   ],
    "tags": [
     "fem"
    ],
@@ -8398,24 +6229,6 @@
    "game_meaning": "Acara minum",
    "theme": "Umum",
    "explanation": "「飲み会」 berarti acara berkumpul sambil minum-minum, biasanya melibatkan alkohol. Kata ini sering dipakai untuk acara sosial bersama rekan kerja, teman, atau komunitas di Jepang.",
-   "contexts": [
-    {
-     "condition": "Acara minum bersama rekan kerja",
-     "context_meaning": "Acara minum-minum",
-     "example_ja": "今夜は会社の飲み会がある。",
-     "example_kana": "こんやはかいしゃののみかいがある。",
-     "example_romaji": "kon'ya wa kaisha no nomikai ga aru.",
-     "example_id": "Malam ini ada acara minum-minum kantor."
-    },
-    {
-     "condition": "Mengajak teman ikut acara minum",
-     "context_meaning": "Acara nongkrong minum",
-     "example_ja": "飲み会に参加する？",
-     "example_kana": "のみかいさんかする？",
-     "example_romaji": "nomikai ni sanka suru?",
-     "example_id": "Ikut acara minum-minum nggak?"
-    }
-   ],
    "tags": [],
    "pos": [
     "n"
@@ -8469,24 +6282,6 @@
    "game_meaning": "Lamban",
    "theme": "Umum",
    "explanation": "のろま adalah kata hinaan untuk orang yang lamban, baik dalam gerakan fisik maupun cara berpikir. Kata ini termasuk bahasa kasar dan sering dipakai untuk mengomeli atau mengejek seseorang yang terlalu lambat.",
-   "contexts": [
-    {
-     "condition": "Mengomeli orang yang bergerak lambat",
-     "context_meaning": "lamban",
-     "example_ja": "のろまなんだから、早く歩いてよ。",
-     "example_kana": "のろまなんだから、はやくあるいてよ。",
-     "example_romaji": "noroma nan da kara, hayaku aruite yo.",
-     "example_id": "Kamu lamban banget, jalan yang cepat dong."
-    },
-    {
-     "condition": "Mengejek cara berpikir yang lambat",
-     "context_meaning": "lemot",
-     "example_ja": "こののろまめ、もっと早く考えろ。",
-     "example_kana": "こののろまめ、もっとはやくかんがえろ。",
-     "example_romaji": "kono noroma me, motto hayaku kangaero.",
-     "example_id": "Dasar lemot, berpikir yang lebih cepat."
-    }
-   ],
    "tags": [
     "uk"
    ],
@@ -8542,24 +6337,6 @@
    "game_meaning": "Beban",
    "theme": "Umum",
    "explanation": "お荷物 secara harfiah berarti 'barang bawaan' dengan awalan hormat お. Dalam konteks kiasan, sering dipakai untuk menyebut orang yang menjadi beban atau merepotkan dalam sebuah kelompok.",
-   "contexts": [
-    {
-     "condition": "Barang bawaan secara harfiah",
-     "context_meaning": "Barang bawaan",
-     "example_ja": "お荷物をお持ちしましょうか。",
-     "example_kana": "おにもつをおもちしましょうか。",
-     "example_romaji": "onimotsu o omochi shimashou ka.",
-     "example_id": "Mau saya bantu bawakan barangnya?"
-    },
-    {
-     "condition": "Kiasan orang yang jadi beban",
-     "context_meaning": "Beban tim",
-     "example_ja": "彼はチームのお荷物だ。",
-     "example_kana": "かれはチームのおにもつだ。",
-     "example_romaji": "kare wa chiimu no onimotsu da.",
-     "example_id": "Dia jadi beban tim."
-    }
-   ],
    "tags": [
     "pol"
    ],
@@ -8615,24 +6392,6 @@
    "game_meaning": "Halo",
    "theme": "Umum",
    "explanation": "「おっす」 adalah sapaan kasual yang biasanya dipakai pria untuk menyapa teman dekat. Selain sebagai sapaan, kata ini juga bisa berarti \"siap\" atau \"mengerti\" dalam konteks menjawab perintah.",
-   "contexts": [
-    {
-     "condition": "Menyapa teman dekat",
-     "context_meaning": "Halo, yo",
-     "example_ja": "おっす、元気か？",
-     "example_kana": "おっす、げんきか？",
-     "example_romaji": "Ossu, genki ka?",
-     "example_id": "Halo, gimana kabarnya?"
-    },
-    {
-     "condition": "Menjawab perintah dengan tegas",
-     "context_meaning": "Siap",
-     "example_ja": "おっす、わかりました。",
-     "example_kana": "おっす、わかりました。",
-     "example_romaji": "Ossu, wakarimashita.",
-     "example_id": "Siap, mengerti."
-    }
-   ],
    "tags": [
     "male",
     "MA"
@@ -8675,16 +6434,6 @@
    "game_meaning": "Tamat",
    "theme": "Umum",
    "explanation": "「終わった」 secara harfiah berarti \"sudah selesai\". Namun dalam percakapan santai, kata ini sering dipakai secara dramatis untuk menyatakan bahwa hidup atau situasi sudah tamat dan tidak bisa diselamatkan.",
-   "contexts": [
-    {
-     "condition": "Situasi sangat buruk dan tanpa harapan",
-     "context_meaning": "Tamat riwayatku",
-     "example_ja": "終わった、試験に落ちた。",
-     "example_kana": "おわった、しけんにおちた。",
-     "example_romaji": "Owatta, shiken ni ochita.",
-     "example_id": "Tamat riwayatku, aku gagal ujian."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_dafe5a2bf003",
@@ -8733,24 +6482,6 @@
    "game_meaning": "Gila banget",
    "theme": "Umum",
    "explanation": "「パない」 adalah bentuk singkat dari 「半端ない」 yang berarti \"luar biasa\" atau \"gila banget\". Ungkapan ini dipakai anak muda untuk mengekspresikan kekaguman atau sesuatu yang melebihi batas normal.",
-   "contexts": [
-    {
-     "condition": "Mengekspresikan kekaguman",
-     "context_meaning": "Luar biasa",
-     "example_ja": "このラーメン、パないうまさだ。",
-     "example_kana": "このラーメン、パないうまさだ。",
-     "example_romaji": "kono raamen, panai umasa da.",
-     "example_id": "Ramen ini luar biasa enaknya."
-    },
-    {
-     "condition": "Menggambarkan sesuatu yang ekstrem",
-     "context_meaning": "Gila banget",
-     "example_ja": "今日の暑さはパない。",
-     "example_kana": "きょうのあつさはパない。",
-     "example_romaji": "kyou no atsusa wa panai.",
-     "example_id": "Panasnya hari ini gila banget."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_6c74f3ed205f",
@@ -8788,16 +6519,6 @@
    "game_meaning": "Sedih",
    "theme": "Umum",
    "explanation": "「ぱおん」 adalah slang internet yang merupakan variasi dari ぴえん (ungkapan sedih atau menangis). Akhiran ぱおん memberi kesan lebih dramatis dan lucu dibanding ぴえん.",
-   "contexts": [
-    {
-     "condition": "Mengungkapkan kesedihan secara berlebihan",
-     "context_meaning": "Sedih banget",
-     "example_ja": "財布落とした、ぱおん。",
-     "example_kana": "さいふおとした、ぱおん。",
-     "example_romaji": "Saifu otoshita, paon.",
-     "example_id": "Dompetku hilang, sedih banget."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_820859ecb265",
@@ -8848,24 +6569,6 @@
    "game_meaning": "Rongsokan",
    "theme": "Umum",
    "explanation": "ポンコツ awalnya berarti mobil rongsokan atau barang bekas yang sudah rusak. Dalam pemakaian modern, sering dipakai untuk menggambarkan orang yang tidak cakap atau tidak bisa diandalkan.",
-   "contexts": [
-    {
-     "condition": "Benda atau kendaraan rusak",
-     "context_meaning": "Rongsokan",
-     "example_ja": "この車はもうポンコツだ。",
-     "example_kana": "このくるまはもうぽんこつだ。",
-     "example_romaji": "kono kuruma wa mou ponkotsu da.",
-     "example_id": "Mobil ini udah rongsokan."
-    },
-    {
-     "condition": "Orang yang tidak cakap",
-     "context_meaning": "Gak becus",
-     "example_ja": "あの選手は今日ポンコツだった。",
-     "example_kana": "あのせんしゅはきょうぽんこつだった。",
-     "example_romaji": "ano senshu wa kyou ponkotsu datta.",
-     "example_id": "Pemain itu hari ini gak becus."
-    }
-   ],
    "tags": [
     "dated"
    ],
@@ -8920,24 +6623,6 @@
    "game_meaning": "Enam ratus ribu",
    "theme": "Umum",
    "explanation": "Angka 600.000 dalam bahasa Jepang. Dibentuk dari 六十 (enam puluh) dan 万 (sepuluh ribu), sehingga 60 × 10.000 = 600.000. Dipakai untuk harga, gaji, atau biaya.",
-   "contexts": [
-    {
-     "condition": "Menyebut harga",
-     "context_meaning": "enam ratus ribu",
-     "example_ja": "このくるまは六十万です。",
-     "example_kana": "このくるまはろくじゅうまんです。",
-     "example_romaji": "Kono kuruma wa rokujuuman desu.",
-     "example_id": "Mobil ini enam ratus ribu."
-    },
-    {
-     "condition": "Menyebut biaya",
-     "context_meaning": "enam ratus ribu",
-     "example_ja": "六十万えんかかりました。",
-     "example_kana": "ろくじゅうまんえんかかりました。",
-     "example_romaji": "Rokujuuman en kakarimashita.",
-     "example_id": "Biayanya enam ratus ribu yen."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_e5baa5b6486b",
@@ -8986,24 +6671,6 @@
    "game_meaning": "Enam puluh ribu",
    "theme": "Umum",
    "explanation": "Angka 60.000 dalam bahasa Jepang. Dibentuk dari 六 (enam) dan 万 (sepuluh ribu), sehingga 6 × 10.000 = 60.000. Dipakai untuk harga, uang, atau jumlah.",
-   "contexts": [
-    {
-     "condition": "Menyebut harga",
-     "context_meaning": "enam puluh ribu",
-     "example_ja": "このカメラは六万です。",
-     "example_kana": "このかめらはろくまんです。",
-     "example_romaji": "Kono kamera wa rokuman desu.",
-     "example_id": "Kamera ini enam puluh ribu."
-    },
-    {
-     "condition": "Menyebut jumlah uang",
-     "context_meaning": "enam puluh ribu",
-     "example_ja": "六万えんかかります。",
-     "example_kana": "ろくまんえんかかります。",
-     "example_romaji": "Rokuman en kakarimasu.",
-     "example_id": "Biayanya enam puluh ribu yen."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_f7889c2ea87e",
@@ -9052,24 +6719,6 @@
    "game_meaning": "Enam juta",
    "theme": "Umum",
    "explanation": "Angka 6.000.000 dalam bahasa Jepang. Dibentuk dari 六百 (enam ratus) dan 万 (sepuluh ribu), sehingga 600 × 10.000 = 6.000.000. Perhatikan perubahan bunyi ろくひゃく menjadi ろっぴゃく.",
-   "contexts": [
-    {
-     "condition": "Menyebut harga besar",
-     "context_meaning": "enam juta",
-     "example_ja": "このいえは六百万です。",
-     "example_kana": "このいえはろっぴゃくまんです。",
-     "example_romaji": "Kono ie wa roppyakuman desu.",
-     "example_id": "Rumah ini enam juta."
-    },
-    {
-     "condition": "Menyebut biaya",
-     "context_meaning": "enam juta",
-     "example_ja": "六百万えんかかりました。",
-     "example_kana": "ろっぴゃくまんえんかかりました。",
-     "example_romaji": "Roppyakuman en kakarimashita.",
-     "example_id": "Biayanya enam juta yen."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_e4f8e8942da2",
@@ -9120,24 +6769,6 @@
    "game_meaning": "Kolot",
    "theme": "Umum",
    "explanation": "「老害」 adalah istilah sindiran yang menggabungkan 老 (tua) dan 害 (kerugian). Kata ini merujuk pada masalah yang ditimbulkan orang tua yang berkuasa atau berperilaku kolot sehingga merugikan orang lain. Nadanya kasar dan merendahkan.",
-   "contexts": [
-    {
-     "condition": "Menyindir orang tua yang menghambat",
-     "context_meaning": "Orang tua kolot yang merugikan",
-     "example_ja": "あの政治家はまさに老害だ。",
-     "example_kana": "あのせいじかはまさにろうがいだ。",
-     "example_romaji": "Ano seijika wa masani rōgai da.",
-     "example_id": "Politisi itu benar-benar orang tua kolot yang merugikan."
-    },
-    {
-     "condition": "Membahas masalah sosial",
-     "context_meaning": "Masalah akibat orang tua berkuasa",
-     "example_ja": "職場の老害が問題になっている。",
-     "example_kana": "しょくばのろうがいがもんだいになっている。",
-     "example_romaji": "Shokuba no rōgai ga mondai ni natte iru.",
-     "example_id": "Masalah orang tua kolot di tempat kerja sedang jadi isu."
-    }
-   ],
    "tags": [],
    "pos": [
     "n"
@@ -9188,24 +6819,6 @@
    "game_meaning": "Gaya pasaran",
    "theme": "Umum",
    "explanation": "量産型 secara harfiah berarti 'tipe produksi massal', tetapi dalam slang fashion dipakai untuk menggambarkan gaya yang seragam dan pasaran karena semua orang mengikuti tren yang sama. Kata ini sering dipasangkan dengan 地雷系 dalam pembicaraan tren fashion.",
-   "contexts": [
-    {
-     "condition": "Membicarakan gaya fashion yang seragam",
-     "context_meaning": "gaya pasaran",
-     "example_ja": "量産型のコーデばかりで個性がない。",
-     "example_kana": "りょうさんがたのコーデばかりでこせいがない。",
-     "example_romaji": "ryousangata no koode bakari de kosei ga nai.",
-     "example_id": "Gayanya pasaran semua, tidak ada kepribadian."
-    },
-    {
-     "condition": "Menggambarkan orang yang ikut-ikutan tren",
-     "context_meaning": "gaya seragam ikut tren",
-     "example_ja": "彼女はいつも量産型のメイクをしている。",
-     "example_kana": "かのじょはいつもりょうさんがたのメイクをしている。",
-     "example_romaji": "kanojo wa itsumo ryousangata no meiku o shite iru.",
-     "example_id": "Dia selalu memakai makeup gaya seragam yang ikut tren."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_f13c2a96667d",
@@ -9254,24 +6867,6 @@
    "game_meaning": "Bolos",
    "theme": "Umum",
    "explanation": "「サボり」 berarti tindakan membolos atau menghindari kewajiban, seperti bolos sekolah, kerja, atau menunda tugas. Kata ini berasal dari kata kerja 「サボる」 dan sering dipakai dalam percakapan santai.",
-   "contexts": [
-    {
-     "condition": "Membolos sekolah atau kerja",
-     "context_meaning": "Bolos",
-     "example_ja": "今日は学校をサボりした。",
-     "example_kana": "きょうはがっこうをサボりした。",
-     "example_romaji": "kyou wa gakkou o sabori shita.",
-     "example_id": "Hari ini aku bolos sekolah."
-    },
-    {
-     "condition": "Menunda pekerjaan",
-     "context_meaning": "Menunda kerja",
-     "example_ja": "仕事のサボりはよくない。",
-     "example_kana": "しごとのサボりはよくない。",
-     "example_romaji": "shigoto no sabori wa yokunai.",
-     "example_id": "Menunda pekerjaan itu nggak baik."
-    }
-   ],
    "tags": [],
    "pos": [
     "n"
@@ -9324,24 +6919,6 @@
    "game_meaning": "Bajingan",
    "theme": "Umum",
    "explanation": "最低野郎 menggabungkan 最低 (paling rendah/hina) dengan 野郎 (orang, merendahkan). Dipakai untuk menghina seseorang yang dianggap bermoral sangat rendah.",
-   "contexts": [
-    {
-     "condition": "Menghina orang bermoral rendah",
-     "context_meaning": "Bajingan paling hina",
-     "example_ja": "最低野郎、よくも騙したな！",
-     "example_kana": "さいていやろう、よくもだましたな！",
-     "example_romaji": "saitei yarou, yoku mo damashita na!",
-     "example_id": "Bajingan paling hina, berani-beraninya nipu!"
-    },
-    {
-     "condition": "Mengumpat karena perbuatan keji",
-     "context_meaning": "Orang paling rendah",
-     "example_ja": "あいつは最低野郎だ。",
-     "example_kana": "あいつはさいていやろうだ。",
-     "example_romaji": "aitsu wa saitei yarou da.",
-     "example_id": "Dia itu orang paling rendah."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_772daed07836",
@@ -9390,24 +6967,6 @@
    "game_meaning": "Tiga juta",
    "theme": "Umum",
    "explanation": "Angka 3.000.000 dalam bahasa Jepang. Dibentuk dari 三百 (tiga ratus) dan 万 (sepuluh ribu), sehingga 300 × 10.000 = 3.000.000. Perhatikan perubahan bunyi ひゃく menjadi びゃく.",
-   "contexts": [
-    {
-     "condition": "Menyebut harga besar",
-     "context_meaning": "tiga juta",
-     "example_ja": "このくるまは三百万です。",
-     "example_kana": "このくるまはさんびゃくまんです。",
-     "example_romaji": "Kono kuruma wa sanbyakuman desu.",
-     "example_id": "Mobil ini tiga juta."
-    },
-    {
-     "condition": "Menyebut biaya",
-     "context_meaning": "tiga juta",
-     "example_ja": "三百万えんかかりました。",
-     "example_kana": "さんびゃくまんえんかかりました。",
-     "example_romaji": "Sanbyakuman en kakarimashita.",
-     "example_id": "Biayanya tiga juta yen."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_75f24c8fe39b",
@@ -9456,24 +7015,6 @@
    "game_meaning": "Tiga ratus ribu",
    "theme": "Umum",
    "explanation": "Angka 300.000 dalam bahasa Jepang. Dibentuk dari 三十 (tiga puluh) dan 万 (sepuluh ribu), sehingga 30 × 10.000 = 300.000. Umum dipakai untuk harga, gaji, atau biaya.",
-   "contexts": [
-    {
-     "condition": "Menyebut harga",
-     "context_meaning": "tiga ratus ribu",
-     "example_ja": "このとけいは三十万です。",
-     "example_kana": "このとけいはさんじゅうまんです。",
-     "example_romaji": "Kono tokei wa sanjuuman desu.",
-     "example_id": "Jam tangan ini tiga ratus ribu."
-    },
-    {
-     "condition": "Menyebut biaya",
-     "context_meaning": "tiga ratus ribu",
-     "example_ja": "りょこうに三十万えんかかります。",
-     "example_kana": "りょこうにさんじゅうまんえんかかります。",
-     "example_romaji": "Ryokou ni sanjuuman en kakarimasu.",
-     "example_id": "Perjalanan memakan biaya tiga ratus ribu yen."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_76fb136f7897",
@@ -9522,24 +7063,6 @@
    "game_meaning": "Tiga puluh ribu",
    "theme": "Umum",
    "explanation": "Angka 30.000 dalam bahasa Jepang. Dibentuk dari 三 (tiga) dan 万 (sepuluh ribu), sehingga 3 × 10.000 = 30.000. Sering dipakai untuk menyebut harga, jumlah uang, atau jumlah barang.",
-   "contexts": [
-    {
-     "condition": "Menyebut harga barang",
-     "context_meaning": "tiga puluh ribu",
-     "example_ja": "このかばんは三万です。",
-     "example_kana": "このかばんはさんまんです。",
-     "example_romaji": "Kono kaban wa sanman desu.",
-     "example_id": "Tas ini tiga puluh ribu."
-    },
-    {
-     "condition": "Menyebut jumlah uang",
-     "context_meaning": "tiga puluh ribu",
-     "example_ja": "三万えんかります。",
-     "example_kana": "さんまんえんかります。",
-     "example_romaji": "Sanman en karimasu.",
-     "example_id": "Saya meminjam tiga puluh ribu yen."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_e0f6848af515",
@@ -9588,24 +7111,6 @@
    "game_meaning": "Sepuluh juta",
    "theme": "Umum",
    "explanation": "千万 adalah bilangan yang berarti sepuluh juta (10.000.000). Dalam pemakaian kiasan, kata ini juga menyatakan jumlah yang amat sangat banyak.",
-   "contexts": [
-    {
-     "condition": "Menyatakan jumlah angka",
-     "context_meaning": "sepuluh juta",
-     "example_ja": "千万円の宝くじが当たった。",
-     "example_kana": "せんまんえんのたからくじがあたった。",
-     "example_romaji": "Senman en no takarakuji ga atatta.",
-     "example_id": "Menang lotre sepuluh juta yen."
-    },
-    {
-     "condition": "Kiasan jumlah banyak",
-     "context_meaning": "berjuta-juta",
-     "example_ja": "千万の人が見ている。",
-     "example_kana": "せんまんのひとがみている。",
-     "example_romaji": "Senman no hito ga mite iru.",
-     "example_id": "Berjuta-juta orang sedang menonton."
-    }
-   ],
    "tags": [],
    "pos": [
     "num",
@@ -9648,16 +7153,6 @@
    "game_meaning": "Budak korporat",
    "theme": "Profesi",
    "explanation": "「社畜」 adalah gabungan dari 会社 (perusahaan) dan 畜 (ternak), secara harfiah berarti \"ternak perusahaan\". Kata ini dipakai secara sindiran dan humoris untuk menyebut karyawan yang diperlakukan seperti hewan ternak dan diperas tenaganya.",
-   "contexts": [
-    {
-     "condition": "Menyindir pekerja yang diperas",
-     "context_meaning": "Budak korporat",
-     "example_ja": "毎日残業で社畜になりそうだ。",
-     "example_kana": "まいにちざんぎょうでしゃちくになりそうだ。",
-     "example_romaji": "Mainichi zangyou de shachiku ni narisou da.",
-     "example_id": "Tiap hari lembur, rasanya mau jadi budak korporat."
-    }
-   ],
    "tags": [
     "joc"
    ],
@@ -9721,32 +7216,6 @@
    "game_meaning": "Hanya",
    "theme": "Umum",
    "explanation": "Partikel しか menekankan batasan 'hanya' dan selalu diikuti bentuk negatif pada akhir kalimat. Artinya menekankan bahwa tidak ada pilihan lain selain yang disebutkan. Berbeda dengan だけ yang memakai kalimat positif.",
-   "contexts": [
-    {
-     "condition": "Membatasi jumlah",
-     "context_meaning": "hanya",
-     "example_ja": "水しかのみません。",
-     "example_kana": "みずしかのみません。",
-     "example_romaji": "Mizu shika nomimasen.",
-     "example_id": "Saya hanya minum air."
-    },
-    {
-     "condition": "Membatasi pilihan",
-     "context_meaning": "hanya",
-     "example_ja": "日本語しかはなせません。",
-     "example_kana": "にほんごしかはなせません。",
-     "example_romaji": "Nihongo shika hanasemasen.",
-     "example_id": "Saya hanya bisa berbicara bahasa Jepang."
-    },
-    {
-     "condition": "Menyatakan tidak ada yang lain",
-     "context_meaning": "hanya",
-     "example_ja": "千円しかありません。",
-     "example_kana": "せんえんしかありません。",
-     "example_romaji": "Sen en shika arimasen.",
-     "example_id": "Saya hanya punya seribu yen."
-    }
-   ],
    "tags": [],
    "pos": [
     "prt"
@@ -9799,24 +7268,6 @@
    "game_meaning": "Mati aja",
    "theme": "Umum",
    "explanation": "しんでくれ adalah umpatan yang sangat kasar, secara harfiah berarti 'tolong mati'. Kata ini dipakai saat sangat marah atau membenci seseorang, dan termasuk bahasa yang sangat kasar serta menyinggung.",
-   "contexts": [
-    {
-     "condition": "Marah besar kepada seseorang",
-     "context_meaning": "mati aja lu",
-     "example_ja": "お前なんか、しんでくれ。",
-     "example_kana": "おまえなんか、しんでくれ。",
-     "example_romaji": "omae nanka, shinde kure.",
-     "example_id": "Orang sepertimu, mati aja lu."
-    },
-    {
-     "condition": "Mengungkapkan kebencian mendalam",
-     "context_meaning": "mending mati",
-     "example_ja": "もう顔も見たくない、しんでくれ。",
-     "example_kana": "もうかおもみたくない、しんでくれ。",
-     "example_romaji": "mou kao mo mitakunai, shinde kure.",
-     "example_id": "Aku sudah tidak mau melihat mukamu, mending mati aja."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_db61ca00e0d1",
@@ -9867,24 +7318,6 @@
    "game_meaning": "Gak tahu",
    "theme": "Umum",
    "explanation": "知らねーよ adalah versi kasual dan kasar dari 知らないよ (aku tidak tahu). Dipakai dengan nada ketus untuk menolak menjawab atau menunjukkan ketidaksabaran.",
-   "contexts": [
-    {
-     "condition": "Menolak menjawab dengan ketus",
-     "context_meaning": "Mana gue tahu!",
-     "example_ja": "知らねーよ、自分で調べろ。",
-     "example_kana": "しらねーよ、じぶんでしらべろ。",
-     "example_romaji": "shirane e yo, jibun de shirabero.",
-     "example_id": "Mana gue tahu, cari sendiri."
-    },
-    {
-     "condition": "Menunjukkan ketidakpedulian",
-     "context_meaning": "Bodo amat",
-     "example_ja": "そんなこと知らねーよ。",
-     "example_kana": "そんなことしらねーよ。",
-     "example_romaji": "sonna koto shirane e yo.",
-     "example_id": "Hal kayak gitu mah bodo amat."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_4e9744c68d18",
@@ -9933,24 +7366,6 @@
    "game_meaning": "Maaf",
    "theme": "Umum",
    "explanation": "「すまん」 adalah ungkapan santai untuk meminta maaf, versi kasual dari 「すみません」. Kata ini sering dipakai oleh pria dalam percakapan sehari-hari dengan teman atau orang yang sudah akrab.",
-   "contexts": [
-    {
-     "condition": "Meminta maaf kepada teman",
-     "context_meaning": "Maaf",
-     "example_ja": "遅れてすまん。",
-     "example_kana": "おくれてすまん。",
-     "example_romaji": "okurete suman.",
-     "example_id": "Maaf ya aku telat."
-    },
-    {
-     "condition": "Mengakui kesalahan dengan santai",
-     "context_meaning": "Sori",
-     "example_ja": "すまん、俺のミスだ。",
-     "example_kana": "すまん、おれのミスだ。",
-     "example_romaji": "suman, ore no misu da.",
-     "example_id": "Sori, ini salahku."
-    }
-   ],
    "tags": [],
    "pos": [
     "exp"
@@ -10003,24 +7418,6 @@
    "game_meaning": "Starbucks",
    "theme": "Tempat",
    "explanation": "「スタバ」 adalah singkatan umum dari Starbucks, jaringan kedai kopi terkenal. Sebutan ini sering dipakai dalam percakapan sehari-hari karena lebih singkat dan akrab.",
-   "contexts": [
-    {
-     "condition": "Menyebut kedai kopi",
-     "context_meaning": "Starbucks",
-     "example_ja": "スタバでコーヒーを飲もう。",
-     "example_kana": "スタバでコーヒーをのもう。",
-     "example_romaji": "sutaba de koohii o nomou.",
-     "example_id": "Kita minum kopi di Starbucks, yuk."
-    },
-    {
-     "condition": "Bertemu di kedai kopi",
-     "context_meaning": "Starbucks",
-     "example_ja": "スタバで待ち合わせしよう。",
-     "example_kana": "スタバでまちあわせしよう。",
-     "example_romaji": "sutaba de machiawase shiyou.",
-     "example_id": "Kita janjian ketemu di Starbucks, yuk."
-    }
-   ],
    "tags": [
     "company"
    ],
@@ -10073,24 +7470,6 @@
    "game_meaning": "Gemes",
    "theme": "Umum",
    "explanation": "「てぇてぇ」 berasal dari kata 「尊い」 yang berarti mulia atau berharga, dan dipakai sebagai slang untuk mengekspresikan rasa gemas atau kagum pada pasangan atau idola. Ungkapan ini populer di kalangan penggemar di media sosial.",
-   "contexts": [
-    {
-     "condition": "Melihat pasangan yang menggemaskan",
-     "context_meaning": "Gemes banget",
-     "example_ja": "二人のデート、てぇてぇ。",
-     "example_kana": "ふたりのデート、てぇてぇ。",
-     "example_romaji": "futari no deeto, teetee.",
-     "example_id": "Kencan mereka berdua gemes banget."
-    },
-    {
-     "condition": "Melihat idola yang manis",
-     "context_meaning": "Manis banget",
-     "example_ja": "このアイドル、てぇてぇな。",
-     "example_kana": "このアイドル、てぇてぇな。",
-     "example_romaji": "kono aidoru, teetee na.",
-     "example_id": "Idola ini manis banget, ya."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_fa5a4b7e6f05",
@@ -10141,24 +7520,6 @@
    "game_meaning": "Maksudku",
    "theme": "Umum",
    "explanation": "Konjungsi kasual untuk mengoreksi atau memperjelas ucapan yang baru saja dikatakan. Sering dipakai saat pembicara ingin mengganti kata dengan ungkapan yang lebih tepat.",
-   "contexts": [
-    {
-     "condition": "Saat mengoreksi ucapan sendiri yang kurang tepat",
-     "context_meaning": "Maksudku, bukan begitu",
-     "example_ja": "明日は忙しい。てか、今日も忙しい。",
-     "example_kana": "あしたは いそがしい。てか、きょうも いそがしい。",
-     "example_romaji": "Ashita wa isogashii. Teka, kyō mo isogashii.",
-     "example_id": "Besok sibuk. Maksudku, hari ini juga sibuk."
-    },
-    {
-     "condition": "Saat mengganti kata dengan ungkapan yang lebih tepat dalam percakapan",
-     "context_meaning": "Atau lebih tepatnya",
-     "example_ja": "彼は友達。てか、親友だ。",
-     "example_kana": "かれは ともだち。てか、しんゆうだ。",
-     "example_romaji": "Kare wa tomodachi. Teka, shin'yū da.",
-     "example_id": "Dia teman. Atau lebih tepatnya, sahabat."
-    }
-   ],
    "tags": [
     "col"
    ],
@@ -10213,24 +7574,6 @@
    "game_meaning": "Kalian",
    "theme": "Umum",
    "explanation": "「てめーら」 adalah bentuk kasar dari お前ら (kalian). Kata てめー sangat merendahkan dan biasanya dipakai saat marah atau berkelahi. Bentuk ini tidak pantas dipakai dalam percakapan sopan.",
-   "contexts": [
-    {
-     "condition": "Memanggil sekelompok orang dengan kasar",
-     "context_meaning": "Kalian semua!",
-     "example_ja": "てめーら、覚悟しろ！",
-     "example_kana": "てめーら、かくごしろ！",
-     "example_romaji": "Temēra, kakugo shiro!",
-     "example_id": "Kalian semua, bersiap-siaplah!"
-    },
-    {
-     "condition": "Memarahi banyak orang sekaligus",
-     "context_meaning": "Dasar kalian!",
-     "example_ja": "てめーら、ふざけんな！",
-     "example_kana": "てめーら、ふざけんな！",
-     "example_romaji": "Temēra, fuzaken na!",
-     "example_id": "Dasar kalian, jangan main-main!"
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_13b37cee3510",
@@ -10282,24 +7625,6 @@
    "game_meaning": "Bodoh",
    "theme": "Umum",
    "explanation": "とんま adalah kata hinaan yang berarti orang bodoh atau dungu, dan bisa juga menggambarkan tindakan yang ceroboh. Kata ini termasuk bahasa kasar dan biasanya dipakai untuk merendahkan atau mengomeli seseorang.",
-   "contexts": [
-    {
-     "condition": "Menghina kecerdasan seseorang",
-     "context_meaning": "bodoh",
-     "example_ja": "このとんまが、何度言えば分かるんだ。",
-     "example_kana": "このとんまが、なんどいえばわかるんだ。",
-     "example_romaji": "kono tonma ga, nando ieba wakaru n da.",
-     "example_id": "Dasar bodoh, berapa kali harus kukatakan baru paham."
-    },
-    {
-     "condition": "Menggambarkan tindakan ceroboh",
-     "context_meaning": "ceroboh",
-     "example_ja": "とんまなミスをしてしまった。",
-     "example_kana": "とんまなミスをしてしまった。",
-     "example_romaji": "tonma na misu o shite shimatta.",
-     "example_id": "Aku melakukan kesalahan yang ceroboh."
-    }
-   ],
    "tags": [
     "uk"
    ],
@@ -10353,24 +7678,6 @@
    "game_meaning": "Kagum",
    "theme": "Umum",
    "explanation": "「尊み」 berasal dari kata 「尊い」 yang berarti mulia atau berharga, dan dipakai sebagai slang untuk mengekspresikan rasa kagum yang mendalam, biasanya terhadap idola atau sesuatu yang sangat mengesankan. Kata ini populer di kalangan penggemar.",
-   "contexts": [
-    {
-     "condition": "Kagum pada idola",
-     "context_meaning": "Rasa kagum banget",
-     "example_ja": "このパフォーマンス、尊みがすごい。",
-     "example_kana": "このパフォーマンス、とうとみがすごい。",
-     "example_romaji": "kono pafoomansu, toutomi ga sugoi.",
-     "example_id": "Penampilan ini bikin kagum banget."
-    },
-    {
-     "condition": "Merasakan kekaguman mendalam",
-     "context_meaning": "Kagum mendalam",
-     "example_ja": "尊みで泣きそうになった。",
-     "example_kana": "とうとみでなきそうになった。",
-     "example_romaji": "toutomi de nakisou ni natta.",
-     "example_id": "Aku hampir menangis karena kagum banget."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_c8c4dc2523d8",
@@ -10419,24 +7726,6 @@
    "game_meaning": "Gundukan",
    "theme": "Umum",
    "explanation": "つか (塚) berarti gundukan tanah, dan sering merujuk pada makam kuno atau tugu batu. Dalam bahasa modern, kata ini lebih sering muncul dalam konteks sejarah atau nama tempat.",
-   "contexts": [
-    {
-     "condition": "Merujuk pada gundukan tanah atau makam kuno",
-     "context_meaning": "gundukan makam",
-     "example_ja": "古い塚が森の中に残っている。",
-     "example_kana": "ふるいつかがもりのなかにのこっている。",
-     "example_romaji": "furui tsuka ga mori no naka ni nokotte iru.",
-     "example_id": "Gundukan makam kuno masih tersisa di dalam hutan."
-    },
-    {
-     "condition": "Dalam konteks sejarah atau arkeologi",
-     "context_meaning": "makam kuno",
-     "example_ja": "この塚は千年以上前のものだ。",
-     "example_kana": "このつかはせんねんいじょうまえのものだ。",
-     "example_romaji": "kono tsuka wa sennen ijou mae no mono da.",
-     "example_id": "Makam kuno ini berasal dari lebih dari seribu tahun lalu."
-    }
-   ],
    "tags": [],
    "pos": [
     "n"
@@ -10476,16 +7765,6 @@
    "game_meaning": "Tamat",
    "theme": "Umum",
    "explanation": "「詰んだ」 berasal dari istilah catur 詰み (skakmat) yang berarti raja tidak punya langkah lagi. Dalam percakapan santai, kata ini dipakai saat situasi sudah tidak ada jalan keluar atau tamat.",
-   "contexts": [
-    {
-     "condition": "Situasi tanpa jalan keluar",
-     "context_meaning": "Tamat, gak ada jalan keluar",
-     "example_ja": "もう詰んだ、どうしようもない。",
-     "example_kana": "もうつんだ、どうしようもない。",
-     "example_romaji": "Mou tsunda, doushiyou mo nai.",
-     "example_id": "Sudah tamat, gak ada jalan keluar lagi."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_c5cf4c31adec",
@@ -10538,24 +7817,6 @@
    "game_meaning": "Muka",
    "theme": "Anggota Tubuh",
    "explanation": "ツラ adalah kata kasar untuk 'muka', biasanya ditulis dalam katakana. Dipakai dalam percakapan santai antar teman dekat atau sebagai hinaan, jarang dalam situasi sopan.",
-   "contexts": [
-    {
-     "condition": "Menyebut muka secara kasar",
-     "context_meaning": "Muka",
-     "example_ja": "ツラ貸せよ。",
-     "example_kana": "つらかせよ。",
-     "example_romaji": "tsura kase yo.",
-     "example_id": "Sini hadapin muka gue."
-    },
-    {
-     "condition": "Menghina tampang seseorang",
-     "context_meaning": "Tampang",
-     "example_ja": "あいつのツラは見たくもない。",
-     "example_kana": "あいつのつらはみたくもない。",
-     "example_romaji": "aitsu no tsura wa mitaku mo nai.",
-     "example_id": "Tampang dia aja gue gak mau lihat."
-    }
-   ],
    "tags": [
     "uk",
     "arch"
@@ -10611,24 +7872,6 @@
    "game_meaning": "Hadapin",
    "theme": "Umum",
    "explanation": "面貸せ secara harfiah berarti 'pinjamkan mukamu', yaitu ajakan menantang untuk berkelahi di luar. Ungkapan ini khas bahasa preman atau yakuza dalam drama dan film.",
-   "contexts": [
-    {
-     "condition": "Menantang berkelahi",
-     "context_meaning": "Sini keluar, hadapin gue!",
-     "example_ja": "面貸せ、外で話そう。",
-     "example_kana": "つらかせ、そとではなそう。",
-     "example_romaji": "tsura kase, soto de hanasou.",
-     "example_id": "Sini keluar, kita ngomong di luar."
-    },
-    {
-     "condition": "Memanggil lawan untuk berhadapan",
-     "context_meaning": "Hadapin gue!",
-     "example_ja": "面貸せよ、逃げるな。",
-     "example_kana": "つらかせよ、にげるな。",
-     "example_romaji": "tsura kase yo, nigeru na.",
-     "example_id": "Hadapin gue, jangan kabur."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_4bdabdb201e3",
@@ -10679,24 +7922,6 @@
    "game_meaning": "Muka tembok",
    "theme": "Umum",
    "explanation": "面の皮が厚い secara harfiah berarti 'kulit muka tebal', sebuah idiom untuk orang yang tidak punya rasa malu atau berani tanpa sungkan. Padanannya dalam bahasa Indonesia adalah 'muka tembok'.",
-   "contexts": [
-    {
-     "condition": "Menyebut orang tak tahu malu",
-     "context_meaning": "Muka tembok",
-     "example_ja": "あの男は面の皮が厚い。",
-     "example_kana": "あのおとこはつらのかわがあつい。",
-     "example_romaji": "ano otoko wa tsura no kawa ga atsui.",
-     "example_id": "Cowok itu muka tembok."
-    },
-    {
-     "condition": "Meminta sesuatu tanpa sungkan",
-     "context_meaning": "Gak punya malu",
-     "example_ja": "よくそんなことが頼めるな、面の皮が厚い。",
-     "example_kana": "よくそんなことがたのめるな、つらのかわがあつい。",
-     "example_romaji": "yoku sonna koto ga tanomeru na, tsura no kawa ga atsui.",
-     "example_id": "Berani-beraninya minta begitu, gak punya malu."
-    }
-   ],
    "tags": [
     "id"
    ],
@@ -10750,24 +7975,6 @@
    "game_meaning": "Anak berisik",
    "theme": "Umum",
    "explanation": "ウェイ系 adalah istilah slang untuk anak muda yang berperilaku berisik dan berlebihan, terutama saat berkumpul atau minum di tempat umum. Kata ini biasanya bernada negatif dan menggambarkan orang yang sok asik dan cari perhatian.",
-   "contexts": [
-    {
-     "condition": "Menggambarkan kelompok anak muda yang berisik",
-     "context_meaning": "anak nongkrong berisik",
-     "example_ja": "居酒屋でウェイ系の若者が騒いでいる。",
-     "example_kana": "いざかやでウェイけいのわかものがさわいでいる。",
-     "example_romaji": "izakaya de ueikei no wakamono ga sawaide iru.",
-     "example_id": "Di izakaya, anak-anak muda berisik sedang ribut."
-    },
-    {
-     "condition": "Menilai perilaku sok asik",
-     "context_meaning": "sok asik",
-     "example_ja": "ウェイ系のノリにはついていけない。",
-     "example_kana": "ウェイけいのノリにはついていけない。",
-     "example_romaji": "ueikei no nori ni wa tsuite ikenai.",
-     "example_id": "Aku tidak bisa mengikuti gaya sok asik mereka."
-    }
-   ],
    "tags": [],
    "pos": [
     "n"
@@ -10820,24 +8027,6 @@
    "game_meaning": "Pengkhianat",
    "theme": "Umum",
    "explanation": "「裏切り者」 berasal dari 裏切る (mengkhianati) dan merujuk pada orang yang berkhianat. Kata ini juga bisa berarti informan yang membocorkan rahasia. Nadanya menuduh dan merendahkan.",
-   "contexts": [
-    {
-     "condition": "Menyebut orang yang berkhianat",
-     "context_meaning": "Pengkhianat",
-     "example_ja": "裏切り者は許さない。",
-     "example_kana": "うらぎりものはゆるさない。",
-     "example_romaji": "Uragirimono wa yurusanai.",
-     "example_id": "Aku tidak memaafkan pengkhianat."
-    },
-    {
-     "condition": "Menyebut informan",
-     "context_meaning": "Tukang bocor (informan)",
-     "example_ja": "仲間に裏切り者がいる。",
-     "example_kana": "なかまにうらぎりものがいる。",
-     "example_romaji": "Nakama ni uragirimono ga iru.",
-     "example_id": "Ada informan di antara kawan-kawan."
-    }
-   ],
    "tags": [],
    "pos": [
     "n"
@@ -10890,24 +8079,6 @@
    "game_meaning": "Berisik",
    "theme": "Umum",
    "explanation": "うるさいわ adalah versi kasual dari うるさい (berisik) dengan partikel akhir わ yang menambah nada kesal atau mengeluh. Dipakai untuk menyuruh orang berhenti berisik.",
-   "contexts": [
-    {
-     "condition": "Menyuruh berhenti berisik",
-     "context_meaning": "Berisik tau!",
-     "example_ja": "うるさいわ、静かにしろ！",
-     "example_kana": "うるさいわ、しずかにしろ！",
-     "example_romaji": "urusai wa, shizuka ni shiro!",
-     "example_id": "Berisik tau, diem dong!"
-    },
-    {
-     "condition": "Mengeluh soal suara bising",
-     "context_meaning": "Ribut banget",
-     "example_ja": "隣の部屋がうるさいわ。",
-     "example_kana": "となりのへやがうるさいわ。",
-     "example_romaji": "tonari no heya ga urusai wa.",
-     "example_id": "Kamar sebelah ribut banget."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_347c7f61a5e2",
@@ -10958,24 +8129,6 @@
    "game_meaning": "Minggat",
    "theme": "Umum",
    "explanation": "うせろ adalah umpatan kasar yang berarti 'pergi sana!' atau 'minggat!'. Kata ini berasal dari kata kerja 失せる (menghilang) dan dipakai untuk mengusir seseorang dengan nada menghina.",
-   "contexts": [
-    {
-     "condition": "Mengusir seseorang dengan kasar",
-     "context_meaning": "pergi sana",
-     "example_ja": "うせろ、ここに来るな。",
-     "example_kana": "うせろ、ここにくるな。",
-     "example_romaji": "usero, koko ni kuru na.",
-     "example_id": "Pergi sana, jangan datang ke sini."
-    },
-    {
-     "condition": "Menghina sambil menyuruh pergi",
-     "context_meaning": "minggat",
-     "example_ja": "うせろ、目障りだ。",
-     "example_kana": "うせろ、めざわりだ。",
-     "example_romaji": "usero, mezawari da.",
-     "example_id": "Minggat, kamu mengganggu pandangan."
-    }
-   ],
    "tags": [],
    "pos": [
     "int"
@@ -11028,24 +8181,6 @@
    "game_meaning": "Nyebelin",
    "theme": "Umum",
    "explanation": "「うぜー」 adalah versi kasar dan santai dari うざい yang berarti \"menjengkelkan\" atau \"mengganggu\". Biasanya diucapkan dengan nada kesal terhadap orang atau situasi yang bikin emosi.",
-   "contexts": [
-    {
-     "condition": "Kesal pada orang yang mengganggu",
-     "context_meaning": "Nyebelin banget",
-     "example_ja": "あいつ、うぜーな。",
-     "example_kana": "あいつ、うぜーな。",
-     "example_romaji": "Aitsu, uzee na.",
-     "example_id": "Dasar, nyebelin banget orang itu."
-    },
-    {
-     "condition": "Mengeluh tentang situasi yang menjengkelkan",
-     "context_meaning": "Bikin kesal",
-     "example_ja": "この天気、うぜーよ。",
-     "example_kana": "このてんき、うぜーよ。",
-     "example_romaji": "Kono tenki, uzee yo.",
-     "example_id": "Cuaca kayak gini bikin kesel banget."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_553c0e4d7e0d",
@@ -11094,24 +8229,6 @@
    "game_meaning": "Ada harapan",
    "theme": "Umum",
    "explanation": "ワンチャンある adalah slang yang berarti masih ada kemungkinan atau harapan kecil untuk berhasil, meskipun peluangnya tidak besar. Kata ini berasal dari ワンチャンス (one chance) dan sering dipakai dalam percakapan santai.",
-   "contexts": [
-    {
-     "condition": "Menilai peluang dalam suatu situasi",
-     "context_meaning": "masih ada harapan",
-     "example_ja": "まだワンチャンあるから諦めないで。",
-     "example_kana": "まだワンチャンあるからあきらめないで。",
-     "example_romaji": "mada wanchan aru kara akiramenai de.",
-     "example_id": "Masih ada harapan, jadi jangan menyerah."
-    },
-    {
-     "condition": "Membicarakan kemungkinan berhasil",
-     "context_meaning": "bisa jadi",
-     "example_ja": "今から行けばワンチャンあるかも。",
-     "example_kana": "いまからいけばワンチャンあるかも。",
-     "example_romaji": "ima kara ikeba wanchan aru kamo.",
-     "example_id": "Kalau berangkat sekarang, bisa jadi masih bisa."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_7db3a3d51a21",
@@ -11160,24 +8277,6 @@
    "game_meaning": "Sori",
    "theme": "Umum",
    "explanation": "「わりぃ」 adalah versi sangat santai dari 「悪い」 yang berarti \"maaf\" atau \"sori\". Kata ini sering dipakai pria dalam percakapan akrab sebagai permintaan maaf singkat yang tidak formal.",
-   "contexts": [
-    {
-     "condition": "Meminta maaf dengan santai",
-     "context_meaning": "Sori ya",
-     "example_ja": "わりぃ、待たせたな。",
-     "example_kana": "わりぃ、またせたな。",
-     "example_romaji": "warii, mataseta na.",
-     "example_id": "Sori ya, bikin nunggu."
-    },
-    {
-     "condition": "Mengakui kesalahan kecil",
-     "context_meaning": "Maaf ya",
-     "example_ja": "わりぃ、忘れてた。",
-     "example_kana": "わりぃ、わすれてた。",
-     "example_romaji": "warii, wasureteta.",
-     "example_id": "Maaf ya, aku lupa."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_6921c5dd0bdd",
@@ -11226,24 +8325,6 @@
    "game_meaning": "Penanda objek",
    "theme": "Umum",
    "explanation": "Partikel を menandai objek langsung dari suatu tindakan, yaitu hal yang dikenai pekerjaan. Selain itu, を juga dipakai untuk menunjukkan tempat atau waktu yang dilalui dalam suatu gerakan.",
-   "contexts": [
-    {
-     "condition": "Menandai objek langsung",
-     "context_meaning": "objek dari tindakan",
-     "example_ja": "本を読みます。",
-     "example_kana": "ほんをよみます。",
-     "example_romaji": "Hon o yomimasu.",
-     "example_id": "Membaca buku."
-    },
-    {
-     "condition": "Menandai area yang dilalui",
-     "context_meaning": "melewati",
-     "example_ja": "公園を散歩します。",
-     "example_kana": "こうえんをさんぽします。",
-     "example_romaji": "Kōen o sanpo shimasu.",
-     "example_id": "Berjalan-jalan melewati taman."
-    }
-   ],
    "tags": [],
    "pos": [
     "prt"
@@ -11294,24 +8375,6 @@
    "game_meaning": "Gak berguna",
    "theme": "Umum",
    "explanation": "役立たず berarti 'tidak berguna' atau 'tidak bisa diandalkan', dibentuk dari 役に立たない. Sering dipakai untuk menyebut orang yang tidak membantu atau malah menjadi beban.",
-   "contexts": [
-    {
-     "condition": "Menyebut orang tak berguna",
-     "context_meaning": "Gak berguna",
-     "example_ja": "役立たずの部下ばかりだ。",
-     "example_kana": "やくたたずのぶかばかりだ。",
-     "example_romaji": "yakutatazu no buka bakari da.",
-     "example_id": "Bawahan gue pada gak berguna semua."
-    },
-    {
-     "condition": "Benda yang tidak berfungsi",
-     "context_meaning": "Gak ada gunanya",
-     "example_ja": "壊れたら役立たずになる。",
-     "example_kana": "こわれたらやくたたずになる。",
-     "example_romaji": "kowaretara yakutatazu ni naru.",
-     "example_id": "Kalau rusak jadi gak ada gunanya."
-    }
-   ],
    "tags": [],
    "pos": [
     "adj-no"
@@ -11362,24 +8425,6 @@
    "game_meaning": "Tetap gak bisa",
    "theme": "Umum",
    "explanation": "やっぱ無理 adalah ungkapan santai yang berarti 'ternyata memang tidak bisa' atau 'tetap tidak mungkin'. Kata ini dipakai saat seseorang menyerah setelah mencoba sesuatu, atau saat menyadari bahwa sesuatu memang di luar kemampuannya.",
-   "contexts": [
-    {
-     "condition": "Menyerah setelah mencoba",
-     "context_meaning": "ternyata tetap tidak bisa",
-     "example_ja": "早起きはやっぱ無理だ。",
-     "example_kana": "はやおきはやっぱむりだ。",
-     "example_romaji": "hayaoki wa yappa muri da.",
-     "example_id": "Bangun pagi ternyata tetap tidak bisa bagiku."
-    },
-    {
-     "condition": "Menyadari sesuatu memang tidak mungkin",
-     "context_meaning": "memang tidak mungkin",
-     "example_ja": "この量を一日で終わらせるのはやっぱ無理。",
-     "example_kana": "このりょうをいちにちでおわらせるのはやっぱむり。",
-     "example_romaji": "kono ryou o ichinichi de owaraseru no wa yappa muri.",
-     "example_id": "Menyelesaikan sebanyak ini dalam sehari memang tidak mungkin."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_7fd80def9550",
@@ -11417,16 +8462,6 @@
    "game_meaning": "Kacau",
    "theme": "Umum",
    "explanation": "「やらかした」 adalah bentuk lampau dari やらかす yang berarti melakukan kesalahan besar atau memalukan. Biasanya diucapkan saat menyadari telah melakukan blunder yang tidak bisa ditarik kembali.",
-   "contexts": [
-    {
-     "condition": "Menyadari telah melakukan kesalahan besar",
-     "context_meaning": "Kacau, aku bikin salah fatal",
-     "example_ja": "やらかした、大事なファイルを消しちゃった。",
-     "example_kana": "やらかした、だいじなファイルをけしちゃった。",
-     "example_romaji": "Yarakashita, daiji na fairu o keshichatta.",
-     "example_id": "Kacau, aku tidak sengaja menghapus file penting."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_c4ec37744638",
@@ -11475,24 +8510,6 @@
    "game_meaning": "Penegas",
    "theme": "Umum",
    "explanation": "Partikel よ diletakkan di akhir kalimat untuk menegaskan atau menekankan informasi yang mungkin belum diketahui lawan bicara. Kesannya memberi tahu atau meyakinkan, sehingga terasa sedikit tegas.",
-   "contexts": [
-    {
-     "condition": "Menegaskan informasi baru",
-     "context_meaning": "lho",
-     "example_ja": "これはおいしいですよ。",
-     "example_kana": "これはおいしいですよ。",
-     "example_romaji": "Kore wa oishii desu yo.",
-     "example_id": "Ini enak, lho."
-    },
-    {
-     "condition": "Menyapa/memanggil perhatian",
-     "context_meaning": "hei",
-     "example_ja": "よ、元気？",
-     "example_kana": "よ、げんき？",
-     "example_romaji": "Yo, genki?",
-     "example_id": "Hei, apa kabar?"
-    }
-   ],
    "tags": [],
    "pos": [
     "prt",
@@ -11544,24 +8561,6 @@
    "game_meaning": "Kan?",
    "theme": "Umum",
    "explanation": "よね adalah gabungan partikel akhir kalimat よ (menegaskan) dan ね (meminta persetujuan). Dipakai saat pembicara cukup yakin akan pendapatnya tetapi ingin mengonfirmasi atau mencari persetujuan lawan bicara. Nadanya lebih menegaskan dibanding ね saja.",
-   "contexts": [
-    {
-     "condition": "Mencari persetujuan",
-     "context_meaning": "kan?, ya kan?",
-     "example_ja": "このケーキ、おいしいよね。",
-     "example_kana": "このけーき、おいしいよね。",
-     "example_romaji": "Kono keeki, oishii yone.",
-     "example_id": "Kue ini enak, kan?"
-    },
-    {
-     "condition": "Mengonfirmasi informasi",
-     "context_meaning": "ya kan?",
-     "example_ja": "あしたはやすみだよね。",
-     "example_kana": "あしたはやすみだよね。",
-     "example_romaji": "Ashita wa yasumi da yone.",
-     "example_id": "Besok libur, ya kan?"
-    }
-   ],
    "tags": [],
    "pos": [
     "exp",
@@ -11613,24 +8612,6 @@
    "game_meaning": "Empat juta",
    "theme": "Umum",
    "explanation": "Angka 4.000.000 dalam bahasa Jepang. Dibentuk dari 四百 (empat ratus) dan 万 (sepuluh ribu), sehingga 400 × 10.000 = 4.000.000. Dipakai untuk harga besar, gaji, atau biaya.",
-   "contexts": [
-    {
-     "condition": "Menyebut harga besar",
-     "context_meaning": "empat juta",
-     "example_ja": "このくるまは四百万です。",
-     "example_kana": "このくるまはよんひゃくまんです。",
-     "example_romaji": "Kono kuruma wa yonhyakuman desu.",
-     "example_id": "Mobil ini empat juta."
-    },
-    {
-     "condition": "Menyebut jumlah uang",
-     "context_meaning": "empat juta",
-     "example_ja": "四百万えんはらいました。",
-     "example_kana": "よんひゃくまんえんはらいました。",
-     "example_romaji": "Yonhyakuman en haraimashita.",
-     "example_id": "Saya membayar empat juta yen."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_9e5b182377dd",
@@ -11679,24 +8660,6 @@
    "game_meaning": "Empat ratus ribu",
    "theme": "Umum",
    "explanation": "Angka 400.000 dalam bahasa Jepang. Dibentuk dari 四十 (empat puluh) dan 万 (sepuluh ribu), sehingga 40 × 10.000 = 400.000. Dipakai untuk harga, gaji, atau biaya.",
-   "contexts": [
-    {
-     "condition": "Menyebut harga",
-     "context_meaning": "empat ratus ribu",
-     "example_ja": "このパソコンは四十万です。",
-     "example_kana": "このぱそこんはよんじゅうまんです。",
-     "example_romaji": "Kono pasokon wa yonjuuman desu.",
-     "example_id": "Komputer ini empat ratus ribu."
-    },
-    {
-     "condition": "Menyebut jumlah uang",
-     "context_meaning": "empat ratus ribu",
-     "example_ja": "四十万えんはらいました。",
-     "example_kana": "よんじゅうまんえんはらいました。",
-     "example_romaji": "Yonjuuman en haraimashita.",
-     "example_id": "Saya membayar empat ratus ribu yen."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_67e36e29f160",
@@ -11745,24 +8708,6 @@
    "game_meaning": "Empat puluh ribu",
    "theme": "Umum",
    "explanation": "Angka 40.000 dalam bahasa Jepang. Dibentuk dari 四 (empat) dan 万 (sepuluh ribu), sehingga 4 × 10.000 = 40.000. Umum dipakai untuk harga dan jumlah uang.",
-   "contexts": [
-    {
-     "condition": "Menyebut harga",
-     "context_meaning": "empat puluh ribu",
-     "example_ja": "このとけいは四万です。",
-     "example_kana": "このとけいはよんまんです。",
-     "example_romaji": "Kono tokei wa yonman desu.",
-     "example_id": "Jam tangan ini empat puluh ribu."
-    },
-    {
-     "condition": "Menyebut jumlah uang",
-     "context_meaning": "empat puluh ribu",
-     "example_ja": "四万えんはらいます。",
-     "example_kana": "よんまんえんはらいます。",
-     "example_romaji": "Yonman en haraimasu.",
-     "example_id": "Saya membayar empat puluh ribu yen."
-    }
-   ],
    "tags": [],
    "pos": [],
    "jmdict_id": "themed_bcfdc6826a95",

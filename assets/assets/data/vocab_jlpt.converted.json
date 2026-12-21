@@ -30397,7 +30397,9 @@
    "theme": "Umum",
    "explanation": "中腹 (ちゅうっぱら) adalah ungkapan kasual yang berarti kesal atau jengkel, berasal dari 腹が立つ. Dipakai dalam percakapan sehari-hari, bukan bahasa formal.",
    "tags": [],
-   "pos": [],
+   "pos": [
+    "adj-na"
+   ],
    "jmdict_id": "jlpt_8814988b80",
    "package": "jlpt_n1",
    "kind": "word",
@@ -63455,7 +63457,9 @@
    "theme": "Umum",
    "explanation": "Ungkapan hormat untuk menanyakan apakah seseorang mengetahui sesuatu. Dibentuk dari ご存じ (bentuk hormat dari 'tahu') dan ですか.",
    "tags": [],
-   "pos": [],
+   "pos": [
+    "exp"
+   ],
    "jmdict_id": "jlpt_feb110fb03",
    "package": "jlpt_n2",
    "kind": "word",
@@ -93039,7 +93043,9 @@
    "theme": "Umum",
    "explanation": "一段と berarti \"semakin\" atau \"lebih\", menekankan peningkatan yang jelas dibandingkan dengan sebelumnya. Kata ini sering digunakan untuk menyoroti perubahan yang makin menonjol.",
    "tags": [],
-   "pos": [],
+   "pos": [
+    "adv"
+   ],
    "jmdict_id": "jlpt_28ba375980",
    "package": "jlpt_n2",
    "kind": "word",
@@ -103641,7 +103647,10 @@
    "theme": "Umum",
    "explanation": "いっていらっしゃい adalah ucapan yang digunakan ketika seseorang pergi meninggalkan rumah, seperti anggota keluarga yang berangkat kerja atau sekolah. Ungkapan ini berarti \"selamat jalan\" atau \"hati-hati di jalan\".",
    "tags": [],
-   "pos": [],
+   "pos": [
+    "exp",
+    "int"
+   ],
    "jmdict_id": "jlpt_3db8531d3b",
    "package": "jlpt_n2",
    "kind": "word",
@@ -106246,8 +106255,8 @@
    "level": "N3",
    "kana": "ジェットき",
    "kanji": "ジェット機",
-   "hepburn": "jiettoki",
-   "kunrei": "ziettoki",
+   "hepburn": "jettoki",
+   "kunrei": "zettoki",
    "misc": [],
    "register": "standar",
    "meaning": {
@@ -165992,7 +166001,9 @@
    "theme": "Umum",
    "explanation": "煌々と adalah bentuk adverbia yang menggambarkan sesuatu yang bersinar sangat terang dan berkilau. Kata ini sering dipakai untuk menggambarkan cahaya lampu atau bulan.",
    "tags": [],
-   "pos": [],
+   "pos": [
+    "adv"
+   ],
    "jmdict_id": "jlpt_24113c7b64",
    "package": "jlpt_n1",
    "kind": "word",
@@ -207754,19 +207765,18 @@
   },
   {
    "id": "1577100",
-   "level": "N3",
+   "level": "N5",
    "kana": "なに",
    "kanji": "何",
    "hepburn": "nani",
    "kunrei": "nani",
    "misc": [
-    "col",
     "uk"
    ],
-   "register": "kasual",
+   "register": "standar",
    "meaning": {
     "id": "apa, apa itu",
-    "en": "what / you-know-what / that thing / whatsit / whachamacallit / what's-his-name / what's-her-name / penis / (one's) thing / dick / (not) at all / (not) in the slightest / what? / huh? / hey! / come on! / oh, no (it's fine) / why (it's nothing) / oh (certainly not)",
+    "en": "what / you-know-what / that thing / whatsit / whachamacallit / what's-his-name / what's-her-name / (not) at all / (not) in the slightest / what? / huh? / hey! / come on! / oh, no (it's fine) / why (it's nothing) / oh (certainly not)",
     "senses": [
      {
       "condition": "Menanyakan sesuatu",
@@ -207806,10 +207816,10 @@
     "int"
    ],
    "jmdict_id": "1577100",
-   "package": "jlpt_n3",
+   "package": "jlpt_n5",
    "kind": "word",
    "gate_source": null,
-   "nuance_note": "Kata tanya dasar; juga bisa berarti 'tidak sama sekali'."
+   "nuance_note": "Bacaan なに dipakai sebelum partikel dan kata tertentu; pasangan なん dipakai dalam bentuk seperti 何ですか. Juga bisa berarti 'tidak sama sekali' dengan bentuk negatif."
   },
   {
    "id": "1189310",
@@ -222270,7 +222280,9 @@
    "theme": "Umum",
    "explanation": "お元気で adalah ungkapan perpisahan yang berarti 'jaga diri baik-baik'. Kata ini dipakai saat seseorang pergi jauh atau lama tidak bertemu.",
    "tags": [],
-   "pos": [],
+   "pos": [
+    "exp"
+   ],
    "jmdict_id": "jlpt_91b50bd069",
    "package": "jlpt_n2",
    "kind": "word",
@@ -225154,7 +225166,9 @@
    "theme": "Umum",
    "explanation": "お待ちください adalah ungkapan sopan untuk meminta seseorang menunggu sebentar. Sering dipakai di tempat umum, layanan pelanggan, atau pengumuman.",
    "tags": [],
-   "pos": [],
+   "pos": [
+    "exp"
+   ],
    "jmdict_id": "jlpt_321ba5716a",
    "package": "jlpt_n2",
    "kind": "word",
@@ -234703,8 +234717,8 @@
    "level": "N5",
    "kana": "パーティー",
    "kanji": null,
-   "hepburn": "paateii",
-   "kunrei": "paateii",
+   "hepburn": "paatii",
+   "kunrei": "paatii",
    "misc": [],
    "register": "standar",
    "meaning": {
@@ -272152,7 +272166,9 @@
    "theme": "Umum",
    "explanation": "嫋か menggambarkan sesuatu yang lentur dan mudah ditekuk tanpa patah, baik untuk bahan maupun gerakan tubuh. Kata ini juga bisa menyiratkan keanggunan dalam gerakan.",
    "tags": [],
-   "pos": [],
+   "pos": [
+    "adj-na"
+   ],
    "jmdict_id": "jlpt_192cd7a066",
    "package": "jlpt_n1",
    "kind": "word",
@@ -293526,7 +293542,9 @@
    "theme": "Umum",
    "explanation": "それとも adalah konjungsi yang menghubungkan dua pilihan dalam kalimat tanya, setara dengan 'atau'. Biasanya muncul di awal klausa kedua setelah pertanyaan.",
    "tags": [],
-   "pos": [],
+   "pos": [
+    "conj"
+   ],
    "jmdict_id": "jlpt_b2fea90627",
    "package": "jlpt_n1",
    "kind": "word",
@@ -317714,8 +317732,8 @@
    "level": "N1",
    "kana": "ティッシュペーパー",
    "kanji": null,
-   "hepburn": "teisshupeepaa",
-   "kunrei": "teissyupeepaa",
+   "hepburn": "tisshupeepaa",
+   "kunrei": "tissyupeepaa",
    "misc": [],
    "register": "standar",
    "meaning": {
@@ -352047,7 +352065,9 @@
    "theme": "Umum",
    "explanation": "矢鱈に (やたらに) adalah kata keterangan percakapan yang berarti sembarangan atau berlebihan. Kata ini dipakai ketika sesuatu dilakukan tanpa aturan atau terlalu sering.",
    "tags": [],
-   "pos": [],
+   "pos": [
+    "adv"
+   ],
    "jmdict_id": "jlpt_bd3e76856f",
    "package": "jlpt_n1",
    "kind": "word",

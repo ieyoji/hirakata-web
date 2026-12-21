@@ -366908,6 +366908,1583 @@
    "kind": "word",
    "gate_source": null,
    "nuance_note": "Menyebut orang yang berani meminta/berbuat tanpa rasa malu."
+  },
+  {
+   "id": "jlpt_d96592f1d9",
+   "level": "N5",
+   "kana": "あっち",
+   "kanji": null,
+   "hepburn": "acchi",
+   "kunrei": "atti",
+   "misc": [
+    "uk"
+   ],
+   "register": "kasual",
+   "meaning": {
+    "id": "ke sana, arah sana, sebelah sana",
+    "en": "that way / that direction / over there / yonder / that (one) / that person / there / over there / foreign country (esp. a Western nation)",
+    "senses": [
+     {
+      "condition": "menunjuk arah atau tempat jauh",
+      "meaning": "ke sana, di sana",
+      "explanation": "Kata tunjuk arah yang lebih jauh dari pembicara, biasanya untuk tempat yang agak berjauhan. Sering dipakai dalam percakapan sehari-hari.",
+      "example": {
+       "jp": "あっちに行ってください。",
+       "jp_kana": "あっちにいってください。",
+       "romaji": "atchi ni itte kudasai.",
+       "id": "Tolong pergi ke sana."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Ke sana",
+   "theme": "Arah",
+   "explanation": "Kata tunjuk arah yang lebih jauh dari pembicara, biasanya untuk tempat yang agak berjauhan. Sering dipakai dalam percakapan sehari-hari.",
+   "tags": [
+    "uk"
+   ],
+   "pos": [
+    "pn"
+   ],
+   "jmdict_id": "jlpt_d96592f1d9",
+   "package": "jlpt_n5",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": "Lebih santai daripada あちら; hindari dalam situasi formal."
+  },
+  {
+   "id": "jlpt_59f5ac9ac6",
+   "level": "N5",
+   "kana": "こっち",
+   "kanji": null,
+   "hepburn": "kocchi",
+   "kunrei": "kotti",
+   "misc": [
+    "uk"
+   ],
+   "register": "kasual",
+   "meaning": {
+    "id": "ke sini, arah sini, sebelah sini",
+    "en": "this way / this direction / here / this (one) / I / me / we / us / this person",
+    "senses": [
+     {
+      "condition": "menunjuk arah atau tempat dekat pembicara",
+      "meaning": "ke sini, di sini",
+      "explanation": "Kata tunjuk arah yang dekat dengan pembicara. Dipakai untuk menunjukkan tempat atau sisi yang dekat.",
+      "example": {
+       "jp": "こっちへ来てください。",
+       "jp_kana": "こっちへきてください。",
+       "romaji": "kotchi e kite kudasai.",
+       "id": "Tolong datang ke sini."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Ke sini",
+   "theme": "Arah",
+   "explanation": "Kata tunjuk arah yang dekat dengan pembicara. Dipakai untuk menunjukkan tempat atau sisi yang dekat.",
+   "tags": [
+    "uk"
+   ],
+   "pos": [
+    "pn"
+   ],
+   "jmdict_id": "jlpt_59f5ac9ac6",
+   "package": "jlpt_n5",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": "Bentuk santai dari こちら; cocok untuk percakapan akrab."
+  },
+  {
+   "id": "jlpt_b4f4218de7",
+   "level": "N5",
+   "kana": "そっち",
+   "kanji": null,
+   "hepburn": "socchi",
+   "kunrei": "sotti",
+   "misc": [
+    "uk"
+   ],
+   "register": "kasual",
+   "meaning": {
+    "id": "ke situ, arah situ, sebelah situ",
+    "en": "that way / that direction / there / that (one) / you / your family / your company / that person",
+    "senses": [
+     {
+      "condition": "menunjuk arah atau tempat dekat lawan bicara",
+      "meaning": "ke situ, di situ",
+      "explanation": "Kata tunjuk arah yang dekat dengan lawan bicara. Dipakai untuk menunjuk tempat atau sisi di dekat orang yang diajak bicara.",
+      "example": {
+       "jp": "そっちは寒いですか。",
+       "jp_kana": "そっちはさむいですか。",
+       "romaji": "sotchi wa samui desu ka.",
+       "id": "Apakah di situ dingin?"
+      }
+     }
+    ]
+   },
+   "game_meaning": "Ke situ",
+   "theme": "Arah",
+   "explanation": "Kata tunjuk arah yang dekat dengan lawan bicara. Dipakai untuk menunjuk tempat atau sisi di dekat orang yang diajak bicara.",
+   "tags": [
+    "uk"
+   ],
+   "pos": [
+    "pn"
+   ],
+   "jmdict_id": "jlpt_b4f4218de7",
+   "package": "jlpt_n5",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": "Bentuk santai dari そちら; sering dipakai untuk menyebut pihak lawan bicara."
+  },
+  {
+   "id": "jlpt_bef2cc1795",
+   "level": "N5",
+   "kana": "どっち",
+   "kanji": null,
+   "hepburn": "docchi",
+   "kunrei": "dotti",
+   "misc": [
+    "uk"
+   ],
+   "register": "kasual",
+   "meaning": {
+    "id": "yang mana, arah mana, mana",
+    "en": "which way / which direction / where / which one (esp. of two alternatives) / who",
+    "senses": [
+     {
+      "condition": "menanyakan pilihan dari dua hal",
+      "meaning": "yang mana",
+      "explanation": "Kata tanya untuk memilih di antara dua pilihan atau menanyakan arah. Sering dipakai saat bingung memilih.",
+      "example": {
+       "jp": "赤と青、どっちが好きですか。",
+       "jp_kana": "あかとあお、どっちがすきですか。",
+       "romaji": "aka to ao, dotchi ga suki desu ka.",
+       "id": "Merah dan biru, kamu suka yang mana?"
+      }
+     }
+    ]
+   },
+   "game_meaning": "Yang mana",
+   "theme": "Arah",
+   "explanation": "Kata tanya untuk memilih di antara dua pilihan atau menanyakan arah. Sering dipakai saat bingung memilih.",
+   "tags": [
+    "uk"
+   ],
+   "pos": [
+    "pn"
+   ],
+   "jmdict_id": "jlpt_bef2cc1795",
+   "package": "jlpt_n5",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": "Bentuk santai dari どちら; umum untuk dua pilihan."
+  },
+  {
+   "id": "jlpt_7bce380e67",
+   "level": "N5",
+   "kana": "めがね",
+   "kanji": "眼鏡",
+   "hepburn": "megane",
+   "kunrei": "megane",
+   "misc": [
+    "uk"
+   ],
+   "register": "standar",
+   "meaning": {
+    "id": "kacamata",
+    "en": "glasses / eyeglasses / spectacles / judgment / judgement / discrimination / discernment / insight",
+    "senses": [
+     {
+      "condition": "alat bantu penglihatan",
+      "meaning": "kacamata",
+      "explanation": "Alat bantu penglihatan yang dipakai di depan mata. Bisa juga berarti penilaian atau pandangan seseorang terhadap sesuatu.",
+      "example": {
+       "jp": "新しい眼鏡を買いました。",
+       "jp_kana": "あたらしいめがねをかいました。",
+       "romaji": "atarashii megane o kaimashita.",
+       "id": "Saya membeli kacamata baru."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Kacamata",
+   "theme": "Benda",
+   "explanation": "Alat bantu penglihatan yang dipakai di depan mata. Bisa juga berarti penilaian atau pandangan seseorang terhadap sesuatu.",
+   "tags": [
+    "uk"
+   ],
+   "pos": [
+    "n"
+   ],
+   "jmdict_id": "jlpt_7bce380e67",
+   "package": "jlpt_n5",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": "Arti 'penilaian' jarang dipakai sehari-hari; fokus pada arti kacamata."
+  },
+  {
+   "id": "jlpt_db5f9d5f36",
+   "level": "N4",
+   "kana": "あす",
+   "kanji": "明日",
+   "hepburn": "asu",
+   "kunrei": "asu",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "besok, hari esok",
+    "en": "tomorrow / near future",
+    "senses": [
+     {
+      "condition": "menyebut hari setelah hari ini secara formal",
+      "meaning": "besok",
+      "explanation": "Kata untuk hari setelah hari ini, terasa lebih formal daripada あした. Sering muncul dalam berita, pengumuman, atau tulisan resmi.",
+      "example": {
+       "jp": "明日は会議があります。",
+       "jp_kana": "あすはかいぎがあります。",
+       "romaji": "asu wa kaigi ga arimasu.",
+       "id": "Besok ada rapat."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Besok",
+   "theme": "Kalender",
+   "explanation": "Kata untuk hari setelah hari ini, terasa lebih formal daripada あした. Sering muncul dalam berita, pengumuman, atau tulisan resmi.",
+   "tags": [],
+   "pos": [
+    "n",
+    "adv"
+   ],
+   "jmdict_id": "jlpt_db5f9d5f36",
+   "package": "jlpt_n4",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": "Dalam percakapan santai, あした lebih umum dipakai."
+  },
+  {
+   "id": "jlpt_596eb15b1d",
+   "level": "N4",
+   "kana": "みな",
+   "kanji": "皆",
+   "hepburn": "mina",
+   "kunrei": "mina",
+   "misc": [
+    "uk"
+   ],
+   "register": "standar",
+   "meaning": {
+    "id": "semua orang, semuanya",
+    "en": "everyone / everybody / all / everything / all",
+    "senses": [
+     {
+      "condition": "menyebut seluruh orang",
+      "meaning": "semua orang",
+      "explanation": "Kata untuk menyebut seluruh orang dalam suatu kelompok. Sering dipakai saat menyapa atau berbicara kepada banyak orang.",
+      "example": {
+       "jp": "皆で写真を撮りましょう。",
+       "jp_kana": "みなでしゃしんをとりましょう。",
+       "romaji": "mina de shashin o torimashou.",
+       "id": "Ayo kita berfoto bersama semua orang."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Semua orang",
+   "theme": "Umum",
+   "explanation": "Kata untuk menyebut seluruh orang dalam suatu kelompok. Sering dipakai saat menyapa atau berbicara kepada banyak orang.",
+   "tags": [
+    "uk"
+   ],
+   "pos": [
+    "n",
+    "pn",
+    "adv"
+   ],
+   "jmdict_id": "jlpt_596eb15b1d",
+   "package": "jlpt_n4",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": "みんな lebih santai; みな terdengar lebih formal."
+  },
+  {
+   "id": "jlpt_51cefc6191",
+   "level": "N3",
+   "kana": "あいさつ",
+   "kanji": "挨拶",
+   "hepburn": "aisatsu",
+   "kunrei": "aisatu",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "salam, sapaan",
+    "en": "greeting / greetings / salutation / salute / polite set phrase used when meeting or parting from someone / speech (congratulatory or appreciative) / address / reply / response / courtesy visit (to offer condolences, say congratulations, pay respect, introduce oneself, etc.) / revenge / retaliation / a fine thing to say / dialoging (with another Zen practitioner to ascertain their level of enlightenment) / relationship (between people) / connection / intervention / mediation / mediator",
+    "senses": [
+     {
+      "condition": "sapaan saat bertemu atau berpisah",
+      "meaning": "salam, sapaan",
+      "explanation": "Ucapan yang dipakai saat bertemu atau berpisah dengan orang lain. Bisa juga berupa pidato singkat dalam acara resmi.",
+      "example": {
+       "jp": "朝は挨拶をしましょう。",
+       "jp_kana": "あさはあいさつをしましょう。",
+       "romaji": "asa wa aisatsu o shimashou.",
+       "id": "Mari kita memberi salam di pagi hari."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Salam",
+   "theme": "Umum",
+   "explanation": "Ucapan yang dipakai saat bertemu atau berpisah dengan orang lain. Bisa juga berupa pidato singkat dalam acara resmi.",
+   "tags": [],
+   "pos": [
+    "n",
+    "vs",
+    "vi"
+   ],
+   "jmdict_id": "jlpt_51cefc6191",
+   "package": "jlpt_n3",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
+   "id": "jlpt_f889fef88c",
+   "level": "N3",
+   "kana": "あっ",
+   "kanji": null,
+   "hepburn": "a",
+   "kunrei": "a",
+   "misc": [],
+   "register": "kasual",
+   "meaning": {
+    "id": "ah, oh",
+    "en": "ah / oh / hey!",
+    "senses": [
+     {
+      "condition": "terkejut atau tiba-tiba ingat",
+      "meaning": "ah, oh",
+      "explanation": "Seruan singkat saat terkejut, teringat sesuatu, atau tiba-tiba menyadari hal. Dipakai spontan dalam percakapan.",
+      "example": {
+       "jp": "あっ、忘れ物をした。",
+       "jp_kana": "あっ、わすれものをした。",
+       "romaji": "a, wasuremono o shita.",
+       "id": "Ah, saya lupa membawa sesuatu."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Ah",
+   "theme": "Umum",
+   "explanation": "Seruan singkat saat terkejut, teringat sesuatu, atau tiba-tiba menyadari hal. Dipakai spontan dalam percakapan.",
+   "tags": [],
+   "pos": [
+    "int"
+   ],
+   "jmdict_id": "jlpt_f889fef88c",
+   "package": "jlpt_n3",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": "Bukan kata bermakna penuh; hanya ungkapan spontan."
+  },
+  {
+   "id": "jlpt_6870bf5ba5",
+   "level": "N3",
+   "kana": "あんまり",
+   "kanji": null,
+   "hepburn": "anmari",
+   "kunrei": "anmari",
+   "misc": [
+    "uk"
+   ],
+   "register": "kasual",
+   "meaning": {
+    "id": "tidak begitu, tidak terlalu",
+    "en": "remainder / remnant / rest / balance / surplus / remains (of a meal) / leftovers / (not) very / (not) much / too much / excessively / overly / extreme / great / severe / tremendous / terrible / not very good / so-so / mediocre / more than / over",
+    "senses": [
+     {
+      "condition": "dengan bentuk negatif",
+      "meaning": "tidak begitu",
+      "explanation": "Kata yang dipakai bersama bentuk negatif untuk menyatakan 'tidak begitu' atau 'tidak terlalu'. Juga bisa berarti sisa atau berlebihan.",
+      "example": {
+       "jp": "この料理はあんまり辛くないです。",
+       "jp_kana": "このりょうりはあんまりからくないです。",
+       "romaji": "kono ryouri wa anmari karakunai desu.",
+       "id": "Masakan ini tidak begitu pedas."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Tidak begitu",
+   "theme": "Umum",
+   "explanation": "Kata yang dipakai bersama bentuk negatif untuk menyatakan 'tidak begitu' atau 'tidak terlalu'. Juga bisa berarti sisa atau berlebihan.",
+   "tags": [
+    "uk"
+   ],
+   "pos": [
+    "n",
+    "adj-no"
+   ],
+   "jmdict_id": "jlpt_6870bf5ba5",
+   "package": "jlpt_n3",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": "Bentuk santai dari あまり; biasanya diikuti kata negatif."
+  },
+  {
+   "id": "jlpt_c0408f2d7c",
+   "level": "N3",
+   "kana": "けが",
+   "kanji": "怪我",
+   "hepburn": "kega",
+   "kunrei": "kega",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "luka, cedera",
+    "en": "injury / wound / mistake / accident / loss",
+    "senses": [
+     {
+      "condition": "luka pada tubuh",
+      "meaning": "luka, cedera",
+      "explanation": "Kondisi terluka pada tubuh karena kecelakaan atau hal lain. Bisa dipakai sebagai kata benda maupun kata kerja けがをする.",
+      "example": {
+       "jp": "サッカーで足に怪我をしました。",
+       "jp_kana": "サッカーであしにけがをしました。",
+       "romaji": "sakkaa de ashi ni kega o shimashita.",
+       "id": "Saya cedera kaki saat bermain sepak bola."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Luka",
+   "theme": "Anggota Tubuh",
+   "explanation": "Kondisi terluka pada tubuh karena kecelakaan atau hal lain. Bisa dipakai sebagai kata benda maupun kata kerja けがをする.",
+   "tags": [],
+   "pos": [
+    "n",
+    "vs",
+    "vt",
+    "vi"
+   ],
+   "jmdict_id": "jlpt_c0408f2d7c",
+   "package": "jlpt_n3",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
+   "id": "jlpt_078fdac0b7",
+   "level": "N3",
+   "kana": "こうば",
+   "kanji": "工場",
+   "hepburn": "kooba",
+   "kunrei": "kooba",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "pabrik, bengkel kerja",
+    "en": "factory / plant / mill / workshop",
+    "senses": [
+     {
+      "condition": "tempat produksi barang",
+      "meaning": "pabrik",
+      "explanation": "Tempat untuk membuat atau memproduksi barang. Kata ini juga bisa berarti bengkel kerja kecil.",
+      "example": {
+       "jp": "父は工場で働いています。",
+       "jp_kana": "ちちはこうばではたらいています。",
+       "romaji": "chichi wa kouba de hataraite imasu.",
+       "id": "Ayah saya bekerja di pabrik."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Pabrik",
+   "theme": "Tempat",
+   "explanation": "Tempat untuk membuat atau memproduksi barang. Kata ini juga bisa berarti bengkel kerja kecil.",
+   "tags": [],
+   "pos": [
+    "n"
+   ],
+   "jmdict_id": "jlpt_078fdac0b7",
+   "package": "jlpt_n3",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": "こうじょう lebih umum untuk pabrik besar; こうば sering untuk tempat kerja kecil."
+  },
+  {
+   "id": "jlpt_76612304a9",
+   "level": "N3",
+   "kana": "コピー",
+   "kanji": null,
+   "hepburn": "kopii",
+   "kunrei": "kopii",
+   "misc": [
+    "abbr"
+   ],
+   "register": "standar",
+   "meaning": {
+    "id": "salinan, fotokopi",
+    "en": "copy / reproduction / photocopy / cover (of a song) / imitation / counterfeit / book jacket blurb / (advertising) slogan",
+    "senses": [
+     {
+      "condition": "menyalin dokumen",
+      "meaning": "salinan, fotokopi",
+      "explanation": "Hasil menyalin dokumen atau gambar. Juga dipakai sebagai kata kerja コピーする untuk menggandakan sesuatu.",
+      "example": {
+       "jp": "この書類をコピーしてください。",
+       "jp_kana": "このしょるいをコピーしてください。",
+       "romaji": "kono shorui o kopii shite kudasai.",
+       "id": "Tolong fotokopi dokumen ini."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Salinan",
+   "theme": "Benda",
+   "explanation": "Hasil menyalin dokumen atau gambar. Juga dipakai sebagai kata kerja コピーする untuk menggandakan sesuatu.",
+   "tags": [
+    "abbr"
+   ],
+   "pos": [
+    "n",
+    "vs",
+    "vt"
+   ],
+   "jmdict_id": "jlpt_76612304a9",
+   "package": "jlpt_n3",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
+   "id": "jlpt_0c2eb51e51",
+   "level": "N3",
+   "kana": "こんにち",
+   "kanji": "今日",
+   "hepburn": "konnichi",
+   "kunrei": "konniti",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "hari ini, dewasa ini",
+    "en": "today / this day / these days / recently / nowadays",
+    "senses": [
+     {
+      "condition": "menyebut hari ini secara formal",
+      "meaning": "hari ini",
+      "explanation": "Kata formal untuk hari ini, sering dipakai dalam tulisan atau pidato resmi. Bisa juga berarti zaman sekarang.",
+      "example": {
+       "jp": "今日の天気は良好です。",
+       "jp_kana": "こんにちのてんきはりょうこうです。",
+       "romaji": "konnichi no tenki wa ryoukou desu.",
+       "id": "Cuaca hari ini baik."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Hari ini",
+   "theme": "Kalender",
+   "explanation": "Kata formal untuk hari ini, sering dipakai dalam tulisan atau pidato resmi. Bisa juga berarti zaman sekarang.",
+   "tags": [],
+   "pos": [
+    "n",
+    "adv"
+   ],
+   "jmdict_id": "jlpt_0c2eb51e51",
+   "package": "jlpt_n3",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": "Dalam percakapan sehari-hari, きょう lebih umum."
+  },
+  {
+   "id": "jlpt_57d6c3306f",
+   "level": "N3",
+   "kana": "じゃあ",
+   "kanji": null,
+   "hepburn": "jaa",
+   "kunrei": "zyaa",
+   "misc": [],
+   "register": "kasual",
+   "meaning": {
+    "id": "kalau begitu, lalu, sampai jumpa",
+    "en": "then / well / so / well then / bye then / see you",
+    "senses": [
+     {
+      "condition": "menyambung atau mengakhiri percakapan",
+      "meaning": "kalau begitu, sampai jumpa",
+      "explanation": "Kata sambung percakapan untuk mengalihkan pembicaraan atau berpamitan. Sering dipakai saat akan berpisah.",
+      "example": {
+       "jp": "じゃあ、また明日ね。",
+       "jp_kana": "じゃあ、またあしたね。",
+       "romaji": "jaa, mata ashita ne.",
+       "id": "Kalau begitu, sampai besok lagi ya."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Kalau begitu",
+   "theme": "Umum",
+   "explanation": "Kata sambung percakapan untuk mengalihkan pembicaraan atau berpamitan. Sering dipakai saat akan berpisah.",
+   "tags": [],
+   "pos": [
+    "conj"
+   ],
+   "jmdict_id": "jlpt_57d6c3306f",
+   "package": "jlpt_n3",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": "Bentuk santai dari では; cocok dalam percakapan akrab."
+  },
+  {
+   "id": "jlpt_a461afe8bf",
+   "level": "N3",
+   "kana": "はさみ",
+   "kanji": null,
+   "hepburn": "hasami",
+   "kunrei": "hasami",
+   "misc": [
+    "uk"
+   ],
+   "register": "standar",
+   "meaning": {
+    "id": "gunting",
+    "en": "scissors / shears / clippers / hole punch",
+    "senses": [
+     {
+      "condition": "alat pemotong",
+      "meaning": "gunting",
+      "explanation": "Alat pemotong dengan dua bilah yang dijepitkan. Dipakai untuk memotong kertas, kain, dan sebagainya.",
+      "example": {
+       "jp": "はさみで紙を切ります。",
+       "jp_kana": "はさみでかみをきります。",
+       "romaji": "hasami de kami o kirimasu.",
+       "id": "Saya memotong kertas dengan gunting."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Gunting",
+   "theme": "Benda",
+   "explanation": "Alat pemotong dengan dua bilah yang dijepitkan. Dipakai untuk memotong kertas, kain, dan sebagainya.",
+   "tags": [
+    "uk"
+   ],
+   "pos": [
+    "n"
+   ],
+   "jmdict_id": "jlpt_a461afe8bf",
+   "package": "jlpt_n3",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
+   "id": "jlpt_b052d41c8f",
+   "level": "N3",
+   "kana": "びっくり",
+   "kanji": null,
+   "hepburn": "bikkuri",
+   "kunrei": "bikkuri",
+   "misc": [
+    "on-mim",
+    "uk"
+   ],
+   "register": "standar",
+   "meaning": {
+    "id": "terkejut, kaget",
+    "en": "to be surprised / to be amazed / to be frightened / to be astonished / to get startled / to jump / surprise (e.g. surprise party)",
+    "senses": [
+     {
+      "condition": "merasa terkejut",
+      "meaning": "terkejut, kaget",
+      "explanation": "Ungkapan saat terkejut karena sesuatu yang tiba-tiba atau mengejutkan. Bisa dipakai sebagai kata kerja びっくりする.",
+      "example": {
+       "jp": "大きな音にびっくりしました。",
+       "jp_kana": "おおきなおとにびっくりしました。",
+       "romaji": "ookina oto ni bikkuri shimashita.",
+       "id": "Saya kaget karena suara keras."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Kaget",
+   "theme": "Umum",
+   "explanation": "Ungkapan saat terkejut karena sesuatu yang tiba-tiba atau mengejutkan. Bisa dipakai sebagai kata kerja びっくりする.",
+   "tags": [
+    "on-mim",
+    "uk"
+   ],
+   "pos": [
+    "vs",
+    "vi",
+    "adv"
+   ],
+   "jmdict_id": "jlpt_b052d41c8f",
+   "package": "jlpt_n3",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
+   "id": "jlpt_f781a281ab",
+   "level": "N3",
+   "kana": "みょうごにち",
+   "kanji": "明後日",
+   "hepburn": "myoogonichi",
+   "kunrei": "myoogoniti",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "lusa, dua hari lagi",
+    "en": "day after tomorrow / wrong (e.g. direction)",
+    "senses": [
+     {
+      "condition": "menyebut dua hari setelah hari ini",
+      "meaning": "lusa",
+      "explanation": "Kata untuk hari kedua setelah hari ini, yaitu lusa. Dipakai untuk menyebut dua hari ke depan.",
+      "example": {
+       "jp": "明後日、試験があります。",
+       "jp_kana": "みょうごにち、しけんがあります。",
+       "romaji": "myougonichi, shiken ga arimasu.",
+       "id": "Lusa ada ujian."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Lusa",
+   "theme": "Kalender",
+   "explanation": "Kata untuk hari kedua setelah hari ini, yaitu lusa. Dipakai untuk menyebut dua hari ke depan.",
+   "tags": [],
+   "pos": [
+    "n",
+    "adv"
+   ],
+   "jmdict_id": "jlpt_f781a281ab",
+   "package": "jlpt_n3",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": "Dalam percakapan santai, あさって lebih umum."
+  },
+  {
+   "id": "jlpt_4c97ce36d2",
+   "level": "N3",
+   "kana": "ゆっくり",
+   "kanji": null,
+   "hepburn": "yukkuri",
+   "kunrei": "yukkuri",
+   "misc": [
+    "on-mim"
+   ],
+   "register": "standar",
+   "meaning": {
+    "id": "pelan-pelan, santai",
+    "en": "slowly / unhurriedly / without haste / leisurely / at one's leisure / easily (e.g. in time) / well / sufficiently / amply / with time to spare / well (e.g. sleep) / comfortably",
+    "senses": [
+     {
+      "condition": "melakukan sesuatu dengan lambat",
+      "meaning": "pelan-pelan",
+      "explanation": "Melakukan sesuatu dengan lambat atau tanpa terburu-buru. Juga bisa berarti cukup atau dengan nyaman.",
+      "example": {
+       "jp": "もう少しゆっくり話してください。",
+       "jp_kana": "もうすこしゆっくりはなしてください。",
+       "romaji": "mou sukoshi yukkuri hanashite kudasai.",
+       "id": "Tolong bicara lebih pelan sedikit."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Pelan-pelan",
+   "theme": "Umum",
+   "explanation": "Melakukan sesuatu dengan lambat atau tanpa terburu-buru. Juga bisa berarti cukup atau dengan nyaman.",
+   "tags": [
+    "on-mim"
+   ],
+   "pos": [
+    "adv",
+    "adv-to",
+    "vs"
+   ],
+   "jmdict_id": "jlpt_4c97ce36d2",
+   "package": "jlpt_n3",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
+   "id": "jlpt_0b22ced7b8",
+   "level": "N2",
+   "kana": "あちらこちら",
+   "kanji": null,
+   "hepburn": "achirakochira",
+   "kunrei": "atirakotira",
+   "misc": [
+    "uk"
+   ],
+   "register": "standar",
+   "meaning": {
+    "id": "ke sana kemari, berbagai tempat",
+    "en": "here and there / various places / all around / all over / everywhere / throughout / muddled / confused / in the wrong order / back to front",
+    "senses": [
+     {
+      "condition": "berbagai tempat",
+      "meaning": "ke sana kemari",
+      "explanation": "Menunjukkan gerakan atau keberadaan di banyak tempat yang berbeda. Sering dipakai saat orang berjalan mencari sesuatu ke banyak lokasi.",
+      "example": {
+       "jp": "鍵をなくして、あちらこちら探しました。",
+       "jp_kana": "かぎをなくして、あちらこちらさがしました。",
+       "romaji": "kagi o nakushite, achirakochira sagashimashita",
+       "id": "Karena kehilangan kunci, saya mencari ke sana kemari."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Ke sana kemari",
+   "theme": "Arah",
+   "explanation": "Menunjukkan gerakan atau keberadaan di banyak tempat yang berbeda. Sering dipakai saat orang berjalan mencari sesuatu ke banyak lokasi.",
+   "tags": [
+    "uk"
+   ],
+   "pos": [
+    "pn",
+    "adv",
+    "vs"
+   ],
+   "jmdict_id": "jlpt_0b22ced7b8",
+   "package": "jlpt_n2",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": "Bentuk kasual dari あちこち, terdengar sedikit lebih santai."
+  },
+  {
+   "id": "jlpt_09a5a0e46c",
+   "level": "N2",
+   "kana": "いっさくねん",
+   "kanji": "一昨年",
+   "hepburn": "issakunen",
+   "kunrei": "issakunen",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "dua tahun lalu",
+    "en": "year before last",
+    "senses": [
+     {
+      "condition": "waktu",
+      "meaning": "dua tahun lalu",
+      "explanation": "Menunjuk tahun sebelum tahun lalu, yaitu dua tahun yang lalu. Dipakai untuk menyebut kejadian yang sudah lama terjadi.",
+      "example": {
+       "jp": "一昨年に日本へ行きました。",
+       "jp_kana": "いっさくねんににほんへいきました。",
+       "romaji": "issakunen ni nihon e ikimashita",
+       "id": "Dua tahun lalu saya pergi ke Jepang."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Dua tahun lalu",
+   "theme": "Kalender",
+   "explanation": "Menunjuk tahun sebelum tahun lalu, yaitu dua tahun yang lalu. Dipakai untuk menyebut kejadian yang sudah lama terjadi.",
+   "tags": [],
+   "pos": [
+    "n",
+    "adv"
+   ],
+   "jmdict_id": "jlpt_09a5a0e46c",
+   "package": "jlpt_n2",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
+   "id": "jlpt_3ddc4f4fd2",
+   "level": "N2",
+   "kana": "ずうっと",
+   "kanji": null,
+   "hepburn": "zuutto",
+   "kunrei": "zuutto",
+   "misc": [],
+   "register": "kasual",
+   "meaning": {
+    "id": "terus-menerus, jauh lebih",
+    "en": "continuously / the whole time / all the way / throughout / much (more) / (by) far / far and away / a lot / a great deal / far (away) / long (ago, before, after) / straight / directly",
+    "senses": [
+     {
+      "condition": "berlangsung terus",
+      "meaning": "terus-menerus",
+      "explanation": "Menekankan sesuatu yang berlangsung tanpa henti atau perbedaan yang sangat jauh. Bisa juga berarti terus sejak dulu sampai sekarang.",
+      "example": {
+       "jp": "朝からずうっと雨が降っています。",
+       "jp_kana": "あさからずうっとあめがふっています。",
+       "romaji": "asa kara zuutto ame ga futte imasu",
+       "id": "Dari pagi hujan turun terus-menerus."
+      }
+     },
+     {
+      "condition": "perbandingan",
+      "meaning": "jauh lebih",
+      "explanation": "Menekankan sesuatu yang berlangsung tanpa henti atau perbedaan yang sangat jauh. Bisa juga berarti terus sejak dulu sampai sekarang.",
+      "example": {
+       "jp": "こちらのほうがずうっと安いです。",
+       "jp_kana": "こちらのほうがずうっとやすいです。",
+       "romaji": "kochira no hou ga zuutto yasui desu",
+       "id": "Yang ini jauh lebih murah."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Terus-menerus",
+   "theme": "Umum",
+   "explanation": "Menekankan sesuatu yang berlangsung tanpa henti atau perbedaan yang sangat jauh. Bisa juga berarti terus sejak dulu sampai sekarang.",
+   "tags": [],
+   "pos": [
+    "adv"
+   ],
+   "jmdict_id": "jlpt_3ddc4f4fd2",
+   "package": "jlpt_n2",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": "Penulisan ずうっと memperpanjang bunyi untuk memberi tekanan pada ずっと."
+  },
+  {
+   "id": "jlpt_7d0c468933",
+   "level": "N2",
+   "kana": "そうっと",
+   "kanji": null,
+   "hepburn": "sootto",
+   "kunrei": "sootto",
+   "misc": [
+    "on-mim"
+   ],
+   "register": "standar",
+   "meaning": {
+    "id": "pelan-pelan, diam-diam",
+    "en": "softly / gently / quietly / lightly / stealthily / secretly / in secret / to leave alone / to leave as it is",
+    "senses": [
+     {
+      "condition": "dengan hati-hati",
+      "meaning": "pelan-pelan",
+      "explanation": "Melakukan sesuatu dengan sangat hati-hati agar tidak menimbulkan suara atau mengganggu. Sering dipakai saat anak tidur atau masuk ruangan tanpa suara.",
+      "example": {
+       "jp": "赤ちゃんが寝ているので、そうっとドアを閉めた。",
+       "jp_kana": "あかちゃんがねているので、そうっとどあをしめた。",
+       "romaji": "akachan ga nete iru node, soutto doa o shimeta",
+       "id": "Karena bayi sedang tidur, saya menutup pintu dengan pelan."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Pelan-pelan",
+   "theme": "Umum",
+   "explanation": "Melakukan sesuatu dengan sangat hati-hati agar tidak menimbulkan suara atau mengganggu. Sering dipakai saat anak tidur atau masuk ruangan tanpa suara.",
+   "tags": [
+    "on-mim"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "jmdict_id": "jlpt_7d0c468933",
+   "package": "jlpt_n2",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": "Lebih menekankan kehati-hatian daripada そっと."
+  },
+  {
+   "id": "jlpt_b434f86d77",
+   "level": "N2",
+   "kana": "だいぶん",
+   "kanji": "大分",
+   "hepburn": "daibun",
+   "kunrei": "daibun",
+   "misc": [
+    "uk"
+   ],
+   "register": "standar",
+   "meaning": {
+    "id": "cukup banyak, jauh",
+    "en": "considerably / greatly / a lot",
+    "senses": [
+     {
+      "condition": "perubahan keadaan",
+      "meaning": "cukup banyak",
+      "explanation": "Menunjukkan perubahan atau jumlah yang cukup besar dibandingkan sebelumnya. Sering dipakai untuk keadaan yang sudah membaik atau memburuk.",
+      "example": {
+       "jp": "病気は大分よくなりました。",
+       "jp_kana": "びょうきはだいぶんよくなりました。",
+       "romaji": "byouki wa daibun yoku narimashita",
+       "id": "Penyakitnya sudah cukup membaik."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Cukup banyak",
+   "theme": "Umum",
+   "explanation": "Menunjukkan perubahan atau jumlah yang cukup besar dibandingkan sebelumnya. Sering dipakai untuk keadaan yang sudah membaik atau memburuk.",
+   "tags": [
+    "uk"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "jmdict_id": "jlpt_b434f86d77",
+   "package": "jlpt_n2",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": "Sama dengan だいぶ, dipakai dalam percakapan sehari-hari."
+  },
+  {
+   "id": "jlpt_42ccc2d482",
+   "level": "N2",
+   "kana": "たんす",
+   "kanji": null,
+   "hepburn": "tansu",
+   "kunrei": "tansu",
+   "misc": [
+    "uk"
+   ],
+   "register": "standar",
+   "meaning": {
+    "id": "lemari laci, meja rias",
+    "en": "chest of drawers / bureau / cabinet / tansu / dresser",
+    "senses": [
+     {
+      "condition": "perabot",
+      "meaning": "lemari laci",
+      "explanation": "Perabot kayu dengan beberapa laci untuk menyimpan pakaian atau barang. Biasanya diletakkan di kamar tidur.",
+      "example": {
+       "jp": "服をたんすにしまいました。",
+       "jp_kana": "ふくをたんすにしまいました。",
+       "romaji": "fuku o tansu ni shimaimashita",
+       "id": "Saya menyimpan pakaian di lemari laci."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Lemari laci",
+   "theme": "Benda",
+   "explanation": "Perabot kayu dengan beberapa laci untuk menyimpan pakaian atau barang. Biasanya diletakkan di kamar tidur.",
+   "tags": [
+    "uk"
+   ],
+   "pos": [
+    "n"
+   ],
+   "jmdict_id": "jlpt_42ccc2d482",
+   "package": "jlpt_n2",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
+   "id": "jlpt_bcc8ee58ec",
+   "level": "N2",
+   "kana": "ぴたり",
+   "kanji": null,
+   "hepburn": "pitari",
+   "kunrei": "pitari",
+   "misc": [
+    "on-mim"
+   ],
+   "register": "standar",
+   "meaning": {
+    "id": "tepat, pas, berhenti mendadak",
+    "en": "tightly / closely / exactly / precisely / suddenly (stopping) / perfectly (suited) / ideally",
+    "senses": [
+     {
+      "condition": "cocok pas",
+      "meaning": "sangat pas",
+      "explanation": "Menggambarkan sesuatu yang sangat pas, cocok, atau berhenti dengan tiba-tiba. Sering dipakai untuk pakaian yang pas atau hujan yang berhenti.",
+      "example": {
+       "jp": "このサイズがぴたりと合います。",
+       "jp_kana": "このさいずがぴたりとあいます。",
+       "romaji": "kono saizu ga pitari to aimasu",
+       "id": "Ukuran ini sangat pas."
+      }
+     },
+     {
+      "condition": "berhenti tiba-tiba",
+      "meaning": "berhenti mendadak",
+      "explanation": "Menggambarkan sesuatu yang sangat pas, cocok, atau berhenti dengan tiba-tiba. Sering dipakai untuk pakaian yang pas atau hujan yang berhenti.",
+      "example": {
+       "jp": "雨がぴたりとやんだ。",
+       "jp_kana": "あめがぴたりとやんだ。",
+       "romaji": "ame ga pitari to yanda",
+       "id": "Hujan berhenti dengan tiba-tiba."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Tepat pas",
+   "theme": "Umum",
+   "explanation": "Menggambarkan sesuatu yang sangat pas, cocok, atau berhenti dengan tiba-tiba. Sering dipakai untuk pakaian yang pas atau hujan yang berhenti.",
+   "tags": [
+    "on-mim"
+   ],
+   "pos": [
+    "adv",
+    "adv-to",
+    "vs"
+   ],
+   "jmdict_id": "jlpt_bcc8ee58ec",
+   "package": "jlpt_n2",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": "Bentuk ぴたりと lebih sering muncul dalam kalimat."
+  },
+  {
+   "id": "jlpt_178435e770",
+   "level": "N2",
+   "kana": "リポート",
+   "kanji": null,
+   "hepburn": "ripooto",
+   "kunrei": "ripooto",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "laporan, makalah",
+    "en": "report / paper / reportage",
+    "senses": [
+     {
+      "condition": "tugas akademik",
+      "meaning": "makalah",
+      "explanation": "Tulisan berisi hasil penelitian atau tugas akademik yang diserahkan kepada guru atau dosen. Juga bisa berarti laporan berita.",
+      "example": {
+       "jp": "来週までにリポートを出してください。",
+       "jp_kana": "らいしゅうまでにりぽーとをだしてください。",
+       "romaji": "raishuu made ni ripooto o dashite kudasai",
+       "id": "Tolong serahkan laporan antes minggu depan."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Laporan",
+   "theme": "Umum",
+   "explanation": "Tulisan berisi hasil penelitian atau tugas akademik yang diserahkan kepada guru atau dosen. Juga bisa berarti laporan berita.",
+   "tags": [],
+   "pos": [
+    "n",
+    "vs",
+    "vt"
+   ],
+   "jmdict_id": "jlpt_178435e770",
+   "package": "jlpt_n2",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": "Ditulis juga sebagai レポート, bentuk ini lebih formal."
+  },
+  {
+   "id": "jlpt_f9747d9cd9",
+   "level": "N1",
+   "kana": "いまだ",
+   "kanji": "未だ",
+   "hepburn": "imada",
+   "kunrei": "imada",
+   "misc": [
+    "uk"
+   ],
+   "register": "formal",
+   "meaning": {
+    "id": "masih, belum (sampai sekarang)",
+    "en": "still / as yet / only / (not) yet / more / (more) still / at least / comparatively / relatively / unfinished / incomplete / not yet done",
+    "senses": [
+     {
+      "condition": "belum terjadi",
+      "meaning": "belum sampai sekarang",
+      "explanation": "Menunjukkan bahwa sesuatu belum terjadi sampai saat ini. Sering dipakai dalam kalimat negatif dengan nuansa formal atau tertulis.",
+      "example": {
+       "jp": "事件の犯人は未だ捕まっていない。",
+       "jp_kana": "じけんのはんにんはいまだつかまっていない。",
+       "romaji": "jiken no hannin wa imada tsukamatte inai",
+       "id": "Pelaku kejahatan itu belum tertangkap sampai sekarang."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Masih belum",
+   "theme": "Umum",
+   "explanation": "Menunjukkan bahwa sesuatu belum terjadi sampai saat ini. Sering dipakai dalam kalimat negatif dengan nuansa formal atau tertulis.",
+   "tags": [
+    "uk"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "jmdict_id": "jlpt_f9747d9cd9",
+   "package": "jlpt_n1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": "Ditulis 未だ dalam bahasa formal, いまだに dalam percakapan menekankan 'masih saja'."
+  },
+  {
+   "id": "jlpt_602ee5eba6",
+   "level": "N1",
+   "kana": "ウェートレス",
+   "kanji": null,
+   "hepburn": "weetoresu",
+   "kunrei": "weetoresu",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "pelayan perempuan, pramusaji",
+    "en": "waitress",
+    "senses": [
+     {
+      "condition": "pekerjaan",
+      "meaning": "pelayan perempuan",
+      "explanation": "Perempuan yang bekerja melayani tamu di restoran atau kafe. Istilah ini mulai jarang dipakai dan digantikan ウェイトレス atau スタッフ.",
+      "example": {
+       "jp": "そのレストランのウェートレスはとても親切でした。",
+       "jp_kana": "そのれすとらんのうぇーとれすはとてもしんせつでした。",
+       "romaji": "sono resutoran no weetoresu wa totemo shinsetsu deshita",
+       "id": "Pelayan perempuan di restoran itu sangat ramah."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Pelayan wanita",
+   "theme": "Profesi",
+   "explanation": "Perempuan yang bekerja melayani tamu di restoran atau kafe. Istilah ini mulai jarang dipakai dan digantikan ウェイトレス atau スタッフ.",
+   "tags": [],
+   "pos": [
+    "n"
+   ],
+   "jmdict_id": "jlpt_602ee5eba6",
+   "package": "jlpt_n1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": "Kata serapan lama, kini lebih umum menyebut 店員 atau スタッフ."
+  },
+  {
+   "id": "jlpt_48826cf277",
+   "level": "N1",
+   "kana": "けがす",
+   "kanji": "汚す",
+   "hepburn": "kegasu",
+   "kunrei": "kegasu",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "mengotori, mencemarkan, menodai",
+    "en": "to pollute / to contaminate / to soil / to make dirty / to stain / to disgrace / to dishonour / to dishonor / to defile",
+    "senses": [
+     {
+      "condition": "fisik",
+      "meaning": "mengotori",
+      "explanation": "Membuat sesuatu menjadi kotor atau ternoda, baik secara fisik maupun makna. Bisa juga berarti merusak nama baik atau kehormatan.",
+      "example": {
+       "jp": "美しい川を汚してはいけない。",
+       "jp_kana": "うつくしいかわをけがしてはいけない。",
+       "romaji": "utsukushii kawa o kegashite wa ikenai",
+       "id": "Kita tidak boleh mengotori sungai yang indah."
+      }
+     },
+     {
+      "condition": "nama baik",
+      "meaning": "mencoreng nama",
+      "explanation": "Membuat sesuatu menjadi kotor atau ternoda, baik secara fisik maupun makna. Bisa juga berarti merusak nama baik atau kehormatan.",
+      "example": {
+       "jp": "家族の名誉を汚すようなことはしない。",
+       "jp_kana": "かぞくのめいよをけがすようなことはしない。",
+       "romaji": "kazoku no meiyo o kegasu you na koto wa shinai",
+       "id": "Saya tidak akan melakukan hal yang mencoreng nama baik keluarga."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Mengotori",
+   "theme": "Umum",
+   "explanation": "Membuat sesuatu menjadi kotor atau ternoda, baik secara fisik maupun makna. Bisa juga berarti merusak nama baik atau kehormatan.",
+   "tags": [],
+   "pos": [
+    "v5s",
+    "vt"
+   ],
+   "jmdict_id": "jlpt_48826cf277",
+   "package": "jlpt_n1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": "Bentuk 汚す juga dibaca よごす, tetapi けがす lebih bermakna merusak martabat."
+  },
+  {
+   "id": "jlpt_982d6c094f",
+   "level": "N1",
+   "kana": "タイヤ",
+   "kanji": null,
+   "hepburn": "taiya",
+   "kunrei": "taiya",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "ban, roda karet",
+    "en": "tire / tyre",
+    "senses": [
+     {
+      "condition": "kendaraan",
+      "meaning": "ban",
+      "explanation": "Bagian roda kendaraan yang terbuat dari karet dan bersentuhan dengan jalan. Perlu diganti bila sudah aus.",
+      "example": {
+       "jp": "車のタイヤがパンクしました。",
+       "jp_kana": "くるまのたいやがぱんくしました。",
+       "romaji": "kuruma no taiya ga panku shimashita",
+       "id": "Ban mobil saya kempes."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Ban",
+   "theme": "Benda",
+   "explanation": "Bagian roda kendaraan yang terbuat dari karet dan bersentuhan dengan jalan. Perlu diganti bila sudah aus.",
+   "tags": [],
+   "pos": [
+    "n"
+   ],
+   "jmdict_id": "jlpt_982d6c094f",
+   "package": "jlpt_n1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
+   "id": "jlpt_b0214b61cb",
+   "level": "N1",
+   "kana": "レクリエーション",
+   "kanji": null,
+   "hepburn": "rekurieeshon",
+   "kunrei": "rekurieesyon",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "rekreasi, hiburan",
+    "en": "recreation / re-creation",
+    "senses": [
+     {
+      "condition": "kegiatan",
+      "meaning": "rekreasi",
+      "explanation": "Kegiatan santai untuk menyegarkan pikiran setelah bekerja atau belajar. Sering dipakai untuk acara bersama di sekolah atau kantor.",
+      "example": {
+       "jp": "会社のレクリエーションで山へ行きます。",
+       "jp_kana": "かいしゃのれくりえーしょんでやまへいきます。",
+       "romaji": "kaisha no rekuriEeshon de yama e ikimasu",
+       "id": "Saya pergi ke gunung untuk rekreasi kantor."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Rekreasi",
+   "theme": "Umum",
+   "explanation": "Kegiatan santai untuk menyegarkan pikiran setelah bekerja atau belajar. Sering dipakai untuk acara bersama di sekolah atau kantor.",
+   "tags": [],
+   "pos": [
+    "n"
+   ],
+   "jmdict_id": "jlpt_b0214b61cb",
+   "package": "jlpt_n1",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
+   "id": "jlpt_cf9127186e",
+   "level": "N5",
+   "kana": "とお",
+   "kanji": "十",
+   "hepburn": "too",
+   "kunrei": "too",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "sepuluh",
+    "en": "ten / 10 / ten years of age / book containing a collection of poems",
+    "senses": [
+     {
+      "condition": "angka",
+      "meaning": "sepuluh",
+      "explanation": "Cara membaca angka 10 dalam bahasa Jepang asli. Digunakan ketika menghitung benda atau menyebut usia sepuluh tahun.",
+      "example": {
+       "jp": "りんごを十ください。",
+       "jp_kana": "りんごをとおください。",
+       "romaji": "ringo o too kudasai",
+       "id": "Tolong beri sepuluh apel."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Sepuluh",
+   "theme": "Umum",
+   "explanation": "Cara membaca angka 10 dalam bahasa Jepang asli. Digunakan ketika menghitung benda atau menyebut usia sepuluh tahun.",
+   "tags": [],
+   "pos": [
+    "num"
+   ],
+   "jmdict_id": "jlpt_cf9127186e",
+   "package": "jlpt_n5",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": "Bacaan lama, kini lebih sering dipakai じゅう, tetapi とお tetap muncul dalam hitungan."
+  },
+  {
+   "id": "2020140",
+   "level": "N5",
+   "kana": "いってきます",
+   "kanji": null,
+   "hepburn": "ittekimasu",
+   "kunrei": "ittekimasu",
+   "misc": [
+    "pol"
+   ],
+   "register": "standar",
+   "meaning": {
+    "id": "saya pergi dulu, sampai nanti",
+    "en": "I'm off (and will be back later) / see you later",
+    "senses": [
+     {
+      "condition": "salam",
+      "meaning": "pergi dulu",
+      "explanation": "Ucapan saat meninggalkan rumah atau tempat kerja, yang berarti akan kembali lagi. Biasanya dijawab dengan いってらっしゃい.",
+      "example": {
+       "jp": "母さん、いってきます。",
+       "jp_kana": "かあさん、いってきます。",
+       "romaji": "kaasan, ittekimasu",
+       "id": "Bu, saya pergi dulu."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Pergi dulu",
+   "theme": "Umum",
+   "explanation": "Ucapan saat meninggalkan rumah atau tempat kerja, yang berarti akan kembali lagi. Biasanya dijawab dengan いってらっしゃい.",
+   "tags": [
+    "pol"
+   ],
+   "pos": [
+    "exp"
+   ],
+   "jmdict_id": "2020140",
+   "package": "jlpt_n5",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": "Bentuk sopan dari 行って来ます, dipakai setiap hari."
+  },
+  {
+   "id": "1189400",
+   "level": "N5",
+   "kana": "なんようび",
+   "kanji": "何曜日",
+   "hepburn": "nanyoobi",
+   "kunrei": "nanyoobi",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "hari apa, hari apa dalam seminggu",
+    "en": "what day? / what day of the week?",
+    "senses": [
+     {
+      "condition": "pertanyaan",
+      "meaning": "hari apa",
+      "explanation": "Kata tanya untuk menanyakan hari dalam seminggu. Jawabannya seperti げつようび atau きんようび.",
+      "example": {
+       "jp": "今日は何曜日ですか。",
+       "jp_kana": "きょうはなんようびですか。",
+       "romaji": "kyou wa nan youbi desu ka",
+       "id": "Hari ini hari apa?"
+      }
+     }
+    ]
+   },
+   "game_meaning": "Hari apa",
+   "theme": "Kalender",
+   "explanation": "Kata tanya untuk menanyakan hari dalam seminggu. Jawabannya seperti げつようび atau きんようび.",
+   "tags": [],
+   "pos": [
+    "n"
+   ],
+   "jmdict_id": "1189400",
+   "package": "jlpt_n5",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
+   "id": "jlpt_60670f56b4",
+   "level": "N5",
+   "kana": "まいつき",
+   "kanji": "毎月",
+   "hepburn": "maitsuki",
+   "kunrei": "maituki",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "setiap bulan, bulanan",
+    "en": "every month / each month / monthly",
+    "senses": [
+     {
+      "condition": "frekuensi",
+      "meaning": "setiap bulan",
+      "explanation": "Menunjukkan sesuatu yang terjadi atau dilakukan setiap bulan. Sering dipakai untuk jadwal, pembayaran, atau kebiasaan.",
+      "example": {
+       "jp": "毎月、本を一冊読みます。",
+       "jp_kana": "まいつき、ほんをいっさつよみます。",
+       "romaji": "maitsuki, hon o issatsu yomimasu",
+       "id": "Setiap bulan saya membaca satu buku."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Setiap bulan",
+   "theme": "Kalender",
+   "explanation": "Menunjukkan sesuatu yang terjadi atau dilakukan setiap bulan. Sering dipakai untuk jadwal, pembayaran, atau kebiasaan.",
+   "tags": [],
+   "pos": [
+    "adv",
+    "n"
+   ],
+   "jmdict_id": "jlpt_60670f56b4",
+   "package": "jlpt_n5",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
+  },
+  {
+   "id": "jlpt_20164ac4db",
+   "level": "N5",
+   "kana": "まいとし",
+   "kanji": "毎年",
+   "hepburn": "maitoshi",
+   "kunrei": "maitosi",
+   "misc": [],
+   "register": "standar",
+   "meaning": {
+    "id": "setiap tahun, tiap tahun",
+    "en": "every year / yearly / annually",
+    "senses": [
+     {
+      "condition": "frekuensi",
+      "meaning": "setiap tahun",
+      "explanation": "Menunjukkan sesuatu yang dilakukan atau terjadi setiap tahun. Sering dipakai untuk acara tahunan atau kebiasaan musiman.",
+      "example": {
+       "jp": "毎年、家族とお花見に行きます。",
+       "jp_kana": "まいとし、かぞくとおはなみにいきます。",
+       "romaji": "maitoshi, kazoku to ohanami ni ikimasu",
+       "id": "Setiap tahun saya pergi melihat bunga sakura bersama keluarga."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Setiap tahun",
+   "theme": "Kalender",
+   "explanation": "Menunjukkan sesuatu yang dilakukan atau terjadi setiap tahun. Sering dipakai untuk acara tahunan atau kebiasaan musiman.",
+   "tags": [],
+   "pos": [
+    "adv",
+    "n"
+   ],
+   "jmdict_id": "jlpt_20164ac4db",
+   "package": "jlpt_n5",
+   "kind": "word",
+   "gate_source": null,
+   "nuance_note": null
   }
  ]
 }

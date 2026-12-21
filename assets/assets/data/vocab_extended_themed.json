@@ -214,7 +214,7 @@
   },
   {
    "id": "1014590",
-   "level": "common",
+   "level": "N3",
    "kana": "アイロン",
    "kanji": null,
    "hepburn": "airon",
@@ -325,7 +325,7 @@
   },
   {
    "id": "2013900",
-   "level": "common",
+   "level": "N5",
    "kana": "あか",
    "kanji": "赤",
    "hepburn": "aka",
@@ -434,7 +434,7 @@
   },
   {
    "id": "1332650",
-   "level": "common",
+   "level": "N5",
    "kana": "あき",
    "kanji": "秋",
    "hepburn": "aki",
@@ -517,7 +517,7 @@
   },
   {
    "id": "1171900",
-   "level": "common",
+   "level": "N5",
    "kana": "あめ",
    "kanji": "雨",
    "hepburn": "ame",
@@ -567,7 +567,7 @@
   },
   {
    "id": "1307630",
-   "level": "common",
+   "level": "N5",
    "kana": "あね",
    "kanji": "姉",
    "hepburn": "ane",
@@ -617,7 +617,7 @@
   },
   {
    "id": "1249900",
-   "level": "common",
+   "level": "N5",
    "kana": "あに",
    "kanji": "兄",
    "hepburn": "ani",
@@ -766,7 +766,7 @@
   },
   {
    "id": "1381380",
-   "level": "common",
+   "level": "N5",
    "kana": "あお",
    "kanji": "青",
    "hepburn": "ao",
@@ -835,7 +835,7 @@
   },
   {
    "id": "1017760",
-   "level": "common",
+   "level": "N5",
    "kana": "アパート",
    "kanji": null,
    "hepburn": "apaato",
@@ -960,7 +960,7 @@
   },
   {
    "id": "1404630",
-   "level": "common",
+   "level": "N5",
    "kana": "あし",
    "kanji": "足",
    "hepburn": "ashi",
@@ -1169,7 +1169,7 @@
   },
   {
    "id": "1582310",
-   "level": "common",
+   "level": "N5",
    "kana": "あたま",
    "kanji": "頭",
    "hepburn": "atama",
@@ -1238,7 +1238,7 @@
   },
   {
    "id": "1586420",
-   "level": "common",
+   "level": "N5",
    "kana": "あたたかい",
    "kanji": "暖かい",
    "hepburn": "atatakai",
@@ -1288,7 +1288,7 @@
   },
   {
    "id": "1343460",
-   "level": "common",
+   "level": "N5",
    "kana": "あつい",
    "kanji": "暑い",
    "hepburn": "atsui",
@@ -1409,7 +1409,7 @@
   },
   {
    "id": "1098340",
-   "level": "common",
+   "level": "N2",
    "kana": "バケツ",
    "kanji": null,
    "hepburn": "baketsu",
@@ -1634,7 +1634,7 @@
   },
   {
    "id": "1119650",
-   "level": "common",
+   "level": "N5",
    "kana": "ベッド",
    "kanji": null,
    "hepburn": "beddo",
@@ -1845,7 +1845,7 @@
   },
   {
    "id": "1513060",
-   "level": "common",
+   "level": "N3",
    "kana": "べんとう",
    "kanji": "弁当",
    "hepburn": "bentou",
@@ -1884,7 +1884,7 @@
   },
   {
    "id": "1120070",
-   "level": "common",
+   "level": "N3",
    "kana": "ベルト",
    "kanji": null,
    "hepburn": "beruto",
@@ -1934,7 +1934,7 @@
   },
   {
    "id": "2796520",
-   "level": "common",
+   "level": "N3",
    "kana": "ビール",
    "kanji": null,
    "hepburn": "biiru",
@@ -1973,7 +1973,7 @@
   },
   {
    "id": "1486460",
-   "level": "common",
+   "level": "N4",
    "kana": "びじゅつかん",
    "kanji": "美術館",
    "hepburn": "bijutsukan",
@@ -2205,7 +2205,7 @@
   },
   {
    "id": "1519170",
-   "level": "common",
+   "level": "N5",
    "kana": "ぼうし",
    "kanji": "帽子",
    "hepburn": "boushi",
@@ -2263,7 +2263,7 @@
   },
   {
    "id": "1499460",
-   "level": "common",
+   "level": "N4",
    "kana": "ぶちょう",
    "kanji": "部長",
    "hepburn": "buchou",
@@ -2613,7 +2613,7 @@
   },
   {
    "id": "1457440",
-   "level": "common",
+   "level": "N5",
    "kana": "ぶたにく",
    "kanji": "豚肉",
    "hepburn": "butaniku",
@@ -2652,7 +2652,7 @@
   },
   {
    "id": "1490220",
-   "level": "common",
+   "level": "N5",
    "kana": "びょういん",
    "kanji": "病院",
    "hepburn": "byouin",
@@ -2747,7 +2747,7 @@
   },
   {
    "id": "1422720",
-   "level": "common",
+   "level": "N5",
    "kana": "ちゃいろ",
    "kanji": "茶色",
    "hepburn": "chairo",
@@ -2837,7 +2837,7 @@
   },
   {
    "id": "1255060",
-   "level": "common",
+   "level": "N4",
    "kana": "ち",
    "kanji": "血",
    "hepburn": "chi",
@@ -2982,7 +2982,7 @@
   },
   {
    "id": "1077330",
-   "level": "common",
+   "level": "N3",
    "kana": "チーズ",
    "kanji": null,
    "hepburn": "chiizu",
@@ -3037,7 +3037,7 @@
   },
   {
    "id": "1242160",
-   "level": "common",
+   "level": "N5",
    "kana": "ちかく",
    "kanji": "近く",
    "hepburn": "chikaku",
@@ -3226,7 +3226,7 @@
   },
   {
    "id": "1428960",
-   "level": "common",
+   "level": "N1",
    "kana": "ちょう",
    "kanji": "腸",
    "hepburn": "chou",
@@ -3280,7 +3280,7 @@
   },
   {
    "id": "1429010",
-   "level": "common",
+   "level": "N1",
    "kana": "ちょう",
    "kanji": "蝶",
    "hepburn": "chou",
@@ -3319,7 +3319,7 @@
   },
   {
    "id": "1430040",
-   "level": "common",
+   "level": "N2",
    "kana": "ちょうじょ",
    "kanji": "長女",
    "hepburn": "choujo",
@@ -3358,7 +3358,7 @@
   },
   {
    "id": "1430080",
-   "level": "common",
+   "level": "N2",
    "kana": "ちょうなん",
    "kanji": "長男",
    "hepburn": "chounan",
@@ -3397,7 +3397,7 @@
   },
   {
    "id": "1423650",
-   "level": "common",
+   "level": "N4",
    "kana": "ちゅうがっこう",
    "kanji": "中学校",
    "hepburn": "chuugakkou",
@@ -3475,7 +3475,7 @@
   },
   {
    "id": "1426920",
-   "level": "common",
+   "level": "N4",
    "kana": "ちゅうしゃじょう",
    "kanji": "駐車場",
    "hepburn": "chuushajou",
@@ -3570,7 +3570,7 @@
   },
   {
    "id": "1413240",
-   "level": "common",
+   "level": "N5",
    "kana": "だいがく",
    "kanji": "大学",
    "hepburn": "daigaku",
@@ -3615,7 +3615,7 @@
   },
   {
    "id": "1413690",
-   "level": "common",
+   "level": "N2",
    "kana": "だいく",
    "kanji": "大工",
    "hepburn": "daiku",
@@ -3665,7 +3665,7 @@
   },
   {
    "id": "1414650",
-   "level": "common",
+   "level": "N3",
    "kana": "だいとうりょう",
    "kanji": "大統領",
    "hepburn": "daitouryou",
@@ -3825,7 +3825,7 @@
   },
   {
    "id": "1443000",
-   "level": "common",
+   "level": "N5",
    "kana": "でんき",
    "kanji": "電気",
    "hepburn": "denki",
@@ -4111,7 +4111,7 @@
   },
   {
    "id": "1083590",
-   "level": "common",
+   "level": "N5",
    "kana": "デパート",
    "kanji": null,
    "hepburn": "depaato",
@@ -4397,7 +4397,7 @@
   },
   {
    "id": "1451490",
-   "level": "common",
+   "level": "N4",
    "kana": "どうぶつえん",
    "kanji": "動物園",
    "hepburn": "doubutsuen",
@@ -4487,7 +4487,7 @@
   },
   {
    "id": "1445590",
-   "level": "common",
+   "level": "N5",
    "kana": "どようび",
    "kanji": "土曜日",
    "hepburn": "doyoubi",
@@ -4700,7 +4700,7 @@
   },
   {
    "id": "1173750",
-   "level": "common",
+   "level": "N5",
    "kana": "えいがかん",
    "kanji": "映画館",
    "hepburn": "eigakan",
@@ -4739,7 +4739,7 @@
   },
   {
    "id": "1175140",
-   "level": "common",
+   "level": "N5",
    "kana": "えき",
    "kanji": "駅",
    "hepburn": "eki",
@@ -4833,7 +4833,7 @@
   },
   {
    "id": "1030910",
-   "level": "common",
+   "level": "N1",
    "kana": "エンジニア",
    "kanji": null,
    "hepburn": "enjinia",
@@ -4883,7 +4883,7 @@
   },
   {
    "id": "1178590",
-   "level": "common",
+   "level": "N5",
    "kana": "えんぴつ",
    "kanji": "鉛筆",
    "hepburn": "enpitsu",
@@ -4972,7 +4972,7 @@
   },
   {
    "id": "1110110",
-   "level": "common",
+   "level": "N5",
    "kana": "フォーク",
    "kanji": null,
    "hepburn": "fooku",
@@ -5017,7 +5017,7 @@
   },
   {
    "id": "1370780",
-   "level": "common",
+   "level": "N2",
    "kana": "ふぶき",
    "kanji": "吹雪",
    "hepburn": "fubuki",
@@ -5145,7 +5145,7 @@
   },
   {
    "id": "1500940",
-   "level": "common",
+   "level": "N5",
    "kana": "ふく",
    "kanji": "服",
    "hepburn": "fuku",
@@ -5346,7 +5346,7 @@
   },
   {
    "id": "1602840",
-   "level": "common",
+   "level": "N2",
    "kana": "ふみきり",
    "kanji": "踏切",
    "hepburn": "fumikiri",
@@ -5450,7 +5450,7 @@
   },
   {
    "id": "1111160",
-   "level": "common",
+   "level": "N2",
    "kana": "フライパン",
    "kanji": null,
    "hepburn": "furaipan",
@@ -5489,7 +5489,7 @@
   },
   {
    "id": "1398750",
-   "level": "common",
+   "level": "N3",
    "kana": "ふたご",
    "kanji": "双子",
    "hepburn": "futago",
@@ -5582,7 +5582,7 @@
   },
   {
    "id": "1496890",
-   "level": "common",
+   "level": "N4",
    "kana": "ふとん",
    "kanji": "布団",
    "hepburn": "futon",
@@ -5671,7 +5671,7 @@
   },
   {
    "id": "1499690",
-   "level": "common",
+   "level": "N5",
    "kana": "ふうとう",
    "kanji": "封筒",
    "hepburn": "fuutou",
@@ -5721,7 +5721,7 @@
   },
   {
    "id": "1446070",
-   "level": "common",
+   "level": "N5",
    "kana": "ふゆ",
    "kanji": "冬",
    "hepburn": "fuyu",
@@ -5804,7 +5804,7 @@
   },
   {
    "id": "1039900",
-   "level": "common",
+   "level": "N1",
    "kana": "ガイド",
    "kanji": null,
    "hepburn": "gaido",
@@ -5860,7 +5860,7 @@
   },
   {
    "id": "1197120",
-   "level": "common",
+   "level": "N3",
    "kana": "がか",
    "kanji": "画家",
    "hepburn": "gaka",
@@ -5910,7 +5910,7 @@
   },
   {
    "id": "1206730",
-   "level": "common",
+   "level": "N5",
    "kana": "がっこう",
    "kanji": "学校",
    "hepburn": "gakkou",
@@ -5949,7 +5949,7 @@
   },
   {
    "id": "1206900",
-   "level": "common",
+   "level": "N5",
    "kana": "がくせい",
    "kanji": "学生",
    "hepburn": "gakusei",
@@ -5999,7 +5999,7 @@
   },
   {
    "id": "1040260",
-   "level": "common",
+   "level": "N4",
    "kana": "ガソリンスタンド",
    "kanji": null,
    "hepburn": "gasorinsutando",
@@ -6088,7 +6088,7 @@
   },
   {
    "id": "1253410",
-   "level": "common",
+   "level": "N3",
    "kana": "げきじょう",
    "kanji": "劇場",
    "hepburn": "gekijou",
@@ -6177,7 +6177,7 @@
   },
   {
    "id": "1255890",
-   "level": "common",
+   "level": "N5",
    "kana": "げつようび",
    "kanji": "月曜日",
    "hepburn": "getsuyoubi",
@@ -6429,7 +6429,7 @@
   },
   {
    "id": "1243490",
-   "level": "common",
+   "level": "N5",
    "kana": "ぎんこう",
    "kanji": "銀行",
    "hepburn": "ginkou",
@@ -6607,7 +6607,7 @@
   },
   {
    "id": "1268990",
-   "level": "common",
+   "level": "N5",
    "kana": "ごご",
    "kanji": "午後",
    "hepburn": "gogo",
@@ -7481,7 +7481,7 @@
   },
   {
    "id": "1269060",
-   "level": "common",
+   "level": "N5",
    "kana": "ごぜん",
    "kanji": "午前",
    "hepburn": "gozen",
@@ -7600,7 +7600,7 @@
   },
   {
    "id": "1047480",
-   "level": "common",
+   "level": "N1",
    "kana": "グレー",
    "kanji": null,
    "hepburn": "guree",
@@ -7798,7 +7798,7 @@
   },
   {
    "id": "1231580",
-   "level": "common",
+   "level": "N5",
    "kana": "ぎゅうにく",
    "kanji": "牛肉",
    "hepburn": "gyuuniku",
@@ -7837,7 +7837,7 @@
   },
   {
    "id": "1231590",
-   "level": "common",
+   "level": "N5",
    "kana": "ぎゅうにゅう",
    "kanji": "牛乳",
    "hepburn": "gyuunyuu",
@@ -7876,7 +7876,7 @@
   },
   {
    "id": "1313000",
-   "level": "common",
+   "level": "N5",
    "kana": "は",
    "kanji": "歯",
    "hepburn": "ha",
@@ -8663,7 +8663,7 @@
   },
   {
    "id": "1472870",
-   "level": "common",
+   "level": "N1",
    "kana": "はい",
    "kanji": "肺",
    "hepburn": "hai",
@@ -8763,7 +8763,7 @@
   },
   {
    "id": "1201970",
-   "level": "common",
+   "level": "N2",
    "kana": "はいいろ",
    "kanji": "灰色",
    "hepburn": "haiiro",
@@ -8825,7 +8825,7 @@
   },
   {
    "id": "1313080",
-   "level": "common",
+   "level": "N4",
    "kana": "はいしゃ",
    "kanji": "歯医者",
    "hepburn": "haisha",
@@ -8925,7 +8925,7 @@
   },
   {
    "id": "1471970",
-   "level": "common",
+   "level": "N3",
    "kana": "はいゆう",
    "kanji": "俳優",
    "hepburn": "haiyuu",
@@ -8975,7 +8975,7 @@
   },
   {
    "id": "1474720",
-   "level": "common",
+   "level": "N3",
    "kana": "はくぶつかん",
    "kanji": "博物館",
    "hepburn": "hakubutsukan",
@@ -9103,7 +9103,7 @@
   },
   {
    "id": "1478750",
-   "level": "common",
+   "level": "N5",
    "kana": "はん",
    "kanji": "半",
    "hepburn": "han",
@@ -9159,7 +9159,7 @@
   },
   {
    "id": "1486720",
-   "level": "common",
+   "level": "N5",
    "kana": "はな",
    "kanji": "鼻",
    "hepburn": "hana",
@@ -9415,7 +9415,7 @@
   },
   {
    "id": "1376460",
-   "level": "common",
+   "level": "N5",
    "kana": "はれ",
    "kanji": "晴れ",
    "hepburn": "hare",
@@ -9509,7 +9509,7 @@
   },
   {
    "id": "1341000",
-   "level": "common",
+   "level": "N5",
    "kana": "はる",
    "kanji": "春",
    "hepburn": "haru",
@@ -9664,7 +9664,7 @@
   },
   {
    "id": "1237410",
-   "level": "common",
+   "level": "N5",
    "kana": "はし",
    "kanji": "橋",
    "hepburn": "hashi",
@@ -9960,7 +9960,7 @@
   },
   {
    "id": "1290800",
-   "level": "common",
+   "level": "N5",
    "kana": "ひだり",
    "kanji": "左",
    "hepburn": "hidari",
@@ -10051,7 +10051,7 @@
   },
   {
    "id": "1483920",
-   "level": "common",
+   "level": "N2",
    "kana": "ひふ",
    "kanji": "皮膚",
    "hepburn": "hifu",
@@ -10101,7 +10101,7 @@
   },
   {
    "id": "1447440",
-   "level": "common",
+   "level": "N5",
    "kana": "ひがし",
    "kanji": "東",
    "hepburn": "higashi",
@@ -10140,7 +10140,7 @@
   },
   {
    "id": "1601810",
-   "level": "common",
+   "level": "N4",
    "kana": "ひげ",
    "kanji": null,
    "hepburn": "hige",
@@ -10196,7 +10196,7 @@
   },
   {
    "id": "1487380",
-   "level": "common",
+   "level": "N2",
    "kana": "ひじ",
    "kanji": "肘",
    "hepburn": "hiji",
@@ -10246,7 +10246,7 @@
   },
   {
    "id": "1601650",
-   "level": "common",
+   "level": "N4",
    "kana": "ひきだし",
    "kanji": "引き出し",
    "hepburn": "hikidashi",
@@ -10296,7 +10296,7 @@
   },
   {
    "id": "1484060",
-   "level": "common",
+   "level": "N1",
    "kana": "ひしょ",
    "kanji": "秘書",
    "hepburn": "hisho",
@@ -10390,7 +10390,7 @@
   },
   {
    "id": "1453900",
-   "level": "common",
+   "level": "N2",
    "kana": "ひとみ",
    "kanji": "瞳",
    "hepburn": "hitomi",
@@ -10479,7 +10479,7 @@
   },
   {
    "id": "1601940",
-   "level": "common",
+   "level": "N2",
    "kana": "ひとさしゆび",
    "kanji": "人差し指",
    "hepburn": "hitosashiyubi",
@@ -10568,7 +10568,7 @@
   },
   {
    "id": "1487320",
-   "level": "common",
+   "level": "N3",
    "kana": "ひざ",
    "kanji": "膝",
    "hepburn": "hiza",
@@ -10618,7 +10618,7 @@
   },
   {
    "id": "1584160",
-   "level": "common",
+   "level": "N3",
    "kana": "ほほ",
    "kanji": "頬",
    "hepburn": "hoho",
@@ -10837,7 +10837,7 @@
   },
   {
    "id": "1522150",
-   "level": "common",
+   "level": "N5",
    "kana": "ほん",
    "kanji": "本",
    "hepburn": "hon",
@@ -10934,7 +10934,7 @@
   },
   {
    "id": "1522980",
-   "level": "common",
+   "level": "N5",
    "kana": "ほんだな",
    "kanji": "本棚",
    "hepburn": "hondana",
@@ -10973,7 +10973,7 @@
   },
   {
    "id": "1288550",
-   "level": "common",
+   "level": "N3",
    "kana": "ほね",
    "kanji": "骨",
    "hepburn": "hone",
@@ -11035,7 +11035,7 @@
   },
   {
    "id": "1121740",
-   "level": "common",
+   "level": "N3",
    "kana": "ホーム",
    "kanji": null,
    "hepburn": "hoomu",
@@ -11180,7 +11180,7 @@
   },
   {
    "id": "1122650",
-   "level": "common",
+   "level": "N5",
    "kana": "ホテル",
    "kanji": null,
    "hepburn": "hoteru",
@@ -11487,7 +11487,7 @@
   },
   {
    "id": "1158500",
-   "level": "common",
+   "level": "N3",
    "kana": "い",
    "kanji": "胃",
    "hepburn": "i",
@@ -11589,7 +11589,7 @@
   },
   {
    "id": "1308300",
-   "level": "common",
+   "level": "N3",
    "kana": "いちば",
    "kanji": "市場",
    "hepburn": "ichiba",
@@ -11723,7 +11723,7 @@
   },
   {
    "id": "1576100",
-   "level": "common",
+   "level": "N3",
    "kana": "いちじ",
    "kanji": "一時",
    "hepburn": "ichiji",
@@ -11912,7 +11912,7 @@
   },
   {
    "id": "1524590",
-   "level": "common",
+   "level": "N5",
    "kana": "いもうと",
    "kanji": "妹",
    "hepburn": "imouto",
@@ -12055,7 +12055,7 @@
   },
   {
    "id": "1258330",
-   "level": "common",
+   "level": "N5",
    "kana": "いぬ",
    "kanji": "犬",
    "hepburn": "inu",
@@ -12153,7 +12153,7 @@
   },
   {
    "id": "1159980",
-   "level": "common",
+   "level": "N5",
    "kana": "いしゃ",
    "kanji": "医者",
    "hepburn": "isha",
@@ -12656,7 +12656,7 @@
   },
   {
    "id": "1314400",
-   "level": "common",
+   "level": "N4",
    "kana": "じむしょ",
    "kanji": "事務所",
    "hepburn": "jimusho",
@@ -12695,7 +12695,7 @@
   },
   {
    "id": "1364670",
-   "level": "common",
+   "level": "N4",
    "kana": "じんじゃ",
    "kanji": "神社",
    "hepburn": "jinja",
@@ -12788,7 +12788,7 @@
   },
   {
    "id": "1318970",
-   "level": "common",
+   "level": "N5",
    "kana": "じしょ",
    "kanji": "辞書",
    "hepburn": "jisho",
@@ -12842,7 +12842,7 @@
   },
   {
    "id": "1435520",
-   "level": "common",
+   "level": "N2",
    "kana": "じょうぎ",
    "kanji": "定規",
    "hepburn": "jougi",
@@ -12892,7 +12892,7 @@
   },
   {
    "id": "1337780",
-   "level": "common",
+   "level": "N1",
    "kana": "じゅく",
    "kanji": "塾",
    "hepburn": "juku",
@@ -14180,7 +14180,7 @@
   },
   {
    "id": "1065950",
-   "level": "common",
+   "level": "N3",
    "kana": "ジュース",
    "kanji": null,
    "hepburn": "juusu",
@@ -14358,7 +14358,7 @@
   },
   {
    "id": "1196540",
-   "level": "common",
+   "level": "N2",
    "kana": "か",
    "kanji": "蚊",
    "hepburn": "ka",
@@ -14436,7 +14436,7 @@
   },
   {
    "id": "1036580",
-   "level": "common",
+   "level": "N1",
    "kana": "カーペット",
    "kanji": null,
    "hepburn": "kaapetto",
@@ -14475,7 +14475,7 @@
   },
   {
    "id": "1036290",
-   "level": "common",
+   "level": "N4",
    "kana": "カーテン",
    "kanji": null,
    "hepburn": "kaaten",
@@ -14557,7 +14557,7 @@
   },
   {
    "id": "1208910",
-   "level": "common",
+   "level": "N5",
    "kana": "かばん",
    "kanji": null,
    "hepburn": "kaban",
@@ -14840,7 +14840,7 @@
   },
   {
    "id": "1238550",
-   "level": "common",
+   "level": "N4",
    "kana": "かがみ",
    "kanji": "鏡",
    "hepburn": "kagami",
@@ -14946,7 +14946,7 @@
   },
   {
    "id": "1203100",
-   "level": "common",
+   "level": "N2",
    "kana": "かい",
    "kanji": "貝",
    "hepburn": "kai",
@@ -15035,7 +15035,7 @@
   },
   {
    "id": "1201280",
-   "level": "common",
+   "level": "N4",
    "kana": "かいがん",
    "kanji": "海岸",
    "hepburn": "kaigan",
@@ -15163,7 +15163,7 @@
   },
   {
    "id": "1200060",
-   "level": "common",
+   "level": "N2",
    "kana": "かいせい",
    "kanji": "快晴",
    "hepburn": "kaisei",
@@ -15214,7 +15214,7 @@
   },
   {
    "id": "1198550",
-   "level": "common",
+   "level": "N5",
    "kana": "かいしゃ",
    "kanji": "会社",
    "hepburn": "kaisha",
@@ -15511,7 +15511,7 @@
   },
   {
    "id": "1038350",
-   "level": "common",
+   "level": "N5",
    "kana": "カメラ",
    "kanji": null,
    "hepburn": "kamera",
@@ -15550,7 +15550,7 @@
   },
   {
    "id": "1311530",
-   "level": "common",
+   "level": "N5",
    "kana": "かみ",
    "kanji": "紙",
    "hepburn": "kami",
@@ -15600,7 +15600,7 @@
   },
   {
    "id": "1477950",
-   "level": "common",
+   "level": "N4",
    "kana": "かみ",
    "kanji": "髪",
    "hepburn": "kami",
@@ -15650,7 +15650,7 @@
   },
   {
    "id": "1585060",
-   "level": "common",
+   "level": "N3",
    "kana": "かみなり",
    "kanji": "雷",
    "hepburn": "kaminari",
@@ -15975,7 +15975,7 @@
   },
   {
    "id": "1209920",
-   "level": "common",
+   "level": "N2",
    "kana": "かんそう",
    "kanji": "乾燥",
    "hepburn": "kansou",
@@ -16068,7 +16068,7 @@
   },
   {
    "id": "1213720",
-   "level": "common",
+   "level": "N3",
    "kana": "かんとく",
    "kanji": "監督",
    "hepburn": "kantoku",
@@ -16563,7 +16563,7 @@
   },
   {
    "id": "1301940",
-   "level": "common",
+   "level": "N5",
    "kana": "かさ",
    "kanji": "傘",
    "hepburn": "kasa",
@@ -16702,7 +16702,7 @@
   },
   {
    "id": "1193290",
-   "level": "common",
+   "level": "N3",
    "kana": "かしゅ",
    "kanji": "歌手",
    "hepburn": "kashu",
@@ -16806,7 +16806,7 @@
   },
   {
    "id": "1258950",
-   "level": "common",
+   "level": "N3",
    "kana": "かた",
    "kanji": "肩",
    "hepburn": "kata",
@@ -16968,7 +16968,7 @@
   },
   {
    "id": "1390020",
-   "level": "common",
+   "level": "N5",
    "kana": "かわ",
    "kanji": "川",
    "hepburn": "kawa",
@@ -17008,7 +17008,7 @@
   },
   {
    "id": "1194290",
-   "level": "common",
+   "level": "N5",
    "kana": "かようび",
    "kanji": "火曜日",
    "hepburn": "kayoubi",
@@ -17059,7 +17059,7 @@
   },
   {
    "id": "1499720",
-   "level": "common",
+   "level": "N5",
    "kana": "かぜ",
    "kanji": "風",
    "hepburn": "kaze",
@@ -17164,7 +17164,7 @@
   },
   {
    "id": "1047860",
-   "level": "common",
+   "level": "N4",
    "kana": "ケーキ",
    "kanji": null,
    "hepburn": "keeki",
@@ -17507,7 +17507,7 @@
   },
   {
    "id": "1257930",
-   "level": "common",
+   "level": "N1",
    "kana": "けんじ",
    "kanji": "検事",
    "hepburn": "kenji",
@@ -17607,7 +17607,7 @@
   },
   {
    "id": "1350080",
-   "level": "common",
+   "level": "N4",
    "kana": "けしゴム",
    "kanji": "消しゴム",
    "hepburn": "keshigomu",
@@ -17657,7 +17657,7 @@
   },
   {
    "id": "1576760",
-   "level": "common",
+   "level": "N5",
    "kana": "きいろ",
    "kanji": "黄色",
    "hepburn": "kiiro",
@@ -17800,7 +17800,7 @@
   },
   {
    "id": "1243320",
-   "level": "common",
+   "level": "N5",
    "kana": "きんようび",
    "kanji": "金曜日",
    "hepburn": "kin'youbi",
@@ -17851,7 +17851,7 @@
   },
   {
    "id": "1242750",
-   "level": "common",
+   "level": "N2",
    "kana": "きんぎょ",
    "kanji": "金魚",
    "hepburn": "kingyo",
@@ -17929,7 +17929,7 @@
   },
   {
    "id": "1241810",
-   "level": "common",
+   "level": "N3",
    "kana": "きんにく",
    "kanji": "筋肉",
    "hepburn": "kinniku",
@@ -17979,7 +17979,7 @@
   },
   {
    "id": "1531110",
-   "level": "common",
+   "level": "N3",
    "kana": "きり",
    "kanji": "霧",
    "hepburn": "kiri",
@@ -18063,7 +18063,7 @@
   },
   {
    "id": "1223250",
-   "level": "common",
+   "level": "N3",
    "kana": "きしゃ",
    "kanji": "記者",
    "hepburn": "kisha",
@@ -18113,7 +18113,7 @@
   },
   {
    "id": "1226440",
-   "level": "common",
+   "level": "N5",
    "kana": "きっさてん",
    "kanji": "喫茶店",
    "hepburn": "kissaten",
@@ -18152,7 +18152,7 @@
   },
   {
    "id": "1520670",
-   "level": "common",
+   "level": "N5",
    "kana": "きた",
    "kanji": "北",
    "hepburn": "kita",
@@ -18357,7 +18357,7 @@
   },
   {
    "id": "1307850",
-   "level": "common",
+   "level": "N5",
    "kana": "こども",
    "kanji": "子供",
    "hepburn": "kodomo",
@@ -18457,7 +18457,7 @@
   },
   {
    "id": "1350750",
-   "level": "common",
+   "level": "N1",
    "kana": "こげちゃ",
    "kanji": "焦げ茶",
    "hepburn": "kogecha",
@@ -18586,7 +18586,7 @@
   },
   {
    "id": "1288080",
-   "level": "common",
+   "level": "N3",
    "kana": "こくばん",
    "kanji": "黒板",
    "hepburn": "kokuban",
@@ -18896,7 +18896,7 @@
   },
   {
    "id": "1052330",
-   "level": "common",
+   "level": "N2",
    "kana": "コンセント",
    "kanji": null,
    "hepburn": "konsento",
@@ -18935,7 +18935,7 @@
   },
   {
    "id": "1049180",
-   "level": "common",
+   "level": "N5",
    "kana": "コーヒー",
    "kanji": null,
    "hepburn": "koohii",
@@ -19162,7 +19162,7 @@
   },
   {
    "id": "1049000",
-   "level": "common",
+   "level": "N5",
    "kana": "コート",
    "kanji": null,
    "hepburn": "kooto",
@@ -19212,7 +19212,7 @@
   },
   {
    "id": "1050390",
-   "level": "common",
+   "level": "N5",
    "kana": "コップ",
    "kanji": null,
    "hepburn": "koppu",
@@ -19307,7 +19307,7 @@
   },
   {
    "id": "1288340",
-   "level": "common",
+   "level": "N3",
    "kana": "こし",
    "kanji": "腰",
    "hepburn": "koshi",
@@ -19357,7 +19357,7 @@
   },
   {
    "id": "1272500",
-   "level": "common",
+   "level": "N5",
    "kana": "こうばん",
    "kanji": "交番",
    "hepburn": "kouban",
@@ -19412,7 +19412,7 @@
   },
   {
    "id": "1280770",
-   "level": "common",
+   "level": "N5",
    "kana": "こうちゃ",
    "kanji": "紅茶",
    "hepburn": "koucha",
@@ -19462,7 +19462,7 @@
   },
   {
    "id": "1282340",
-   "level": "common",
+   "level": "N4",
    "kana": "こうどう",
    "kanji": "講堂",
    "hepburn": "koudou",
@@ -19501,7 +19501,7 @@
   },
   {
    "id": "1273270",
-   "level": "common",
+   "level": "N5",
    "kana": "こうえん",
    "kanji": "公園",
    "hepburn": "kouen",
@@ -19540,7 +19540,7 @@
   },
   {
    "id": "1578700",
-   "level": "common",
+   "level": "N4",
    "kana": "こうじょう",
    "kanji": "工場",
    "hepburn": "koujou",
@@ -19579,7 +19579,7 @@
   },
   {
    "id": "1283500",
-   "level": "common",
+   "level": "N4",
    "kana": "こうこう",
    "kanji": "高校",
    "hepburn": "koukou",
@@ -19678,7 +19678,7 @@
   },
   {
    "id": "1274820",
-   "level": "common",
+   "level": "N4",
    "kana": "こうむいん",
    "kanji": "公務員",
    "hepburn": "koumuin",
@@ -19728,7 +19728,7 @@
   },
   {
    "id": "1592970",
-   "level": "common",
+   "level": "N5",
    "kana": "こうさてん",
    "kanji": "交差点",
    "hepburn": "kousaten",
@@ -19806,7 +19806,7 @@
   },
   {
    "id": "1578780",
-   "level": "common",
+   "level": "N2",
    "kana": "こうよう",
    "kanji": "紅葉",
    "hepburn": "kouyou",
@@ -19858,7 +19858,7 @@
   },
   {
    "id": "1348170",
-   "level": "common",
+   "level": "N2",
    "kana": "こゆび",
    "kanji": "小指",
    "hepburn": "koyubi",
@@ -19958,7 +19958,7 @@
   },
   {
    "id": "1592270",
-   "level": "common",
+   "level": "N4",
    "kana": "くび",
    "kanji": "首",
    "hepburn": "kubi",
@@ -20012,7 +20012,7 @@
   },
   {
    "id": "1275640",
-   "level": "common",
+   "level": "N5",
    "kana": "くち",
    "kanji": "口",
    "hepburn": "kuchi",
@@ -20075,7 +20075,7 @@
   },
   {
    "id": "1359940",
-   "level": "common",
+   "level": "N2",
    "kana": "くちびる",
    "kanji": "唇",
    "hepburn": "kuchibiru",
@@ -20479,7 +20479,7 @@
   },
   {
    "id": "1592340",
-   "level": "common",
+   "level": "N5",
    "kana": "くもり",
    "kanji": "曇り",
    "hepburn": "kumori",
@@ -20811,7 +20811,7 @@
   },
   {
    "id": "1287410",
-   "level": "common",
+   "level": "N5",
    "kana": "くろ",
    "kanji": "黒",
    "hepburn": "kuro",
@@ -20933,7 +20933,7 @@
   },
   {
    "id": "1538250",
-   "level": "common",
+   "level": "N2",
    "kana": "くすりゆび",
    "kanji": "薬指",
    "hepburn": "kusuriyubi",
@@ -20983,7 +20983,7 @@
   },
   {
    "id": "1246700",
-   "level": "common",
+   "level": "N5",
    "kana": "くつ",
    "kanji": "靴",
    "hepburn": "kutsu",
@@ -21033,7 +21033,7 @@
   },
   {
    "id": "1246740",
-   "level": "common",
+   "level": "N5",
    "kana": "くつした",
    "kanji": "靴下",
    "hepburn": "kutsushita",
@@ -21183,7 +21183,7 @@
   },
   {
    "id": "1245570",
-   "level": "common",
+   "level": "N4",
    "kana": "くうこう",
    "kanji": "空港",
    "hepburn": "kuukou",
@@ -21396,7 +21396,7 @@
   },
   {
    "id": "1249960",
-   "level": "common",
+   "level": "N5",
    "kana": "きょうだい",
    "kanji": "兄弟",
    "hepburn": "kyoudai",
@@ -21452,7 +21452,7 @@
   },
   {
    "id": "1237030",
-   "level": "common",
+   "level": "N4",
    "kana": "きょうかい",
    "kanji": "教会",
    "hepburn": "kyoukai",
@@ -21491,7 +21491,7 @@
   },
   {
    "id": "1237130",
-   "level": "common",
+   "level": "N3",
    "kana": "きょうし",
    "kanji": "教師",
    "hepburn": "kyoushi",
@@ -21541,7 +21541,7 @@
   },
   {
    "id": "1237150",
-   "level": "common",
+   "level": "N5",
    "kana": "きょうしつ",
    "kanji": "教室",
    "hepburn": "kyoushitsu",
@@ -22139,7 +22139,7 @@
   },
   {
    "id": "1569920",
-   "level": "common",
+   "level": "N2",
    "kana": "まぶた",
    "kanji": null,
    "hepburn": "mabuta",
@@ -22193,7 +22193,7 @@
   },
   {
    "id": "1392580",
-   "level": "common",
+   "level": "N5",
    "kana": "まえ",
    "kanji": "前",
    "hepburn": "mae",
@@ -22250,7 +22250,7 @@
   },
   {
    "id": "1406230",
-   "level": "common",
+   "level": "N3",
    "kana": "まご",
    "kanji": "孫",
    "hepburn": "mago",
@@ -22384,7 +22384,7 @@
   },
   {
    "id": "1126590",
-   "level": "common",
+   "level": "N3",
    "kana": "マイク",
    "kanji": null,
    "hepburn": "maiku",
@@ -22427,7 +22427,7 @@
   },
   {
    "id": "1363250",
-   "level": "common",
+   "level": "N3",
    "kana": "まっか",
    "kanji": "真っ赤",
    "hepburn": "makka",
@@ -22489,7 +22489,7 @@
   },
   {
    "id": "1604050",
-   "level": "common",
+   "level": "N2",
    "kana": "まっくろ",
    "kanji": "真っ黒",
    "hepburn": "makkuro",
@@ -22552,7 +22552,7 @@
   },
   {
    "id": "1524860",
-   "level": "common",
+   "level": "N2",
    "kana": "まくら",
    "kanji": "枕",
    "hepburn": "makura",
@@ -22789,7 +22789,7 @@
   },
   {
    "id": "1604350",
-   "level": "common",
+   "level": "N4",
    "kana": "まんなか",
    "kanji": "真ん中",
    "hepburn": "mannaka",
@@ -22839,7 +22839,7 @@
   },
   {
    "id": "1130040",
-   "level": "common",
+   "level": "N2",
    "kana": "マンション",
    "kanji": null,
    "hepburn": "manshon",
@@ -22915,7 +22915,7 @@
   },
   {
    "id": "1604080",
-   "level": "common",
+   "level": "N2",
    "kana": "まっさお",
    "kanji": "真っ青",
    "hepburn": "massao",
@@ -22966,7 +22966,7 @@
   },
   {
    "id": "1580620",
-   "level": "common",
+   "level": "N2",
    "kana": "まっしろ",
    "kanji": "真っ白",
    "hepburn": "masshiro",
@@ -23018,7 +23018,7 @@
   },
   {
    "id": "1580600",
-   "level": "common",
+   "level": "N5",
    "kana": "まっすぐ",
    "kanji": null,
    "hepburn": "massugu",
@@ -23343,7 +23343,7 @@
   },
   {
    "id": "1604890",
-   "level": "common",
+   "level": "N5",
    "kana": "め",
    "kanji": "目",
    "hepburn": "me",
@@ -23519,7 +23519,7 @@
   },
   {
    "id": "1532940",
-   "level": "common",
+   "level": "N2",
    "kana": "めい",
    "kanji": "姪",
    "hepburn": "mei",
@@ -23744,7 +23744,7 @@
   },
   {
    "id": "1555300",
-   "level": "common",
+   "level": "N5",
    "kana": "みどり",
    "kanji": "緑",
    "hepburn": "midori",
@@ -23795,7 +23795,7 @@
   },
   {
    "id": "1171010",
-   "level": "common",
+   "level": "N5",
    "kana": "みぎ",
    "kanji": "右",
    "hepburn": "migi",
@@ -24040,7 +24040,7 @@
   },
   {
    "id": "1317170",
-   "level": "common",
+   "level": "N5",
    "kana": "みみ",
    "kanji": "耳",
    "hepburn": "mimi",
@@ -24194,7 +24194,7 @@
   },
   {
    "id": "1459870",
-   "level": "common",
+   "level": "N5",
    "kana": "みなみ",
    "kanji": "南",
    "hepburn": "minami",
@@ -24233,7 +24233,7 @@
   },
   {
    "id": "1279990",
-   "level": "common",
+   "level": "N4",
    "kana": "みなと",
    "kanji": "港",
    "hepburn": "minato",
@@ -24272,7 +24272,7 @@
   },
   {
    "id": "1131990",
-   "level": "common",
+   "level": "N3",
    "kana": "ミルク",
    "kanji": null,
    "hepburn": "miruku",
@@ -24419,7 +24419,7 @@
   },
   {
    "id": "1371260",
-   "level": "common",
+   "level": "N5",
    "kana": "みず",
    "kanji": "水",
    "hepburn": "mizu",
@@ -24524,7 +24524,7 @@
   },
   {
    "id": "1267280",
-   "level": "common",
+   "level": "N4",
    "kana": "みずうみ",
    "kanji": "湖",
    "hepburn": "mizuumi",
@@ -24613,7 +24613,7 @@
   },
   {
    "id": "1535790",
-   "level": "common",
+   "level": "N2",
    "kana": "もち",
    "kanji": "餅",
    "hepburn": "mochi",
@@ -24667,7 +24667,7 @@
   },
   {
    "id": "1135270",
-   "level": "common",
+   "level": "N2",
    "kana": "モデル",
    "kanji": null,
    "hepburn": "moderu",
@@ -24721,7 +24721,7 @@
   },
   {
    "id": "1535880",
-   "level": "common",
+   "level": "N4",
    "kana": "もどる",
    "kanji": "戻る",
    "hepburn": "modoru",
@@ -24772,7 +24772,7 @@
   },
   {
    "id": "1534890",
-   "level": "common",
+   "level": "N5",
    "kana": "もくようび",
    "kanji": "木曜日",
    "hepburn": "mokuyoubi",
@@ -25004,7 +25004,7 @@
   },
   {
    "id": "1362490",
-   "level": "common",
+   "level": "N4",
    "kana": "もり",
    "kanji": "森",
    "hepburn": "mori",
@@ -25082,7 +25082,7 @@
   },
   {
    "id": "1533950",
-   "level": "common",
+   "level": "N3",
    "kana": "もうふ",
    "kanji": "毛布",
    "hepburn": "moufu",
@@ -25261,7 +25261,7 @@
   },
   {
    "id": "1277140",
-   "level": "common",
+   "level": "N5",
    "kana": "むこう",
    "kanji": "向こう",
    "hepburn": "mukou",
@@ -25311,7 +25311,7 @@
   },
   {
    "id": "1237820",
-   "level": "common",
+   "level": "N3",
    "kana": "むね",
    "kanji": "胸",
    "hepburn": "mune",
@@ -25361,7 +25361,7 @@
   },
   {
    "id": "1311640",
-   "level": "common",
+   "level": "N2",
    "kana": "むらさき",
    "kanji": "紫",
    "hepburn": "murasaki",
@@ -25405,7 +25405,7 @@
   },
   {
    "id": "1356870",
-   "level": "common",
+   "level": "N2",
    "kana": "むしあつい",
    "kanji": "蒸し暑い",
    "hepburn": "mushiatsui",
@@ -25444,7 +25444,7 @@
   },
   {
    "id": "1404390",
-   "level": "common",
+   "level": "N4",
    "kana": "むすこ",
    "kanji": "息子",
    "hepburn": "musuko",
@@ -25498,7 +25498,7 @@
   },
   {
    "id": "1531190",
-   "level": "common",
+   "level": "N4",
    "kana": "むすめ",
    "kanji": "娘",
    "hepburn": "musume",
@@ -25548,7 +25548,7 @@
   },
   {
    "id": "1459720",
-   "level": "common",
+   "level": "N3",
    "kana": "なべ",
    "kanji": "鍋",
    "hepburn": "nabe",
@@ -25605,7 +25605,7 @@
   },
   {
    "id": "1089890",
-   "level": "common",
+   "level": "N5",
    "kana": "ナイフ",
    "kanji": null,
    "hepburn": "naifu",
@@ -25644,7 +25644,7 @@
   },
   {
    "id": "1423310",
-   "level": "common",
+   "level": "N5",
    "kana": "なか",
    "kanji": "中",
    "hepburn": "naka",
@@ -25700,7 +25700,7 @@
   },
   {
    "id": "1581690",
-   "level": "common",
+   "level": "N2",
    "kana": "なかゆび",
    "kanji": "中指",
    "hepburn": "nakayubi",
@@ -26445,7 +26445,7 @@
   },
   {
    "id": "1191320",
-   "level": "common",
+   "level": "N5",
    "kana": "なつ",
    "kanji": "夏",
    "hepburn": "natsu",
@@ -26574,7 +26574,7 @@
   },
   {
    "id": "1093000",
-   "level": "common",
+   "level": "N2",
    "kana": "ネックレス",
    "kanji": null,
    "hepburn": "nekkuresu",
@@ -26624,7 +26624,7 @@
   },
   {
    "id": "1467640",
-   "level": "common",
+   "level": "N5",
    "kana": "ねこ",
    "kanji": "猫",
    "hepburn": "neko",
@@ -26682,7 +26682,7 @@
   },
   {
    "id": "1092820",
-   "level": "common",
+   "level": "N5",
    "kana": "ネクタイ",
    "kanji": null,
    "hepburn": "nekutai",
@@ -26917,7 +26917,7 @@
   },
   {
    "id": "1464900",
-   "level": "common",
+   "level": "N5",
    "kana": "にちようび",
    "kanji": "日曜日",
    "hepburn": "nichiyoubi",
@@ -27107,7 +27107,7 @@
   },
   {
    "id": "1461870",
-   "level": "common",
+   "level": "N2",
    "kana": "にじ",
    "kanji": "虹",
    "hepburn": "niji",
@@ -28144,7 +28144,7 @@
   },
   {
    "id": "1463520",
-   "level": "common",
+   "level": "N5",
    "kana": "にく",
    "kanji": "肉",
    "hepburn": "niku",
@@ -28448,7 +28448,7 @@
   },
   {
    "id": "1380840",
-   "level": "common",
+   "level": "N5",
    "kana": "にし",
    "kanji": "西",
    "hepburn": "nishi",
@@ -28593,7 +28593,7 @@
   },
   {
    "id": "1093450",
-   "level": "common",
+   "level": "N5",
    "kana": "ノート",
    "kanji": null,
    "hepburn": "nooto",
@@ -28692,7 +28692,7 @@
   },
   {
    "id": "1470380",
-   "level": "common",
+   "level": "N1",
    "kana": "のう",
    "kanji": "脳",
    "hepburn": "nou",
@@ -28746,7 +28746,7 @@
   },
   {
    "id": "1470620",
-   "level": "common",
+   "level": "N3",
    "kana": "のうか",
    "kanji": "農家",
    "hepburn": "nouka",
@@ -28850,7 +28850,7 @@
   },
   {
    "id": "1002330",
-   "level": "common",
+   "level": "N5",
    "kana": "おばあさん",
    "kanji": null,
    "hepburn": "obaasan",
@@ -28904,7 +28904,7 @@
   },
   {
    "id": "1002430",
-   "level": "common",
+   "level": "N5",
    "kana": "おちゃ",
    "kanji": "お茶",
    "hepburn": "ocha",
@@ -29179,7 +29179,7 @@
   },
   {
    "id": "1179140",
-   "level": "common",
+   "level": "N1",
    "kana": "おい",
    "kanji": "甥",
    "hepburn": "oi",
@@ -29333,7 +29333,7 @@
   },
   {
    "id": "1002170",
-   "level": "common",
+   "level": "N4",
    "kana": "おじょうさん",
    "kanji": "お嬢さん",
    "hepburn": "ojousan",
@@ -29376,7 +29376,7 @@
   },
   {
    "id": "1002650",
-   "level": "common",
+   "level": "N5",
    "kana": "おかあさん",
    "kanji": "お母さん",
    "hepburn": "okaasan",
@@ -29558,7 +29558,7 @@
   },
   {
    "id": "1179330",
-   "level": "common",
+   "level": "N5",
    "kana": "おくさん",
    "kanji": "奥さん",
    "hepburn": "okusan",
@@ -29698,7 +29698,7 @@
   },
   {
    "id": "1183480",
-   "level": "common",
+   "level": "N3",
    "kana": "おんだん",
    "kanji": "温暖",
    "hepburn": "ondan",
@@ -29738,7 +29738,7 @@
   },
   {
    "id": "1001990",
-   "level": "common",
+   "level": "N5",
    "kana": "おねえさん",
    "kanji": "お姉さん",
    "hepburn": "oneesan",
@@ -29887,7 +29887,7 @@
   },
   {
    "id": "1001830",
-   "level": "common",
+   "level": "N5",
    "kana": "おにいさん",
    "kanji": "お兄さん",
    "hepburn": "oniisan",
@@ -29943,7 +29943,7 @@
   },
   {
    "id": "1183450",
-   "level": "common",
+   "level": "N2",
    "kana": "おんせん",
    "kanji": "温泉",
    "hepburn": "onsen",
@@ -30093,7 +30093,7 @@
   },
   {
    "id": "1035860",
-   "level": "common",
+   "level": "N1",
    "kana": "オレンジ",
    "kanji": null,
    "hepburn": "orenji",
@@ -30195,7 +30195,7 @@
   },
   {
    "id": "1299685",
-   "level": "common",
+   "level": "N5",
    "kana": "おさら",
    "kanji": "お皿",
    "hepburn": "osara",
@@ -30326,7 +30326,7 @@
   },
   {
    "id": "1002590",
-   "level": "common",
+   "level": "N5",
    "kana": "おとうさん",
    "kanji": "お父さん",
    "hepburn": "otousan",
@@ -30383,7 +30383,7 @@
   },
   {
    "id": "1581930",
-   "level": "common",
+   "level": "N5",
    "kana": "おとうと",
    "kanji": "弟",
    "hepburn": "otouto",
@@ -30437,7 +30437,7 @@
   },
   {
    "id": "1496480",
-   "level": "common",
+   "level": "N4",
    "kana": "おっと",
    "kanji": "夫",
    "hepburn": "otto",
@@ -30655,7 +30655,7 @@
   },
   {
    "id": "1365190",
-   "level": "common",
+   "level": "N2",
    "kana": "おやゆび",
    "kanji": "親指",
    "hepburn": "oyayubi",
@@ -30798,7 +30798,7 @@
   },
   {
    "id": "1101260",
-   "level": "common",
+   "level": "N3",
    "kana": "パイロット",
    "kanji": null,
    "hepburn": "pairotto",
@@ -30848,7 +30848,7 @@
   },
   {
    "id": "1103090",
-   "level": "common",
+   "level": "N5",
    "kana": "パン",
    "kanji": null,
    "hepburn": "pan",
@@ -31015,7 +31015,7 @@
   },
   {
    "id": "1101570",
-   "level": "common",
+   "level": "N4",
    "kana": "パソコン",
    "kanji": null,
    "hepburn": "pasokon",
@@ -31208,7 +31208,7 @@
   },
   {
    "id": "1121380",
-   "level": "common",
+   "level": "N5",
    "kana": "ペン",
    "kanji": null,
    "hepburn": "pen",
@@ -31297,7 +31297,7 @@
   },
   {
    "id": "1107140",
-   "level": "common",
+   "level": "N2",
    "kana": "ピンク",
    "kanji": null,
    "hepburn": "pinku",
@@ -31642,7 +31642,7 @@
   },
   {
    "id": "1115150",
-   "level": "common",
+   "level": "N5",
    "kana": "プール",
    "kanji": null,
    "hepburn": "puuru",
@@ -32065,7 +32065,7 @@
   },
   {
    "id": "1557110",
-   "level": "common",
+   "level": "N5",
    "kana": "れいぞうこ",
    "kanji": "冷蔵庫",
    "hepburn": "reizouko",
@@ -32198,7 +32198,7 @@
   },
   {
    "id": "1145310",
-   "level": "common",
+   "level": "N5",
    "kana": "レストラン",
    "kanji": null,
    "hepburn": "resutoran",
@@ -33142,7 +33142,7 @@
   },
   {
    "id": "1553130",
-   "level": "common",
+   "level": "N4",
    "kana": "りょかん",
    "kanji": "旅館",
    "hepburn": "ryokan",
@@ -33231,7 +33231,7 @@
   },
   {
    "id": "1554230",
-   "level": "common",
+   "level": "N2",
    "kana": "りょう",
    "kanji": "寮",
    "hepburn": "ryou",
@@ -33374,7 +33374,7 @@
   },
   {
    "id": "1233010",
-   "level": "common",
+   "level": "N2",
    "kana": "りょうし",
    "kanji": "漁師",
    "hepburn": "ryoushi",
@@ -33424,7 +33424,7 @@
   },
   {
    "id": "1602710",
-   "level": "common",
+   "level": "N5",
    "kana": "りょうしん",
    "kanji": "両親",
    "hepburn": "ryoushin",
@@ -33556,7 +33556,7 @@
   },
   {
    "id": "1593800",
-   "level": "common",
+   "level": "N3",
    "kana": "さばく",
    "kanji": "砂漠",
    "hepburn": "sabaku",
@@ -33738,7 +33738,7 @@
   },
   {
    "id": "1296970",
-   "level": "common",
+   "level": "N5",
    "kana": "さいふ",
    "kanji": "財布",
    "hepburn": "saifu",
@@ -33788,7 +33788,7 @@
   },
   {
    "id": "1578010",
-   "level": "common",
+   "level": "N5",
    "kana": "さかな",
    "kanji": "魚",
    "hepburn": "sakana",
@@ -33877,7 +33877,7 @@
   },
   {
    "id": "1297510",
-   "level": "common",
+   "level": "N3",
    "kana": "さっか",
    "kanji": "作家",
    "hepburn": "sakka",
@@ -34095,7 +34095,7 @@
   },
   {
    "id": "1210360",
-   "level": "common",
+   "level": "N5",
    "kana": "さむい",
    "kanji": "寒い",
    "hepburn": "samui",
@@ -34239,7 +34239,7 @@
   },
   {
    "id": "1058580",
-   "level": "common",
+   "level": "N4",
    "kana": "サンドイッチ",
    "kanji": null,
    "hepburn": "sandoitchi",
@@ -34973,7 +34973,7 @@
   },
   {
    "id": "1057850",
-   "level": "common",
+   "level": "N4",
    "kana": "サラダ",
    "kanji": null,
    "hepburn": "sarada",
@@ -35064,7 +35064,7 @@
   },
   {
    "id": "1177390",
-   "level": "common",
+   "level": "N3",
    "kana": "さる",
    "kanji": "猿",
    "hepburn": "saru",
@@ -35120,7 +35120,7 @@
   },
   {
    "id": "1306570",
-   "level": "common",
+   "level": "N2",
    "kana": "さしみ",
    "kanji": "刺身",
    "hepburn": "sashimi",
@@ -35235,7 +35235,7 @@
   },
   {
    "id": "1074270",
-   "level": "common",
+   "level": "N5",
    "kana": "セーター",
    "kanji": null,
    "hepburn": "seetaa",
@@ -35435,7 +35435,7 @@
   },
   {
    "id": "1376550",
-   "level": "common",
+   "level": "N1",
    "kana": "せいてん",
    "kanji": "晴天",
    "hepburn": "seiten",
@@ -35535,7 +35535,7 @@
   },
   {
    "id": "1382590",
-   "level": "common",
+   "level": "N2",
    "kana": "せっけん",
    "kanji": "石鹸",
    "hepburn": "sekken",
@@ -35635,7 +35635,7 @@
   },
   {
    "id": "1472800",
-   "level": "common",
+   "level": "N4",
    "kana": "せなか",
    "kanji": "背中",
    "hepburn": "senaka",
@@ -35869,7 +35869,7 @@
   },
   {
    "id": "1390760",
-   "level": "common",
+   "level": "N2",
    "kana": "せんぷうき",
    "kanji": "扇風機",
    "hepburn": "senpuuki",
@@ -35919,7 +35919,7 @@
   },
   {
    "id": "1387990",
-   "level": "common",
+   "level": "N5",
    "kana": "せんせい",
    "kanji": "先生",
    "hepburn": "sensei",
@@ -35991,7 +35991,7 @@
   },
   {
    "id": "1392250",
-   "level": "common",
+   "level": "N3",
    "kana": "せんしゅ",
    "kanji": "選手",
    "hepburn": "senshu",
@@ -36186,7 +36186,7 @@
   },
   {
    "id": "1322920",
-   "level": "common",
+   "level": "N4",
    "kana": "しゃちょう",
    "kanji": "社長",
    "hepburn": "shachou",
@@ -36339,7 +36339,7 @@
   },
   {
    "id": "1323170",
-   "level": "common",
+   "level": "N2",
    "kana": "しゃしょう",
    "kanji": "車掌",
    "hepburn": "shashou",
@@ -36823,7 +36823,7 @@
   },
   {
    "id": "1307130",
-   "level": "common",
+   "level": "N2",
    "kana": "しき",
    "kanji": "四季",
    "hepburn": "shiki",
@@ -36862,7 +36862,7 @@
   },
   {
    "id": "1446760",
-   "level": "common",
+   "level": "N4",
    "kana": "しま",
    "kanji": "島",
    "hepburn": "shima",
@@ -36948,7 +36948,7 @@
   },
   {
    "id": "1402930",
-   "level": "common",
+   "level": "N3",
    "kana": "しも",
    "kanji": "霜",
    "hepburn": "shimo",
@@ -36991,7 +36991,7 @@
   },
   {
    "id": "1364520",
-   "level": "common",
+   "level": "N3",
    "kana": "しんけい",
    "kanji": "神経",
    "hepburn": "shinkei",
@@ -37045,7 +37045,7 @@
   },
   {
    "id": "1365230",
-   "level": "common",
+   "level": "N3",
    "kana": "しんせき",
    "kanji": "親戚",
    "hepburn": "shinseki",
@@ -37084,7 +37084,7 @@
   },
   {
    "id": "1360770",
-   "level": "common",
+   "level": "N3",
    "kana": "しんぞう",
    "kanji": "心臓",
    "hepburn": "shinzou",
@@ -37149,7 +37149,7 @@
   },
   {
    "id": "1474900",
-   "level": "common",
+   "level": "N5",
    "kana": "しろ",
    "kanji": "白",
    "hepburn": "shiro",
@@ -37314,7 +37314,7 @@
   },
   {
    "id": "1184140",
-   "level": "common",
+   "level": "N5",
    "kana": "した",
    "kanji": "下",
    "hepburn": "shita",
@@ -37366,7 +37366,7 @@
   },
   {
    "id": "1387010",
-   "level": "common",
+   "level": "N3",
    "kana": "した",
    "kanji": "舌",
    "hepburn": "shita",
@@ -37416,7 +37416,7 @@
   },
   {
    "id": "1320490",
-   "level": "common",
+   "level": "N2",
    "kana": "しつど",
    "kanji": "湿度",
    "hepburn": "shitsudo",
@@ -37594,7 +37594,7 @@
   },
   {
    "id": "1350370",
-   "level": "common",
+   "level": "N2",
    "kana": "しょうぼうしょ",
    "kanji": "消防署",
    "hepburn": "shoubousho",
@@ -37683,7 +37683,7 @@
   },
   {
    "id": "1347870",
-   "level": "common",
+   "level": "N4",
    "kana": "しょうがっこう",
    "kanji": "小学校",
    "hepburn": "shougakkou",
@@ -37851,7 +37851,7 @@
   },
   {
    "id": "1238460",
-   "level": "common",
+   "level": "N5",
    "kana": "そば",
    "kanji": null,
    "hepburn": "soba",
@@ -37909,7 +37909,7 @@
   },
   {
    "id": "1396860",
-   "level": "common",
+   "level": "N4",
    "kana": "そぼ",
    "kanji": "祖母",
    "hepburn": "sobo",
@@ -37998,7 +37998,7 @@
   },
   {
    "id": "1396840",
-   "level": "common",
+   "level": "N4",
    "kana": "そふ",
    "kanji": "祖父",
    "hepburn": "sofu",
@@ -38174,7 +38174,7 @@
   },
   {
    "id": "1203250",
-   "level": "common",
+   "level": "N5",
    "kana": "そと",
    "kanji": "外",
    "hepburn": "soto",
@@ -38360,7 +38360,7 @@
   },
   {
    "id": "1584380",
-   "level": "common",
+   "level": "N2",
    "kana": "すえっこ",
    "kanji": "末っ子",
    "hepburn": "suekko",
@@ -38481,7 +38481,7 @@
   },
   {
    "id": "1067210",
-   "level": "common",
+   "level": "N3",
    "kana": "スイッチ",
    "kanji": null,
    "hepburn": "suitchi",
@@ -38537,7 +38537,7 @@
   },
   {
    "id": "1371910",
-   "level": "common",
+   "level": "N2",
    "kana": "すいとう",
    "kanji": "水筒",
    "hepburn": "suitou",
@@ -38576,7 +38576,7 @@
   },
   {
    "id": "1372190",
-   "level": "common",
+   "level": "N5",
    "kana": "すいようび",
    "kanji": "水曜日",
    "hepburn": "suiyoubi",
@@ -38666,7 +38666,7 @@
   },
   {
    "id": "1067470",
-   "level": "common",
+   "level": "N5",
    "kana": "スカート",
    "kanji": null,
    "hepburn": "sukaato",
@@ -39008,7 +39008,7 @@
   },
   {
    "id": "1072240",
-   "level": "common",
+   "level": "N2",
    "kana": "スピーカー",
    "kanji": null,
    "hepburn": "supiikaa",
@@ -39097,7 +39097,7 @@
   },
   {
    "id": "1072590",
-   "level": "common",
+   "level": "N5",
    "kana": "スプーン",
    "kanji": null,
    "hepburn": "supuun",
@@ -39222,7 +39222,7 @@
   },
   {
    "id": "1070280",
-   "level": "common",
+   "level": "N4",
    "kana": "ステーキ",
    "kanji": null,
    "hepburn": "suteeki",
@@ -39316,7 +39316,7 @@
   },
   {
    "id": "1067040",
-   "level": "common",
+   "level": "N3",
    "kana": "スープ",
    "kanji": null,
    "hepburn": "suupu",
@@ -39370,7 +39370,7 @@
   },
   {
    "id": "1554370",
-   "level": "common",
+   "level": "N5",
    "kana": "すずしい",
    "kanji": "涼しい",
    "hepburn": "suzushii",
@@ -39518,7 +39518,7 @@
   },
   {
    "id": "1596780",
-   "level": "common",
+   "level": "N4",
    "kana": "たいふう",
    "kanji": "台風",
    "hepburn": "taifuu",
@@ -39596,7 +39596,7 @@
   },
   {
    "id": "1413890",
-   "level": "common",
+   "level": "N5",
    "kana": "たいしかん",
    "kanji": "大使館",
    "hepburn": "taishikan",
@@ -39732,7 +39732,7 @@
   },
   {
    "id": "1415520",
-   "level": "common",
+   "level": "N2",
    "kana": "たき",
    "kanji": "滝",
    "hepburn": "taki",
@@ -39874,7 +39874,7 @@
   },
   {
    "id": "1549140",
-   "level": "common",
+   "level": "N5",
    "kana": "たまご",
    "kanji": "卵",
    "hepburn": "tamago",
@@ -40060,7 +40060,7 @@
   },
   {
    "id": "1076170",
-   "level": "common",
+   "level": "N3",
    "kana": "タオル",
    "kanji": null,
    "hepburn": "taoru",
@@ -40192,7 +40192,7 @@
   },
   {
    "id": "1327190",
-   "level": "common",
+   "level": "N5",
    "kana": "て",
    "kanji": "手",
    "hepburn": "te",
@@ -40259,7 +40259,7 @@
   },
   {
    "id": "1078750",
-   "level": "common",
+   "level": "N5",
    "kana": "テープ",
    "kanji": null,
    "hepburn": "teepu",
@@ -40348,7 +40348,7 @@
   },
   {
    "id": "1327770",
-   "level": "common",
+   "level": "N2",
    "kana": "てくび",
    "kanji": "手首",
    "hepburn": "tekubi",
@@ -40398,7 +40398,7 @@
   },
   {
    "id": "1440670",
-   "level": "common",
+   "level": "N4",
    "kana": "てんいん",
    "kanji": "店員",
    "hepburn": "ten'in",
@@ -40650,7 +40650,7 @@
   },
   {
    "id": "1080510",
-   "level": "common",
+   "level": "N5",
    "kana": "テレビ",
    "kanji": null,
    "hepburn": "terebi",
@@ -40747,7 +40747,7 @@
   },
   {
    "id": "1316140",
-   "level": "common",
+   "level": "N5",
    "kana": "とけい",
    "kanji": "時計",
    "hepburn": "tokei",
@@ -40797,7 +40797,7 @@
   },
   {
    "id": "1555830",
-   "level": "common",
+   "level": "N5",
    "kana": "となり",
    "kanji": "隣",
    "hepburn": "tonari",
@@ -40936,7 +40936,7 @@
   },
   {
    "id": "1087630",
-   "level": "common",
+   "level": "N3",
    "kana": "トンネル",
    "kanji": null,
    "hepburn": "tonneru",
@@ -41043,7 +41043,7 @@
   },
   {
    "id": "1177820",
-   "level": "common",
+   "level": "N4",
    "kana": "とおく",
    "kanji": "遠く",
    "hepburn": "tooku",
@@ -41223,7 +41223,7 @@
   },
   {
    "id": "1267610",
-   "level": "common",
+   "level": "N3",
    "kana": "とら",
    "kanji": "虎",
    "hepburn": "tora",
@@ -41277,7 +41277,7 @@
   },
   {
    "id": "1430250",
-   "level": "common",
+   "level": "N5",
    "kana": "とり",
    "kanji": "鳥",
    "hepburn": "tori",
@@ -41327,7 +41327,7 @@
   },
   {
    "id": "1253020",
-   "level": "common",
+   "level": "N5",
    "kana": "とりにく",
    "kanji": "鶏肉",
    "hepburn": "toriniku",
@@ -41366,7 +41366,7 @@
   },
   {
    "id": "1370420",
-   "level": "common",
+   "level": "N5",
    "kana": "としょかん",
    "kanji": "図書館",
    "hepburn": "toshokan",
@@ -41444,7 +41444,7 @@
   },
   {
    "id": "1450590",
-   "level": "common",
+   "level": "N2",
    "kana": "とうめい",
    "kanji": "透明",
    "hepburn": "toumei",
@@ -41682,7 +41682,7 @@
   },
   {
    "id": "1220210",
-   "level": "common",
+   "level": "N5",
    "kana": "つくえ",
    "kanji": "机",
    "hepburn": "tsukue",
@@ -41721,7 +41721,7 @@
   },
   {
    "id": "1294330",
-   "level": "common",
+   "level": "N4",
    "kana": "つま",
    "kanji": "妻",
    "hepburn": "tsuma",
@@ -41775,7 +41775,7 @@
   },
   {
    "id": "1433880",
-   "level": "common",
+   "level": "N2",
    "kana": "つめ",
    "kanji": "爪",
    "hepburn": "tsume",
@@ -41929,7 +41929,7 @@
   },
   {
    "id": "1560070",
-   "level": "common",
+   "level": "N1",
    "kana": "つゆ",
    "kanji": "露",
    "hepburn": "tsuyu",
@@ -41969,7 +41969,7 @@
   },
   {
    "id": "1582960",
-   "level": "common",
+   "level": "N3",
    "kana": "つゆ",
    "kanji": "梅雨",
    "hepburn": "tsuyu",
@@ -42058,7 +42058,7 @@
   },
   {
    "id": "1562850",
-   "level": "common",
+   "level": "N4",
    "kana": "うで",
    "kanji": "腕",
    "hepburn": "ude",
@@ -42158,7 +42158,7 @@
   },
   {
    "id": "1574470",
-   "level": "common",
+   "level": "N2",
    "kana": "うどん",
    "kanji": null,
    "hepburn": "udon",
@@ -42203,7 +42203,7 @@
   },
   {
    "id": "1352130",
-   "level": "common",
+   "level": "N5",
    "kana": "うえ",
    "kanji": "上",
    "hepburn": "ue",
@@ -42311,7 +42311,7 @@
   },
   {
    "id": "1588060",
-   "level": "common",
+   "level": "N4",
    "kana": "うけつけ",
    "kanji": "受付",
    "hepburn": "uketsuke",
@@ -42414,7 +42414,7 @@
   },
   {
    "id": "1471560",
-   "level": "common",
+   "level": "N3",
    "kana": "うま",
    "kanji": "馬",
    "hepburn": "uma",
@@ -42472,7 +42472,7 @@
   },
   {
    "id": "1473460",
-   "level": "common",
+   "level": "N3",
    "kana": "うめ",
    "kanji": "梅",
    "hepburn": "ume",
@@ -42572,7 +42572,7 @@
   },
   {
    "id": "1201190",
-   "level": "common",
+   "level": "N5",
    "kana": "うみ",
    "kanji": "海",
    "hepburn": "umi",
@@ -42719,7 +42719,7 @@
   },
   {
    "id": "1172870",
-   "level": "common",
+   "level": "N4",
    "kana": "うんてんしゅ",
    "kanji": "運転手",
    "hepburn": "untenshu",
@@ -42812,7 +42812,7 @@
   },
   {
    "id": "1231490",
-   "level": "common",
+   "level": "N3",
    "kana": "うし",
    "kanji": "牛",
    "hepburn": "ushi",
@@ -42868,7 +42868,7 @@
   },
   {
    "id": "1269410",
-   "level": "common",
+   "level": "N5",
    "kana": "うしろ",
    "kanji": "後ろ",
    "hepburn": "ushiro",
@@ -43060,7 +43060,7 @@
   },
   {
    "id": "1148850",
-   "level": "common",
+   "level": "N3",
    "kana": "ワイン",
    "kanji": null,
    "hepburn": "wain",
@@ -43189,7 +43189,7 @@
   },
   {
    "id": "1562530",
-   "level": "common",
+   "level": "N3",
    "kana": "わき",
    "kanji": "脇",
    "hepburn": "waki",
@@ -43475,7 +43475,7 @@
   },
   {
    "id": "1538200",
-   "level": "common",
+   "level": "N2",
    "kana": "やっきょく",
    "kanji": "薬局",
    "hepburn": "yakkyoku",
@@ -43620,7 +43620,7 @@
   },
   {
    "id": "1302680",
-   "level": "common",
+   "level": "N5",
    "kana": "やま",
    "kanji": "山",
    "hepburn": "yama",
@@ -43776,7 +43776,7 @@
   },
   {
    "id": "1476960",
-   "level": "common",
+   "level": "N5",
    "kana": "やおや",
    "kanji": "八百屋",
    "hepburn": "yaoya",
@@ -43819,7 +43819,7 @@
   },
   {
    "id": "1537370",
-   "level": "common",
+   "level": "N5",
    "kana": "やさい",
    "kanji": "野菜",
    "hepburn": "yasai",
@@ -44473,7 +44473,7 @@
   },
   {
    "id": "1545260",
-   "level": "common",
+   "level": "N2",
    "kana": "ようちえん",
    "kanji": "幼稚園",
    "hepburn": "youchien",
@@ -44601,7 +44601,7 @@
   },
   {
    "id": "1309650",
-   "level": "common",
+   "level": "N4",
    "kana": "ゆび",
    "kanji": "指",
    "hepburn": "yubi",
@@ -44651,7 +44651,7 @@
   },
   {
    "id": "1310050",
-   "level": "common",
+   "level": "N4",
    "kana": "ゆびわ",
    "kanji": "指輪",
    "hepburn": "yubiwa",
@@ -44701,7 +44701,7 @@
   },
   {
    "id": "1386500",
-   "level": "common",
+   "level": "N5",
    "kana": "ゆき",
    "kanji": "雪",
    "hepburn": "yuki",
@@ -44751,7 +44751,7 @@
   },
   {
    "id": "1542430",
-   "level": "common",
+   "level": "N5",
    "kana": "ゆうびんきょく",
    "kanji": "郵便局",
    "hepburn": "yuubinkyoku",
@@ -44790,7 +44790,7 @@
   },
   {
    "id": "1542820",
-   "level": "common",
+   "level": "N2",
    "kana": "ゆうだち",
    "kanji": "夕立",
    "hepburn": "yuudachi",
@@ -44840,7 +44840,7 @@
   },
   {
    "id": "1542170",
-   "level": "common",
+   "level": "N2",
    "kana": "ゆうえんち",
    "kanji": "遊園地",
    "hepburn": "yuuenchi",
@@ -45008,7 +45008,7 @@
   },
   {
    "id": "1351830",
-   "level": "common",
+   "level": "N3",
    "kana": "ぞう",
    "kanji": "象",
    "hepburn": "zou",
@@ -45047,7 +45047,7 @@
   },
   {
    "id": "1074260",
-   "level": "common",
+   "level": "N5",
    "kana": "ズボン",
    "kanji": null,
    "hepburn": "zubon",

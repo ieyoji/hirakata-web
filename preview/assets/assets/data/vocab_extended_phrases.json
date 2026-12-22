@@ -1,0 +1,1944 @@
+{
+ "version": "2.0.0-extended",
+ "entries": [
+  {
+   "id": "themed_5a12e256f9af",
+   "level": "common",
+   "kana": "アレルギーがあります",
+   "kanji": null,
+   "hepburn": "arerugii ga arimasu",
+   "kunrei": "arerugii ga arimasu",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Saya punya alergi",
+    "en": "I have an allergy.",
+    "senses": [
+     {
+      "condition": "Memberi tahu alergi saat memesan",
+      "meaning": "Saya punya alergi",
+      "explanation": "Kalimat untuk memberi tahu bahwa Anda memiliki alergi makanan. Traveller memakainya saat memesan agar staf menghindari bahan pemicu alergi. Sebaiknya sebutkan jenis alergi secara spesifik agar staf bisa mengecek bahan.",
+      "example": {
+       "jp": "すみません、アレルギーがあります。",
+       "jp_kana": "すみません、アレルギーがあります。",
+       "romaji": "sumimasen, arerugii ga arimasu.",
+       "id": "Maaf, saya punya alergi."
+      }
+     },
+     {
+      "condition": "Menjelaskan alergi tertentu",
+      "meaning": "Saya alergi telur",
+      "explanation": "Kalimat untuk memberi tahu bahwa Anda memiliki alergi makanan. Traveller memakainya saat memesan agar staf menghindari bahan pemicu alergi. Sebaiknya sebutkan jenis alergi secara spesifik agar staf bisa mengecek bahan.",
+      "example": {
+       "jp": "卵のアレルギーがあります。",
+       "jp_kana": "たまごのアレルギーがあります。",
+       "romaji": "tamago no arerugii ga arimasu.",
+       "id": "Saya punya alergi telur."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Saya punya alergi",
+   "theme": "Umum",
+   "explanation": "Kalimat untuk memberi tahu bahwa Anda memiliki alergi makanan. Traveller memakainya saat memesan agar staf menghindari bahan pemicu alergi. Sebaiknya sebutkan jenis alergi secara spesifik agar staf bisa mengecek bahan.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_5a12e256f9af",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Sebutkan jenis alerginya, misalnya 卵 (telur) atau そば (soba)."
+  },
+  {
+   "id": "1541040",
+   "level": "common",
+   "kana": "ありがとうございます",
+   "kanji": null,
+   "hepburn": "arigatou gozaimasu",
+   "kunrei": "arigatou gozaimasu",
+   "misc": [
+    "pol",
+    "uk"
+   ],
+   "register": "formal",
+   "meaning": {
+    "id": "Terima kasih (sopan)",
+    "en": "thank you",
+    "senses": [
+     {
+      "condition": "Berterima kasih kepada staf toko",
+      "meaning": "Terima kasih (sopan)",
+      "explanation": "Ungkapan terima kasih paling sopan dan serbaguna dalam bahasa Jepang. Traveller memakainya saat berterima kasih kepada staf toko, petugas, atau orang asing yang membantu. Bentuk kasualnya ありがとう dipakai hanya kepada teman dekat.",
+      "example": {
+       "jp": "案内してくれてありがとうございます。",
+       "jp_kana": "あんないしてくれてありがとうございます。",
+       "romaji": "annai shite kurete arigatou gozaimasu.",
+       "id": "Terima kasih sudah menunjukkan jalannya."
+      }
+     },
+     {
+      "condition": "Berterima kasih kepada orang yang membantu",
+      "meaning": "Terima kasih banyak (sopan)",
+      "explanation": "Ungkapan terima kasih paling sopan dan serbaguna dalam bahasa Jepang. Traveller memakainya saat berterima kasih kepada staf toko, petugas, atau orang asing yang membantu. Bentuk kasualnya ありがとう dipakai hanya kepada teman dekat.",
+      "example": {
+       "jp": "助けていただき、ありがとうございます。",
+       "jp_kana": "たすけていただき、ありがとうございます。",
+       "romaji": "tasukete itadaki, arigatou gozaimasu.",
+       "id": "Terima kasih banyak sudah menolong saya."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Terima kasih (sopan)",
+   "theme": "Umum",
+   "explanation": "Ungkapan terima kasih paling sopan dan serbaguna dalam bahasa Jepang. Traveller memakainya saat berterima kasih kepada staf toko, petugas, atau orang asing yang membantu. Bentuk kasualnya ありがとう dipakai hanya kepada teman dekat.",
+   "tags": [
+    "pol",
+    "uk"
+   ],
+   "pos": [
+    "exp"
+   ],
+   "jmdict_id": "1541040",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Versi sopan dari ありがとう, dipakai ke orang tak dikenal atau staf."
+  },
+  {
+   "id": "themed_64f8c9550e29",
+   "level": "common",
+   "kana": "アルコールはのめません",
+   "kanji": "アルコールは飲めません",
+   "hepburn": "arukooru wa nomemasen",
+   "kunrei": "arukooru wa nomemasen",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Saya tidak bisa minum alkohol",
+    "en": "I can't drink alcohol.",
+    "senses": [
+     {
+      "condition": "Menolak tawaran minuman beralkohol",
+      "meaning": "Saya tidak bisa minum alkohol",
+      "explanation": "Kalimat untuk menolak minuman beralkohol dengan sopan. Traveller memakainya saat ditawari sake, bir, atau minuman keras lainnya. Staf atau tuan rumah biasanya akan menawarkan alternatif non-alkohol seperti ocha atau jus.",
+      "example": {
+       "jp": "すみません、アルコールは飲めません。",
+       "jp_kana": "すみません、アルコールはのめません。",
+       "romaji": "sumimasen, arukooru wa nomemasen.",
+       "id": "Maaf, saya tidak bisa minum alkohol."
+      }
+     },
+     {
+      "condition": "Memesan minuman non-alkohol di izakaya",
+      "meaning": "Saya tidak minum alkohol",
+      "explanation": "Kalimat untuk menolak minuman beralkohol dengan sopan. Traveller memakainya saat ditawari sake, bir, atau minuman keras lainnya. Staf atau tuan rumah biasanya akan menawarkan alternatif non-alkohol seperti ocha atau jus.",
+      "example": {
+       "jp": "アルコールは飲めません。お茶をください。",
+       "jp_kana": "アルコールはのめません。おちゃをください。",
+       "romaji": "arukooru wa nomemasen. ocha o kudasai.",
+       "id": "Saya tidak bisa minum alkohol. Minta teh."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Saya tidak bisa minum alkohol",
+   "theme": "Umum",
+   "explanation": "Kalimat untuk menolak minuman beralkohol dengan sopan. Traveller memakainya saat ditawari sake, bir, atau minuman keras lainnya. Staf atau tuan rumah biasanya akan menawarkan alternatif non-alkohol seperti ocha atau jus.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_64f8c9550e29",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Dipakai saat ditawari minuman beralkohol di izakaya atau acara."
+  },
+  {
+   "id": "themed_86b5ddef275e",
+   "level": "common",
+   "kana": "あたためてください",
+   "kanji": "温めてください",
+   "hepburn": "atatamete kudasai",
+   "kunrei": "atatamete kudasai",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Tolong panaskan (untuk bento/makanan)",
+    "en": "Please heat this up.",
+    "senses": [
+     {
+      "condition": "Membeli bento di konbini",
+      "meaning": "Tolong panaskan",
+      "explanation": "Frasa sopan untuk meminta makanan dipanaskan, biasanya di konbini. Traveller memakainya saat membeli bento atau makanan siap saji yang perlu dihangatkan. Staf konbini biasanya menanyakan 温めますか sebelum memanaskan.",
+      "example": {
+       "jp": "すみません、温めてください。",
+       "jp_kana": "すみません、あたためてください。",
+       "romaji": "sumimasen, atatamete kudasai.",
+       "id": "Permisi, tolong panaskan."
+      }
+     },
+     {
+      "condition": "Menjawab tawaran staf konbini",
+      "meaning": "Ya, tolong dipanaskan",
+      "explanation": "Frasa sopan untuk meminta makanan dipanaskan, biasanya di konbini. Traveller memakainya saat membeli bento atau makanan siap saji yang perlu dihangatkan. Staf konbini biasanya menanyakan 温めますか sebelum memanaskan.",
+      "example": {
+       "jp": "はい、温めてください。",
+       "jp_kana": "はい、あたためてください。",
+       "romaji": "hai, atatamete kudasai.",
+       "id": "Ya, tolong panaskan."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Tolong panaskan (untuk bento/makanan)",
+   "theme": "Umum",
+   "explanation": "Frasa sopan untuk meminta makanan dipanaskan, biasanya di konbini. Traveller memakainya saat membeli bento atau makanan siap saji yang perlu dihangatkan. Staf konbini biasanya menanyakan 温めますか sebelum memanaskan.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_86b5ddef275e",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Di konbini, staf menanyakan ini sebelum memasukkan bento ke microwave."
+  },
+  {
+   "id": "themed_002a5f30d1af",
+   "level": "common",
+   "kana": "ぶたにくはたべられません",
+   "kanji": "豚肉は食べられません",
+   "hepburn": "butaniku wa taberaremasen",
+   "kunrei": "butaniku wa taberaremasen",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Saya tidak bisa makan daging babi",
+    "en": "I can't eat pork.",
+    "senses": [
+     {
+      "condition": "Memesan di restoran dan menghindari babi",
+      "meaning": "Saya tidak bisa makan daging babi",
+      "explanation": "Kalimat untuk menjelaskan pantangan makan daging babi. Traveller Muslim memakainya saat memesan di restoran agar staf menghindari bahan babi. Bisa ditambahkan penjelasan halal untuk memastikan bahan dan kaldu.",
+      "example": {
+       "jp": "すみません、豚肉は食べられません。",
+       "jp_kana": "すみません、ぶたにくはたべられません。",
+       "romaji": "sumimasen, butaniku wa taberaremasen.",
+       "id": "Maaf, saya tidak bisa makan daging babi."
+      }
+     },
+     {
+      "condition": "Menanyakan bahan masakan ke staf",
+      "meaning": "Saya tidak boleh makan babi",
+      "explanation": "Kalimat untuk menjelaskan pantangan makan daging babi. Traveller Muslim memakainya saat memesan di restoran agar staf menghindari bahan babi. Bisa ditambahkan penjelasan halal untuk memastikan bahan dan kaldu.",
+      "example": {
+       "jp": "この料理に豚肉は入っていますか？豚肉は食べられません。",
+       "jp_kana": "このりょうりにぶたにくははいっていますか？ぶたにくはたべられません。",
+       "romaji": "kono ryouri ni butaniku wa haitte imasu ka? butaniku wa taberaremasen.",
+       "id": "Apakah masakan ini mengandung daging babi? Saya tidak bisa makan daging babi."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Saya tidak bisa makan daging babi",
+   "theme": "Umum",
+   "explanation": "Kalimat untuk menjelaskan pantangan makan daging babi. Traveller Muslim memakainya saat memesan di restoran agar staf menghindari bahan babi. Bisa ditambahkan penjelasan halal untuk memastikan bahan dan kaldu.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_002a5f30d1af",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Penting bagi traveller Muslim; sebutkan juga ハラール (halal) bila perlu."
+  },
+  {
+   "id": "themed_c6d9da46608a",
+   "level": "common",
+   "kana": "びょういんにいきたいです",
+   "kanji": "病院に行きたいです",
+   "hepburn": "byouin ni ikitai desu",
+   "kunrei": "byouin ni ikitai desu",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Saya perlu ke rumah sakit",
+    "en": "I want to go to the hospital",
+    "senses": [
+     {
+      "condition": "Sakit saat berwisata",
+      "meaning": "Minta diantar ke rumah sakit",
+      "explanation": "Frasa ini dipakai traveler saat sakit atau terluka dan perlu ke rumah sakit. Diucapkan kepada petugas, sopir taksi, atau orang sekitar. Berguna untuk meminta diantar ke fasilitas medis terdekat.",
+      "example": {
+       "jp": "気分が悪いです。病院に行きたいです。",
+       "jp_kana": "きぶんがわるいです。びょういんにいきたいです",
+       "romaji": "kibun ga warui desu. byouin ni ikitai desu",
+       "id": "Saya merasa tidak enak badan. Saya perlu ke rumah sakit."
+      }
+     },
+     {
+      "condition": "Di dalam taksi",
+      "meaning": "Meminta sopir ke rumah sakit",
+      "explanation": "Frasa ini dipakai traveler saat sakit atau terluka dan perlu ke rumah sakit. Diucapkan kepada petugas, sopir taksi, atau orang sekitar. Berguna untuk meminta diantar ke fasilitas medis terdekat.",
+      "example": {
+       "jp": "すみません、病院に行きたいです。",
+       "jp_kana": "すみません、びょういんにいきたいです",
+       "romaji": "sumimasen, byouin ni ikitai desu",
+       "id": "Permisi, saya perlu ke rumah sakit."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Saya perlu ke rumah sakit",
+   "theme": "Umum",
+   "explanation": "Frasa ini dipakai traveler saat sakit atau terluka dan perlu ke rumah sakit. Diucapkan kepada petugas, sopir taksi, atau orang sekitar. Berguna untuk meminta diantar ke fasilitas medis terdekat.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_c6d9da46608a",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Menyatakan keinginan dibawa ke rumah sakit"
+  },
+  {
+   "id": "themed_f9090886ebb1",
+   "level": "common",
+   "kana": "チェックアウトはなんじですか？",
+   "kanji": "チェックアウトは何時ですか？",
+   "hepburn": "chekkuauto wa nanji desu ka?",
+   "kunrei": "chekkuauto wa nanzi desu ka?",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Jam berapa check-out?",
+    "en": "What time is check-out?",
+    "senses": [
+     {
+      "condition": "Saat check-in",
+      "meaning": "Menanyakan jam check-out",
+      "explanation": "Frasa ini dipakai traveler untuk mengetahui batas waktu check-out di hotel. Diucapkan kepada resepsionis saat check-in atau selama menginap. Berguna agar tidak melewati waktu dan dikenakan biaya tambahan.",
+      "example": {
+       "jp": "すみません、チェックアウトは何時ですか？",
+       "jp_kana": "すみません、チェックアウトはなんじですか",
+       "romaji": "sumimasen, chekkuauto wa nanji desu ka?",
+       "id": "Permisi, jam berapa check-out?"
+      }
+     },
+     {
+      "condition": "Ingin memperpanjang waktu",
+      "meaning": "Menanyakan kemungkinan check-out lebih lambat",
+      "explanation": "Frasa ini dipakai traveler untuk mengetahui batas waktu check-out di hotel. Diucapkan kepada resepsionis saat check-in atau selama menginap. Berguna agar tidak melewati waktu dan dikenakan biaya tambahan.",
+      "example": {
+       "jp": "チェックアウトは何時ですか？少し遅れてもいいですか？",
+       "jp_kana": "チェックアウトはなんじですか。すこしおくれてもいいですか",
+       "romaji": "chekkuauto wa nanji desu ka? sukoshi okurete mo ii desu ka?",
+       "id": "Jam berapa check-out? Boleh sedikit terlambat?"
+      }
+     }
+    ]
+   },
+   "game_meaning": "Jam berapa check-out?",
+   "theme": "Umum",
+   "explanation": "Frasa ini dipakai traveler untuk mengetahui batas waktu check-out di hotel. Diucapkan kepada resepsionis saat check-in atau selama menginap. Berguna agar tidak melewati waktu dan dikenakan biaya tambahan.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_f9090886ebb1",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Menanyakan batas waktu check-out hotel"
+  },
+  {
+   "id": "themed_cb508915c355",
+   "level": "common",
+   "kana": "チェックインをおねがいします",
+   "kanji": "チェックインをお願いします",
+   "hepburn": "chekkuin o onegai shimasu",
+   "kunrei": "chekkuin o onegai simasu",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Saya mau check-in",
+    "en": "I'd like to check in, please.",
+    "senses": [
+     {
+      "condition": "Tiba di hotel",
+      "meaning": "Menyampaikan keinginan check-in",
+      "explanation": "Frasa ini dipakai traveler saat tiba di hotel dan ingin melakukan proses check-in. Diucapkan kepada resepsionis dengan sopan. Biasanya disertai menunjukkan paspor atau bukti reservasi.",
+      "example": {
+       "jp": "こんにちは、チェックインをお願いします。",
+       "jp_kana": "こんにちは、チェックインをおねがいします",
+       "romaji": "konnichiwa, chekkuin o onegai shimasu",
+       "id": "Halo, saya mau check-in."
+      }
+     },
+     {
+      "condition": "Menunjukkan reservasi",
+      "meaning": "Check-in dengan nama reservasi",
+      "explanation": "Frasa ini dipakai traveler saat tiba di hotel dan ingin melakukan proses check-in. Diucapkan kepada resepsionis dengan sopan. Biasanya disertai menunjukkan paspor atau bukti reservasi.",
+      "example": {
+       "jp": "予約しています。チェックインをお願いします。",
+       "jp_kana": "よやくしています。チェックインをおねがいします",
+       "romaji": "yoyaku shite imasu. chekkuin o onegai shimasu",
+       "id": "Saya sudah reservasi. Saya mau check-in."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Saya mau check-in",
+   "theme": "Umum",
+   "explanation": "Frasa ini dipakai traveler saat tiba di hotel dan ingin melakukan proses check-in. Diucapkan kepada resepsionis dengan sopan. Biasanya disertai menunjukkan paspor atau bukti reservasi.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_cb508915c355",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Diucapkan di meja resepsionis hotel"
+  },
+  {
+   "id": "themed_73147c62a8e5",
+   "level": "common",
+   "kana": "ちょっとまってください",
+   "kanji": "ちょっと待ってください",
+   "hepburn": "chotto matte kudasai",
+   "kunrei": "tyotto matte kudasai",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Tunggu sebentar",
+    "en": "Please wait a moment",
+    "senses": [
+     {
+      "condition": "Meminta waktu memeriksa",
+      "meaning": "Minta tunggu saat mencari sesuatu",
+      "explanation": "Frasa ini dipakai untuk meminta seseorang menunggu sebentar. Sering digunakan traveler saat butuh waktu memeriksa sesuatu atau memanggil teman. Diucapkan dengan sopan kepada siapa saja.",
+      "example": {
+       "jp": "すみません、ちょっと待ってください。",
+       "jp_kana": "すみません、ちょっとまってください",
+       "romaji": "sumimasen, chotto matte kudasai",
+       "id": "Permisi, tunggu sebentar."
+      }
+     },
+     {
+      "condition": "Memanggil teman",
+      "meaning": "Minta teman menunggu",
+      "explanation": "Frasa ini dipakai untuk meminta seseorang menunggu sebentar. Sering digunakan traveler saat butuh waktu memeriksa sesuatu atau memanggil teman. Diucapkan dengan sopan kepada siapa saja.",
+      "example": {
+       "jp": "ちょっと待ってください。友達を呼んできます。",
+       "jp_kana": "ちょっとまってください。ともだちをよんできます",
+       "romaji": "chotto matte kudasai. tomodachi o yonde kimasu",
+       "id": "Tunggu sebentar. Saya panggil teman dulu."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Tunggu sebentar",
+   "theme": "Umum",
+   "explanation": "Frasa ini dipakai untuk meminta seseorang menunggu sebentar. Sering digunakan traveler saat butuh waktu memeriksa sesuatu atau memanggil teman. Diucapkan dengan sopan kepada siapa saja.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_73147c62a8e5",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Meminta lawan bicara menunggu sejenak"
+  },
+  {
+   "id": "themed_fcb031917390",
+   "level": "common",
+   "kana": "だいじょうぶです",
+   "kanji": "大丈夫です",
+   "hepburn": "daijoubu desu",
+   "kunrei": "daizyoubu desu",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Tidak apa-apa / Tidak usah (penolakan sopan)",
+    "en": "I'm fine, thank you / No, thank you",
+    "senses": [
+     {
+      "condition": "Menolak tawaran dengan sopan",
+      "meaning": "Tidak usah, terima kasih",
+      "explanation": "Frasa ini sangat serbaguna. Bisa berarti 'tidak apa-apa' saat kondisi baik, atau 'tidak usah' untuk menolak tawaran dengan sopan. Nada bicara menentukan maknanya dalam situasi.",
+      "example": {
+       "jp": "大丈夫です。自分でできます。",
+       "jp_kana": "だいじょうぶです。じぶんでできます",
+       "romaji": "daijoubu desu. jibun de dekimasu",
+       "id": "Tidak usah. Saya bisa sendiri."
+      }
+     },
+     {
+      "condition": "Menjawab pertanyaan kondisi",
+      "meaning": "Saya baik-baik saja",
+      "explanation": "Frasa ini sangat serbaguna. Bisa berarti 'tidak apa-apa' saat kondisi baik, atau 'tidak usah' untuk menolak tawaran dengan sopan. Nada bicara menentukan maknanya dalam situasi.",
+      "example": {
+       "jp": "はい、大丈夫です。ありがとうございます。",
+       "jp_kana": "はい、だいじょうぶです。ありがとうございます",
+       "romaji": "hai, daijoubu desu. arigatou gozaimasu",
+       "id": "Ya, tidak apa-apa. Terima kasih."
+      }
+     },
+     {
+      "condition": "Menanyakan kondisi orang lain",
+      "meaning": "Apakah Anda baik-baik saja?",
+      "explanation": "Frasa ini sangat serbaguna. Bisa berarti 'tidak apa-apa' saat kondisi baik, atau 'tidak usah' untuk menolak tawaran dengan sopan. Nada bicara menentukan maknanya dalam situasi.",
+      "example": {
+       "jp": "大丈夫ですか？けがはありませんか？",
+       "jp_kana": "だいじょうぶですか。けがはありませんか",
+       "romaji": "daijoubu desu ka? kega wa arimasen ka?",
+       "id": "Apakah Anda tidak apa-apa? Apa tidak terluka?"
+      }
+     }
+    ]
+   },
+   "game_meaning": "Tidak apa-apa / Tidak usah (penolakan sopan)",
+   "theme": "Umum",
+   "explanation": "Frasa ini sangat serbaguna. Bisa berarti 'tidak apa-apa' saat kondisi baik, atau 'tidak usah' untuk menolak tawaran dengan sopan. Nada bicara menentukan maknanya dalam situasi.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_fcb031917390",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Bisa berarti aman atau menolak dengan sopan"
+  },
+  {
+   "id": "themed_436c85079436",
+   "level": "common",
+   "kana": "どのでんしゃですか？",
+   "kanji": "どの電車ですか？",
+   "hepburn": "dono densha desu ka?",
+   "kunrei": "dono densya desu ka?",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Kereta yang mana?",
+    "en": "Which train is it?",
+    "senses": [
+     {
+      "condition": "Bingung memilih kereta di peron",
+      "meaning": "Kereta yang mana?",
+      "explanation": "Pertanyaan untuk memastikan kereta mana yang harus dinaiki. Traveller memakainya di peron stasiun saat ada beberapa jalur atau kereta tujuan berbeda. Bisa diucapkan sambil menunjuk kereta atau papan informasi.",
+      "example": {
+       "jp": "すみません、どの電車ですか？",
+       "jp_kana": "すみません、どのでんしゃですか？",
+       "romaji": "sumimasen, dono densha desu ka?",
+       "id": "Permisi, kereta yang mana?"
+      }
+     },
+     {
+      "condition": "Memastikan kereta menuju tujuan",
+      "meaning": "Kereta mana yang ke Shibuya?",
+      "explanation": "Pertanyaan untuk memastikan kereta mana yang harus dinaiki. Traveller memakainya di peron stasiun saat ada beberapa jalur atau kereta tujuan berbeda. Bisa diucapkan sambil menunjuk kereta atau papan informasi.",
+      "example": {
+       "jp": "渋谷に行くのはどの電車ですか？",
+       "jp_kana": "しぶやにいくのはどのでんしゃですか？",
+       "romaji": "shibuya ni iku no wa dono densha desu ka?",
+       "id": "Kereta mana yang menuju Shibuya?"
+      }
+     }
+    ]
+   },
+   "game_meaning": "Kereta yang mana?",
+   "theme": "Umum",
+   "explanation": "Pertanyaan untuk memastikan kereta mana yang harus dinaiki. Traveller memakainya di peron stasiun saat ada beberapa jalur atau kereta tujuan berbeda. Bisa diucapkan sambil menunjuk kereta atau papan informasi.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_436c85079436",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Dipakai di peron saat ada beberapa jalur atau kereta."
+  },
+  {
+   "id": "themed_4ff9b0d5d3b9",
+   "level": "common",
+   "kana": "えいごのメニューはありますか？",
+   "kanji": "英語のメニューはありますか？",
+   "hepburn": "eigo no menyuu wa arimasu ka?",
+   "kunrei": "eigo no menyuu wa arimasu ka?",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Apakah ada menu bahasa Inggris?",
+    "en": "Do you have an English menu?",
+    "senses": [
+     {
+      "condition": "Kesulitan membaca menu Jepang",
+      "meaning": "Apakah ada menu bahasa Inggris?",
+      "explanation": "Pertanyaan sopan untuk menanyakan ketersediaan menu berbahasa Inggris. Traveller memakainya di restoran saat kesulitan membaca menu Jepang. Jika tidak ada, biasanya staf akan membantu menjelaskan atau menunjukkan foto menu.",
+      "example": {
+       "jp": "すみません、英語のメニューはありますか？",
+       "jp_kana": "すみません、えいごのメニューはありますか？",
+       "romaji": "sumimasen, eigo no menyuu wa arimasu ka?",
+       "id": "Permisi, apakah ada menu bahasa Inggris?"
+      }
+     },
+     {
+      "condition": "Meminta bantuan staf di restoran",
+      "meaning": "Ada menu bahasa Inggris?",
+      "explanation": "Pertanyaan sopan untuk menanyakan ketersediaan menu berbahasa Inggris. Traveller memakainya di restoran saat kesulitan membaca menu Jepang. Jika tidak ada, biasanya staf akan membantu menjelaskan atau menunjukkan foto menu.",
+      "example": {
+       "jp": "英語のメニューはありますか？写真のメニューでもいいです。",
+       "jp_kana": "えいごのメニューはありますか？しゃしんのメニューでもいいです。",
+       "romaji": "eigo no menyuu wa arimasu ka? shashin no menyuu demo ii desu.",
+       "id": "Apakah ada menu bahasa Inggris? Menu bergambar juga boleh."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Apakah ada menu bahasa Inggris?",
+   "theme": "Umum",
+   "explanation": "Pertanyaan sopan untuk menanyakan ketersediaan menu berbahasa Inggris. Traveller memakainya di restoran saat kesulitan membaca menu Jepang. Jika tidak ada, biasanya staf akan membantu menjelaskan atau menunjukkan foto menu.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_4ff9b0d5d3b9",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Banyak restoran turis menyediakan menu bahasa Inggris terpisah."
+  },
+  {
+   "id": "themed_5d9e82ae6ccc",
+   "level": "common",
+   "kana": "えいごをはなせますか？",
+   "kanji": "英語を話せますか？",
+   "hepburn": "eigo o hanasemasu ka?",
+   "kunrei": "eigo o hanasemasu ka?",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Apakah Anda bisa bahasa Inggris?",
+    "en": "Do you speak English?",
+    "senses": [
+     {
+      "condition": "Bertanya ke petugas hotel",
+      "meaning": "Apakah Anda bisa bahasa Inggris?",
+      "explanation": "Pertanyaan sopan untuk mengecek apakah lawan bicara bisa berbahasa Inggris. Traveller memakainya di bandara, hotel, atau toko saat butuh bantuan lebih jelas. Jika jawabannya tidak, biasanya dilanjutkan dengan gestur atau penerjemah ponsel.",
+      "example": {
+       "jp": "すみません、英語を話せますか？",
+       "jp_kana": "すみません、えいごをはなせますか？",
+       "romaji": "sumimasen, eigo o hanasemasu ka?",
+       "id": "Maaf, apakah Anda bisa bahasa Inggris?"
+      }
+     },
+     {
+      "condition": "Mencari bantuan di tempat umum",
+      "meaning": "Bisa bahasa Inggris?",
+      "explanation": "Pertanyaan sopan untuk mengecek apakah lawan bicara bisa berbahasa Inggris. Traveller memakainya di bandara, hotel, atau toko saat butuh bantuan lebih jelas. Jika jawabannya tidak, biasanya dilanjutkan dengan gestur atau penerjemah ponsel.",
+      "example": {
+       "jp": "道に迷いました。英語を話せますか？",
+       "jp_kana": "みちにまよいました。えいごをはなせますか？",
+       "romaji": "michi ni mayoi mashita. eigo o hanasemasu ka?",
+       "id": "Saya tersesat. Apakah Anda bisa bahasa Inggris?"
+      }
+     }
+    ]
+   },
+   "game_meaning": "Apakah Anda bisa bahasa Inggris?",
+   "theme": "Umum",
+   "explanation": "Pertanyaan sopan untuk mengecek apakah lawan bicara bisa berbahasa Inggris. Traveller memakainya di bandara, hotel, atau toko saat butuh bantuan lebih jelas. Jika jawabannya tidak, biasanya dilanjutkan dengan gestur atau penerjemah ponsel.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_5d9e82ae6ccc",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Cara sopan menanyakan kemampuan bahasa Inggris lawan bicara."
+  },
+  {
+   "id": "themed_2866b23241ea",
+   "level": "common",
+   "kana": "えきはどこですか？",
+   "kanji": "駅はどこですか？",
+   "hepburn": "eki wa doko desu ka?",
+   "kunrei": "eki wa doko desu ka?",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Di mana stasiun kereta?",
+    "en": "Where is the station?",
+    "senses": [
+     {
+      "condition": "Mencari stasiun kereta di kota baru",
+      "meaning": "Di mana stasiun kereta?",
+      "explanation": "Pertanyaan untuk mencari lokasi stasiun kereta. Traveller memakainya saat tersesat atau baru tiba di kota. Kata 駅 merujuk stasiun kereta, jadi bukan untuk halte bus.",
+      "example": {
+       "jp": "すみません、駅はどこですか？",
+       "jp_kana": "すみません、えきはどこですか？",
+       "romaji": "sumimasen, eki wa doko desu ka?",
+       "id": "Permisi, di mana stasiun kereta?"
+      }
+     },
+     {
+      "condition": "Bertanya arah ke stasiun terdekat",
+      "meaning": "Stasiun terdekat di mana?",
+      "explanation": "Pertanyaan untuk mencari lokasi stasiun kereta. Traveller memakainya saat tersesat atau baru tiba di kota. Kata 駅 merujuk stasiun kereta, jadi bukan untuk halte bus.",
+      "example": {
+       "jp": "一番近い駅はどこですか？",
+       "jp_kana": "いちばんちかいえきはどこですか？",
+       "romaji": "ichiban chikai eki wa doko desu ka?",
+       "id": "Di mana stasiun terdekat?"
+      }
+     }
+    ]
+   },
+   "game_meaning": "Di mana stasiun kereta?",
+   "theme": "Umum",
+   "explanation": "Pertanyaan untuk mencari lokasi stasiun kereta. Traveller memakainya saat tersesat atau baru tiba di kota. Kata 駅 merujuk stasiun kereta, jadi bukan untuk halte bus.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_2866b23241ea",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "駅 (eki) merujuk stasiun kereta, bukan halte bus."
+  },
+  {
+   "id": "themed_a17265dc8d1e",
+   "level": "common",
+   "kana": "ふくろをください",
+   "kanji": "袋をください",
+   "hepburn": "fukuro o kudasai",
+   "kunrei": "hukuro o kudasai",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Minta kantong plastik/belanja",
+    "en": "A bag, please.",
+    "senses": [
+     {
+      "condition": "Membeli banyak barang di toko",
+      "meaning": "Minta kantong plastik",
+      "explanation": "Frasa sopan untuk meminta kantong plastik atau kantong belanja. Traveller memakainya di kasir saat membeli banyak barang. Di Jepang, kantong plastik kini umumnya berbayar beberapa yen.",
+      "example": {
+       "jp": "すみません、袋をください。",
+       "jp_kana": "すみません、ふくろをください。",
+       "romaji": "sumimasen, fukuro o kudasai.",
+       "id": "Permisi, minta kantong plastik."
+      }
+     },
+     {
+      "condition": "Meminta kantong tambahan di kasir",
+      "meaning": "Tolong beri kantong",
+      "explanation": "Frasa sopan untuk meminta kantong plastik atau kantong belanja. Traveller memakainya di kasir saat membeli banyak barang. Di Jepang, kantong plastik kini umumnya berbayar beberapa yen.",
+      "example": {
+       "jp": "袋をもう一枚ください。",
+       "jp_kana": "ふくろをもういちまいください。",
+       "romaji": "fukuro o mou ichimai kudasai.",
+       "id": "Tolong beri satu kantong lagi."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Minta kantong plastik/belanja",
+   "theme": "Umum",
+   "explanation": "Frasa sopan untuk meminta kantong plastik atau kantong belanja. Traveller memakainya di kasir saat membeli banyak barang. Di Jepang, kantong plastik kini umumnya berbayar beberapa yen.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_a17265dc8d1e",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Di Jepang kantong plastik kini berbayar di banyak toko."
+  },
+  {
+   "id": "themed_460b0eb83a5f",
+   "level": "common",
+   "kana": "いくらですか？",
+   "kanji": null,
+   "hepburn": "ikura desu ka?",
+   "kunrei": "ikura desu ka?",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Berapa harganya?",
+    "en": "How much is it?",
+    "senses": [
+     {
+      "condition": "Menanyakan harga barang di toko",
+      "meaning": "Berapa harganya?",
+      "explanation": "Pertanyaan sederhana untuk menanyakan harga suatu barang atau jasa. Traveller memakainya di toko, pasar, atau saat menawar di tempat tertentu. Bisa diucapkan sambil menunjuk barang agar lebih jelas.",
+      "example": {
+       "jp": "すみません、これはいくらですか？",
+       "jp_kana": "すみません、これはいくらですか？",
+       "romaji": "sumimasen, kore wa ikura desu ka?",
+       "id": "Permisi, ini berapa harganya?"
+      }
+     },
+     {
+      "condition": "Menanyakan tarif jasa",
+      "meaning": "Berapa biayanya?",
+      "explanation": "Pertanyaan sederhana untuk menanyakan harga suatu barang atau jasa. Traveller memakainya di toko, pasar, atau saat menawar di tempat tertentu. Bisa diucapkan sambil menunjuk barang agar lebih jelas.",
+      "example": {
+       "jp": "タクシーでいくらですか？",
+       "jp_kana": "タクシーでいくらですか？",
+       "romaji": "takushii de ikura desu ka?",
+       "id": "Kalau naik taksi berapa biayanya?"
+      }
+     }
+    ]
+   },
+   "game_meaning": "Berapa harganya?",
+   "theme": "Umum",
+   "explanation": "Pertanyaan sederhana untuk menanyakan harga suatu barang atau jasa. Traveller memakainya di toko, pasar, atau saat menawar di tempat tertentu. Bisa diucapkan sambil menunjuk barang agar lebih jelas.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_460b0eb83a5f",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Frasa serbaguna untuk menanyakan harga barang atau jasa."
+  },
+  {
+   "id": "themed_28f5e7139815",
+   "level": "common",
+   "kana": "カードはつかえますか？",
+   "kanji": "カードは使えますか？",
+   "hepburn": "kaado wa tsukaemasu ka?",
+   "kunrei": "kaado wa tukaemasu ka?",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Bisa bayar pakai kartu?",
+    "en": "Can I pay by card?",
+    "senses": [
+     {
+      "condition": "Mengecek metode pembayaran di toko",
+      "meaning": "Bisa bayar pakai kartu?",
+      "explanation": "Pertanyaan untuk mengecek apakah pembayaran bisa menggunakan kartu. Traveller memakainya di toko atau restoran sebelum memesan atau membayar. Perlu diingat banyak toko kecil di Jepang masih hanya menerima uang tunai.",
+      "example": {
+       "jp": "すみません、カードは使えますか？",
+       "jp_kana": "すみません、カードはつかえますか？",
+       "romaji": "sumimasen, kaado wa tsukaemasu ka?",
+       "id": "Permisi, bisa bayar pakai kartu?"
+      }
+     },
+     {
+      "condition": "Bertanya sebelum memesan di restoran",
+      "meaning": "Apakah kartu kredit diterima?",
+      "explanation": "Pertanyaan untuk mengecek apakah pembayaran bisa menggunakan kartu. Traveller memakainya di toko atau restoran sebelum memesan atau membayar. Perlu diingat banyak toko kecil di Jepang masih hanya menerima uang tunai.",
+      "example": {
+       "jp": "クレジットカードは使えますか？",
+       "jp_kana": "クレジットカードはつかえますか？",
+       "romaji": "kurejitto kaado wa tsukaemasu ka?",
+       "id": "Apakah kartu kredit bisa dipakai?"
+      }
+     }
+    ]
+   },
+   "game_meaning": "Bisa bayar pakai kartu?",
+   "theme": "Umum",
+   "explanation": "Pertanyaan untuk mengecek apakah pembayaran bisa menggunakan kartu. Traveller memakainya di toko atau restoran sebelum memesan atau membayar. Perlu diingat banyak toko kecil di Jepang masih hanya menerima uang tunai.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_28f5e7139815",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Banyak toko kecil di Jepang masih hanya menerima uang tunai."
+  },
+  {
+   "id": "themed_8bb045de5952",
+   "level": "common",
+   "kana": "かぎをへやにわすれました",
+   "kanji": "鍵を部屋に忘れました",
+   "hepburn": "kagi o heya ni wasuremashita",
+   "kunrei": "kagi o heya ni wasuremasita",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Kunci saya tertinggal di dalam kamar",
+    "en": "I left my key in the room.",
+    "senses": [
+     {
+      "condition": "Terkunci di luar kamar",
+      "meaning": "Kunci tertinggal di dalam",
+      "explanation": "Frasa ini dipakai traveler saat kunci kamar hotel tertinggal di dalam kamar dan tidak bisa masuk. Diucapkan kepada resepsionis untuk meminta bantuan. Resepsionis biasanya akan membukakan pintu atau memberi kunci cadangan.",
+      "example": {
+       "jp": "すみません、鍵を部屋に忘れました。",
+       "jp_kana": "すみません、かぎをへやにわすれました",
+       "romaji": "sumimasen, kagi o heya ni wasuremashita",
+       "id": "Permisi, kunci saya tertinggal di kamar."
+      }
+     },
+     {
+      "condition": "Meminta kunci cadangan",
+      "meaning": "Minta bantuan membuka pintu",
+      "explanation": "Frasa ini dipakai traveler saat kunci kamar hotel tertinggal di dalam kamar dan tidak bisa masuk. Diucapkan kepada resepsionis untuk meminta bantuan. Resepsionis biasanya akan membukakan pintu atau memberi kunci cadangan.",
+      "example": {
+       "jp": "鍵を部屋に忘れました。開けてもらえますか？",
+       "jp_kana": "かぎをへやにわすれました。あけてもらえますか",
+       "romaji": "kagi o heya ni wasuremashita. akete moraemasu ka?",
+       "id": "Kunci saya tertinggal di kamar. Bisa tolong dibukakan?"
+      }
+     }
+    ]
+   },
+   "game_meaning": "Kunci saya tertinggal di dalam kamar",
+   "theme": "Umum",
+   "explanation": "Frasa ini dipakai traveler saat kunci kamar hotel tertinggal di dalam kamar dan tidak bisa masuk. Diucapkan kepada resepsionis untuk meminta bantuan. Resepsionis biasanya akan membukakan pintu atau memberi kunci cadangan.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_8bb045de5952",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Melapor ke resepsionis kunci tertinggal"
+  },
+  {
+   "id": "themed_b079f1e21caa",
+   "level": "common",
+   "kana": "けいさつをよんでください",
+   "kanji": "警察を呼んでください",
+   "hepburn": "keisatsu o yonde kudasai",
+   "kunrei": "keisatu o yonde kudasai",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Tolong panggilkan polisi",
+    "en": "Please call the police",
+    "senses": [
+     {
+      "condition": "Menghadapi kejahatan",
+      "meaning": "Meminta orang memanggil polisi",
+      "explanation": "Frasa ini diucapkan saat traveler menghadapi kejahatan atau keadaan darurat dan butuh polisi. Digunakan untuk meminta orang sekitar memanggilkan polisi. Diucapkan dengan tegas dan jelas.",
+      "example": {
+       "jp": "すりに遭いました。警察を呼んでください。",
+       "jp_kana": "すりにあいました。けいさつをよんでください",
+       "romaji": "suri ni aimashita. keisatsu o yonde kudasai",
+       "id": "Saya dicopet. Tolong panggilkan polisi."
+      }
+     },
+     {
+      "condition": "Kehilangan barang berharga",
+      "meaning": "Minta bantuan polisi",
+      "explanation": "Frasa ini diucapkan saat traveler menghadapi kejahatan atau keadaan darurat dan butuh polisi. Digunakan untuk meminta orang sekitar memanggilkan polisi. Diucapkan dengan tegas dan jelas.",
+      "example": {
+       "jp": "財布を盗まれました。警察を呼んでください。",
+       "jp_kana": "さいふをぬすまれました。けいさつをよんでください",
+       "romaji": "saifu o nusumaremashita. keisatsu o yonde kudasai",
+       "id": "Dompet saya dicuri. Tolong panggilkan polisi."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Tolong panggilkan polisi",
+   "theme": "Umum",
+   "explanation": "Frasa ini diucapkan saat traveler menghadapi kejahatan atau keadaan darurat dan butuh polisi. Digunakan untuk meminta orang sekitar memanggilkan polisi. Diucapkan dengan tegas dan jelas.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_b079f1e21caa",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Meminta bantuan memanggil polisi"
+  },
+  {
+   "id": "themed_22f80b78213b",
+   "level": "common",
+   "kana": "きっぷをなくしました",
+   "kanji": "切符をなくしました",
+   "hepburn": "kippu o nakushimashita",
+   "kunrei": "kippu o nakusimasita",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Tiket saya hilang",
+    "en": "I lost my ticket.",
+    "senses": [
+     {
+      "condition": "Melapor ke petugas stasiun",
+      "meaning": "Memberitahu tiket kereta hilang",
+      "explanation": "Frasa ini diucapkan saat traveler kehilangan tiket kereta atau tiket masuk. Digunakan untuk melapor kepada petugas agar bisa dibantu. Biasanya diucapkan di loket atau gerbang stasiun.",
+      "example": {
+       "jp": "すみません、切符をなくしました。",
+       "jp_kana": "すみません、きっぷをなくしました",
+       "romaji": "sumimasen, kippu o nakushimashita",
+       "id": "Permisi, tiket saya hilang."
+      }
+     },
+     {
+      "condition": "Di gerbang masuk objek wisata",
+      "meaning": "Tiket masuk hilang",
+      "explanation": "Frasa ini diucapkan saat traveler kehilangan tiket kereta atau tiket masuk. Digunakan untuk melapor kepada petugas agar bisa dibantu. Biasanya diucapkan di loket atau gerbang stasiun.",
+      "example": {
+       "jp": "入場券をなくしました。どうすればいいですか？",
+       "jp_kana": "にゅうじょうけんをなくしました。どうすればいいですか",
+       "romaji": "nyuujouken o nakushimashita. dou sureba ii desu ka?",
+       "id": "Tiket masuk saya hilang. Apa yang harus saya lakukan?"
+      }
+     }
+    ]
+   },
+   "game_meaning": "Tiket saya hilang",
+   "theme": "Umum",
+   "explanation": "Frasa ini diucapkan saat traveler kehilangan tiket kereta atau tiket masuk. Digunakan untuk melapor kepada petugas agar bisa dibantu. Biasanya diucapkan di loket atau gerbang stasiun.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_22f80b78213b",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Dipakai saat melapor ke petugas stasiun"
+  },
+  {
+   "id": "themed_1cb2ce06439e",
+   "level": "common",
+   "kana": "ここでとめてください",
+   "kanji": "ここで止めてください",
+   "hepburn": "koko de tomete kudasai",
+   "kunrei": "koko de tomete kudasai",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Tolong berhenti di sini (untuk sopir taksi)",
+    "en": "Please stop here.",
+    "senses": [
+     {
+      "condition": "Ingin turun dari taksi",
+      "meaning": "Minta sopir menghentikan kendaraan",
+      "explanation": "Frasa ini digunakan penumpang saat ingin turun dari taksi atau kendaraan di lokasi tertentu. Diucapkan dengan sopan kepada sopir. Biasanya dipakai menjelang akhir perjalanan.",
+      "example": {
+       "jp": "すみません、あの角で止めてください。",
+       "jp_kana": "すみません、あのかどでとめてください",
+       "romaji": "sumimasen, ano kado de tomete kudasai",
+       "id": "Permisi, tolong berhenti di tikungan itu."
+      }
+     },
+     {
+      "condition": "Sudah dekat tujuan",
+      "meaning": "Minta berhenti di depan gedung",
+      "explanation": "Frasa ini digunakan penumpang saat ingin turun dari taksi atau kendaraan di lokasi tertentu. Diucapkan dengan sopan kepada sopir. Biasanya dipakai menjelang akhir perjalanan.",
+      "example": {
+       "jp": "あの建物の前で止めてください。",
+       "jp_kana": "あのたてもののまえでとめてください",
+       "romaji": "ano tatemono no mae de tomete kudasai",
+       "id": "Tolong berhenti di depan gedung itu."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Tolong berhenti di sini (untuk sopir taksi)",
+   "theme": "Umum",
+   "explanation": "Frasa ini digunakan penumpang saat ingin turun dari taksi atau kendaraan di lokasi tertentu. Diucapkan dengan sopan kepada sopir. Biasanya dipakai menjelang akhir perjalanan.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_1cb2ce06439e",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Diucapkan penumpang kepada sopir taksi"
+  },
+  {
+   "id": "themed_b460a28fc673",
+   "level": "common",
+   "kana": "ここにいきたいです",
+   "kanji": "ここに行きたいです",
+   "hepburn": "koko ni ikitai desu",
+   "kunrei": "koko ni ikitai desu",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Saya mau pergi ke sini (sambil menunjukkan peta/alamat)",
+    "en": "I'd like to go here.",
+    "senses": [
+     {
+      "condition": "Naik taksi dan menunjukkan tujuan",
+      "meaning": "Saya mau ke sini",
+      "explanation": "Kalimat untuk memberi tahu tujuan sambil menunjukkan peta atau alamat. Traveller memakainya saat naik taksi atau bertanya arah ke tempat tertentu. Cukup tunjuk lokasi di ponsel atau peta kertas sambil mengucapkan kalimat ini.",
+      "example": {
+       "jp": "すみません、ここに行きたいです。",
+       "jp_kana": "すみません、ここにいきたいです。",
+       "romaji": "sumimasen, koko ni ikitai desu.",
+       "id": "Permisi, saya mau pergi ke sini."
+      }
+     },
+     {
+      "condition": "Bertanya arah sambil menunjukkan peta",
+      "meaning": "Saya ingin ke tempat ini",
+      "explanation": "Kalimat untuk memberi tahu tujuan sambil menunjukkan peta atau alamat. Traveller memakainya saat naik taksi atau bertanya arah ke tempat tertentu. Cukup tunjuk lokasi di ponsel atau peta kertas sambil mengucapkan kalimat ini.",
+      "example": {
+       "jp": "このホテルに行きたいです。",
+       "jp_kana": "このホテルにいきたいです。",
+       "romaji": "kono hoteru ni ikitai desu.",
+       "id": "Saya mau pergi ke hotel ini."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Saya mau pergi ke sini (sambil menunjukkan peta/alamat)",
+   "theme": "Umum",
+   "explanation": "Kalimat untuk memberi tahu tujuan sambil menunjukkan peta atau alamat. Traveller memakainya saat naik taksi atau bertanya arah ke tempat tertentu. Cukup tunjuk lokasi di ponsel atau peta kertas sambil mengucapkan kalimat ini.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_b460a28fc673",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Diucapkan sambil menunjuk peta atau alamat di ponsel."
+  },
+  {
+   "id": "themed_eb7d87d8ceb0",
+   "level": "common",
+   "kana": "このでんしゃは[tempat]にいきますか？",
+   "kanji": "この電車は [tempat] に行きますか？",
+   "hepburn": "kono densha wa [tempat] ni ikimasu ka?",
+   "kunrei": "kono densya wa [tempat] ni ikimasu ka?",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Apakah kereta ini pergi ke [tempat]?",
+    "en": "Does this train go to [tempat]?",
+    "senses": [
+     {
+      "condition": "Memastikan tujuan kereta di peron",
+      "meaning": "Apakah kereta ini menuju tujuan saya?",
+      "explanation": "Frasa ini dipakai saat traveler ingin memastikan apakah kereta yang akan dinaiki menuju tujuan tertentu. Cocok diucapkan kepada petugas stasiun atau sesama penumpang. Ganti [tempat] dengan nama stasiun atau tempat tujuan.",
+      "example": {
+       "jp": "この電車は渋谷に行きますか？",
+       "jp_kana": "このでんしゃはしぶやにいきますか",
+       "romaji": "kono densha wa shibuya ni ikimasu ka?",
+       "id": "Apakah kereta ini pergi ke Shibuya?"
+      }
+     },
+     {
+      "condition": "Bertanya kepada petugas stasiun",
+      "meaning": "Memastikan jalur kereta yang benar",
+      "explanation": "Frasa ini dipakai saat traveler ingin memastikan apakah kereta yang akan dinaiki menuju tujuan tertentu. Cocok diucapkan kepada petugas stasiun atau sesama penumpang. Ganti [tempat] dengan nama stasiun atau tempat tujuan.",
+      "example": {
+       "jp": "すみません、この電車は東京駅に行きますか？",
+       "jp_kana": "すみません、このでんしゃはとうきょうえきにいきますか",
+       "romaji": "sumimasen, kono densha wa toukyou eki ni ikimasu ka?",
+       "id": "Permisi, apakah kereta ini pergi ke Stasiun Tokyo?"
+      }
+     }
+    ]
+   },
+   "game_meaning": "Apakah kereta ini pergi ke [tempat]?",
+   "theme": "Umum",
+   "explanation": "Frasa ini dipakai saat traveler ingin memastikan apakah kereta yang akan dinaiki menuju tujuan tertentu. Cocok diucapkan kepada petugas stasiun atau sesama penumpang. Ganti [tempat] dengan nama stasiun atau tempat tujuan.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_eb7d87d8ceb0",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Frasa sopan untuk bertanya tujuan kereta"
+  },
+  {
+   "id": "themed_b80891fde73d",
+   "level": "common",
+   "kana": "これをください",
+   "kanji": null,
+   "hepburn": "kore o kudasai",
+   "kunrei": "kore o kudasai",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Saya pesan yang ini (sambil menunjuk menu)",
+    "en": "I'll have this one, please.",
+    "senses": [
+     {
+      "condition": "Memesan di restoran sambil menunjuk menu",
+      "meaning": "Saya pesan yang ini",
+      "explanation": "Frasa praktis untuk memesan dengan menunjuk menu atau etalase. Traveller memakainya di restoran atau kedai saat tidak tahu nama makanannya dalam bahasa Jepang. Cukup tunjuk dan ucapkan kalimat ini dengan sopan.",
+      "example": {
+       "jp": "すみません、これをください。",
+       "jp_kana": "すみません、これをください。",
+       "romaji": "sumimasen, kore o kudasai.",
+       "id": "Permisi, saya pesan yang ini."
+      }
+     },
+     {
+      "condition": "Memilih makanan di etalase konbini",
+      "meaning": "Yang ini, tolong",
+      "explanation": "Frasa praktis untuk memesan dengan menunjuk menu atau etalase. Traveller memakainya di restoran atau kedai saat tidak tahu nama makanannya dalam bahasa Jepang. Cukup tunjuk dan ucapkan kalimat ini dengan sopan.",
+      "example": {
+       "jp": "そのおにぎり、これをください。",
+       "jp_kana": "そのおにぎり、これをください。",
+       "romaji": "sono onigiri, kore o kudasai.",
+       "id": "Onigiri itu, saya pesan yang ini."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Saya pesan yang ini (sambil menunjuk menu)",
+   "theme": "Umum",
+   "explanation": "Frasa praktis untuk memesan dengan menunjuk menu atau etalase. Traveller memakainya di restoran atau kedai saat tidak tahu nama makanannya dalam bahasa Jepang. Cukup tunjuk dan ucapkan kalimat ini dengan sopan.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_b80891fde73d",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Diucapkan sambil menunjuk menu atau makanan yang diinginkan."
+  },
+  {
+   "id": "themed_2cefe896661b",
+   "level": "common",
+   "kana": "もちかえりできますか？",
+   "kanji": "持ち帰りできますか？",
+   "hepburn": "mochikaeri dekimasu ka?",
+   "kunrei": "motikaeri dekimasu ka?",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Bisa dibungkus (take away)?",
+    "en": "Can I get this to go?",
+    "senses": [
+     {
+      "condition": "Ingin membungkus sisa makanan",
+      "meaning": "Bisa dibungkus?",
+      "explanation": "Pertanyaan untuk menanyakan apakah makanan bisa dibungkus untuk dibawa pulang. Traveller memakainya saat tidak menghabiskan makanan atau ingin membeli untuk dibawa. Perlu diingat tidak semua restoran Jepang mengizinkan take away.",
+      "example": {
+       "jp": "すみません、持ち帰りできますか？",
+       "jp_kana": "すみません、もちかえりできますか？",
+       "romaji": "sumimasen, mochikaeri dekimasu ka?",
+       "id": "Permisi, bisa dibungkus?"
+      }
+     },
+     {
+      "condition": "Memesan makanan untuk dibawa pulang",
+      "meaning": "Bisa take away?",
+      "explanation": "Pertanyaan untuk menanyakan apakah makanan bisa dibungkus untuk dibawa pulang. Traveller memakainya saat tidak menghabiskan makanan atau ingin membeli untuk dibawa. Perlu diingat tidak semua restoran Jepang mengizinkan take away.",
+      "example": {
+       "jp": "この料理は持ち帰りできますか？",
+       "jp_kana": "このりょうりはもちかえりできますか？",
+       "romaji": "kono ryouri wa mochikaeri dekimasu ka?",
+       "id": "Apakah masakan ini bisa dibungkus?"
+      }
+     }
+    ]
+   },
+   "game_meaning": "Bisa dibungkus (take away)?",
+   "theme": "Umum",
+   "explanation": "Pertanyaan untuk menanyakan apakah makanan bisa dibungkus untuk dibawa pulang. Traveller memakainya saat tidak menghabiskan makanan atau ingin membeli untuk dibawa. Perlu diingat tidak semua restoran Jepang mengizinkan take away.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_2cefe896661b",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Tidak semua restoran Jepang mengizinkan bungkus sisa makanan."
+  },
+  {
+   "id": "themed_2723691a5234",
+   "level": "common",
+   "kana": "にほんごがわかりません",
+   "kanji": "日本語がわかりません",
+   "hepburn": "nihongo ga wakarimasen",
+   "kunrei": "nihongo ga wakarimasen",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Saya tidak mengerti bahasa Jepang",
+    "en": "I don't understand Japanese.",
+    "senses": [
+     {
+      "condition": "Petugas berbicara cepat dalam bahasa Jepang",
+      "meaning": "Saya tidak mengerti bahasa Jepang",
+      "explanation": "Kalimat lengkap untuk memberi tahu lawan bicara bahwa Anda tidak memahami bahasa Jepang. Traveller memakainya saat petugas atau orang lokal berbicara terlalu cepat atau rumit. Setelah mengucapkannya, biasanya lawan bicara akan mencoba bahasa Inggris atau gestur.",
+      "example": {
+       "jp": "すみません、日本語がわかりません。",
+       "jp_kana": "すみません、にほんごがわかりません。",
+       "romaji": "sumimasen, nihongo ga wakarimasen.",
+       "id": "Maaf, saya tidak mengerti bahasa Jepang."
+      }
+     },
+     {
+      "condition": "Menerima instruksi yang membingungkan",
+      "meaning": "Saya tidak paham bahasa Jepang",
+      "explanation": "Kalimat lengkap untuk memberi tahu lawan bicara bahwa Anda tidak memahami bahasa Jepang. Traveller memakainya saat petugas atau orang lokal berbicara terlalu cepat atau rumit. Setelah mengucapkannya, biasanya lawan bicara akan mencoba bahasa Inggris atau gestur.",
+      "example": {
+       "jp": "もう一度お願いします。日本語がわかりません。",
+       "jp_kana": "もういちどおねがいします。にほんごがわかりません。",
+       "romaji": "mou ichido onegai shimasu. nihongo ga wakarimasen.",
+       "id": "Tolong ulangi sekali lagi. Saya tidak mengerti bahasa Jepang."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Saya tidak mengerti bahasa Jepang",
+   "theme": "Umum",
+   "explanation": "Kalimat lengkap untuk memberi tahu lawan bicara bahwa Anda tidak memahami bahasa Jepang. Traveller memakainya saat petugas atau orang lokal berbicara terlalu cepat atau rumit. Setelah mengucapkannya, biasanya lawan bicara akan mencoba bahasa Inggris atau gestur.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_2723691a5234",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Dipakai saat tidak paham ucapan lawan bicara dalam bahasa Jepang."
+  },
+  {
+   "id": "themed_5e1da65a0c0f",
+   "level": "common",
+   "kana": "にもつをあずかってもらえますか？",
+   "kanji": "荷物を預かってもらえますか？",
+   "hepburn": "nimotsu o azukatte moraemasu ka?",
+   "kunrei": "nimotu o azukatte moraemasu ka?",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Bisa titip koper/barang? (sebelum check-in / sesudah check-out)",
+    "en": "Could you keep my luggage for me?",
+    "senses": [
+     {
+      "condition": "Sebelum check-in",
+      "meaning": "Menitipkan koper lebih awal",
+      "explanation": "Frasa ini dipakai traveler yang ingin menitipkan koper atau barang bawaan di hotel, misalnya sebelum check-in atau setelah check-out. Diucapkan kepada resepsionis dengan sopan. Sangat berguna agar bisa jalan-jalan tanpa membawa barang berat.",
+      "example": {
+       "jp": "チェックインの前に荷物を預かってもらえますか？",
+       "jp_kana": "チェックインのまえににもつをあずかってもらえますか",
+       "romaji": "chekkuin no mae ni nimotsu o azukatte moraemasu ka?",
+       "id": "Bisa titip barang sebelum check-in?"
+      }
+     },
+     {
+      "condition": "Setelah check-out",
+      "meaning": "Menitipkan koper sampai sore",
+      "explanation": "Frasa ini dipakai traveler yang ingin menitipkan koper atau barang bawaan di hotel, misalnya sebelum check-in atau setelah check-out. Diucapkan kepada resepsionis dengan sopan. Sangat berguna agar bisa jalan-jalan tanpa membawa barang berat.",
+      "example": {
+       "jp": "チェックアウトの後、夕方まで荷物を預かってもらえますか？",
+       "jp_kana": "チェックアウトのあと、ゆうがたまでにもつをあずかってもらえますか",
+       "romaji": "chekkuauto no ato, yuugata made nimotsu o azukatte moraemasu ka?",
+       "id": "Setelah check-out, bisa titip barang sampai sore?"
+      }
+     }
+    ]
+   },
+   "game_meaning": "Bisa titip koper/barang? (sebelum check-in / sesudah check-out)",
+   "theme": "Umum",
+   "explanation": "Frasa ini dipakai traveler yang ingin menitipkan koper atau barang bawaan di hotel, misalnya sebelum check-in atau setelah check-out. Diucapkan kepada resepsionis dengan sopan. Sangat berguna agar bisa jalan-jalan tanpa membawa barang berat.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_5e1da65a0c0f",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Untuk menitipkan barang di hotel"
+  },
+  {
+   "id": "themed_611218f9d4eb",
+   "level": "common",
+   "kana": "おはしをください",
+   "kanji": "お箸をください",
+   "hepburn": "ohashi o kudasai",
+   "kunrei": "ohasi o kudasai",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Minta sumpit",
+    "en": "Chopsticks, please.",
+    "senses": [
+     {
+      "condition": "Membeli makanan di konbini",
+      "meaning": "Minta sumpit",
+      "explanation": "Frasa sopan untuk meminta sumpit, biasanya sumpit sekali pakai. Traveller memakainya saat membeli makanan di konbini atau memesan di restoran. Di konbini, sumpit biasanya diletakkan gratis di dekat kasir.",
+      "example": {
+       "jp": "すみません、お箸をください。",
+       "jp_kana": "すみません、おはしをください。",
+       "romaji": "sumimasen, ohashi o kudasai.",
+       "id": "Permisi, minta sumpit."
+      }
+     },
+     {
+      "condition": "Meminta sumpit tambahan di restoran",
+      "meaning": "Tolong beri sumpit",
+      "explanation": "Frasa sopan untuk meminta sumpit, biasanya sumpit sekali pakai. Traveller memakainya saat membeli makanan di konbini atau memesan di restoran. Di konbini, sumpit biasanya diletakkan gratis di dekat kasir.",
+      "example": {
+       "jp": "お箸をもう一膳ください。",
+       "jp_kana": "おはしをもういちぜんください。",
+       "romaji": "ohashi o mou ichizen kudasai.",
+       "id": "Tolong beri satu pasang sumpit lagi."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Minta sumpit",
+   "theme": "Umum",
+   "explanation": "Frasa sopan untuk meminta sumpit, biasanya sumpit sekali pakai. Traveller memakainya saat membeli makanan di konbini atau memesan di restoran. Di konbini, sumpit biasanya diletakkan gratis di dekat kasir.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_611218f9d4eb",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Di konbini sumpit biasanya disediakan gratis di dekat kasir."
+  },
+  {
+   "id": "themed_5f61ed99b68b",
+   "level": "common",
+   "kana": "おいしいです！",
+   "kanji": "美味しいです！",
+   "hepburn": "oishii desu!",
+   "kunrei": "oisii desu!",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Enak!",
+    "en": "It's delicious!",
+    "senses": [
+     {
+      "condition": "Memuji makanan di restoran",
+      "meaning": "Enak!",
+      "explanation": "Ungkapan memuji rasa makanan, versi sopan dengan です. Traveller memakainya saat makan di restoran untuk menunjukkan apresiasi kepada staf. Bentuk kasualnya おいしい dipakai saat makan bersama teman.",
+      "example": {
+       "jp": "このラーメン、美味しいです！",
+       "jp_kana": "このラーメン、おいしいです！",
+       "romaji": "kono raamen, oishii desu!",
+       "id": "Ramen ini enak!"
+      }
+     },
+     {
+      "condition": "Memberi tahu staf bahwa makanannya lezat",
+      "meaning": "Sangat enak",
+      "explanation": "Ungkapan memuji rasa makanan, versi sopan dengan です. Traveller memakainya saat makan di restoran untuk menunjukkan apresiasi kepada staf. Bentuk kasualnya おいしい dipakai saat makan bersama teman.",
+      "example": {
+       "jp": "とても美味しいです。ありがとうございます。",
+       "jp_kana": "とてもおいしいです。ありがとうございます。",
+       "romaji": "totemo oishii desu. arigatou gozaimasu.",
+       "id": "Sangat enak. Terima kasih."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Enak!",
+   "theme": "Umum",
+   "explanation": "Ungkapan memuji rasa makanan, versi sopan dengan です. Traveller memakainya saat makan di restoran untuk menunjukkan apresiasi kepada staf. Bentuk kasualnya おいしい dipakai saat makan bersama teman.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_5f61ed99b68b",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Bentuk sopan dari おいしい, cocok dipuji ke staf restoran."
+  },
+  {
+   "id": "themed_d3bf55805dc4",
+   "level": "common",
+   "kana": "おかいけいおねがいします",
+   "kanji": "お会計お願いします",
+   "hepburn": "okaikei onegai shimasu",
+   "kunrei": "okaikei onegai simasu",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Minta tagihan / mau bayar",
+    "en": "Check, please. / I'd like to pay.",
+    "senses": [
+     {
+      "condition": "Selesai makan dan ingin membayar",
+      "meaning": "Minta tagihan",
+      "explanation": "Ungkapan sopan untuk meminta tagihan atau menyatakan ingin membayar. Traveller memakainya setelah selesai makan di restoran. Di banyak restoran Jepang, staf akan mengarahkan Anda ke kasir di dekat pintu keluar.",
+      "example": {
+       "jp": "すみません、お会計お願いします。",
+       "jp_kana": "すみません、おかいけいおねがいします。",
+       "romaji": "sumimasen, okaikei onegai shimasu.",
+       "id": "Permisi, minta tagihannya."
+      }
+     },
+     {
+      "condition": "Memanggil staf untuk membayar",
+      "meaning": "Saya mau bayar",
+      "explanation": "Ungkapan sopan untuk meminta tagihan atau menyatakan ingin membayar. Traveller memakainya setelah selesai makan di restoran. Di banyak restoran Jepang, staf akan mengarahkan Anda ke kasir di dekat pintu keluar.",
+      "example": {
+       "jp": "ごちそうさまでした。お会計お願いします。",
+       "jp_kana": "ごちそうさまでした。おかいけいおねがいします。",
+       "romaji": "gochisousama deshita. okaikei onegai shimasu.",
+       "id": "Terima kasih atas makanannya. Saya mau bayar."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Minta tagihan / mau bayar",
+   "theme": "Umum",
+   "explanation": "Ungkapan sopan untuk meminta tagihan atau menyatakan ingin membayar. Traveller memakainya setelah selesai makan di restoran. Di banyak restoran Jepang, staf akan mengarahkan Anda ke kasir di dekat pintu keluar.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_d3bf55805dc4",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Di Jepang biasanya bayar di kasir dekat pintu, bukan di meja."
+  },
+  {
+   "id": "themed_574ddfd6b3b0",
+   "level": "common",
+   "kana": "おみずをください",
+   "kanji": "お水をください",
+   "hepburn": "omizu o kudasai",
+   "kunrei": "omizu o kudasai",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Minta air putih",
+    "en": "Water, please.",
+    "senses": [
+     {
+      "condition": "Minta tambahan air minum di restoran",
+      "meaning": "Tolong beri air putih",
+      "explanation": "Frasa sopan untuk meminta air putih, biasanya air dingin gratis di restoran. Traveller memakainya saat butuh minum tambahan atau di tempat yang tidak otomatis menyajikan air. Kata お水 merujuk air putih biasa, bukan air mineral kemasan.",
+      "example": {
+       "jp": "すみません、お水をください。",
+       "jp_kana": "すみません、おみずをください。",
+       "romaji": "sumimasen, omizu o kudasai.",
+       "id": "Permisi, minta air putih."
+      }
+     },
+     {
+      "condition": "Memesan minuman saat makan",
+      "meaning": "Saya mau air putih",
+      "explanation": "Frasa sopan untuk meminta air putih, biasanya air dingin gratis di restoran. Traveller memakainya saat butuh minum tambahan atau di tempat yang tidak otomatis menyajikan air. Kata お水 merujuk air putih biasa, bukan air mineral kemasan.",
+      "example": {
+       "jp": "私はお水をください。",
+       "jp_kana": "わたしはおみずをください。",
+       "romaji": "watashi wa omizu o kudasai.",
+       "id": "Saya minta air putih."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Minta air putih",
+   "theme": "Umum",
+   "explanation": "Frasa sopan untuk meminta air putih, biasanya air dingin gratis di restoran. Traveller memakainya saat butuh minum tambahan atau di tempat yang tidak otomatis menyajikan air. Kata お水 merujuk air putih biasa, bukan air mineral kemasan.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_574ddfd6b3b0",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Biasanya air putih gratis (お冷) sudah disediakan di restoran Jepang."
+  },
+  {
+   "id": "themed_d90add701b7f",
+   "level": "common",
+   "kana": "おすすめはなんですか？",
+   "kanji": "おすすめは何ですか？",
+   "hepburn": "osusume wa nan desu ka?",
+   "kunrei": "osusume wa nan desu ka?",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Apa menu rekomendasinya?",
+    "en": "What do you recommend?",
+    "senses": [
+     {
+      "condition": "Bingung memilih menu di restoran",
+      "meaning": "Apa rekomendasinya?",
+      "explanation": "Pertanyaan untuk meminta saran menu terbaik dari staf restoran. Traveller memakainya saat bingung memilih atau ingin mencoba hidangan khas. Jawaban staf biasanya berupa nama menu andalan atau menu musiman.",
+      "example": {
+       "jp": "すみません、おすすめは何ですか？",
+       "jp_kana": "すみません、おすすめはなんですか？",
+       "romaji": "sumimasen, osusume wa nan desu ka?",
+       "id": "Permisi, apa rekomendasinya?"
+      }
+     },
+     {
+      "condition": "Ingin mencoba menu khas daerah",
+      "meaning": "Apa menu andalan di sini?",
+      "explanation": "Pertanyaan untuk meminta saran menu terbaik dari staf restoran. Traveller memakainya saat bingung memilih atau ingin mencoba hidangan khas. Jawaban staf biasanya berupa nama menu andalan atau menu musiman.",
+      "example": {
+       "jp": "この店の おすすめは何ですか？",
+       "jp_kana": "このみせの おすすめはなんですか？",
+       "romaji": "kono mise no osusume wa nan desu ka?",
+       "id": "Apa menu andalan di toko ini?"
+      }
+     }
+    ]
+   },
+   "game_meaning": "Apa menu rekomendasinya?",
+   "theme": "Umum",
+   "explanation": "Pertanyaan untuk meminta saran menu terbaik dari staf restoran. Traveller memakainya saat bingung memilih atau ingin mencoba hidangan khas. Jawaban staf biasanya berupa nama menu andalan atau menu musiman.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_d90add701b7f",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Cara sopan menanyakan menu andalan atau favorit di restoran."
+  },
+  {
+   "id": "themed_1f00cbf0114f",
+   "level": "common",
+   "kana": "パスポートをなくしました",
+   "kanji": null,
+   "hepburn": "pasupooto o nakushimashita",
+   "kunrei": "pasupooto o nakusimasita",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Paspor saya hilang",
+    "en": "I lost my passport",
+    "senses": [
+     {
+      "condition": "Melapor ke polisi",
+      "meaning": "Memberitahu paspor hilang",
+      "explanation": "Frasa ini diucapkan saat traveler kehilangan paspor. Digunakan untuk melapor kepada polisi atau kedutaan agar bisa mengurus dokumen pengganti. Sangat penting dalam keadaan darurat di luar negeri.",
+      "example": {
+       "jp": "すみません、パスポートをなくしました。",
+       "jp_kana": "すみません、パスポートをなくしました",
+       "romaji": "sumimasen, pasupooto o nakushimashita",
+       "id": "Permisi, paspor saya hilang."
+      }
+     },
+     {
+      "condition": "Di kedutaan",
+      "meaning": "Mengurus dokumen pengganti",
+      "explanation": "Frasa ini diucapkan saat traveler kehilangan paspor. Digunakan untuk melapor kepada polisi atau kedutaan agar bisa mengurus dokumen pengganti. Sangat penting dalam keadaan darurat di luar negeri.",
+      "example": {
+       "jp": "パスポートをなくしました。どうすればいいですか？",
+       "jp_kana": "パスポートをなくしました。どうすればいいですか",
+       "romaji": "pasupooto o nakushimashita. dou sureba ii desu ka?",
+       "id": "Paspor saya hilang. Apa yang harus saya lakukan?"
+      }
+     }
+    ]
+   },
+   "game_meaning": "Paspor saya hilang",
+   "theme": "Umum",
+   "explanation": "Frasa ini diucapkan saat traveler kehilangan paspor. Digunakan untuk melapor kepada polisi atau kedutaan agar bisa mengurus dokumen pengganti. Sangat penting dalam keadaan darurat di luar negeri.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_1f00cbf0114f",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Lapor kehilangan paspor ke polisi/kedutaan"
+  },
+  {
+   "id": "themed_ba5f260dcb77",
+   "level": "common",
+   "kana": "レシートはいりません",
+   "kanji": null,
+   "hepburn": "reshiito wa irimasen",
+   "kunrei": "resiito wa irimasen",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Tidak perlu struk belanja",
+    "en": "No receipt, thank you.",
+    "senses": [
+     {
+      "condition": "Menolak struk di kasir konbini",
+      "meaning": "Tidak perlu struk",
+      "explanation": "Kalimat untuk menolak struk belanja dengan sopan. Traveller memakainya di kasir konbini saat staf menanyakan apakah perlu struk. Frasa ini membantu menghemat waktu dan mengurangi sampah kertas.",
+      "example": {
+       "jp": "レシートはいりません。",
+       "jp_kana": "レシートはいりません。",
+       "romaji": "reshiito wa irimasen.",
+       "id": "Tidak perlu struk."
+      }
+     },
+     {
+      "condition": "Menjawab pertanyaan staf kasir",
+      "meaning": "Tidak usah, terima kasih",
+      "explanation": "Kalimat untuk menolak struk belanja dengan sopan. Traveller memakainya di kasir konbini saat staf menanyakan apakah perlu struk. Frasa ini membantu menghemat waktu dan mengurangi sampah kertas.",
+      "example": {
+       "jp": "いいえ、レシートはいりません。",
+       "jp_kana": "いいえ、レシートはいりません。",
+       "romaji": "iie, reshiito wa irimasen.",
+       "id": "Tidak, tidak perlu struk."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Tidak perlu struk belanja",
+   "theme": "Umum",
+   "explanation": "Kalimat untuk menolak struk belanja dengan sopan. Traveller memakainya di kasir konbini saat staf menanyakan apakah perlu struk. Frasa ini membantu menghemat waktu dan mengurangi sampah kertas.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_ba5f260dcb77",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Diucapkan saat staf konbini menanyakan apakah perlu struk."
+  },
+  {
+   "id": "themed_9afea1e465ac",
+   "level": "common",
+   "kana": "しゃしんをとってもらえますか？",
+   "kanji": "写真を撮ってもらえますか？",
+   "hepburn": "shashin o totte moraemasu ka?",
+   "kunrei": "syasin o totte moraemasu ka?",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Bisa tolong fotokan saya/kami?",
+    "en": "Could you take a photo for me?",
+    "senses": [
+     {
+      "condition": "Di tempat wisata",
+      "meaning": "Minta difotokan bersama teman",
+      "explanation": "Frasa ini dipakai traveler saat ingin meminta orang lain memotretkan dirinya di tempat wisata. Diucapkan dengan sopan sambil menyerahkan kamera atau ponsel. Biasanya disertai senyum agar orang mau membantu.",
+      "example": {
+       "jp": "すみません、写真を撮ってもらえますか？",
+       "jp_kana": "すみません、しゃしんをとってもらえますか",
+       "romaji": "sumimasen, shashin o totte moraemasu ka?",
+       "id": "Permisi, bisa tolong fotokan saya?"
+      }
+     },
+     {
+      "condition": "Menyerahkan kamera",
+      "meaning": "Minta tolong memotret dengan ponsel",
+      "explanation": "Frasa ini dipakai traveler saat ingin meminta orang lain memotretkan dirinya di tempat wisata. Diucapkan dengan sopan sambil menyerahkan kamera atau ponsel. Biasanya disertai senyum agar orang mau membantu.",
+      "example": {
+       "jp": "このスマホで写真を撮ってもらえますか？",
+       "jp_kana": "このスマホでしゃしんをとってもらえますか",
+       "romaji": "kono sumaho de shashin o totte moraemasu ka?",
+       "id": "Bisa tolong fotokan dengan ponsel ini?"
+      }
+     }
+    ]
+   },
+   "game_meaning": "Bisa tolong fotokan saya/kami?",
+   "theme": "Umum",
+   "explanation": "Frasa ini dipakai traveler saat ingin meminta orang lain memotretkan dirinya di tempat wisata. Diucapkan dengan sopan sambil menyerahkan kamera atau ponsel. Biasanya disertai senyum agar orang mau membantu.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_9afea1e465ac",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Meminta orang lain memotretkan kita"
+  },
+  {
+   "id": "themed_325a24283354",
+   "level": "common",
+   "kana": "スイカではらいます",
+   "kanji": "スイカで払います",
+   "hepburn": "suika de haraimasu",
+   "kunrei": "suika de haraimasu",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Saya bayar pakai kartu Suica (bisa diganti Pasmo / ICOCA)",
+    "en": "I'll pay with Suica.",
+    "senses": [
+     {
+      "condition": "Membayar di kasir konbini dengan kartu IC",
+      "meaning": "Saya bayar pakai Suica",
+      "explanation": "Kalimat untuk menyatakan bahwa Anda membayar dengan kartu IC seperti Suica. Traveller memakainya di kasir konbini atau gerbang kereta. Nama kartu bisa diganti sesuai wilayah, misalnya Pasmo di Tokyo atau ICOCA di Kansai.",
+      "example": {
+       "jp": "スイカで払います。",
+       "jp_kana": "スイカではらいます。",
+       "romaji": "suika de haraimasu.",
+       "id": "Saya bayar pakai Suica."
+      }
+     },
+     {
+      "condition": "Memberi tahu cara bayar di kasir",
+      "meaning": "Saya bayar dengan kartu IC",
+      "explanation": "Kalimat untuk menyatakan bahwa Anda membayar dengan kartu IC seperti Suica. Traveller memakainya di kasir konbini atau gerbang kereta. Nama kartu bisa diganti sesuai wilayah, misalnya Pasmo di Tokyo atau ICOCA di Kansai.",
+      "example": {
+       "jp": "カードで払います。スイカで払います。",
+       "jp_kana": "カードではらいます。スイカではらいます。",
+       "romaji": "kaado de haraimasu. suika de haraimasu.",
+       "id": "Saya bayar pakai kartu. Saya bayar pakai Suica."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Saya bayar pakai kartu Suica (bisa diganti Pasmo / ICOCA)",
+   "theme": "Umum",
+   "explanation": "Kalimat untuk menyatakan bahwa Anda membayar dengan kartu IC seperti Suica. Traveller memakainya di kasir konbini atau gerbang kereta. Nama kartu bisa diganti sesuai wilayah, misalnya Pasmo di Tokyo atau ICOCA di Kansai.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_325a24283354",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Suica, Pasmo, ICOCA adalah kartu IC yang bisa dipakai bayar."
+  },
+  {
+   "id": "themed_634796f6e3da",
+   "level": "common",
+   "kana": "スプーンをください",
+   "kanji": null,
+   "hepburn": "supuun o kudasai",
+   "kunrei": "supuun o kudasai",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Minta sendok",
+    "en": "A spoon, please.",
+    "senses": [
+     {
+      "condition": "Makan makanan berkuah di restoran",
+      "meaning": "Minta sendok",
+      "explanation": "Frasa sopan untuk meminta sendok. Traveller memakainya saat makan makanan berkuah atau untuk anak yang belum bisa memakai sumpit. Di restoran Jepang, sendok biasanya tersedia untuk menu tertentu seperti kari atau ramen.",
+      "example": {
+       "jp": "すみません、スプーンをください。",
+       "jp_kana": "すみません、スプーンをください。",
+       "romaji": "sumimasen, supuun o kudasai.",
+       "id": "Permisi, minta sendok."
+      }
+     },
+     {
+      "condition": "Meminta sendok untuk anak",
+      "meaning": "Tolong beri sendok",
+      "explanation": "Frasa sopan untuk meminta sendok. Traveller memakainya saat makan makanan berkuah atau untuk anak yang belum bisa memakai sumpit. Di restoran Jepang, sendok biasanya tersedia untuk menu tertentu seperti kari atau ramen.",
+      "example": {
+       "jp": "子ども用のスプーンをください。",
+       "jp_kana": "こどもようのスプーンをください。",
+       "romaji": "kodomo you no supuun o kudasai.",
+       "id": "Tolong beri sendok untuk anak."
+      }
+     }
+    ]
+   },
+   "game_meaning": "Minta sendok",
+   "theme": "Umum",
+   "explanation": "Frasa sopan untuk meminta sendok. Traveller memakainya saat makan makanan berkuah atau untuk anak yang belum bisa memakai sumpit. Di restoran Jepang, sendok biasanya tersedia untuk menu tertentu seperti kari atau ramen.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_634796f6e3da",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Berguna untuk makanan berkuah atau anak-anak yang sulit pakai sumpit."
+  },
+  {
+   "id": "themed_39d240cdb729",
+   "level": "common",
+   "kana": "たすけてください！",
+   "kanji": "助けてください！",
+   "hepburn": "tasukete kudasai!",
+   "kunrei": "tasukete kudasai!",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Tolong! (keadaan darurat)",
+    "en": "Please help me!",
+    "senses": [
+     {
+      "condition": "Kecelakaan",
+      "meaning": "Meminta pertolongan darurat",
+      "explanation": "Frasa ini diucapkan saat seseorang dalam bahaya atau butuh pertolongan segera. Digunakan untuk memanggil bantuan orang di sekitar. Nada suara biasanya keras dan panik.",
+      "example": {
+       "jp": "助けてください！けがをしました！",
+       "jp_kana": "たすけてください。けがをしました",
+       "romaji": "tasukete kudasai! kega o shimashita!",
+       "id": "Tolong! Saya terluka!"
+      }
+     },
+     {
+      "condition": "Tersesat atau dalam bahaya",
+      "meaning": "Memanggil bantuan orang sekitar",
+      "explanation": "Frasa ini diucapkan saat seseorang dalam bahaya atau butuh pertolongan segera. Digunakan untuk memanggil bantuan orang di sekitar. Nada suara biasanya keras dan panik.",
+      "example": {
+       "jp": "助けてください！道に迷いました！",
+       "jp_kana": "たすけてください。みちにまよいました",
+       "romaji": "tasukete kudasai! michi ni mayoi mashita!",
+       "id": "Tolong! Saya tersesat!"
+      }
+     }
+    ]
+   },
+   "game_meaning": "Tolong! (keadaan darurat)",
+   "theme": "Umum",
+   "explanation": "Frasa ini diucapkan saat seseorang dalam bahaya atau butuh pertolongan segera. Digunakan untuk memanggil bantuan orang di sekitar. Nada suara biasanya keras dan panik.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_39d240cdb729",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Seruan minta pertolongan saat darurat"
+  },
+  {
+   "id": "themed_f18c216a52d1",
+   "level": "common",
+   "kana": "トイレはどこですか？",
+   "kanji": null,
+   "hepburn": "toire wa doko desu ka?",
+   "kunrei": "toire wa doko desu ka?",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Di mana toilet?",
+    "en": "Where is the restroom?",
+    "senses": [
+     {
+      "condition": "Mencari toilet di stasiun",
+      "meaning": "Di mana toilet?",
+      "explanation": "Pertanyaan untuk mencari lokasi toilet. Traveller memakainya di stasiun, mal, atau tempat umum saat butuh toilet. Di Jepang, toilet umum biasanya tersedia di konbini dan stasiun kereta.",
+      "example": {
+       "jp": "すみません、トイレはどこですか？",
+       "jp_kana": "すみません、トイレはどこですか？",
+       "romaji": "sumimasen, toire wa doko desu ka?",
+       "id": "Permisi, di mana toilet?"
+      }
+     },
+     {
+      "condition": "Bertanya ke staf toko",
+      "meaning": "Toiletnya di mana?",
+      "explanation": "Pertanyaan untuk mencari lokasi toilet. Traveller memakainya di stasiun, mal, atau tempat umum saat butuh toilet. Di Jepang, toilet umum biasanya tersedia di konbini dan stasiun kereta.",
+      "example": {
+       "jp": "この店のトイレはどこですか？",
+       "jp_kana": "このみせのトイレはどこですか？",
+       "romaji": "kono mise no toire wa doko desu ka?",
+       "id": "Di mana toilet toko ini?"
+      }
+     }
+    ]
+   },
+   "game_meaning": "Di mana toilet?",
+   "theme": "Umum",
+   "explanation": "Pertanyaan untuk mencari lokasi toilet. Traveller memakainya di stasiun, mal, atau tempat umum saat butuh toilet. Di Jepang, toilet umum biasanya tersedia di konbini dan stasiun kereta.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_f18c216a52d1",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Frasa darurat yang wajib dihafal traveller."
+  },
+  {
+   "id": "themed_0c26c5be33d2",
+   "level": "common",
+   "kana": "ワイファイのパスワードはなんですか？",
+   "kanji": "Wi-Fiのパスワードは何ですか？",
+   "hepburn": "waifai no pasuwaado wa nan desu ka?",
+   "kunrei": "waifai no pasuwaado wa nan desu ka?",
+   "misc": [],
+   "register": "formal",
+   "meaning": {
+    "id": "Apa kata sandi Wi-Fi-nya?",
+    "en": "What is the Wi-Fi password?",
+    "senses": [
+     {
+      "condition": "Di lobi hotel",
+      "meaning": "Menanyakan kata sandi Wi-Fi hotel",
+      "explanation": "Frasa ini dipakai traveler saat ingin terhubung ke jaringan Wi-Fi di hotel, kafe, atau tempat umum. Diucapkan kepada staf dengan sopan. Jawabannya biasanya berupa kata sandi yang perlu diketik di ponsel.",
+      "example": {
+       "jp": "すみません、Wi-Fiのパスワードは何ですか？",
+       "jp_kana": "すみません、ワイファイのパスワードはなんですか",
+       "romaji": "sumimasen, waifai no pasuwaado wa nan desu ka?",
+       "id": "Permisi, apa kata sandi Wi-Fi-nya?"
+      }
+     },
+     {
+      "condition": "Di kafe",
+      "meaning": "Menanyakan kata sandi Wi-Fi kafe",
+      "explanation": "Frasa ini dipakai traveler saat ingin terhubung ke jaringan Wi-Fi di hotel, kafe, atau tempat umum. Diucapkan kepada staf dengan sopan. Jawabannya biasanya berupa kata sandi yang perlu diketik di ponsel.",
+      "example": {
+       "jp": "このお店のWi-Fiのパスワードは何ですか？",
+       "jp_kana": "このおみせのワイファイのパスワードはなんですか",
+       "romaji": "kono omise no waifai no pasuwaado wa nan desu ka?",
+       "id": "Apa kata sandi Wi-Fi kafe ini?"
+      }
+     }
+    ]
+   },
+   "game_meaning": "Apa kata sandi Wi-Fi-nya?",
+   "theme": "Umum",
+   "explanation": "Frasa ini dipakai traveler saat ingin terhubung ke jaringan Wi-Fi di hotel, kafe, atau tempat umum. Diucapkan kepada staf dengan sopan. Jawabannya biasanya berupa kata sandi yang perlu diketik di ponsel.",
+   "tags": [],
+   "pos": [],
+   "jmdict_id": "themed_0c26c5be33d2",
+   "package": "phrases",
+   "kind": "phrase",
+   "gate_source": null,
+   "nuance_note": "Bertanya kata sandi internet ke staf"
+  }
+ ]
+}

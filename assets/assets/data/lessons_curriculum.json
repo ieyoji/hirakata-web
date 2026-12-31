@@ -774,12 +774,12 @@
               "kind": "concept",
               "card": {
                 "title": {
-                  "id": "Yoon: Dua Huruf, Satu Bunyi",
-                  "en": "Yoon: Two Letters, One Sound"
+                  "id": "Yōon: Dua Huruf, Satu Bunyi",
+                  "en": "Yōon: Two Letters, One Sound"
                 },
                 "body": {
-                  "id": "Yōon (拗音) adalah gabungan dua kana yang membentuk satu bunyi gabungan. Huruf pertama berasal dari kana yang berakhiran bunyi i, sedangkan huruf kedua adalah ゃ, ゅ, atau ょ dalam ukuran kecil.\n\nHuruf kecil tersebut dibaca menyatu dengan kana sebelumnya, bukan sebagai bunyi terpisah. Karena itu, setiap gabungan yōon dihitung sebagai satu mora.\n\nSebaliknya, huruf や, ゆ, atau よ dalam ukuran normal dibaca secara terpisah. Dengan demikian, gabungan dengan huruf kecil menghasilkan satu mora, sedangkan kana yang ditulis dalam ukuran normal menghasilkan dua mora.",
-                  "en": "Yōon (拗音) is a combination of two kana forming one combined sound. The first letter comes from a kana ending in the i sound, while the second letter is ゃ, ゅ, or ょ in small size.\n\nThe small letter is read merged with the preceding kana, not as a separate sound. That is why each yōon combination counts as one mora.\n\nBy contrast, や, ゆ, or よ in normal size is read separately. So a combination with a small letter makes one mora, while kana written in normal size make two mora."
+                  "id": "Yōon (拗音) adalah gabungan kana berakhiran bunyi **-i** dengan huruf kecil **ゃ, ゅ, atau ょ**. Huruf kecil ini menyatu dengan kana sebelumnya sehingga dibaca sebagai **1 ketukan (1 mora)**, bukan terpisah.\n\nSebaliknya, jika memakai **や, ゆ, atau よ** ukuran normal, keduanya dibaca terpisah menjadi **2 ketukan (2 mora)**.",
+                  "en": "Yōon (拗音) combines an **-i** ending kana with small **ゃ, ゅ, or ょ**. The small letter blends into the preceding kana and is pronounced as **1 beat (1 mora)**, not separately.\n\nBy contrast, full-size **や, ゆ, or よ** are read separately as **2 beats (2 mora)**."
                 },
                 "glyph": "きゃ",
                 "romaji": "kya",
@@ -807,8 +807,8 @@
                   "en": "The ki group: kya kyu kyo"
                 },
                 "body": {
-                  "id": "Pada gabungan yōon, bunyi vokal i dari き tidak diucapkan secara terpisah. Bunyi tersebut menyatu dengan ゃ, ゅ, atau ょ sehingga menghasilkan bunyi baru. Karena itu, setiap gabungan dibaca sebagai satu mora, bukan dua mora.",
-                  "en": "In a yōon combination, the i vowel sound of き is not pronounced separately. It merges with ゃ, ゅ, or ょ to produce a new sound. That is why each combination is read as one mora, not two mora."
+                  "id": "Bunyi **-i** pada き menyatu dengan ゃ, ゅ, ょ menjadi **kya, kyu, kyo** (1 mora).",
+                  "en": "The **-i** sound in き blends with ゃ, ゅ, ょ to form **kya, kyu, kyo** (1 mora)."
                 },
                 "glyph": "きゃ",
                 "romaji": "kya",
@@ -857,8 +857,8 @@
                   "en": "The shi group: sha shu sho"
                 },
                 "body": {
-                  "id": "Prinsip yang sama berlaku pada kelompok し. Bunyi pada し menyatu dengan ゃ, ゅ, atau ょ sehingga membentuk satu bunyi gabungan. Huruf kecil tidak dibaca secara terpisah.",
-                  "en": "The same principle applies to the し group. The sound of し merges with ゃ, ゅ, or ょ to form one combined sound. The small letter is not read separately."
+                  "id": "Gabungkan し dengan ゃ, ゅ, ょ menjadi **sha, shu, sho** — bukan shiya, shiyu, shiyo.",
+                  "en": "Combine し with ゃ, ゅ, ょ to form **sha, shu, sho** — not shiya, shiyu, shiyo."
                 },
                 "glyph": "しゃ",
                 "romaji": "sha",
@@ -907,8 +907,8 @@
                   "en": "The chi group: cha chu cho"
                 },
                 "body": {
-                  "id": "Prinsip yang sama berlaku pada kelompok ち. Bunyi pada ち menyatu dengan ゃ, ゅ, atau ょ sehingga membentuk satu bunyi gabungan. Huruf kecil tidak dibaca secara terpisah.\n\nKarena itu, setiap gabungan dibaca sebagai satu mora, bukan dua mora.",
-                  "en": "The same principle applies to the ち group. The sound of ち merges with ゃ, ゅ, or ょ to form one combined sound. The small letter is not read separately.\n\nThat is why each combination is read as one mora, not two mora."
+                  "id": "Gabungkan ち dengan ゃ, ゅ, ょ menjadi **cha, chu, cho** (1 mora).",
+                  "en": "Combine ち with ゃ, ゅ, ょ to form **cha, chu, cho** (1 mora)."
                 },
                 "glyph": "ちゃ",
                 "romaji": "cha",
@@ -949,8 +949,8 @@
                   "en": "The ni group: nya nyu nyo"
                 },
                 "body": {
-                  "id": "Prinsip yang sama berlaku pada kelompok に. Bunyi pada に menyatu dengan ゃ, ゅ, atau ょ sehingga membentuk satu bunyi gabungan. Huruf kecil tidak dibaca secara terpisah.\n\nKarena itu, setiap gabungan dibaca sebagai satu mora, bukan dua mora.",
-                  "en": "The same principle applies to the に group. The sound of に merges with ゃ, ゅ, or ょ to form one combined sound. The small letter is not read separately.\n\nThat is why each combination is read as one mora, not two mora."
+                  "id": "Gabungkan に dengan ゃ, ゅ, ょ menjadi **nya, nyu, nyo** (1 mora).",
+                  "en": "Combine に with ゃ, ゅ, ょ to form **nya, nyu, nyo** (1 mora)."
                 },
                 "glyph": "にゃ",
                 "romaji": "nya",
@@ -991,8 +991,8 @@
                   "en": "The hi group: hya hyu hyo"
                 },
                 "body": {
-                  "id": "Prinsip yang sama berlaku pada kelompok ひ. Bunyi pada ひ menyatu dengan ゃ, ゅ, atau ょ sehingga membentuk satu bunyi gabungan. Huruf kecil tidak dibaca secara terpisah.\n\nKarena itu, setiap gabungan dibaca sebagai satu mora, bukan dua mora.",
-                  "en": "The same principle applies to the ひ group. The sound of ひ merges with ゃ, ゅ, or ょ to form one combined sound. The small letter is not read separately.\n\nThat is why each combination is read as one mora, not two mora."
+                  "id": "Gabungkan ひ dengan ゃ, ゅ, ょ menjadi **hya, hyu, hyo** (1 mora).",
+                  "en": "Combine ひ with ゃ, ゅ, ょ to form **hya, hyu, hyo** (1 mora)."
                 },
                 "glyph": "ひゃ",
                 "romaji": "hya",
@@ -1033,8 +1033,8 @@
                   "en": "The mi group: mya myu myo"
                 },
                 "body": {
-                  "id": "Prinsip yang sama berlaku pada kelompok み. Bunyi pada み menyatu dengan ゃ, ゅ, atau ょ sehingga membentuk satu bunyi gabungan. Huruf kecil tidak dibaca secara terpisah.\n\nKarena itu, setiap gabungan dibaca sebagai satu mora, bukan dua mora.",
-                  "en": "The same principle applies to the み group. The sound of み merges with ゃ, ゅ, or ょ to form one combined sound. The small letter is not read separately.\n\nThat is why each combination is read as one mora, not two mora."
+                  "id": "Gabungkan み dengan ゃ, ゅ, ょ menjadi **mya, myu, myo** (1 mora).",
+                  "en": "Combine み with ゃ, ゅ, ょ to form **mya, myu, myo** (1 mora)."
                 },
                 "glyph": "みゃ",
                 "romaji": "mya",
@@ -1075,8 +1075,8 @@
                   "en": "The ri group: rya ryu ryo"
                 },
                 "body": {
-                  "id": "Prinsip yang sama berlaku pada kelompok り. Bunyi pada り menyatu dengan ゃ, ゅ, atau ょ sehingga membentuk satu bunyi gabungan. Huruf kecil tidak dibaca secara terpisah.\n\nKarena itu, setiap gabungan dibaca sebagai satu mora, bukan dua mora.",
-                  "en": "The same principle applies to the り group. The sound of り merges with ゃ, ゅ, or ょ to form one combined sound. The small letter is not read separately.\n\nThat is why each combination is read as one mora, not two mora."
+                  "id": "Gabungkan り dengan ゃ, ゅ, ょ menjadi **rya, ryu, ryo** (1 mora).",
+                  "en": "Combine り with ゃ, ゅ, ょ to form **rya, ryu, ryo** (1 mora)."
                 },
                 "glyph": "りゃ",
                 "romaji": "rya",
@@ -1125,8 +1125,8 @@
                   "en": "The gi group: gya gyu gyo"
                 },
                 "body": {
-                  "id": "Prinsip yang sama berlaku pada kelompok ぎ. Bunyi pada ぎ menyatu dengan ゃ, ゅ, atau ょ sehingga membentuk satu bunyi gabungan. Huruf kecil tidak dibaca secara terpisah.\n\nKarena itu, setiap gabungan dibaca sebagai satu mora, bukan dua mora.",
-                  "en": "The same principle applies to the ぎ group. The sound of ぎ merges with ゃ, ゅ, or ょ to form one combined sound. The small letter is not read separately.\n\nThat is why each combination is read as one mora, not two mora."
+                  "id": "Versi dakuten dari kelompok ki: gabungkan ぎ dengan ゃ, ゅ, ょ menjadi **gya, gyu, gyo**.",
+                  "en": "Voiced version of the ki group: combine ぎ with ゃ, ゅ, ょ to form **gya, gyu, gyo**."
                 },
                 "glyph": "ぎゃ",
                 "romaji": "gya",
@@ -1163,12 +1163,12 @@
               "kind": "group",
               "card": {
                 "title": {
-                  "id": "Kelompok ja: じゃ じゅ じょ",
-                  "en": "The ja group: ja ju jo"
+                  "id": "Kelompok ji: じゃ じゅ じょ",
+                  "en": "The ji group: ja ju jo"
                 },
                 "body": {
-                  "id": "Prinsip yang sama berlaku pada kelompok じ. Bunyi pada じ menyatu dengan ゃ, ゅ, atau ょ sehingga membentuk satu bunyi gabungan. Huruf kecil tidak dibaca secara terpisah.\n\nKarena itu, setiap gabungan dibaca sebagai satu mora, bukan dua mora.",
-                  "en": "The same principle applies to the じ group. The sound of じ merges with ゃ, ゅ, or ょ to form one combined sound. The small letter is not read separately.\n\nThat is why each combination is read as one mora, not two mora."
+                  "id": "Gabungkan じ dengan ゃ, ゅ, ょ menjadi **ja, ju, jo** (1 mora). Dalam ejaan modern, bentuk ぢゃ/ぢゅ/ぢょ hanya dipakai pada kata majemuk tertentu.",
+                  "en": "Combine じ with ゃ, ゅ, ょ to form **ja, ju, jo** (1 mora). In modern spelling, ぢゃ/ぢゅ/ぢょ are only used in specific compound words."
                 },
                 "glyph": "じゃ",
                 "romaji": "ja",
@@ -1209,8 +1209,8 @@
                   "en": "The bi group: bya byu byo"
                 },
                 "body": {
-                  "id": "Prinsip yang sama berlaku pada kelompok び. Bunyi pada び menyatu dengan ゃ, ゅ, atau ょ sehingga membentuk satu bunyi gabungan. Huruf kecil tidak dibaca secara terpisah.\n\nKarena itu, setiap gabungan dibaca sebagai satu mora, bukan dua mora.",
-                  "en": "The same principle applies to the び group. The sound of び merges with ゃ, ゅ, or ょ to form one combined sound. The small letter is not read separately.\n\nThat is why each combination is read as one mora, not two mora."
+                  "id": "Gabungkan び dengan ゃ, ゅ, ょ menjadi **bya, byu, byo** (1 mora).",
+                  "en": "Combine び with ゃ, ゅ, ょ to form **bya, byu, byo** (1 mora)."
                 },
                 "glyph": "びゃ",
                 "romaji": "bya",
@@ -1251,8 +1251,8 @@
                   "en": "The pi group: pya pyu pyo"
                 },
                 "body": {
-                  "id": "Prinsip yang sama berlaku pada kelompok ぴ. Bunyi pada ぴ menyatu dengan ゃ, ゅ, atau ょ sehingga membentuk satu bunyi gabungan. Huruf kecil tidak dibaca secara terpisah.\n\nKarena itu, setiap gabungan dibaca sebagai satu mora, bukan dua mora.",
-                  "en": "The same principle applies to the ぴ group. The sound of ぴ merges with ゃ, ゅ, or ょ to form one combined sound. The small letter is not read separately.\n\nThat is why each combination is read as one mora, not two mora."
+                  "id": "Versi handakuten: gabungkan ぴ dengan ゃ, ゅ, ょ menjadi **pya, pyu, pyo** (1 mora).",
+                  "en": "Handakuten version: combine ぴ with ゃ, ゅ, ょ to form **pya, pyu, pyo** (1 mora)."
                 },
                 "glyph": "ぴゃ",
                 "romaji": "pya",
@@ -1276,27 +1276,11 @@
               "kind": "examples",
               "examples": [
                 {
-                  "glyph": "ぴゃ",
-                  "romaji": "pya",
+                  "glyph": "ぴょんぴょん",
+                  "romaji": "pyonpyon",
                   "meaning": {
-                    "id": "bentuk pi",
-                    "en": "pi form"
-                  }
-                },
-                {
-                  "glyph": "ぴゅ",
-                  "romaji": "pyu",
-                  "meaning": {
-                    "id": "bentuk pi",
-                    "en": "pi form"
-                  }
-                },
-                {
-                  "glyph": "ぴょ",
-                  "romaji": "pyo",
-                  "meaning": {
-                    "id": "bentuk pi",
-                    "en": "pi form"
+                    "id": "melompat-lompat",
+                    "en": "hopping repeatedly"
                   }
                 }
               ]
@@ -1309,8 +1293,8 @@
                   "en": "Do not mix up: kiya and kya"
                 },
                 "body": {
-                  "id": "Perhatikan ukuran hurufnya. Huruf や dalam ukuran normal dibaca secara terpisah, sehingga gabungannya menghasilkan dua mora. Sebaliknya, huruf ゃ dalam ukuran kecil menyatu dengan kana sebelumnya, sehingga gabungannya menghasilkan satu mora.",
-                  "en": "Watch the letter size. や in normal size is read separately, so the combination makes two mora. By contrast, small ゃ merges with the preceding kana, so the combination makes one mora."
+                  "id": "**や** ukuran normal dibaca terpisah (**ki-ya**, 2 mora). **ゃ** kecil menyatu dengan き (**kya**, 1 mora).",
+                  "en": "Full-size **や** is read separately (**ki-ya**, 2 mora). Small **ゃ** blends with き (**kya**, 1 mora)."
                 },
                 "glyph": "きゃ",
                 "romaji": "kya",
@@ -1618,12 +1602,12 @@
               "kind": "concept",
               "card": {
                 "title": {
-                  "id": "Yoon Katakana: Aturan yang Sama",
-                  "en": "Katakana Yoon: The Same Rule"
+                  "id": "Yōon Katakana: Aturan yang Sama",
+                  "en": "Katakana Yōon: The Same Rule"
                 },
                 "body": {
-                  "id": "Yoon merupakan gabungan dua huruf kana yang dibaca sebagai satu bunyi. Huruf pertama adalah kana yang bunyi akhirnya i, misalnya キ (ki), シ (shi), チ (chi), ニ (ni), ヒ (hi), ミ (mi), dan リ (ri).\n\nHuruf kedua adalah ya, yu, atau yo yang ditulis dalam ukuran kecil: ャ, ュ, ョ. Huruf kecil tersebut ditulis lebih kecil dan ditempatkan rapat setelah huruf pertama. Huruf kecil tidak dibaca secara terpisah, melainkan dibaca bersama huruf pertama.\n\nBunyi i pada huruf pertama menyatu dengan huruf kecil tersebut. Oleh karena itu, キ + ャ dibaca kya, yaitu satu ketukan, bukan ki-ya. Satu ketukan berarti bunyi tersebut diucapkan satu kali secara singkat.\n\nSebaliknya, huruf besar seperti ヤ dibaca secara terpisah sebagai ya. Oleh karena itu, キヤ dibaca ki-ya, yaitu dua ketukan. Dengan demikian, huruf kecil menghasilkan satu bunyi, sedangkan huruf besar menghasilkan dua bunyi.",
-                  "en": "Yoon is a combination of two kana letters read as one sound. The first letter is a kana whose sound ends in i, for example キ (ki), シ (shi), チ (chi), ニ (ni), ヒ (hi), ミ (mi), and リ (ri).\n\nThe second letter is ya, yu, or yo, written in a small size: ャ, ュ, ョ. The small letter is written smaller and placed close after the first letter. The small letter is not read on its own; it is read together with the first letter.\n\nThe i sound of the first letter merges with the small letter. So キ + ャ is read kya, which is one beat, not ki-ya. One beat means the sound is spoken once, briefly.\n\nBy contrast, a big letter like ヤ is read on its own as ya. So キヤ is read ki-ya, which is two beats. In short, a small letter makes one sound, while a big letter makes two sounds."
+                  "id": "Aturannya sama seperti hiragana: kana berakhiran **-i** (キ, シ, チ, dll.) yang diikuti **ャ, ュ, ョ kecil** dibaca menyatu sebagai **1 ketukan (1 mora)**.\n\nJika ditulis besar (**ヤ, ユ, ヨ**), keduanya dibaca terpisah menjadi **2 ketukan (2 mora)**. Contoh: **キャ** (kya, 1 mora) vs **キヤ** (ki-ya, 2 mora).",
+                  "en": "The rule is the same as hiragana: an **-i** ending kana (キ, シ, チ, etc.) followed by small **ャ, ュ, ョ** is read together as **1 beat (1 mora)**.\n\nIf written full-size (**ヤ, ユ, ヨ**), they are read separately as **2 beats (2 mora)**. Example: **キャ** (kya, 1 mora) vs **キヤ** (ki-ya, 2 mora)."
                 },
                 "glyph": "キャ",
                 "romaji": "kya",
@@ -1638,8 +1622,8 @@
                   "en": "The ki group: kya kyu kyo"
                 },
                 "body": {
-                  "id": "Pada kelompok ini, huruf pertama adalah キ (ki). Huruf キ dapat digabungkan dengan huruf kecil ャ, ュ, dan ョ. Gabungan キ dan ャ dibaca kya, gabungan キ dan ュ dibaca kyu, dan gabungan キ dan ョ dibaca kyo. Huruf kecil tersebut tidak dibaca secara terpisah, melainkan dibaca bersama キ. Bunyi i pada ki menyatu dengan huruf kecil tersebut, sehingga setiap gabungan dibaca sebagai satu ketukan, bukan dua ketukan. Oleh karena itu, キャ dibaca kya, bukan ki-ya.",
-                  "en": "In this group, the first letter is キ (ki). キ can be combined with the small letters ャ, ュ, and ョ. The combination of キ and ャ is read kya, the combination of キ and ュ is read kyu, and the combination of キ and ョ is read kyo. The small letters are not read on their own; they are read together with キ. The i sound in ki merges with the small letter, so each combination is read as one beat, not two beats. So キャ is read kya, not ki-ya."
+                  "id": "Bunyi **-i** pada キ menyatu dengan ャ, ュ, ョ menjadi **kya, kyu, kyo** (1 mora).",
+                  "en": "The **-i** in キ blends with ャ, ュ, ョ to form **kya, kyu, kyo** (1 mora)."
                 },
                 "glyph": "キャ",
                 "romaji": "kya",
@@ -1688,8 +1672,8 @@
                   "en": "The shi group: sha shu sho"
                 },
                 "body": {
-                  "id": "Pada kelompok ini, huruf pertama adalah シ (shi). Huruf シ dapat digabungkan dengan huruf kecil ャ, ュ, dan ョ. Gabungan シ dan ャ dibaca sha, gabungan シ dan ュ dibaca shu, dan gabungan シ dan ョ dibaca sho. Huruf kecil tersebut tidak dibaca secara terpisah, melainkan dibaca bersama シ. Bunyi i pada shi menyatu dengan huruf kecil tersebut, sehingga setiap gabungan dibaca sebagai satu ketukan, bukan dua ketukan. Oleh karena itu, シャ dibaca sha, bukan shi-ya.",
-                  "en": "In this group, the first letter is シ (shi). シ can be combined with the small letters ャ, ュ, and ョ. The combination of シ and ャ is read sha, the combination of シ and ュ is read shu, and the combination of シ and ョ is read sho. The small letters are not read on their own; they are read together with シ. The i sound in shi merges with the small letter, so each combination is read as one beat, not two beats. So シャ is read sha, not shi-ya."
+                  "id": "Gabungkan シ dengan ャ, ュ, ョ menjadi **sha, shu, sho** (1 mora).",
+                  "en": "Combine シ with ャ, ュ, ョ to form **sha, shu, sho** (1 mora)."
                 },
                 "glyph": "シャ",
                 "romaji": "sha",
@@ -1730,8 +1714,8 @@
                   "en": "The chi group: cha chu cho"
                 },
                 "body": {
-                  "id": "Pada kelompok ini, huruf pertama adalah チ (chi). Huruf チ dapat digabungkan dengan huruf kecil ャ, ュ, dan ョ. Gabungan チ dan ャ dibaca cha, gabungan チ dan ュ dibaca chu, dan gabungan チ dan ョ dibaca cho. Huruf kecil tersebut tidak dibaca secara terpisah, melainkan dibaca bersama チ. Bunyi i pada chi menyatu dengan huruf kecil tersebut, sehingga setiap gabungan dibaca sebagai satu ketukan, bukan dua ketukan. Oleh karena itu, チャ dibaca cha, bukan chi-ya.",
-                  "en": "In this group, the first letter is チ (chi). チ can be combined with the small letters ャ, ュ, and ョ. The combination of チ and ャ is read cha, the combination of チ and ュ is read chu, and the combination of チ and ョ is read cho. The small letters are not read on their own; they are read together with チ. The i sound in chi merges with the small letter, so each combination is read as one beat, not two beats. So チャ is read cha, not chi-ya."
+                  "id": "Gabungkan チ dengan ャ, ュ, ョ menjadi **cha, chu, cho** (1 mora).",
+                  "en": "Combine チ with ャ, ュ, ョ to form **cha, chu, cho** (1 mora)."
                 },
                 "glyph": "チャ",
                 "romaji": "cha",
@@ -1780,8 +1764,8 @@
                   "en": "The ni group: nya nyu nyo"
                 },
                 "body": {
-                  "id": "Pada kelompok ini, huruf pertama adalah ニ (ni). Huruf ニ dapat digabungkan dengan huruf kecil ャ, ュ, dan ョ. Gabungan ニ dan ャ dibaca nya, gabungan ニ dan ュ dibaca nyu, dan gabungan ニ dan ョ dibaca nyo. Huruf kecil tersebut tidak dibaca secara terpisah, melainkan dibaca bersama ニ. Bunyi i pada ni menyatu dengan huruf kecil tersebut, sehingga setiap gabungan dibaca sebagai satu ketukan, bukan dua ketukan. Oleh karena itu, ニャ dibaca nya, bukan ni-ya.",
-                  "en": "In this group, the first letter is ニ (ni). ニ can be combined with the small letters ャ, ュ, and ョ. The combination of ニ and ャ is read nya, the combination of ニ and ュ is read nyu, and the combination of ニ and ョ is read nyo. The small letters are not read on their own; they are read together with ニ. The i sound in ni merges with the small letter, so each combination is read as one beat, not two beats. So ニャ is read nya, not ni-ya."
+                  "id": "Gabungkan ニ dengan ャ, ュ, ョ menjadi **nya, nyu, nyo** (1 mora).",
+                  "en": "Combine ニ with ャ, ュ, ョ to form **nya, nyu, nyo** (1 mora)."
                 },
                 "glyph": "ニャ",
                 "romaji": "nya",
@@ -1822,8 +1806,8 @@
                   "en": "The hi group: hya hyu hyo"
                 },
                 "body": {
-                  "id": "Pada kelompok ini, huruf pertama adalah ヒ (hi). Huruf ヒ dapat digabungkan dengan huruf kecil ャ, ュ, dan ョ. Gabungan ヒ dan ャ dibaca hya, gabungan ヒ dan ュ dibaca hyu, dan gabungan ヒ dan ョ dibaca hyo. Huruf kecil tersebut tidak dibaca secara terpisah, melainkan dibaca bersama ヒ. Bunyi i pada hi menyatu dengan huruf kecil tersebut, sehingga setiap gabungan dibaca sebagai satu ketukan, bukan dua ketukan. Oleh karena itu, ヒャ dibaca hya, bukan hi-ya.",
-                  "en": "In this group, the first letter is ヒ (hi). ヒ can be combined with the small letters ャ, ュ, and ョ. The combination of ヒ and ャ is read hya, the combination of ヒ and ュ is read hyu, and the combination of ヒ and ョ is read hyo. The small letters are not read on their own; they are read together with ヒ. The i sound in hi merges with the small letter, so each combination is read as one beat, not two beats. So ヒャ is read hya, not hi-ya."
+                  "id": "Gabungkan ヒ dengan ャ, ュ, ョ menjadi **hya, hyu, hyo** (1 mora).",
+                  "en": "Combine ヒ with ャ, ュ, ョ to form **hya, hyu, hyo** (1 mora)."
                 },
                 "glyph": "ヒャ",
                 "romaji": "hya",
@@ -1847,11 +1831,11 @@
               "kind": "examples",
               "examples": [
                 {
-                  "glyph": "ヒョウ",
-                  "romaji": "hyou",
+                  "glyph": "ヒューマン",
+                  "romaji": "hyuuman",
                   "meaning": {
-                    "id": "macan tutul",
-                    "en": "leopard"
+                    "id": "manusia",
+                    "en": "human"
                   }
                 }
               ]
@@ -1864,8 +1848,8 @@
                   "en": "The mi group: mya myu myo"
                 },
                 "body": {
-                  "id": "Pada kelompok ini, huruf pertama adalah ミ (mi). Huruf ミ dapat digabungkan dengan huruf kecil ャ, ュ, dan ョ. Gabungan ミ dan ャ dibaca mya, gabungan ミ dan ュ dibaca myu, dan gabungan ミ dan ョ dibaca myo. Huruf kecil tersebut tidak dibaca secara terpisah, melainkan dibaca bersama ミ. Bunyi i pada mi menyatu dengan huruf kecil tersebut, sehingga setiap gabungan dibaca sebagai satu ketukan, bukan dua ketukan. Oleh karena itu, ミャ dibaca mya, bukan mi-ya.",
-                  "en": "In this group, the first letter is ミ (mi). ミ can be combined with the small letters ャ, ュ, and ョ. The combination of ミ and ャ is read mya, the combination of ミ and ュ is read myu, and the combination of ミ and ョ is read myo. The small letters are not read on their own; they are read together with ミ. The i sound in mi merges with the small letter, so each combination is read as one beat, not two beats. So ミャ is read mya, not mi-ya."
+                  "id": "Gabungkan ミ dengan ャ, ュ, ョ menjadi **mya, myu, myo** (1 mora).",
+                  "en": "Combine ミ with ャ, ュ, ョ to form **mya, myu, myo** (1 mora)."
                 },
                 "glyph": "ミャ",
                 "romaji": "mya",
@@ -1906,8 +1890,8 @@
                   "en": "The ri group: rya ryu ryo"
                 },
                 "body": {
-                  "id": "Pada kelompok ini, huruf pertama adalah リ (ri). Huruf リ dapat digabungkan dengan huruf kecil ャ, ュ, dan ョ. Gabungan リ dan ャ dibaca rya, gabungan リ dan ュ dibaca ryu, dan gabungan リ dan ョ dibaca ryo. Huruf kecil tersebut tidak dibaca secara terpisah, melainkan dibaca bersama リ. Bunyi i pada ri menyatu dengan huruf kecil tersebut, sehingga setiap gabungan dibaca sebagai satu ketukan, bukan dua ketukan. Oleh karena itu, リャ dibaca rya, bukan ri-ya.",
-                  "en": "In this group, the first letter is リ (ri). リ can be combined with the small letters ャ, ュ, and ョ. The combination of リ and ャ is read rya, the combination of リ and ュ is read ryu, and the combination of リ and ョ is read ryo. The small letters are not read on their own; they are read together with リ. The i sound in ri merges with the small letter, so each combination is read as one beat, not two beats. So リャ is read rya, not ri-ya."
+                  "id": "Gabungkan リ dengan ャ, ュ, ョ menjadi **rya, ryu, ryo** (1 mora).",
+                  "en": "Combine リ with ャ, ュ, ョ to form **rya, ryu, ryo** (1 mora)."
                 },
                 "glyph": "リャ",
                 "romaji": "rya",
@@ -1948,8 +1932,8 @@
                   "en": "The gi group: gya gyu gyo"
                 },
                 "body": {
-                  "id": "Pada kelompok ini, huruf pertama adalah ギ (gi). Huruf ギ dapat digabungkan dengan huruf kecil ャ, ュ, dan ョ. Gabungan ギ dan ャ dibaca gya, gabungan ギ dan ュ dibaca gyu, dan gabungan ギ dan ョ dibaca gyo. Huruf kecil tersebut tidak dibaca secara terpisah, melainkan dibaca bersama ギ. Bunyi i pada gi menyatu dengan huruf kecil tersebut, sehingga setiap gabungan dibaca sebagai satu ketukan, bukan dua ketukan. Oleh karena itu, ギャ dibaca gya, bukan gi-ya.",
-                  "en": "In this group, the first letter is ギ (gi). ギ can be combined with the small letters ャ, ュ, and ョ. The combination of ギ and ャ is read gya, the combination of ギ and ュ is read gyu, and the combination of ギ and ョ is read gyo. The small letters are not read on their own; they are read together with ギ. The i sound in gi merges with the small letter, so each combination is read as one beat, not two beats. So ギャ is read gya, not gi-ya."
+                  "id": "Gabungkan ギ dengan ャ, ュ, ョ menjadi **gya, gyu, gyo** (1 mora).",
+                  "en": "Combine ギ with ャ, ュ, ョ to form **gya, gyu, gyo** (1 mora)."
                 },
                 "glyph": "ギャ",
                 "romaji": "gya",
@@ -1973,11 +1957,11 @@
               "kind": "examples",
               "examples": [
                 {
-                  "glyph": "ギョウザ",
-                  "romaji": "gyouza",
+                  "glyph": "ギャラリー",
+                  "romaji": "gyararii",
                   "meaning": {
-                    "id": "gyoza",
-                    "en": "gyoza"
+                    "id": "galeri",
+                    "en": "gallery"
                   }
                 }
               ]
@@ -1986,12 +1970,12 @@
               "kind": "group",
               "card": {
                 "title": {
-                  "id": "Kelompok ja: ジャ ジュ ジョ",
-                  "en": "The ja group: ja ju jo"
+                  "id": "Kelompok ji: ジャ ジュ ジョ",
+                  "en": "The ji group: ja ju jo"
                 },
                 "body": {
-                  "id": "Pada kelompok ini, huruf pertama adalah ジ (ji). Huruf ジ dapat digabungkan dengan huruf kecil ャ, ュ, dan ョ. Gabungan ジ dan ャ dibaca ja, gabungan ジ dan ュ dibaca ju, dan gabungan ジ dan ョ dibaca jo. Huruf kecil tersebut tidak dibaca secara terpisah, melainkan dibaca bersama ジ. Bunyi i pada ji menyatu dengan huruf kecil tersebut, sehingga setiap gabungan dibaca sebagai satu ketukan, bukan dua ketukan. Oleh karena itu, ジャ dibaca ja, bukan ji-ya.",
-                  "en": "In this group, the first letter is ジ (ji). ジ can be combined with the small letters ャ, ュ, and ョ. The combination of ジ and ャ is read ja, the combination of ジ and ュ is read ju, and the combination of ジ and ョ is read jo. The small letters are not read on their own; they are read together with ジ. The i sound in ji merges with the small letter, so each combination is read as one beat, not two beats. So ジャ is read ja, not ji-ya."
+                  "id": "Gabungkan ジ dengan ャ, ュ, ョ menjadi **ja, ju, jo** (1 mora).",
+                  "en": "Combine ジ with ャ, ュ, ョ to form **ja, ju, jo** (1 mora)."
                 },
                 "glyph": "ジャ",
                 "romaji": "ja",
@@ -2032,8 +2016,8 @@
                   "en": "The bi group: bya byu byo"
                 },
                 "body": {
-                  "id": "Pada kelompok ini, huruf pertama adalah ビ (bi). Huruf ビ dapat digabungkan dengan huruf kecil ャ, ュ, dan ョ. Gabungan ビ dan ャ dibaca bya, gabungan ビ dan ュ dibaca byu, dan gabungan ビ dan ョ dibaca byo. Huruf kecil tersebut tidak dibaca secara terpisah, melainkan dibaca bersama ビ. Bunyi i pada bi menyatu dengan huruf kecil tersebut, sehingga setiap gabungan dibaca sebagai satu ketukan, bukan dua ketukan. Oleh karena itu, ビャ dibaca bya, bukan bi-ya.",
-                  "en": "In this group, the first letter is ビ (bi). ビ can be combined with the small letters ャ, ュ, and ョ. The combination of ビ and ャ is read bya, the combination of ビ and ュ is read byu, and the combination of ビ and ョ is read byo. The small letters are not read on their own; they are read together with ビ. The i sound in bi merges with the small letter, so each combination is read as one beat, not two beats. So ビャ is read bya, not bi-ya."
+                  "id": "Gabungkan ビ dengan ャ, ュ, ョ menjadi **bya, byu, byo** (1 mora).",
+                  "en": "Combine ビ with ャ, ュ, ョ to form **bya, byu, byo** (1 mora)."
                 },
                 "glyph": "ビャ",
                 "romaji": "bya",
@@ -2057,11 +2041,11 @@
               "kind": "examples",
               "examples": [
                 {
-                  "glyph": "ビョウイン",
-                  "romaji": "byouin",
+                  "glyph": "ビュー",
+                  "romaji": "byuu",
                   "meaning": {
-                    "id": "rumah sakit",
-                    "en": "hospital"
+                    "id": "pemandangan",
+                    "en": "view"
                   }
                 }
               ]
@@ -2074,8 +2058,8 @@
                   "en": "The pi group: pya pyu pyo"
                 },
                 "body": {
-                  "id": "Pada kelompok ini, huruf pertama adalah ピ (pi). Huruf ピ dapat digabungkan dengan huruf kecil ャ, ュ, dan ョ. Gabungan ピ dan ャ dibaca pya, gabungan ピ dan ュ dibaca pyu, dan gabungan ピ dan ョ dibaca pyo. Huruf kecil tersebut tidak dibaca secara terpisah, melainkan dibaca bersama ピ. Bunyi i pada pi menyatu dengan huruf kecil tersebut, sehingga setiap gabungan dibaca sebagai satu ketukan, bukan dua ketukan. Oleh karena itu, ピャ dibaca pya, bukan pi-ya.",
-                  "en": "In this group, the first letter is ピ (pi). ピ can be combined with the small letters ャ, ュ, and ョ. The combination of ピ and ャ is read pya, the combination of ピ and ュ is read pyu, and the combination of ピ and ョ is read pyo. The small letters are not read on their own; they are read together with ピ. The i sound in pi merges with the small letter, so each combination is read as one beat, not two beats. So ピャ is read pya, not pi-ya."
+                  "id": "Gabungkan ピ dengan ャ, ュ, ョ menjadi **pya, pyu, pyo** (1 mora).",
+                  "en": "Combine ピ with ャ, ュ, ョ to form **pya, pyu, pyo** (1 mora)."
                 },
                 "glyph": "ピャ",
                 "romaji": "pya",
@@ -2116,8 +2100,8 @@
                   "en": "Do not mix up: kiya and kya"
                 },
                 "body": {
-                  "id": "キヤ dibaca ki-ya, dua ketukan, karena ヤ huruf besar. キャ dibaca kya, satu ketukan, karena ャ huruf kecil. Besar atau kecil mengubah bunyi dan ketukan.",
-                  "en": "キヤ is read ki-ya, two beats, because ヤ is a big letter. キャ is read kya, one beat, because ャ is a small letter. Big or small changes the sound."
+                  "id": "**ヤ** besar dibaca terpisah (**ki-ya**, 2 mora). **ャ** kecil menyatu dengan キ (**kya**, 1 mora). Ukuran huruf mengubah bunyi sekaligus jumlah ketukan.",
+                  "en": "Big **ヤ** is read separately (**ki-ya**, 2 mora). Small **ャ** blends with キ (**kya**, 1 mora). Letter size changes both the sound and the beat count."
                 },
                 "glyph": "キャ",
                 "romaji": "kya",
@@ -2417,8 +2401,8 @@
                   "en": "Sound Beats (Mora)"
                 },
                 "body": {
-                  "id": "Dalam bahasa Jepang, panjang-pendeknya pengucapan dihitung menggunakan satuan yang disebut mora. Setiap mora memiliki durasi dasar yang relatif sama.\n\nKana biasa, ん, っ kecil, dan tanda pemanjang vokal ー masing-masing dihitung sebagai satu mora. Perbedaan jumlah mora dapat membedakan arti suatu kata.\n\nPada contoh tersebut, おばあさん memiliki satu mora lebih banyak karena terdapat vokal panjang ああ.",
-                  "en": "In Japanese, pronunciation length is counted in units called mora. Each mora has a relatively equal basic duration.\n\nOrdinary kana, ん, small っ, and the vowel-lengthening mark ー each count as one mora. A difference in the number of mora can distinguish the meaning of a word.\n\nIn that example, おばあさん has one more mora because it contains the long vowel ああ."
+                  "id": "Vokal panjang (chōon, 長音) dalam bahasa Jepang dihitung dengan satuan **mora** (ketukan berdurasi setara). Kana biasa, **ん**, **っ** kecil, dan tanda **ー** masing-masing bernilai **1 mora**.\n\nDalam hiragana, vokal panjang dibuat dengan menambahkan huruf vokal setelah kana sebelumnya. Beda 1 mora saja bisa mengubah arti kata, seperti **おばさん** (obasan, bibi — 4 mora) dan **おばあさん** (obaasan, nenek — 5 mora).",
+                  "en": "Long vowels (chōon, 長音) in Japanese are measured in **mora** (equal-length beats). Ordinary kana, **ん**, small **っ**, and **ー** each count as **1 mora**.\n\nIn hiragana, a long vowel is formed by adding a vowel letter after the preceding kana. A single mora difference can change a word's meaning, such as **おばさん** (obasan, aunt — 4 mora) vs **おばあさん** (obaasan, grandmother — 5 mora)."
                 },
                 "glyph": "おばあさん",
                 "romaji": "obaasan",
@@ -2446,12 +2430,12 @@
               "kind": "group",
               "card": {
                 "title": {
-                  "id": "Vokal panjang aa",
-                  "en": "The long vowel aa"
+                  "id": "Vokal -a + あ",
+                  "en": "Vowel -a + あ"
                 },
                 "body": {
-                  "id": "Dalam hiragana, vokal panjang dapat ditulis dengan menambahkan kana vokal yang sesuai setelah kana sebelumnya. Pada pola vokal panjang あ, huruf あ ditulis dua kali:\n\nあ + あ = ああ\n\nGabungan tersebut dibaca aa. Kedua huruf dibaca sebagai satu vokal a yang dipanjangkan, bukan sebagai dua bunyi a yang terpisah. Pola ini memiliki dua mora.",
-                  "en": "In hiragana, a long vowel can be written by adding the matching vowel kana after the preceding kana. In the long あ pattern, あ is written twice:\n\nあ + あ = ああ\n\nThe combination is read aa. The two letters are read as one lengthened a vowel, not as two separate a sounds. This pattern has two mora."
+                  "id": "Tambahkan **あ** setelah kana berbunyi **-a** (seperti か, さ, ば) untuk memanjangkan bunyinya selama **2 mora**. Contoh: **か + あ = かあ** (kaa).",
+                  "en": "Add **あ** after any **-a** kana (such as か, さ, ば) to hold the sound for **2 mora**. Example: **か + あ = かあ** (kaa)."
                 },
                 "glyph": "ああ",
                 "romaji": "aa",
@@ -2488,12 +2472,12 @@
               "kind": "group",
               "card": {
                 "title": {
-                  "id": "Vokal panjang ii",
-                  "en": "The long vowel ii"
+                  "id": "Vokal -i + い",
+                  "en": "Vowel -i + い"
                 },
                 "body": {
-                  "id": "Dalam hiragana, vokal panjang dapat ditulis dengan menambahkan kana vokal yang sesuai setelah kana sebelumnya. Pada pola vokal panjang い, huruf い ditulis dua kali:\n\nい + い = いい\n\nGabungan tersebut dibaca ii. Kedua huruf dibaca sebagai satu vokal i yang dipanjangkan, bukan sebagai dua bunyi i yang terpisah. Pola ini memiliki dua mora.",
-                  "en": "In hiragana, a long vowel can be written by adding the matching vowel kana after the preceding kana. In the long い pattern, い is written twice:\n\nい + い = いい\n\nThe combination is read ii. The two letters are read as one lengthened i vowel, not as two separate i sounds. This pattern has two mora."
+                  "id": "Tambahkan **い** setelah kana berbunyi **-i** (seperti じ, に) untuk memanjangkan bunyinya selama **2 mora**. Contoh: **じ + い = じい** (jii).",
+                  "en": "Add **い** after any **-i** kana (such as じ, に) to hold the sound for **2 mora**. Example: **じ + い = じい** (jii)."
                 },
                 "glyph": "いい",
                 "romaji": "ii",
@@ -2530,12 +2514,12 @@
               "kind": "group",
               "card": {
                 "title": {
-                  "id": "Vokal panjang uu",
-                  "en": "The long vowel uu"
+                  "id": "Vokal -u + う",
+                  "en": "Vowel -u + う"
                 },
                 "body": {
-                  "id": "Dalam hiragana, vokal panjang dapat ditulis dengan menambahkan kana vokal yang sesuai setelah kana sebelumnya. Pada pola vokal panjang う, huruf う ditulis dua kali:\n\nう + う = うう\n\nGabungan tersebut dibaca uu. Kedua huruf dibaca sebagai satu vokal u yang dipanjangkan, bukan sebagai dua bunyi u yang terpisah. Pola ini memiliki dua mora.",
-                  "en": "In hiragana, a long vowel can be written by adding the matching vowel kana after the preceding kana. In the long う pattern, う is written twice:\n\nう + う = うう\n\nThe combination is read uu. The two letters are read as one lengthened u vowel, not as two separate u sounds. This pattern has two mora."
+                  "id": "Tambahkan **う** setelah kana berbunyi **-u** (seperti く, ゆ) untuk memanjangkan bunyinya selama **2 mora**. Contoh: **く + う = くう** (kuu).",
+                  "en": "Add **う** after any **-u** kana (such as く, ゆ) to hold the sound for **2 mora**. Example: **く + う = くう** (kuu)."
                 },
                 "glyph": "うう",
                 "romaji": "uu",
@@ -2572,12 +2556,12 @@
               "kind": "group",
               "card": {
                 "title": {
-                  "id": "Aturan khusus: bunyi ee",
-                  "en": "Special rule: the ee sound"
+                  "id": "Vokal -e + い (umumnya)",
+                  "en": "Vowel -e + い (usually)"
                 },
                 "body": {
-                  "id": "Dalam hiragana, bunyi e yang panjang umumnya ditulis dengan menambahkan い setelah kana yang berakhiran bunyi e, bukan dengan menulis え dua kali:\n\nえ + い = えい\n\nGabungan tersebut dibaca ee, sebagai satu vokal e yang dipanjangkan. Pola ini memiliki dua mora.",
-                  "en": "In hiragana, a long e sound is usually written by adding い after a kana ending in the e sound, not by writing え twice:\n\nえ + い = えい\n\nThe combination is read ee, as one lengthened e vowel. This pattern has two mora."
+                  "id": "Vokal panjang **-e** umumnya ditulis dengan menambah **い** setelah kana berbunyi **-e**, dan dibaca seperti **ee** panjang (**2 mora**). Contoh: **せ + い = せい** (sensei).\n\n**Pengecualian:** beberapa kata tetap memakai **+ え**, seperti **おねえさん** (oneesan, kakak perempuan) dan **ええ** (ee, ya).",
+                  "en": "A long **-e** vowel is usually written by adding **い** after an **-e** kana, and pronounced as a long **ee** (**2 mora**). Example: **せ + い = せい** (sensei).\n\n**Exception:** a few words use **+ え**, such as **おねえさん** (oneesan, older sister) and **ええ** (ee, yes)."
                 },
                 "glyph": "えい",
                 "romaji": "ei",
@@ -2614,12 +2598,12 @@
               "kind": "group",
               "card": {
                 "title": {
-                  "id": "Aturan khusus: bunyi oo",
-                  "en": "Special rule: the oo sound"
+                  "id": "Vokal -o + う (umumnya)",
+                  "en": "Vowel -o + う (usually)"
                 },
                 "body": {
-                  "id": "Dalam hiragana, bunyi o yang panjang umumnya ditulis dengan menambahkan う setelah kana yang berakhiran bunyi o, bukan dengan menulis お dua kali:\n\nお + う = おう\n\nGabungan tersebut dibaca oo, sebagai satu vokal o yang dipanjangkan. Pola ini memiliki dua mora.",
-                  "en": "In hiragana, a long o sound is usually written by adding う after a kana ending in the o sound, not by writing お twice:\n\nお + う = おう\n\nThe combination is read oo, as one lengthened o vowel. This pattern has two mora."
+                  "id": "Vokal panjang **-o** umumnya ditulis dengan menambah **う** setelah kana berbunyi **-o**, dan dibaca seperti **oo** panjang (**2 mora**). Contoh: **と + う = とう** (otousan).\n\n**Pengecualian:** sejumlah kata tetap memakai **+ お**, seperti **おおきい** (ookii, besar), **おおい** (ooi, banyak), dan **とおい** (tooi, jauh).",
+                  "en": "A long **-o** vowel is usually written by adding **う** after an **-o** kana, and pronounced as a long **oo** (**2 mora**). Example: **と + う = とう** (otousan).\n\n**Exception:** several words use **+ お**, such as **おおきい** (ookii, big), **おおい** (ooi, many), and **とおい** (tooi, far)."
                 },
                 "glyph": "おう",
                 "romaji": "ou",
@@ -2660,8 +2644,8 @@
                   "en": "Short and long: the meaning can change"
                 },
                 "body": {
-                  "id": "Perbedaan jumlah mora dapat membedakan arti suatu kata. Kata dengan vokal panjang memiliki satu mora lebih banyak daripada kata yang sama dengan vokal pendek, sehingga pengucapannya terdengar lebih lama.",
-                  "en": "A difference in the number of mora can distinguish the meaning of a word. A word with a long vowel has one more mora than the same word with a short vowel, so it sounds longer when pronounced."
+                  "id": "Vokal panjang menambah **1 mora** dibanding vokal pendek. Pastikan durasinya terdengar lebih lama agar artinya tidak tertukar.",
+                  "en": "A long vowel adds **1 mora** compared to a short vowel. Hold it longer so the meaning is not confused."
                 },
                 "glyph": "おばあさん",
                 "romaji": "obaasan",
@@ -2931,12 +2915,12 @@
               "kind": "concept",
               "card": {
                 "title": {
-                  "id": "Tanda ー (Chouonpu) Memperpanjang Vokal",
-                  "en": "The Mark ー (Chouonpu) Lengthens a Vowel"
+                  "id": "Tanda ー (Chōonpu) Memperpanjang Vokal",
+                  "en": "The Mark ー (Chōonpu) Lengthens a Vowel"
                 },
                 "body": {
-                  "id": "Vokal panjang dalam katakana ditulis menggunakan tanda ー yang disebut chōonpu. Tanda ini diletakkan setelah kana yang vokalnya ingin dipanjangkan. Misalnya, コ + ー = コー, dibaca kō.\n\nTanda ー berfungsi memperpanjang bunyi vokal sebelumnya, baik a, i, u, e, maupun o. Dalam bahasa Jepang, tanda ー dihitung sebagai satu mora (ketukan bunyi).",
-                  "en": "Long vowels in katakana are written with the mark ー, called chōonpu. This mark is placed after the kana whose vowel is to be lengthened. For example, コ + ー = コー, read kō.\n\nThe mark ー lengthens the preceding vowel sound, whether a, i, u, e, or o. In Japanese, the mark ー counts as one mora (sound beat)."
+                  "id": "Dalam katakana, semua vokal panjang (**-a, -i, -u, -e, -o**) ditulis menggunakan tanda **ー** (chōonpu) setelah kana sebelumnya. Contoh: **コ + ー = コー** (kō).\n\nTanda **ー** selalu dihitung sebagai **1 mora** (satu ketukan bunyi).",
+                  "en": "In katakana, all long vowels (**-a, -i, -u, -e, -o**) are written using the mark **ー** (chōonpu) after the preceding kana. Example: **コ + ー = コー** (kō).\n\nThe mark **ー** always counts as **1 mora** (one sound beat)."
                 },
                 "glyph": "コー",
                 "romaji": "koo",
@@ -2951,8 +2935,8 @@
                   "en": "The mark ー after a kana"
                 },
                 "body": {
-                  "id": "Tanda ー memperpanjang vokal pada kana yang mendahuluinya. Cara membacanya adalah dengan mempertahankan bunyi vokal tersebut sedikit lebih lama, bukan mengucapkan vokal baru secara terpisah. Setiap tanda ー menambahkan satu mora.",
-                  "en": "The mark ー lengthens the vowel of the kana before it. Read it by holding that vowel sound a little longer, not by pronouncing a new vowel separately. Each ー adds one mora."
+                  "id": "Tahan bunyi vokal kana sebelumnya selama 1 ketukan tambahan. Jangan mengucapkan bunyi vokal baru secara terpisah.",
+                  "en": "Hold the vowel sound of the preceding kana for 1 extra beat. Do not pronounce a new vowel separately."
                 },
                 "glyph": "コーヒー",
                 "romaji": "koohii",
@@ -3009,8 +2993,8 @@
                   "en": "The mark ー in other borrowed words"
                 },
                 "body": {
-                  "id": "Tanda ー juga sering muncul di tengah kata serapan, bukan hanya di akhir kata. Di mana pun letaknya, tanda ini memperpanjang vokal pada kana yang mendahuluinya dan menambahkan satu mora.",
-                  "en": "The mark ー also often appears in the middle of borrowed words, not only at the end. Wherever it appears, it lengthens the vowel of the kana before it and adds one mora."
+                  "id": "Tanda **ー** bisa muncul di tengah maupun di akhir kata serapan. Di mana pun posisinya, ia selalu memperpanjang vokal tepat sebelumnya sebanyak 1 mora.",
+                  "en": "The mark **ー** can appear in the middle or at the end of a loanword. Wherever it sits, it lengthens the immediately preceding vowel by 1 mora."
                 },
                 "glyph": "セーター",
                 "romaji": "seetaa",
@@ -3051,8 +3035,8 @@
                   "en": "Short and long in katakana"
                 },
                 "body": {
-                  "id": "Perbedaan jumlah mora juga berlaku di katakana. Kana tanpa tanda ー memiliki satu mora, sedangkan kana yang diikuti tanda ー memiliki dua mora karena vokalnya dipanjangkan.",
-                  "en": "The difference in mora count also applies in katakana. A kana without the mark ー has one mora, while a kana followed by ー has two mora because its vowel is lengthened."
+                  "id": "**コ** (ko) bernilai 1 mora, sedangkan **コー** (koo) bernilai 2 mora karena vokalnya ditahan lebih lama.",
+                  "en": "**コ** (ko) is 1 mora, while **コー** (koo) is 2 mora because the vowel is held longer."
                 },
                 "glyph": "コー",
                 "romaji": "koo",
@@ -3418,8 +3402,8 @@
                   "en": "Small Vowel Letters"
                 },
                 "body": {
-                  "id": "Bahasa Jepang tradisional memiliki keterbatasan dalam beberapa kombinasi bunyi yang umum ditemukan dalam bahasa asing, seperti fa, ti, dan she. Untuk menuliskan bunyi tersebut, katakana menggunakan kombinasi kana dasar dengan huruf vokal kecil.\n\nHuruf vokal kecil ァ, ィ, ゥ, ェ, dan ォ dapat digabungkan dengan kana sebelumnya untuk membentuk bunyi yang disesuaikan dengan kata asing. Huruf kecil tersebut menyatu dengan kana sebelumnya sehingga dibaca sebagai satu kesatuan bunyi.",
-                  "en": "Traditional Japanese is limited in some sound combinations commonly found in foreign languages, such as fa, ti, and she. To write those sounds, katakana combines a base kana with a small vowel letter.\n\nThe small vowel letters ァ, ィ, ゥ, ェ, and ォ can combine with the preceding kana to form sounds adapted to foreign words. The small letter merges with the preceding kana, so it is read as one sound unit."
+                  "id": "Untuk menulis bunyi serapan asing yang tidak ada di kana tradisional (seperti fa, ti, she, wi), katakana menggabungkan kana dasar dengan huruf vokal kecil **ァ, ィ, ゥ, ェ, ォ**.\n\nHuruf vokal kecil menyatu dengan kana sebelumnya dan dibaca sebagai **1 mora** (satu kesatuan bunyi).",
+                  "en": "To write foreign loanword sounds missing from traditional kana (such as fa, ti, she, wi), katakana pairs a base kana with small vowel letters **ァ, ィ, ゥ, ェ, ォ**.\n\nThe small vowel blends with the preceding kana and is read as **1 mora** (one sound unit)."
                 },
                 "glyph": "ファ",
                 "romaji": "fa",
@@ -3439,8 +3423,8 @@
                   "en": "The Fa Group"
                 },
                 "body": {
-                  "id": "Kana フ dapat digabungkan dengan huruf vokal kecil ァ, ィ, ェ, dan ォ untuk membentuk bunyi fa, fi, fe, dan fo. Huruf vokal kecil tersebut menyatu dengan フ sehingga setiap gabungan dibaca sebagai satu kesatuan bunyi.",
-                  "en": "The kana フ can combine with the small vowel letters ァ, ィ, ェ, and ォ to form the sounds fa, fi, fe, and fo. The small vowel letter merges with フ, so each combination is read as one sound unit."
+                  "id": "Gabungkan **フ** dengan **ァ, ィ, ェ, ォ** kecil untuk membentuk **fa, fi, fe, fo** (1 mora).",
+                  "en": "Combine **フ** with small **ァ, ィ, ェ, ォ** to form **fa, fi, fe, fo** (1 mora)."
                 },
                 "glyph": "ファ",
                 "romaji": "fa",
@@ -3497,12 +3481,12 @@
               "kind": "group",
               "card": {
                 "title": {
-                  "id": "Kelompok Ti dan Di",
-                  "en": "The Ti and Di Groups"
+                  "id": "Kelompok Ti, Di, Tu, dan Du",
+                  "en": "The Ti, Di, Tu, and Du Groups"
                 },
                 "body": {
-                  "id": "Kana テ dan デ dapat digabungkan dengan huruf vokal kecil ィ untuk membentuk bunyi ti dan di, sedangkan ト dan ド dapat digabungkan dengan ゥ kecil untuk membentuk bunyi tu dan du. Huruf vokal kecil tersebut menyatu dengan kana sebelumnya sehingga setiap gabungan dibaca sebagai satu kesatuan bunyi.",
-                  "en": "The kana テ and デ can combine with the small vowel letter ィ to form the sounds ti and di, while ト and ド can combine with small ゥ to form the sounds tu and du. The small vowel letter merges with the preceding kana, so each combination is read as one sound unit."
+                  "id": "Gabungkan **テ/デ** dengan **ィ** kecil untuk **ti/di**, dan **ト/ド** dengan **ゥ** kecil untuk **tu/du**.",
+                  "en": "Combine **テ/デ** with small **ィ** for **ti/di**, and **ト/ド** with small **ゥ** for **tu/du**."
                 },
                 "glyph": "ティ",
                 "romaji": "ti",
@@ -3552,6 +3536,14 @@
                     "id": "cakram",
                     "en": "disc"
                   }
+                },
+                {
+                  "glyph": "トゥー",
+                  "romaji": "tuu",
+                  "meaning": {
+                    "id": "dua",
+                    "en": "two"
+                  }
                 }
               ]
             },
@@ -3563,8 +3555,8 @@
                   "en": "The She, Che, and Je Groups"
                 },
                 "body": {
-                  "id": "Kana シ, チ, dan ジ dapat digabungkan dengan huruf vokal kecil ェ untuk membentuk bunyi she, che, dan je. Huruf vokal kecil tersebut menyatu dengan kana sebelumnya sehingga setiap gabungan dibaca sebagai satu kesatuan bunyi.",
-                  "en": "The kana シ, チ, and ジ can combine with the small vowel letter ェ to form the sounds she, che, and je. The small vowel letter merges with the preceding kana, so each combination is read as one sound unit."
+                  "id": "Gabungkan **シ, チ, ジ** dengan **ェ** kecil untuk membentuk **she, che, je** (1 mora).",
+                  "en": "Combine **シ, チ, ジ** with small **ェ** to form **she, che, je** (1 mora)."
                 },
                 "glyph": "シェ",
                 "romaji": "she",
@@ -3621,8 +3613,8 @@
                   "en": "The Vu Group"
                 },
                 "body": {
-                  "id": "Huruf ヴ adalah ウ dengan dakuten, dibaca vu. Kana ヴ juga dapat digabungkan dengan huruf vokal kecil ァ, ィ, ェ, dan ォ untuk membentuk bunyi va, vi, ve, dan vo. Huruf vokal kecil tersebut menyatu dengan ヴ sehingga setiap gabungan dibaca sebagai satu kesatuan bunyi.",
-                  "en": "The letter ヴ is ウ with dakuten, read vu. The kana ヴ can also combine with the small vowel letters ァ, ィ, ェ, and ォ to form the sounds va, vi, ve, and vo. The small vowel letter merges with ヴ, so each combination is read as one sound unit."
+                  "id": "**ヴ** adalah **ウ** dengan dakuten (vu). Gabungkan dengan **ァ, ィ, ェ, ォ** kecil untuk membentuk **va, vi, ve, vo**.",
+                  "en": "**ヴ** is **ウ** with dakuten (vu). Combine it with small **ァ, ィ, ェ, ォ** to form **va, vi, ve, vo**."
                 },
                 "glyph": "ヴ",
                 "romaji": "vu",
@@ -3668,6 +3660,94 @@
               ]
             },
             {
+              "kind": "group",
+              "card": {
+                "title": {
+                  "id": "Kelompok Wi, We, dan Wo",
+                  "en": "The Wi, We, and Wo Groups"
+                },
+                "body": {
+                  "id": "Gabungkan **ウ** dengan **ィ, ェ, ォ** kecil untuk membentuk **wi, we, wo** (1 mora).",
+                  "en": "Combine **ウ** with small **ィ, ェ, ォ** to form **wi, we, wo** (1 mora)."
+                },
+                "glyph": "ウィ",
+                "romaji": "wi",
+                "rows": [
+                  {
+                    "glyph": "ウィ",
+                    "romaji": "wi"
+                  },
+                  {
+                    "glyph": "ウェ",
+                    "romaji": "we"
+                  },
+                  {
+                    "glyph": "ウォ",
+                    "romaji": "wo"
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "examples",
+              "examples": [
+                {
+                  "glyph": "ウェブサイト",
+                  "romaji": "webusaito",
+                  "meaning": {
+                    "id": "situs web",
+                    "en": "website"
+                  }
+                },
+                {
+                  "glyph": "ウォーター",
+                  "romaji": "wootaa",
+                  "meaning": {
+                    "id": "air",
+                    "en": "water"
+                  }
+                }
+              ]
+            },
+            {
+              "kind": "group",
+              "card": {
+                "title": {
+                  "id": "Kelompok Tsa dan Tsi",
+                  "en": "The Tsa and Tsi Groups"
+                },
+                "body": {
+                  "id": "Gabungkan **ツ** dengan **ァ, ィ** kecil untuk membentuk **tsa, tsi** (1 mora).",
+                  "en": "Combine **ツ** with small **ァ, ィ** to form **tsa, tsi** (1 mora)."
+                },
+                "glyph": "ツァ",
+                "romaji": "tsa",
+                "rows": [
+                  {
+                    "glyph": "ツァ",
+                    "romaji": "tsa"
+                  },
+                  {
+                    "glyph": "ツィ",
+                    "romaji": "tsi"
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "examples",
+              "examples": [
+                {
+                  "glyph": "モーツァルト",
+                  "romaji": "mootsaruto",
+                  "meaning": {
+                    "id": "Mozart",
+                    "en": "Mozart"
+                  }
+                }
+              ]
+            },
+            {
               "kind": "contrast",
               "card": {
                 "title": {
@@ -3675,8 +3755,8 @@
                   "en": "Not Handakuon"
                 },
                 "body": {
-                  "id": "Bunyi tambahan tidak memakai handakuon. Handakuten adalah tanda lingkaran kecil ゜ yang membuat baris pa. Sebaliknya, bunyi tambahan dibentuk dengan menggabungkan kana dasar dengan huruf vokal kecil, bukan dengan tanda.",
-                  "en": "Additional sounds do not use handakuon. Handakuten is the small circle mark ゜ that makes the pa row. Additional sounds, by contrast, are formed by combining a base kana with a small vowel letter, not with a mark."
+                  "id": "Bunyi tambahan tidak memakai tanda lingkaran **゜** (handakuten untuk baris pa), melainkan memakai **huruf vokal kecil** di samping kana dasar.",
+                  "en": "Additional sounds do not use the small circle mark **゜** (handakuten for the pa row); they use a **small vowel letter** next to the base kana."
                 },
                 "glyph": "パ",
                 "romaji": "pa",
@@ -3921,8 +4001,8 @@
                   "en": "Small っ Doubles the Next Consonant"
                 },
                 "body": {
-                  "id": "Huruf っ kecil disebut sokuon (促音). Huruf ini tidak dibaca sebagai tsu, melainkan menunjukkan adanya jeda atau penahanan singkat sebelum konsonan berikutnya.\n\nAkibatnya, konsonan setelah っ diucapkan lebih panjang atau rangkap. Sokuon sendiri dihitung sebagai satu mora.\n\nDalam penulisan romaji, sokuon biasanya ditandai dengan menggandakan konsonan berikutnya.",
-                  "en": "Small っ is called sokuon (促音). It is not read as tsu; instead, it shows a brief pause or hold before the following consonant.\n\nAs a result, the consonant after っ is pronounced longer, or doubled. Sokuon itself counts as one mora.\n\nIn romaji writing, sokuon is usually marked by doubling the following consonant."
+                  "id": "Huruf **っ** kecil disebut **sokuon (促音)**. Huruf ini **tidak dibaca tsu**, melainkan memberi jeda tahan singkat selama **1 mora** sebelum konsonan berikutnya.\n\nDalam romaji Hepburn, sokuon umumnya ditulis dengan **menggandakan konsonan berikutnya** (atau **tch** sebelum ch), misalnya **きって** (kitte, perangko).",
+                  "en": "Small **っ** is called **sokuon (促音)**. It is **not read as tsu**; instead, it marks a brief **1-mora** hold before the next consonant.\n\nIn Hepburn romaji, sokuon is usually written by **doubling the next consonant** (or **tch** before ch), for example **きって** (kitte, stamp)."
                 },
                 "glyph": "きって",
                 "romaji": "kitte",
@@ -3966,8 +4046,8 @@
                   "en": "One Beat of Pause"
                 },
                 "body": {
-                  "id": "Sokuon dihitung sebagai satu mora, sama seperti kana biasa. Jeda singkat yang ditunjukkannya memiliki durasi dasar yang relatif sama dengan satu ketukan bunyi. Dalam penulisan romaji, sokuon biasanya ditandai dengan menggandakan konsonan berikutnya.",
-                  "en": "Sokuon counts as one mora, just like an ordinary kana. The brief pause it shows has a basic duration relatively equal to one sound beat. In romaji writing, sokuon is usually marked by doubling the following consonant."
+                  "id": "Walaupun tanpa bunyi vokal, **っ** kecil tetap dihitung **1 mora penuh**. Tahan sejenak sebelum mengucapkan konsonan setelahnya.",
+                  "en": "Even without a vowel sound, small **っ** still counts as **1 full mora**. Pause briefly before pronouncing the following consonant."
                 },
                 "glyph": "がっこう",
                 "romaji": "gakkou",
@@ -4008,8 +4088,8 @@
                   "en": "Small っ, Not Big つ"
                 },
                 "body": {
-                  "id": "Perhatikan ukuran hurufnya. Huruf つ dalam ukuran normal dibaca sebagai tsu. Sebaliknya, huruf っ dalam ukuran kecil tidak dibaca sebagai tsu, melainkan menunjukkan jeda singkat sebelum konsonan berikutnya.",
-                  "en": "Watch the letter size. つ in normal size is read as tsu. By contrast, small っ is not read as tsu; it shows a brief pause before the following consonant."
+                  "id": "**つ** ukuran normal dibaca penuh sebagai **tsu**. **っ** ukuran kecil tidak dibaca tsu, melainkan hanya jeda 1 mora sebelum konsonan berikutnya.",
+                  "en": "Full-size **つ** is read in full as **tsu**. Small **っ** is not read as tsu; it is only a 1-mora pause before the next consonant."
                 },
                 "glyph": "つ",
                 "romaji": "tsu",
@@ -4222,8 +4302,8 @@
                   "en": "ッ in Borrowed Words"
                 },
                 "body": {
-                  "id": "Dalam katakana, sokuon ditulis menggunakan huruf ッ kecil. Fungsinya sama seperti っ dalam hiragana, yaitu memberikan jeda singkat sebelum konsonan berikutnya sehingga konsonan tersebut terdengar rangkap. Sokuon juga dihitung sebagai satu mora.",
-                  "en": "In katakana, sokuon is written with the small letter ッ. Its function is the same as っ in hiragana: it gives a brief pause before the following consonant, so that consonant sounds doubled. Sokuon also counts as one mora."
+                  "id": "Dalam katakana, sokuon ditulis dengan **ッ** kecil. Fungsinya sama persis dengan **っ** hiragana: memberi jeda **1 mora** sebelum konsonan berikutnya.",
+                  "en": "In katakana, sokuon is written with small **ッ**. It works just like hiragana **っ**: it marks a **1-mora** pause before the following consonant."
                 },
                 "glyph": "ベッド",
                 "romaji": "beddo",
@@ -4267,8 +4347,8 @@
                   "en": "Written as a Doubled Consonant"
                 },
                 "body": {
-                  "id": "ッ kecil dalam katakana memiliki fungsi yang sama dengan っ kecil dalam hiragana. Huruf ini disebut sokuon dan menunjukkan jeda singkat sebelum konsonan berikutnya.\n\nKonsonan setelahnya diucapkan lebih panjang atau rangkap. Dalam penulisan romaji, hal ini biasanya ditandai dengan menggandakan konsonan berikutnya. Sokuon dihitung sebagai satu mora.",
-                  "en": "Small ッ in katakana has the same function as small っ in hiragana. It is called sokuon and shows a brief pause before the following consonant.\n\nThe consonant after it is pronounced longer, or doubled. In romaji writing, this is usually marked by doubling the following consonant. Sokuon counts as one mora."
+                  "id": "Dalam romaji Hepburn, **ッ** kecil menggandakan konsonan berikutnya (seperti **カップ** / kappu), dan khusus sebelum **チ (chi)** ditulis **tch** (seperti **マッチ** / matchi).",
+                  "en": "In Hepburn romaji, small **ッ** doubles the next consonant (as in **カップ** / kappu), and specifically before **チ (chi)** it is written **tch** (as in **マッチ** / matchi)."
                 },
                 "glyph": "カップ",
                 "romaji": "kappu",
@@ -4309,8 +4389,8 @@
                   "en": "Do Not Confuse It with a Full-Size ツ"
                 },
                 "body": {
-                  "id": "Perhatikan ukuran hurufnya. Huruf ツ dalam ukuran normal dibaca sebagai tsu. Sebaliknya, huruf ッ dalam ukuran kecil tidak dibaca sebagai tsu, melainkan menunjukkan jeda singkat sebelum konsonan berikutnya.",
-                  "en": "Watch the letter size. ツ in normal size is read as tsu. By contrast, small ッ is not read as tsu; it shows a brief pause before the following consonant."
+                  "id": "**ツ** ukuran normal dibaca penuh sebagai **tsu**. **ッ** ukuran kecil hanya jeda 1 mora sebelum konsonan berikutnya.",
+                  "en": "Full-size **ツ** is read in full as **tsu**. Small **ッ** is only a 1-mora pause before the next consonant."
                 },
                 "glyph": "ツ",
                 "romaji": "tsu",
